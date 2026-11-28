@@ -1,5 +1,26 @@
 [
   {
+    "id": "ps5upload-v1300-v1301-play-rooms-usb-adapter",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.0–v13.0.1: PS5Upload Play, Play Rooms, USB Ethernet adapter and Minion queue",
+    "summary": "PS5 Upload 13.0 introduces PS5Upload Play — a PS5 app that lets friends join your game on their own console with full DualSense support — along with public and private Play Rooms, experimental USB 2.5G/5G/10G Ethernet, a Minion install queue and space-saving archive extraction.",
+    "body": [
+      "PS5 Upload v13.0.0 by phantomptr is a major release headlined by PS5Upload Play, a dedicated PS5 app that lets a friend join your game on their own console with full-screen picture, sound, rumble, and voice chat through the DualSense microphone. Multiple controllers on one PS5 can each be a separate player. Games are found without typing: rooms on the local network, a Play again list, friends’ rooms, the public Rooms browser, invites sent to the PS5, or a QR code scanned from a phone. Play Rooms replace the old Play Together: rooms can be Private, Friends-only or Public, with optional passwords, host controls for seating and removal, and text and voice chat (push-to-talk in public, open mic in private). The app asks before ending a friend’s session, and friends keep playing for up to four hours if the host closes the app.",
+      "Other highlights include experimental USB Ethernet adapter support (Realtek RTL8156B 2.5G, RTL8157 5G or RTL8159 10G — plug it into the PS5 and transfers route through it automatically), a Minion queue that runs installs and copies one after another even with Minion closed, transfer speed and ETA displayed everywhere, per-controller stick dead-zone calibration, and a new option to delete archives as they unpack so games need roughly their own size in free space instead of double. v13.0.1 fixes the self-hosted Docker web UI image that failed to build in 13.0.0; nothing else changes. Available for Windows, macOS, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.0 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.0"
+      },
+      {
+        "name": "PS5 Upload v13.0.1 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.1"
+      }
+    ]
+  },
+  {
     "id": "galaxydog-ps5-starfox-recomp",
     "date": "2026-11-28",
     "tag": "Port",
