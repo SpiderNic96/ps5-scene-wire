@@ -1,5 +1,56 @@
 [
   {
+    "id": "ps5upload-v1302-play-rooms-identity-nfs-speed",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.2: Play Rooms identity checks, faster NFS and Remote Play Linux fix",
+    "summary": "PS5 Upload 13.0.2 adds friend verification to Play Rooms so you know who's real, speeds up NFS share transfers by reading in parallel, and fixes 1080p Remote Play on Linux.",
+    "body": [
+      "PS5 Upload v13.0.2 by phantomptr adds identity verification to Play Rooms. When you let someone in from an invite, their device keeps a secret pass from your PS5Upload. Future requests from that device are marked 'Played with you before' (with when and which game), while unknown devices show 'New here' and someone using a friend's name without the pass is flagged 'Not the you played with'. Browser and app guests now receive passes too. Rooms default to your name instead of your computer's hostname, and 'Create a Play Room' opens pre-filled with your last room's settings — name, size, visibility, password and approvals — so one press reopens the same room. NFS share transfers are dramatically faster: reads now happen in parallel at the largest size the NAS allows instead of one small piece at a time (previously capped around 1.5 MB/s regardless of network speed).",
+      "Remote Play on Linux at 1080p no longer drops half its frames on some PCs — the app tries a faster frame-reading path first. The website's Rooms page can be added to a phone's Home Screen as a standalone app, and self-hosted Docker web UIs do the same with auto-reload after image updates. Security improvements include rate-limited room password guesses, oversized or malformed data from rooms services being rejected, and a fix for the Minion queue file that could lose items after a restart. Convert & install for another console now checks that console's firmware, and the upload queue no longer auto-starts remaining items when you cancel a single row. Available for Windows, macOS, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.2 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.2"
+      }
+    ]
+  },
+  {
+    "id": "jelly5-v080-live-tv-resume-subtitles",
+    "date": "2026-11-29",
+    "tag": "Media",
+    "title": "Jelly5 v0.8.0: stable Live TV, per-version resume and subtitle rendering fixes",
+    "summary": "Jelly5 0.8.0 keeps Live TV streams alive on slower networks with a larger receive buffer, resumes each version of a title separately, and draws subtitle symbols instead of boxes.",
+    "body": [
+      "Jelly5 v0.8.0 by 02dnot improves live TV and streaming reliability with a larger receive buffer on every player connection, keeping streams stable on slower or longer network paths. After a dropped connection or stall, audio and video stay in sync and the hardware decoder waits for the next keyframe instead of giving up. Older 4:3 and anamorphic video now keeps its correct aspect ratio. Each version of a title resumes where it stopped independently, and the detail page shows when multiple versions exist. 5.1 audio played on stereo speakers is now as loud as stereo sources, and HDMI bitstream output gives receivers time to follow a format change.",
+      "New browsing features include Tilfeldig (random) on a series — a random episode followed by the rest in random order — and infinite scrolling on Recently Added rows that go all the way back to the library's first title. The Home screen respects your Jellyfin home-screen order even when some slots are unset. Library sources now slide in a fixed bar. Subtitle rendering draws musical notes and other symbols instead of boxes, with 100% background support. An opt-in Seerr setting loads images straight from TMDB when the Seerr server's image cache can't be reached. Update by uploading the new PPSA99505 folder over the old one in /data/homebrew/PPSA99505/."
+    ],
+    "sources": [
+      {
+        "name": "Jelly5 v0.8.0 release",
+        "url": "https://github.com/02dnot/Jelly5/releases/tag/v0.8.0"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v011-deploy-staging-fix",
+    "date": "2026-11-29",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.1: self-contained build output and auto-deploy fixes",
+    "summary": "TOTK PS5 Recomp v0.1.1 fixes fresh PS5 deployments by staging all required files in the build output and automatically uploading missing romfs on first deploy.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.1 by Cloudiny fixes deployment issues that could leave a fresh PS5 without all the files it needs to run. The build function now stages exefs files (main, main.npdm, sdk, subsdk0) and romfs/romfs.bin inside the output directory so fresh PS5 deployments work out of the box without manually copying files. The deploy step automatically discovers and uploads romfs.bin whenever it's missing on the PS5, skipping the upload when it's already present.",
+      "A new post-deploy readiness gate verifies that all required files exist on the PS5 after uploading and fails loudly if anything is missing, instead of reporting success when files are absent. The GUI and CLI --deploy-only mode now correctly passes --exefs and --romfs flags and defaults 'Upload romfs.bin' to enabled. No copyrighted Nintendo files, ROMs, keys, or game assets are included — you supply your own game dump. Requires a jailbroken PS5 with homebrew support."
+    ],
+    "sources": [
+      {
+        "name": "TOTK PS5 Recomp v0.1.1 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.1"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v1300-v1301-play-rooms-usb-adapter",
     "date": "2026-11-29",
     "tag": "Tool",
