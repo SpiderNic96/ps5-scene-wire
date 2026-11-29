@@ -1,5 +1,90 @@
 [
   {
+    "id": "mkb-global-v030-web-dashboard-vehicle-mode",
+    "date": "2026-11-30",
+    "tag": "Tool",
+    "title": "mkb-global v0.3.0: web dashboard, automatic vehicle mode and mini-game stick",
+    "summary": "mkb-global v0.3.0 adds a local web dashboard for real-time configuration, automatic vehicle mode detection in GTA VI, and an analog stick mode for mini-games.",
+    "body": [
+      "mkb-global v0.3.0 by rbalage adds a local web dashboard on port 8099 with a live virtual pad display, device status, counters, token authentication and hot-apply configuration sliders for aim and analog settings. On startup the console shows a notification with the dashboard URL and token, repeated after four seconds so there is no need to look up the console IP. Aim has been reworked with velocity-based, frame-rate-independent input featuring radial stick shaping, dead-zone lift, ADS multiplier, vertical ratio and attack/release smoothing. For GTA VI, the payload now reads the game's own on-foot/in-vehicle flag and switches to vehicle mode automatically; pressing V remains as a manual fallback. A new analog stick mode activated by holding Left Alt turns the mouse into an absolute right stick for mini-games such as GTA VI hotwiring, while WASD pushes the left stick and arrow keys fine-tune it.",
+      "The release also adds Payload Manager local slot support, a boot-aware single-instance lock and 125 Hz injection. Tested on firmware 11.20 with GTA VI (PPSA38500 01.002.001). Load mkb.elf through an ELF loader or install it as a Payload Manager local payload. Turn off physical controllers while using mouse and keyboard — the console gives controller slot 1 to a real pad and games follow it."
+    ],
+    "sources": [
+      {
+        "name": "mkb-global v0.3.0 release",
+        "url": "https://github.com/rbalage/mkb-global/releases/tag/v0.3.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-wake-fix-v041-guard-sleep-fix",
+    "date": "2026-11-30",
+    "tag": "Tool",
+    "title": "PS5 Wake Fix v0.4.1: guard no longer triggers on healthy wakes",
+    "summary": "PS5 Wake Fix v0.4.1 fixes the v0.4.0 guard which could mistake a healthy rest-mode wake for the black-screen fault on kstuff builds that really sleep.",
+    "body": [
+      "PS5 Wake Fix v0.4.1 by Adon1s fixes a critical issue in the v0.4.0 guard. On kstuff builds that genuinely sleep (test6, test6a and kstuff-lite v1.11), kstuff keeps apps paused for 20 seconds or more after waking while it verifies its patch. Guard v0.4.0 saw the paused home screen and services and started \"repairing\" during the system's own resume, which in testing caused the home screen to crash 10 times and the console to restart, losing the game and jailbreak. Version 0.4.1 detects a real sleep by checking whether two observations two seconds apart are more than 10 seconds apart in wall time. When it detects a genuine sleep, it leaves the wake to the system and resumes watching. The black-screen fault (specific to the kstuff 1.15 \"mrk\" build) never involves real sleep, so the guard still repairs it as before.",
+      "This release is only needed if you use the kstuff 1.15 \"mrk\" build and experience the rest-mode black screen. If rest mode works on your setup, you do not need this payload. Replace the stored ps5-wake-guard.elf with this version and restart the jailbreak. Beta — the sleep-detection fix has been tested across 30 scenarios on PC (7 with real sleeps); console tests are pending."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Wake Fix v0.4.1 release",
+        "url": "https://github.com/Adon1s/ps5-wake-fix/releases/tag/v0.4.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1307-remote-play-fixes",
+    "date": "2026-11-30",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.7: smoother Remote Play and DualSense trigger recovery",
+    "summary": "PS5 Upload v13.0.7 reduces one-second freezes in Remote Play at 1080p60, restores DualSense trigger effects after a controller dropout, and fixes Play Together leaving.",
+    "body": [
+      "PS5 Upload v13.0.7 by phantomptr reduces one-second freezes in Remote Play at 1080p60. When the app was briefly busy, several frames reached the video decoder at once and the app threw away everything up to the next full picture, causing a freeze even on a perfect network. It now waits to see whether the decoder catches up before skipping. DualSense trigger effects now recover after a controller dropout (a loose cable or Bluetooth gap) — the app previously forgot the effect the game had set, leaving the triggers loose until the game changed them. If a DualSense is found after the stream starts, a message explains to restart the stream for trigger effects and haptics. Play Together leaving now frees your place immediately; before, a friend who left could linger as \"reconnecting\" and appear as a duplicate on return.",
+      "Also new: on Linux a Stadia controller's L2 and R2 now work, and buttons the app had no place for (capture, assistant, back paddles) appear in Play Settings, Controllers, Map Buttons. The helper send no longer checks the payload loader during the transfer, avoiding interference. Available for Windows, Mac, Linux, Android and iOS from the GitHub release."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.7 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.7"
+      }
+    ]
+  },
+  {
+    "id": "parallax-browser-v060-torrents-tabs-signin",
+    "date": "2026-11-30",
+    "tag": "Tool",
+    "title": "Parallax Browser v0.6.0: torrent downloads, unified tabs and single sign-in",
+    "summary": "Parallax Browser v0.6.0 adds torrent downloading on the PS5 with a background service, redesigns the phone and computer pages with tabs, and introduces PIN-based single sign-in.",
+    "body": [
+      "Parallax Browser v0.6.0 by rikleigh adds torrent downloading to the PS5 browser. Open a .torrent file or magnet link on any page, review the size and files, and choose a save folder. Torrents appear alongside other downloads with controls to pause, resume and remove. A background service handles downloading and seeding even after the browser is closed, and a PS5 notification appears when a torrent finishes while a game is running. Torrent settings let you limit speeds, choose a seeding ratio (default 1x or 24 hours), and control behavior while a game runs (slow down, pause or carry on). The phone and computer companion pages now share one design with a tab bar and follow the device's light or dark setting, and a single PIN-based sign-in keeps them connected until the PIN changes — scanning a QR code in Settings signs in without typing.",
+      "Other changes: the link server now has a PIN by default (auto-generated on first v0.6.0 start), and each finished download in Downloads has a button to save it to the phone or computer. Update from v0.5.0 through v0.5.2 through the update page that appears on launch, or from ProsperoStore. Bookmarks, history, settings and downloads are preserved."
+    ],
+    "sources": [
+      {
+        "name": "Parallax Browser v0.6.0 release",
+        "url": "https://github.com/rikleigh/parallax-browser/releases/tag/v0.6.0"
+      }
+    ]
+  },
+  {
+    "id": "genesis-plus-gx-v222-shader-cache-fix",
+    "date": "2026-11-30",
+    "tag": "Emulator",
+    "title": "Genesis Plus GX PS5 v2.2.2: shader cache fix for stuck Preparing message",
+    "summary": "Genesis Plus GX v2.2.2 fixes a pipeline cache bug from v2.2.1 that caused a permanent \"Preparing the shader...\" message in every game.",
+    "body": [
+      "Genesis Plus GX PS5 v2.2.2 by MisterTemaki fixes a pipeline cache issue reported on v2.2.1 where \"Preparing the shader...\" stayed in the bottom-left corner permanently and the shader never loaded. A saved cache from an earlier version caused every shader build to fail, and 2.2.1 retried the failed build on every frame. Version 2.2.2 stamps the cache file with the app version, ignores caches from other versions, and starts the cache fresh. If a shader build still fails even with a new cache, the file is removed and rebuilt immediately rather than retrying every frame. When a shader cannot be set up at all, the emulator shows the unshaded picture with a brief on-screen message in five languages, then tries again only when the shader is re-selected or a new game starts.",
+      "On a PS5 where v2.2.1's shaders had stopped working, v2.2.2 left the old cache unread, built crt-easymode in 0.01 seconds and saved a new cache. The game ran at 59.9 fps with no sound underruns. Send the ELF to a payload loader on port 9021, or use the in-app update system."
+    ],
+    "sources": [
+      {
+        "name": "Genesis Plus GX PS5 v2.2.2 release",
+        "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/tag/v2.2.2"
+      }
+    ]
+  },
+  {
     "id": "ps5sx2-v262-nfs-tiles",
     "date": "2026-11-29",
     "tag": "Emulator",
