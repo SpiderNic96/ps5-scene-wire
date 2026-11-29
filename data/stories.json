@@ -1,5 +1,128 @@
 [
   {
+    "id": "ps5upload-v1306-language-play-resilience",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.6: language auto-detect fix and Play session recovery",
+    "summary": "PS5 Upload v13.0.6 fixes language detection so a phone set to multiple languages picks the right one, and PS5Upload Play recovers within seconds when a host PC goes to sleep or loses its network.",
+    "body": [
+      "PS5 Upload v13.0.6 by phantomptr fixes language auto-detection across the app, the engine web page, shared links and Minion on the console. All of them now pick the first language in your device's list that PS5 Upload supports, the first time you open them. Before, some looked only at the top language, so a phone set to Swedish then German opened in English instead of German; shared links missed Portuguese from Portugal and ignored the language you chose on the website. Chinese goes by script first (Traditional or Simplified), then by region. A language you pick yourself is still kept.",
+      "PS5Upload Play (the PS5 app) now notices within seconds when the host PC is switched off, goes to sleep or drops off the network, and either reconnects or reports that the game was lost — it used to hold a still picture or show a stale room. The phone code on the home screen reopens by itself when its link to the rooms service dies. The cursor stays on the row you chose when a list changes under it, and a quick press after a row disappears is no longer applied to the row that took its place. Available for Windows, macOS, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.6 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.6"
+      }
+    ]
+  },
+  {
+    "id": "ps5-medic-v061-autokstuff-hints",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "PS5 Medic v0.6.1: autokstuff recognised in the process list, three new conflict hints",
+    "summary": "PS5 Medic v0.6.1 identifies autokstuff in the process list by its thread name, adds hints for BackPork conflicts with ShadowMount+, and ships 158 diagnostic rules.",
+    "body": [
+      "PS5 Medic v0.6.1 by strongt1me improves process-list detection: payloads started through the ELF loader are all named payload.elf, so Medic now takes their thread name when they set one — autokstuff shows as autokstuff.elf instead of a generic entry. Three new hints warn about overlapping tools: autokstuff or kstuff-a53 running their built-in BackPork next to ShadowMount+'s fakelib feature (two tools mounting the same folder), and an autokstuff version that doesn't recognise the firmware so it can't pause kstuff. The autokstuff/BackPork conflict offers a repair that creates /data/autokstuff/backport.off to disable autokstuff's BackPork, with backup, journal and undo.",
+      "This version ships 158 diagnostic rules. Since v0.6.0 these rules could already be downloaded in-app, but only v0.6.1 collects the facts they need. Tested with 9,711 checks on a PC and confirmed on firmware 12.00 — the new hints could not be triggered on the test console because autokstuff and kstuff-a53 were not installed. Other firmware versions are untested. Download from the GitHub release."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Medic v0.6.1 release",
+        "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/tag/v0.6.1"
+      }
+    ]
+  },
+  {
+    "id": "prosperostore-v1000121-recently-updated-shelf",
+    "date": "2026-11-29",
+    "tag": "Store",
+    "title": "ProsperoStore v1.000.121: Recently Updated shelf keeps newly added apps",
+    "summary": "ProsperoStore v1.000.121 fixes the Recently Updated shelf so an app added recently and then updated no longer disappears from it.",
+    "body": [
+      "ProsperoStore v1.000.121 by blackbearreloaded fixes a shelf visibility issue: the Recently Updated shelf now also lists new apps that already have a newer release. Previously, an app added to the catalogue recently and then updated would vanish from the Recently Updated view because the shelf only looked at the update timestamp, not whether the app itself was new.",
+      "Update through ProsperoStore on your PS5 — the store checks for its own updates automatically. Available for any jailbroken PS5 running the homebrew.page catalogue."
+    ],
+    "sources": [
+      {
+        "name": "ProsperoStore v1.000.121 release",
+        "url": "https://github.com/darkxex/ProsperoStore/releases/tag/v1.000.121"
+      }
+    ]
+  },
+  {
+    "id": "ps5-backport-gui-v035-test6-dump-runner-fix",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "PS5 Backport GUI v0.3.5-test6: dump_runner files no longer block builds",
+    "summary": "PS5 Backport GUI v0.3.5-test6 fixes builds that failed when dump_runner left its launchers next to eboot.bin, adds clearer DLC error messages, and offers a Target SDK override for older games.",
+    "body": [
+      "PS5 Backport GUI v0.3.5-test6 by kerrdec97 fixes a build failure caused by the dump tool leaving its launchers (dump_runner.elf, dump_runner_toggle_enabled.elf) next to eboot.bin. The program mistook them for game files and stopped with \"could not be converted, probably still encrypted\". They are now left out of the build and named in the log — the game folder is not changed, so the launchers still work. The Add DLC dialog now gives plain-language messages when a site has no page for a game, naming the game instead of showing an HTTP error code.",
+      "A new option in Settings > Troubleshooting lets you allow a Target SDK above a game's own SDK, which is needed for some older games. This is a testing build, not a release — download the file for your platform (Windows, Linux AppImage, or macOS) and check it against SHA256SUMS.txt. Report results with your game, firmware, console model and computer on GitHub."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Backport GUI v0.3.5-test6 release",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test6"
+      }
+    ]
+  },
+  {
+    "id": "frequency-remaster-instant-retry-online-battle",
+    "date": "2026-11-29",
+    "tag": "Port",
+    "title": "Frequency Remaster: instant retry, button remapping, one-handed mode and online battles",
+    "summary": "Frequency Remaster adds instant retry in solo and local play, full button remapping with one-handed layouts, online battles, mic-based auto-calibration, and an in-game updater that now updates the whole title.",
+    "body": [
+      "Frequency Remaster by thesmokesession-bit gets a major feature update in two rapid-fire builds. Instant retry restarts a solo or local song at once — Create restarts immediately and Restart in the pause menu skips its confirmation (toggle it off in Settings > Gameplay). A new Buttons section in settings lets you remap any button, and a One-Handed toggle picks a left-hand or right-hand layout so the game is playable with one hand. Circle on the results screen now shows a bar-by-bar breakdown of your catches, streak breaks and longest run. Auto-calibration uses the DualSense microphone: press Square on Game Options and it times 12 clicks from your TV to set the input offset automatically. Online Battle mode lets a host open a room and start a Solo song — every machine plays at the same moment, scores update live, and the end screen announces the winner.",
+      "The in-game updater now updates the whole title, not only the game: it checks the icon, the system module and every file in the PPSA64010 folder against the latest release and replaces whatever changed, all verified against a list signed with the release key. Settings, saves and your disc image are never touched. For a fresh install, unzip the release, add your own FreQuency (USA) .iso or .bin, and copy the folder to /data/homebrew/ on your PS5. Requires a jailbroken PS5; no game data is included."
+    ],
+    "sources": [
+      {
+        "name": "Frequency Remaster build 5902b98",
+        "url": "https://github.com/thesmokesession-bit/frequency-remaster/releases/tag/ps5-2026.11.29-5902b986e"
+      },
+      {
+        "name": "Frequency Remaster build cf87d98",
+        "url": "https://github.com/thesmokesession-bit/frequency-remaster/releases/tag/ps5-2026.11.29-cf87d981f"
+      }
+    ]
+  },
+  {
+    "id": "parallax-browser-v052-h264-reference-frames",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "Parallax Browser v0.5.2: H.264 videos that stayed black now play",
+    "summary": "Parallax Browser v0.5.2 fixes H.264 video streams with many reference frames that produced a black picture because the PS5 decoder was opened at too low a level.",
+    "body": [
+      "Parallax Browser v0.5.2 by rikleigh fixes H.264 videos that stayed black because they keep more reference frames than the decoder was set up for. Some sites (miruro.tv among them) send 1080p H.264 at level 5.0 with up to 10 reference frames. The PS5's video decoder was always opened at level 4.1 up to 1080p, which holds only 4 frames at that size, so it failed on every frame and the player showed a black picture. The browser now reads how many frames the stream needs at each keyframe and, when that exceeds the decoder's capacity, reopens it at the lowest level that fits. Most videos still use level 4.1 and are decoded as before.",
+      "Update from v0.5.0 or v0.5.1 through the update page that appears on launch, or from ProsperoStore. For a manual install, follow INSTALL.txt in the zip. Bookmarks, history, settings and downloads are preserved. SHA-256 of parallax-browser-0.5.2.zip: 7de1962a22e127049a42b0ddffb0afeb82a8216d73a0c6f98bf40b8728cbf8f3."
+    ],
+    "sources": [
+      {
+        "name": "Parallax Browser v0.5.2 release",
+        "url": "https://github.com/rikleigh/parallax-browser/releases/tag/v0.5.2"
+      }
+    ]
+  },
+  {
+    "id": "restart-dashboard-remote-recovery",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "Restart Dashboard: recover from a frozen dashboard without rebooting",
+    "summary": "Restart Dashboard is a one-shot PS5 payload that recovers from a frozen dashboard by restarting SceShellUI remotely through Payload Manager, without rebooting the console.",
+    "body": [
+      "Restart Dashboard by gangouskhan is a new PS5 payload for a specific kind of freeze: the dashboard picture and controller stop responding, but the console still answers on the local network and Payload Manager is running. Launch the payload from Payload Manager's web interface on a phone or computer and it exits the frozen SceShellUI process so the PS5 can start a fresh dashboard. This is a dashboard restart, not a console reboot — a game or unsaved activity may be interrupted, but the console stays on.",
+      "The payload checks the process table for exactly one SceShellUI, records its PID and start time, and verifies both before signalling. It sends SIGTERM first, waits up to 1.5 seconds, and escalates to SIGKILL only if the same process persists. If the process list is ambiguous or unreadable, it stops without signalling anything. Import restart-dashboard-v0.1.0.elf into Payload Manager as a local payload. Verified on firmware 13.60; other firmware versions are untested. Requires Payload Manager running on the PS5. GPL-3.0 licensed."
+    ],
+    "sources": [
+      {
+        "name": "Restart Dashboard repository",
+        "url": "https://github.com/gangouskhan/ps5-restart-dashboard"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v1303-v1305-remote-play-camera-conversions",
     "date": "2026-11-29",
     "tag": "Tool",
