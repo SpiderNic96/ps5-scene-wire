@@ -122,6 +122,7 @@ export const SOURCES = [
   { cat: T, repo: 'DeLFuS77/maxpack-ps5', name: 'MaxPack', about: 'Mount, install and play compressed .p5z games' },
   { cat: T, repo: 'slashbot28/PS5-Xbox360-Wireless-Receiver', name: 'Xbox 360 Wireless Receiver', about: 'Wireless Xbox 360 controller and guitar driver for PS5' },
   { cat: T, repo: 'gangouskhan/ps5-restart-dashboard', name: 'Restart Dashboard', about: 'Remote dashboard recovery payload for Payload Manager' },
+  { cat: T, repo: 'Adon1s/ps5-wake-fix', name: 'PS5 Wake Fix', about: 'Rest-mode black screen recovery payload' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },

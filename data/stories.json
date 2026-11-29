@@ -1,5 +1,22 @@
 [
   {
+    "id": "ps5-wake-fix-rest-mode-black-screen",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "PS5 Wake Fix: recovers a black screen after rest mode without losing the jailbreak",
+    "summary": "PS5 Wake Fix is a new payload that brings a jailbroken PS5 back from the black screen that can happen after rest mode with a game open, without a restart and without losing the jailbreak.",
+    "body": [
+      "PS5 Wake Fix by Adon1s is a payload that solves a well-known annoyance: a jailbroken PS5 sometimes shows a black screen after waking from rest mode with a game open, and until now the only fix was holding the power button, which loses the jailbreak. The payload resumes the suspended system services, replaces the hung home-screen app so the console signs the user back in, and then lets the system resume the game. In the developer's test the game kept running afterwards. The whole process takes about 75 seconds and is safe to run on a healthy console — it does nothing when nothing is suspended.",
+      "PS5 Wake Fix v0.3.0 is in beta and has been tested on a PS5 Slim running firmware 12.40 with kstuff 1.15. Store the payload in your loader (Payload Manager or an ELF loader) before you need it, and run it from a phone or PC when the black screen happens. A self-test payload is included for checking on a healthy console. GPL-3.0 licensed."
+    ],
+    "sources": [
+      {
+        "name": "ps5-wake-fix on GitHub",
+        "url": "https://github.com/Adon1s/ps5-wake-fix"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v1306-language-play-resilience",
     "date": "2026-11-29",
     "tag": "Tool",

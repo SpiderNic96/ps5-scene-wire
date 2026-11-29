@@ -1048,6 +1048,14 @@
       "needs": [
         "ps5-payload-manager"
       ]
+    },
+    "Adon1s/ps5-wake-fix": {
+      "tested": [
+        "12.40"
+      ],
+      "needs": [
+        "kstuff"
+      ]
     }
   },
   "unstated": [
