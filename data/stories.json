@@ -1,5 +1,56 @@
 [
   {
+    "id": "ps5sx2-v262-nfs-tiles",
+    "date": "2026-11-29",
+    "tag": "Emulator",
+    "title": "PS5SX2 2.62: NFS shares fixed, up to 86 home screen tiles",
+    "summary": "PS5SX2 2.62 (build vk-285-355) fixes NFS shares broken since 2.60, raises the home screen tile limit to 86, and adds a 120 Hz shelf option.",
+    "body": [
+      "PS5SX2 2.62 (build vk-285-355) by Swordpdf brings up to 10% faster performance in PS2 emulation, fixes NFS network shares that stopped listing games in 2.60 and 2.61, and lets a game on a share get a home screen tile. The tile limit has been raised from 10 to 86. Two new settings have been added: Shelf at 120 Hz (in Library settings, off by default) and 120 Hz in games (under Picture, controlling whether frame generation switches the TV to 120 Hz).",
+      "Download PS5SX2-vk-285-355.zip and use the built-in installer or the System Update feature within the app. Restart the console once after updating so the new disc helper (171r) runs. The installer ELF (v1.5) is unchanged from previous releases. Requires a jailbroken PS5 with etaHEN or a compatible loader."
+    ],
+    "sources": [
+      {
+        "name": "PS5SX2 vk-285-355 release",
+        "url": "https://github.com/Swordpdf/PS5SX2/releases/tag/vk-285-355"
+      }
+    ]
+  },
+  {
+    "id": "kraken-mount-v043-fan-tab-ampr-fix",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "Kraken Mount v0.4.3: fan control tab and ampr emulator fix",
+    "summary": "Kraken Mount v0.4.3 adds a Fan tab for console fan control and forces installed games with their own ampr emulator to run through ampr-emu-ng to prevent console hangs.",
+    "body": [
+      "Kraken Mount v0.4.3 by quer3q adds a new Fan tab that lets you adjust the console fan speed directly from the web UI. On the fix side, an installed game that ships its own ampr emulator is now always routed through ampr-emu-ng — without this, the game could hang the console. The workaround is to strip out amp-emu from the game or convert it back to fPKG to run natively. Additionally, a game image whose title is already held by a better source is now listed as a duplicate without being attached.",
+      "To update, use the Update button in Kraken Mount's web UI, or send kraken-mount.elf to elfldr on port 9021. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Kraken Mount v0.4.3 release",
+        "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.4.3"
+      }
+    ]
+  },
+  {
+    "id": "mkb-global-mouse-keyboard-ps5",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "mkb-global: mouse and keyboard for any PS5 game",
+    "summary": "mkb-global is a new PS5 payload that creates a virtual DualSense from USB mouse and keyboard input, bringing mouse aim and WASD movement to every game without per-title patches.",
+    "body": [
+      "mkb-global by rbalage is a PS5 payload that registers a virtual DualSense controller through the console's own virtual-device interface and feeds it from a USB mouse and keyboard. Because the system sees a normal controller, the input reaches every game — no per-title patching, no code injection, and no firmware edits are needed. Mouse aim supports sensitivity curves, ADS multipliers and deadzones, while WASD maps to the left stick with configurable bindings. A vehicle mode (toggled with V) switches to throttle, brake, steer and drive-by aim. Per-title profiles can be hot-reloaded.",
+      "The payload is in beta and has been validated on firmware 11.20. The developer says the approach is firmware-agnostic as long as the virtual-device interface exists. An in-game overlay menu, a web configuration UI and automatic per-title profile switching are planned. Load mkb-global.elf through an ELF loader on a jailbroken PS5. GPL-3.0 licensed."
+    ],
+    "sources": [
+      {
+        "name": "mkb-global on GitHub",
+        "url": "https://github.com/rbalage/mkb-global"
+      }
+    ]
+  },
+  {
     "id": "ps5-wake-fix-rest-mode-black-screen",
     "date": "2026-11-29",
     "tag": "Tool",

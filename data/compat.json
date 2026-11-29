@@ -1056,6 +1056,12 @@
       "needs": [
         "kstuff"
       ]
+    },
+    "rbalage/mkb-global": {
+      "tested": [
+        "11.20"
+      ],
+      "note": "Developer says the approach is firmware-agnostic."
     }
   },
   "unstated": [

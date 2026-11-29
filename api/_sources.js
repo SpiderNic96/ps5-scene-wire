@@ -75,6 +75,7 @@ export const SOURCES = [
   { cat: T, repo: 'shcheglovnd/ps5-m2unmount', name: 'ps5-m2unmount', about: 'Unmounts M.2 for clean PS5-Linux sessions' },
   { cat: T, repo: 'Xnos666/SoundBridge-PS5', name: 'SoundBridge', about: 'Stream PS5 game audio to PC headset' },
   { cat: T, repo: 'Alexandre78500/xpad-ps5', name: 'xpad-ps5', about: 'Wired Xbox controller as virtual DualSense' },
+  { cat: T, repo: 'rbalage/mkb-global', name: 'mkb-global', about: 'Mouse and keyboard as virtual DualSense for any game' },
   { cat: T, repo: 'J7mbo/nasbridge-ps5', name: 'NASBridge', about: 'Browse and install games from your NAS over WebDAV or SMB' },
   { cat: T, repo: 'griches/PS5_ArtSwap', name: 'Art Swap', about: 'Change home-screen icons and backgrounds with SteamGridDB art' },
   { cat: T, repo: 'VoxDon3/vox-launcher', name: 'VoX Launcher', about: 'Payload launcher with built-in web dashboard' },
