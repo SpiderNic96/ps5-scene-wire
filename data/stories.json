@@ -1,5 +1,115 @@
 [
   {
+    "id": "ps5upload-v1303-v1305-remote-play-camera-conversions",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.3–v13.0.5: Remote Play camera fix, deeper NAS scans and conversion safety",
+    "summary": "PS5 Upload v13.0.3–v13.0.5 stops a runaway camera in Remote Play caused by unrecognized controllers, scans NAS shares twelve folders deep, and no longer loses a converted package at the verify step.",
+    "body": [
+      "PS5 Upload v13.0.3–v13.0.5 by phantomptr is a trio of rapid-fire fixes. v13.0.5 stops a Remote Play camera that kept turning by itself: when a controller your PC lists has an axis that rests all the way over (common with adapters), the right-stick input is now dropped after about two seconds. The Controls page under Play Settings shows what each controller reports so you can map buttons or spot the problem. Minion's game-and-share scanner now looks twelve folders deep instead of six, so packages buried in nested NAS folders are no longer silently missed, and updates inside a 'backport' subfolder are shown as updates with a Backport tag. Any .pkg on a network share now has an Install button that queues a copy-and-install. A conversion that failed at the Verify step no longer deletes the written package — it stays as a .pkg.partial with a 'Check and finish' button that reruns only the check.",
+      "v13.0.4 hardens room passwords so a knock waiting its turn can't wait forever, makes the Rooms list load instantly from the rooms service, keeps instant replay within its memory limit when keyframes stop arriving, and prevents imported playlists from silently enabling autoload. The Remove PS5Upload from this PS5 button now double-checks with Minion before it starts and names which boot copies were already removed if the removal stops. v13.0.3 restricts file exports and imports to safe locations (only the save-dialog path or the app's own Downloads folder), prevents 'rm -r' and 'chmod -R' in the PS5 shell from following into mounted saves or drives, and fixes the Set up Play wizard's offline sign-in step so it waits for the restart instead of moving on too early. Workshop read-back speed jumps from about 710 MB/s to 2,000 MB/s by reading source and destination in parallel. Available for Windows, macOS, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.5 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.5"
+      },
+      {
+        "name": "PS5 Upload v13.0.4 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.4"
+      },
+      {
+        "name": "PS5 Upload v13.0.3 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.3"
+      }
+    ]
+  },
+  {
+    "id": "perfect-eye-v141-exit-game-fix",
+    "date": "2026-11-29",
+    "tag": "Port",
+    "title": "Perfect Eye v1.4.1: quitting no longer shows an error, raw .bin ROM support",
+    "summary": "Perfect Eye v1.4.1 fixes Exit Game so it closes cleanly without an error box, and both tiles update themselves from any version 1.2.0 or later.",
+    "body": [
+      "Perfect Eye v1.4.1 by thesmokesession-bit fixes Exit Game so the PS5 no longer shows an error box every time you quit — the game now closes cleanly the same way it does from the home screen. The in-app updater downloads and installs 1.4.1 automatically from any version 1.2.0 through 1.4.0: start either tile and press Update Now when the Update Available box appears. Each tile (Perfect Dark and GoldenEye) updates on its own. From versions 1.0.0 or 1.1.0, install manually by sending the new title folders over FTP — existing ROMs, saves and settings are preserved.",
+      "Perfect Eye runs Perfect Dark and GoldenEye 007 as two native PS5 home-screen tiles from your own N64 ROMs on a jailbroken PS5. Optional Xbox 360 HD assets for both games, an HD texture pack for GoldenEye, and DualSense features (speaker sounds, per-weapon rumble and adaptive triggers from v1.4.0) all carry over. Download PerfectEye-1.4.1.zip from the GitHub release."
+    ],
+    "sources": [
+      {
+        "name": "Perfect Eye v1.4.1 release",
+        "url": "https://github.com/thesmokesession-bit/perfect-eye/releases/tag/v1.4.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5-cleanup-v14-app-tile-prerelease",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "PS5 Cleanup v1.4 (pre-release): standalone app tile, faster scanning and new look",
+    "summary": "PS5 Cleanup v1.4 adds an optional home-screen tile that launches without a browser or payload loader, speeds up scanning by skipping large file reads, and gets a visual overhaul.",
+    "body": [
+      "PS5 Cleanup v1.4 by xXBneutzerNameXx is a pre-release that adds a standalone app option: copy the PSCL00001 folder from the ZIP to /data/homebrew/ and, with ShadowMount+ running, PS5 Cleanup gets its own tile under Media. Tapping the tile loads the ELF through the jailbreak's ELF loader on port 9021 — no browser or payload loader needed. The app contains the ELF and starts it automatically; if the loader isn't responding the tile says so. Only one tile ever exists: a manually loaded ELF hands over to the app. The traditional standalone ELF (ps5cleanup_v1.4.elf) still works exactly like v1.3 without ShadowMount+. The release also brings a new logo, banner, smooth area transitions and an evenly filling progress bar.",
+      "Scanning is faster because large files are no longer read one by one during the scan — this cut up to 25 seconds on consoles with many payloads and homebrew data. If ShadowMount is not running, deletion starts without the previous 8-second wait. App data on USB drives is removed with the app, and the uninstall option (in-app under Options) removes the tile, start folder, its own data and logs on the console while leaving games, user data and USB logs alone. As a pre-release, the developer asks users to scan in test mode first and send feedback (thumbs up or down with the log). The safety rules from v1.3 remain: PS5 Cleanup never touches system software, drive pairing, user accounts, activation or real licenses."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Cleanup v1.4 release",
+        "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/tag/v1.4"
+      }
+    ]
+  },
+  {
+    "id": "ps5-medic-v060-kraken-mount-scene-comparison",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "PS5 Medic v0.6.0: Kraken Mount integration, 18-tool scene comparison and new repairs",
+    "summary": "PS5 Medic 0.6.0 reads Kraken Mount's local API for game errors, compares 18 scene tools in a second research round, adds three new auto-repairs and ships 155 rules.",
+    "body": [
+      "PS5 Medic v0.6.0 by strongt1me brings Kraken Mount integration: the app now reads Kraken Mount's local interface on the same console (GET 127.0.0.1:8097) for game errors, duplicate title IDs, low storage and the AMPR runtime. A second round of scene-tool research covers 18 tools with hints for Game Compressor, LZ4 Game Compressor, exFAT2AMPR, Alembic, TabShifter, HomeHider, the YouTube update block, PS5_DevTools crash reports, APR Emu Updater, kstuff-a53, autokstuff and the PlayGo stub — all read-only, nothing is changed. PS5 Cooling Center gets dedicated hints for games that no longer start with 'Device busy', fixed fan targets in ShadowMount+, and PS4 games in Kraken-Games, while five false alarms from Cooling Center 1.99 are removed.",
+      "Three new auto-repairs (each with backup and undo) comment out invalid lines in ShadowMount+'s config.ini, rename PS5UPDATE.PUP on a USB drive so it can't be installed by accident, and add pldmgr.elf to the autoloader list when it's missing. Check-up history entries can now be deleted individually or in bulk (keeping the newest 10). The release fixes false alarms for autokstuff being mistaken for kstuff and the PlayGo stub, and prevents the emulator-update repair from switching off APR Emu Updater. Ships with 155 rules (2026.11.67). Tested on FW 12.00. Install by extracting PS5-Medic-UI.zip and copying the folders to /data/homebrew/ over FTP, or by sending the launcher ELF to port 9021. ShadowMount+ must be running."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Medic v0.6.0 release",
+        "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/tag/v0.6.0"
+      }
+    ]
+  },
+  {
+    "id": "frequency-remaster-disc-guide-bin-support",
+    "date": "2026-11-29",
+    "tag": "Port",
+    "title": "Frequency Remaster update: disc image guide screen and raw .bin dump support",
+    "summary": "Frequency Remaster now shows a guide screen instead of closing when a disc image is missing or wrong, and raw .bin CD dumps work without conversion.",
+    "body": [
+      "Frequency Remaster by thesmokesession-bit (build 0d83255) adds a guide screen that appears when the disc image is missing or wrong instead of silently closing the game. The screen explains what's wrong — no image yet, still copying, not a disc image, or another game's disc — shows the correct folder path wherever the installer put the game (/data/homebrew, an extended drive, or USB), and lists the steps. It checks the folder every second and starts the game automatically once the file appears.",
+      "Raw CD dumps now work without conversion: put the .bin file from a .bin-and-.cue dump directly in the PPSA64010 folder. To install fresh, unzip Frequency-PS5-0d8325547.zip, place your .iso or .bin of FreQuency (USA) in the PPSA64010 folder, and copy it to /data/homebrew/ on the PS5. To update an existing install, copy eboot.bin over the old one or let the in-game updater fetch the build on its next start. No game data is included. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Frequency Remaster build 0d83255",
+        "url": "https://github.com/thesmokesession-bit/frequency-remaster/releases/tag/ps5-2026.11.28-0d8325547"
+      }
+    ]
+  },
+  {
+    "id": "payload-manager-v064-go-home-autoload",
+    "date": "2026-11-29",
+    "tag": "Tool",
+    "title": "Payload Manager v0.6.4: Go Home After Autoload, unreadable folder fix and Hungarian",
+    "summary": "Payload Manager v0.6.4 adds an optional Go Home After Autoload setting that returns to the PS5 home screen once payloads finish loading, and fixes a bug where one bad folder emptied the payload list.",
+    "body": [
+      "Payload Manager v0.6.4 by itsPLK adds a Go Home After Autoload option (off by default). About three seconds after all payloads load successfully, Payload Manager goes to the PS5 home screen and the browser closes. It only activates when Payload Manager opened the browser itself, and the browser stays open if any payload fails or is skipped. Hungarian language support is also new, bringing the total to 18 languages.",
+      "A critical bug is fixed: a single unreadable payload folder (for example on a damaged storage block) no longer empties the entire payload list, breaks autoload, or makes installs fail with 'Failed to scan installed slots' — such folders are now skipped and named in the logs. Payloads launched right after elfldr in the autoload sequence no longer fail with '0 bytes sent' because Payload Manager now retries the connection for up to five seconds while the new loader starts. The web server checks itself every few seconds and restarts if it stops responding, fixing rare cases where it stayed unreachable after waking from Rest Mode. Update directly within the Payload Manager app from the repository — no manual ELF replacement needed."
+    ],
+    "sources": [
+      {
+        "name": "Payload Manager v0.6.4 release",
+        "url": "https://github.com/itsPLK/ps5-payload-manager/releases/tag/v0.6.4"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v1302-play-rooms-identity-nfs-speed",
     "date": "2026-11-29",
     "tag": "Tool",
