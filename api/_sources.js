@@ -124,6 +124,8 @@ export const SOURCES = [
   { cat: T, repo: 'slashbot28/PS5-Xbox360-Wireless-Receiver', name: 'Xbox 360 Wireless Receiver', about: 'Wireless Xbox 360 controller and guitar driver for PS5' },
   { cat: T, repo: 'gangouskhan/ps5-restart-dashboard', name: 'Restart Dashboard', about: 'Remote dashboard recovery payload for Payload Manager' },
   { cat: T, repo: 'Adon1s/ps5-wake-fix', name: 'PS5 Wake Fix', about: 'Rest-mode black screen recovery payload' },
+  { cat: T, repo: 'ant-m13/ps5-save-backup', name: 'PS5 SaveBackup', about: 'Autonomous save backup and restore service' },
+  { cat: T, repo: 'hadobedo/wup-ps5', name: 'wup-ps5', about: 'Stream PS5 to Wii U GamePad with controller input' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },
@@ -263,6 +265,7 @@ export const SOURCES = [
   { cat: R, repo: 'thesmokesession-bit/frequency-remaster', name: 'Frequency Remaster', about: 'FreQuency (PS2) recomp, 4K 120fps with online play, bring your own disc' },
   { cat: R, repo: 'Cloudiny/totk-ps5-recomp', name: 'TOTK PS5 Recomp', about: 'Tears of the Kingdom native recomp, FSR 3.1.5, trophies, bring your own dump' },
   { cat: R, repo: 'Noentiendosw2/Galaxydog-ps5', name: 'Galaxydog PS5 (Star Fox)', about: 'Star Fox Switch 2 recomp, up to 4K, bring your own copy' },
+  { cat: R, repo: 'elmonomalvad0/PortWorld-PS5', name: 'PortWorld', about: 'Mario Kart World (Switch 2) recomp, beta, bring your own dump' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },
