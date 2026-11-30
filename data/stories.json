@@ -1,5 +1,22 @@
 [
   {
+    "id": "ps5upload-v13012-https-web-ui-download-to-ps5",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.12: HTTPS for the web UI and direct download-to-PS5",
+    "summary": "PS5 Upload v13.0.12 adds HTTPS to the Docker web UI so controllers and the microphone work from other devices, and lets the PS5 download files from a URL by itself.",
+    "body": [
+      "The Docker engine's web interface now also answers on HTTPS (port 19114 by default, configurable with PS5UPLOAD_HTTPS_PORT). Over plain HTTP, browsers on other devices blocked controller input, the microphone and Play's video feed; the HTTPS page removes those restrictions. The engine creates its own certificate — your browser warns once, and you verify the fingerprint against Settings › Secure connection. Standalone engines enable it with PS5UPLOAD_HTTPS=1. Plain HTTP still works for the PS5 and the desktop app.",
+      "A new Download from a link option in Files lets the PS5 fetch a file directly from an HTTP or HTTPS URL into the open folder without keeping your computer on. HTTPS links are marked Not verified because the PS5 cannot check certificates. The release also fixes Play Rooms: filter no longer resets your position, the L1/R1 tab-switching hint is shown, and Public rooms now open with the settings you chose instead of defaulting to Private. The Android build issue from v13.0.11 is resolved — releases now retry on transient build failures. Available on Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.12",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.12"
+      }
+    ]
+  },
+  {
     "id": "wup-ps5-wii-u-gamepad-streaming",
     "date": "2026-11-30",
     "tag": "Tool",
@@ -9,7 +26,12 @@
       "wup-ps5 by hadobedo captures the PS5's video output through the Avcap2 hardware encoder (the same one Remote Play uses) at 960×540, downscales it to the GamePad's native 854×480, re-encodes it in the GamePad's H.264 profile and streams it over UDP. The GamePad's physical controls — sticks, buttons, touchscreen — are forwarded as a virtual DualSense. Discovery is automatic via UDP broadcast on the local network.",
       "The payload currently supports firmware 4.00–4.51 (tested on 4.51), with 9.20–13.60 listed as untested and 5.xx–8.xx unsupported for now. The developer is calling for community help adding more firmware versions. You need a jailbroken PS5, a GamePad running wup-homebrew 2.x (Panasonic-panel pads need the black-screen fix from wup-homebrew#38), and both devices on the same network — PS5 wired and GamePad on 5 GHz for best results."
     ],
-    "sources": [{"name": "wup-ps5 on GitHub", "url": "https://github.com/hadobedo/wup-ps5"}]
+    "sources": [
+      {
+        "name": "wup-ps5 on GitHub",
+        "url": "https://github.com/hadobedo/wup-ps5"
+      }
+    ]
   },
   {
     "id": "ps5-save-backup-autonomous-backup-payload",
@@ -21,7 +43,12 @@
       "PS5 SaveBackup by ant-m13 is an independent C11 backup service that runs as a single ELF on port 8083 with a fully offline, embedded RU/EN web interface. It targets local, USB, FTP, WebDAV and Yandex Disk storage backends, with a browser-based control panel split into Backup, Restore and Settings sections. All assets, translations and the CA trust bundle are compiled into one ELF — no CDN or external calls.",
       "This is a development alpha: native PS5 backup, decryption, PFS reconstruction, resign and installation are not hardware-verified and are currently disabled. The archive, storage, queue and fixture-restore engines run and are tested on Linux only. Security includes salted PBKDF2 passwords, pairing keys, session expiry, CSRF protection and strict CSP. The developer warns this release must not be used as the only protection for real game progress."
     ],
-    "sources": [{"name": "PS5 SaveBackup on GitHub", "url": "https://github.com/ant-m13/ps5-save-backup"}]
+    "sources": [
+      {
+        "name": "PS5 SaveBackup on GitHub",
+        "url": "https://github.com/ant-m13/ps5-save-backup"
+      }
+    ]
   },
   {
     "id": "portworld-ps5-mario-kart-world-recomp",
@@ -33,7 +60,12 @@
       "PortWorld-PS5 by elmonomalvad0 is a static recompilation of Mario Kart World (Switch 2, version 1.8.0) for PS5. Unlike an emulator, it translates the game's code ahead of time into a native PS5 program, with graphics running on Vulkan through RADV. No game files are included — you build it on your PC from your own legally obtained copy. The project has been in development since 3 November 2026 with over 550 test runs on console.",
       "At version 0.78 beta, it averages about 56 fps while racing (short of the 60 fps target), with brief graphical glitches in the first minutes of a session. Known issues include missing kart exhaust and drift smoke, incorrect skid marks, and occasional stutters. This is a separate project from the existing MKW-RECOMP-PS5 by Rufidj, offering an alternative approach to the same game. Requires a jailbroken PS5."
     ],
-    "sources": [{"name": "PortWorld-PS5 on GitHub", "url": "https://github.com/elmonomalvad0/PortWorld-PS5"}]
+    "sources": [
+      {
+        "name": "PortWorld-PS5 on GitHub",
+        "url": "https://github.com/elmonomalvad0/PortWorld-PS5"
+      }
+    ]
   },
   {
     "id": "ps5upload-v13010-v13011-language-names-storage-warning",
@@ -46,8 +78,14 @@
       "v13.0.10 adds a pre-install storage warning: before uploading, the app checks whether the PS5's install drive has enough room (about 1.2× the package size) and names the drive that's short, helping diagnose the cryptic 0x80B21104 error. The 'skip files already there' fast-upload feature is fixed — files now keep their original modified time on the PS5, so unchanged files are properly skipped on a second upload. Other fixes include better handling when the PS5 is unreachable, folder-move reliability and quieter Hush-check logging. Available on Windows, Mac, Linux, Android and iOS."
     ],
     "sources": [
-      {"name": "PS5 Upload v13.0.11", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.11"},
-      {"name": "PS5 Upload v13.0.10", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.10"}
+      {
+        "name": "PS5 Upload v13.0.11",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.11"
+      },
+      {
+        "name": "PS5 Upload v13.0.10",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.10"
+      }
     ]
   },
   {
