@@ -1072,6 +1072,14 @@
         "4.51"
       ],
       "note": "5.xx–8.xx unsupported; 9.20–13.60 untested"
+    },
+    "percdotdev/ps5-discord-rpc": {
+      "tested": [
+        "13.60"
+      ],
+      "needs": [
+        "elfldr"
+      ]
     }
   },
   "unstated": [

@@ -1,5 +1,111 @@
 [
   {
+    "id": "porpoise-v50-wii-remotes-frame-gen-dynamic-resolution",
+    "date": "2026-12-01",
+    "tag": "Emulator",
+    "title": "Porpoise v5.0: real Wii Remotes, frame generation and dynamic resolution",
+    "summary": "Porpoise 5.0 adds real Wii Remote and GameCube controller support, PlayStation Move input, SMAA anti-aliasing, Lossless Scaling frame generation and dynamic resolution to the PS5 Dolphin emulator.",
+    "body": [
+      "Porpoise 5.0 brings hardware controller support to the PS5 Dolphin emulator. Real Wii Remotes connect through a Mayflash DolphinBar (mode 4) with full Nunchuk, Classic Controller, MotionPlus, pointer, motion, rumble and speaker support. GameCube controllers work through Nintendo's adapter or a Mayflash in Wii U mode with rumble, and the Switch 2's GameCube controller connects via USB or Bluetooth. Up to four PlayStation Moves now pair directly from the PS5 without Move Management, each with its own light-bar color. A new Controllers & Accessories page provides live testing for every input device.",
+      "On the graphics side, SMAA and SMAA Ultra replace Smooth Edges for cleaner edges at lower cost than MSAA. Lossless Scaling frame generation is built in (ported by swordpdf), with Auto, Best and Fast quality settings — you can also import your own Lossless.dll from USB. Dynamic Resolution automatically adjusts the internal resolution when a game slows down, remembering where it settled between sessions. Shared shader lists download with game covers so effects no longer stutter the first time. The release also adds 5.1 Dolby Pro Logic II surround, PS5 Pro Auto Boost detection, Swedish localisation and a Report This Game feature that opens a prefilled GitHub issue. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Porpoise v5.0",
+        "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/tag/v5.0"
+      }
+    ]
+  },
+  {
+    "id": "recompstore-v300-discover-search-payloads",
+    "date": "2026-12-01",
+    "tag": "Store",
+    "title": "RecompStore v3.0.0: Discover slider, full-screen search and payload support",
+    "summary": "RecompStore 3.0 redesigns the home screen with a trending slider and category row, adds full-screen search with filters, and supports payload-type listings that run through your loader.",
+    "body": [
+      "RecompStore 3.0 overhauls the store front end. A new Discover slider at the top rotates through what's trending, recently added, recently updated and top-charted items, each with an Install button. Underneath, a ranked Trending row with New flags fills the first screen alongside the category tiles. Tiles are slightly smaller at eight per row so more content fits, and Library and My Apps benefit from the same density.",
+      "Press R3 anywhere (or the magnifier at top right) for a full-screen search that shows popular items when empty and ranks results as you type. L1 and R1 filter by Games, Emulators, Apps or Tools, each showing its result count. Some listings are now payloads — single ELFs that install once and can be re-sent any time the store is open, with game-specific payloads noting which game they target. Animations no longer jump under PS5 load, the store skips list downloads when nothing has changed, and game pages no longer show a stray scroll line. Update from inside the store or send RecompStore-Installer.elf through your payload sender."
+    ],
+    "sources": [
+      {
+        "name": "RecompStore v3.0.0",
+        "url": "https://github.com/elripalda/RecompStore/releases/tag/v3.0.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13013-v13014-usb-restore-ethernet-fix",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.13–13.0.14: USB save restore after factory reset and Ethernet adapter fix",
+    "summary": "PS5 Upload v13.0.13 lets you restore save backups from USB after a factory reset — even across user accounts — and reverts the USB Ethernet adapter to more reliable settings.",
+    "body": [
+      "PS5 Upload v13.0.13 adds Restore from a USB backup to Save Data. After a factory reset, the PS5 creates a new user and account, and the previous Restore from USB only looked for the current user's backups. The new option lists every backup on the drive for every game and user, marks saves from an account the console no longer has as \"From another account,\" and lets you pick the user to restore it to — even if they have no existing save. If that user already has a save, you're asked before it's replaced, and the original is backed up first. The USB backup is never modified.",
+      "The USB Ethernet adapter returns to 8 receive buffers, matching v13.0.11 behaviour. The v13.0.12 bump to 32 buffers kept a 10G adapter fed but caused more uploads to drop off the adapter and finish over the PS5's own NIC, so the lower count is more reliable for typical setups. v13.0.14 followed as a quick maintenance release. Send the helper again after updating. Available on Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.13",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.13"
+      },
+      {
+        "name": "PS5 Upload v13.0.14",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.14"
+      }
+    ]
+  },
+  {
+    "id": "payload-manager-v065-payload-api-new-categories",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "Payload Manager v0.6.5: Payload API lets other apps self-update and launch payloads",
+    "summary": "Payload Manager v0.6.5 introduces a local HTTP API that lets other payloads check for updates, install new versions and start installed payloads without touching Payload Manager's files.",
+    "body": [
+      "Payload Manager v0.6.5 by itsPLK adds a Payload API — a small HTTP API at /api/v1/ that other payloads can call to check for updates from their catalog, download and install new versions, and start installed payloads. This replaces the need for other apps to manipulate Payload Manager's files directly. Updates use the same catalog the payload was originally installed from. The API can be toggled with the new Payload API setting.",
+      "The release also adds translations for the Games, Files & Saves, and Monitoring & Debugging categories used by the official repository. To update, install the new version from within the Payload Manager app itself — the updated version launches automatically on every subsequent startup regardless of which ELF file you load initially. Full details are in the PAYLOAD_API.md documentation."
+    ],
+    "sources": [
+      {
+        "name": "Payload Manager v0.6.5",
+        "url": "https://github.com/itsPLK/ps5-payload-manager/releases/tag/v0.6.5"
+      }
+    ]
+  },
+  {
+    "id": "openpsapp-v035-update-notifications",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "OpenPSApp v0.3.5: automatic update notifications",
+    "summary": "OpenPSApp v0.3.5 notifies you on the PS5 when a new version is available, shows version info on the console and website, and drops the separate tile package.",
+    "body": [
+      "OpenPSApp v0.3.5 by marcelorsdd adds automatic update checking. The PS5 shows a notification once per new version, the Profile displays a banner that links to the release notes, and the console's Account screen now shows the running app version. On the website, your account page displays which version your console runs and how to update. The check runs once a day, sending only the version number, and can be turned off from the Account screen or by setting updateCheck to false.",
+      "The start notification now names the version and author (e.g. \"OpenPSApp v0.3.5 by marcelorsdd · port 7777\"), and the console sends its version in the User-Agent header so the website can track it. The openpsapp-tile.pkg package has been removed from releases — the ELF already installs the Media-tab icon on first run, so the separate package was unnecessary."
+    ],
+    "sources": [
+      {
+        "name": "OpenPSApp v0.3.5",
+        "url": "https://github.com/marcelorsdd/OpenPSApp/releases/tag/v0.3.5"
+      }
+    ]
+  },
+  {
+    "id": "ps5-discord-rpc-rich-presence",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "ps5-discord-rpc: show your PS5 game on your Discord profile",
+    "summary": "New standalone payload displays the game you're playing on a jailbroken PS5 as Discord Rich Presence with cover art — no PC bridge or companion app needed.",
+    "body": [
+      "ps5-discord-rpc by percdotdev is a background payload for jailbroken PS5 consoles that shows your current game on Discord with cover art. It connects to Discord directly from the console over the Gateway API — no PC bridge or companion app is involved. Settings are managed through a small web page served by the console itself. Built against ps5-payload-dev/sdk v0.50 and targeting firmware 13.60.",
+      "Send ps5-discord-rpc.elf to your ELF loader on port 9021, or install it through Payload Manager by adding its repo.json URL as a source. The control panel opens at the address shown in the toast notification. On Payload Manager 0.6.5 or later, the control panel can update the payload automatically through the new Payload API. The developer warns that the daemon logs in with a user token, which Discord's terms of service do not allow for automated use — accounts may be suspended, and the token is stored in plain text on the console."
+    ],
+    "sources": [
+      {
+        "name": "ps5-discord-rpc on GitHub",
+        "url": "https://github.com/percdotdev/ps5-discord-rpc"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13012-https-web-ui-download-to-ps5",
     "date": "2026-12-01",
     "tag": "Tool",
