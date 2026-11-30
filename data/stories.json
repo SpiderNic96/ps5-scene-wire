@@ -1,5 +1,73 @@
 [
   {
+    "id": "jelly5-v090-psvr2-support",
+    "date": "2026-11-30",
+    "tag": "Media",
+    "title": "Jelly5 v0.9.0: PS VR2 cinema mode with spatial audio",
+    "summary": "Jelly5 0.9.0 adds PS VR2 support — put on the headset and menus wrap around you in a lit room, films play on a curved screen in the dark, and spatial audio keeps sound anchored to the screen.",
+    "body": [
+      "Jelly5 v0.9.0 by 02dnot brings Jellyfin and Emby streaming into the PS VR2. Hold R3 or put the headset on and Jelly5 moves into VR; take it off and you are back on the TV. Menus become a room: the title's art on a far wall that fades into the dark, the room lit in its colours, rows curving past your shoulders with frosted glass, and the focused card lifting toward you with a little bounce. Films play on a large curved screen in a dark room lit by the picture's edges, with black bars cut away and controls sitting below the picture. 3D films (side by side, over and under), 180° and 360° films are supported, and a VR format panel (L3) lets you adjust the screen's size and curve.",
+      "Spatial sound places stereo and 5.1/7.1 channels as speakers fixed around the screen so the audio stays put when you turn your head. The PS VR2 Sense controllers work like a DualSense. VR works at any TV resolution and the PS VR2 settings only appear once a headset has been found — without one, Jelly5 behaves as before. Built on PS5VR by Husam Osman. Update by uploading the new PPSA99505 folder over the old one in /data/homebrew/PPSA99505/."
+    ],
+    "sources": [
+      {
+        "name": "Jelly5 v0.9.0 release",
+        "url": "https://github.com/02dnot/Jelly5/releases/tag/v0.9.0"
+      }
+    ]
+  },
+  {
+    "id": "mkb-global-v031-binding-profiles-audit",
+    "date": "2026-11-30",
+    "tag": "Tool",
+    "title": "mkb-global v0.3.1: binding profiles, security audit and bug fixes",
+    "summary": "mkb-global v0.3.1 adds per-game binding profiles with a dashboard editor, fixes HTTP parsing and thread-stack crashes, and ships a full security and stability audit.",
+    "body": [
+      "mkb-global v0.3.1 by rbalage is a maintenance and feature release following hardware testing on firmware 11.20 with GTA VI. Binding profiles are the headline addition: each profile lives in /data/mkb/bindings/ as a JSON file with schema validation, atomic storage, and full REST API (GET/PUT/DELETE plus an activate endpoint). The dashboard gains a Profiles card with key capture and community profile install using browser-side SHA-256 verification. Automatic profile switching by title ID is supported — drop a file named after the game's title ID or set a game.title_id field. A GTA VI seed profile is included. The dashboard now works from a bare URL without a token for reads; writes still require the token unless protect_writes is disabled for trusted LANs.",
+      "The fix list is extensive: HTTP body reads no longer truncate profile saves split across TCP segments, the server thread stack is enlarged to 256 KB to prevent crashes on the first /api/bindings request, config file edits within the same second are detected via content hash, losing a USB device no longer leaves keys or mouse buttons stuck, and the GTA VI vehicle-mode watcher no longer freezes the input loop for up to 10 seconds. Default aim sensitivity is raised to 6.0, vehicle mouse mapping adds LMB fire and RMB aim, and manual V is now a temporary 8-second override. Verified with 12 host test suites, 500k randomized parser inputs and static analysis."
+    ],
+    "sources": [
+      {
+        "name": "mkb-global v0.3.1 release",
+        "url": "https://github.com/rbalage/mkb-global/releases/tag/v0.3.1"
+      }
+    ]
+  },
+  {
+    "id": "xps360-v11-120hz-network-fix",
+    "date": "2026-11-30",
+    "tag": "Emulator",
+    "title": "XPS360 v1.1: automatic 120 Hz for unlocked-FPS patches and network fixes",
+    "summary": "XPS360 v1.1 switches the TV to 120 Hz automatically when an FPS-unlock patch is active, fixes network connections at game start and corrects free-space reporting on large drives.",
+    "body": [
+      "XPS360 v1.1 by ZiZc3 adds automatic 120 Hz output for Xbox 360 games running with an unlocked-FPS patch. When a patch such as \"Unlock FPS\" or \"60 FPS\" is enabled in Game Options > Patches, the TV switches to 120 Hz by itself if it supports it; the dashboard and all other games stay at 60 Hz. A toggle under Settings > Display > 120 Hz with FPS patches lets you turn it off, and TVs without 120 Hz support remain at 60 Hz.",
+      "The release also fixes several issues: games that open a network connection at startup no longer fail, System Link starts correctly, free-space reporting on large drives is corrected so games read it properly, the performance overlay's \"Off\" setting now fully hides the counter that previously lingered in the corner, and the auto-updater works again. Install by extracting PPSA93442.zip and copying the PPSA93442 folder to /data/homebrew/. Requires kstuff and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "XPS360 v1.1 release",
+        "url": "https://github.com/ZiZc3/XPS360/releases/tag/v1.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1308-play-diagnostics-linux-gpu",
+    "date": "2026-11-30",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.8: Remote Play diagnostics in bug reports and Linux GPU decoder fix",
+    "summary": "PS5 Upload v13.0.8 adds DualSense effect counts and decoder identification to bug reports, fixes Linux AppImage GPU video decoding, and shows stream-refused errors in the user's language.",
+    "body": [
+      "PS5 Upload v13.0.8 by phantomptr improves Remote Play diagnostics. Bug reports now count the trigger effects, haptics, rumble and light-bar colours the PS5 sent during each session, noting any that did not reach the app and why, plus the console's own Vibration Intensity and Trigger Effect Intensity settings. This makes it clear whether missing game effects are caused by the PS5 not sending them or by something on the way. On Linux, the AppImage can now use the computer's own video driver library so the graphics card's hardware decoder is actually used — previously, the bundled libraries could not access the system's GPU driver on most distributions (Arch, CachyOS, SteamOS-like PCs, Fedora), falling back to software decoding silently.",
+      "When the PS5 refuses a Remote Play stream, the error is now shown once in the user's language instead of appearing twice (once translated, once in English). The error card also says what to check first: whether PS5Upload's helper is running, whether the console was recently unreachable, or whether a game is starting on the stream. Set PS5UPLOAD_SYSTEM_LIBVA=0 on Linux to revert to the bundled libraries. Available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.8 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.8"
+      }
+    ]
+  },
+  {
     "id": "mkb-global-v030-web-dashboard-vehicle-mode",
     "date": "2026-11-30",
     "tag": "Tool",
