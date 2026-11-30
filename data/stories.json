@@ -1,5 +1,39 @@
 [
   {
+    "id": "psbox-cloud-gaming-v190-loft-mini-games",
+    "date": "2026-11-30",
+    "tag": "Media",
+    "title": "PSBox Cloud Gaming v1.9.0: PSBox Loft with four built-in mini-games",
+    "summary": "PSBox Cloud Gaming v1.9.0 introduces PSBox Loft, a virtual room you can decorate and explore while waiting in a game queue, plus four playable mini-games: a kart racer, UNO, Texas Hold'em poker and a full trading-card game.",
+    "body": [
+      "PSBox Cloud Gaming v1.9.0 by RafaelNGP adds the PSBox Loft, available on all five supported platforms (PS5, PS4, Linux, Windows and Android). The Loft gives you a furnished starter room with a sofa, TV, coffee table, rug and a Kart arcade cabinet. A Design editor lets you rearrange and restyle the room, while an Avatar editor lets you customise your character. Four mini-games are included: PSBox Kart is a plumber-inspired kart racer with four original themed tracks and a Championship mode against bots (local multiplayer and online play are planned); PSBox Un is an UNO-style card game against AI opponents; PSBox Poker lets you play Texas Hold'em against bots; and PSBox TCG — Chronicles of the Realm — features a Booster Shop, standard, foil and full-art collectible cards, deck building and AI duels in the Arena.",
+      "On Android phones and tablets without a connected gamepad, basic on-screen touch controls let you move around and interact in the Loft. A physical controller is recommended. Available as a PS5 homebrew package, PS4 fPKG, Linux AppImage (including Steam Deck), Windows installer and Android APK."
+    ],
+    "sources": [
+      {
+        "name": "PSBox Cloud Gaming v1.9.0 release",
+        "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1309-minion-scan-network-copy",
+    "date": "2026-11-30",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.9: targeted Minion scans, faster network copies and backport listing fix",
+    "summary": "PS5 Upload v13.0.9 lets Minion scan only the selected share instead of all shares, adds an experimental faster network-copy mode that overlaps reads and writes, and fixes backport-folder package listing.",
+    "body": [
+      "PS5 Upload v13.0.9 by phantomptr brings three Minion improvements. Scan now reads only the drive or share you select in 'On drives and shares' rather than every share, so large multi-share setups no longer stall on irrelevant folders. A new experimental 'Faster copy from network shares' toggle in Minion Settings overlaps the next network read with the current PS5 write, which can noticeably speed up installs from NAS or PC shares. The option is off by default and can be turned off again if a copy stalls. Bug reports now include the network share log — which packages could not be read and why, and how long each share copy took.",
+      "A backport-listing fix ensures that when a backport folder contains the overlay files (sce_sys, fakelib) alongside the backported package, the scan now lists the package itself as an update with its Backport tag, instead of stopping at the folder. Available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.9 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.9"
+      }
+    ]
+  },
+  {
     "id": "jelly5-v090-psvr2-support",
     "date": "2026-11-30",
     "tag": "Media",
