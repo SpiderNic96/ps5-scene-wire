@@ -1,5 +1,61 @@
 [
   {
+    "id": "godot-ps5-game-engine-port",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "Godot-PS5: build your own PS5 homebrew games with Godot 4.7.2",
+    "summary": "tibelchior's Godot-PS5 brings the Godot 4.7.2 engine to jailbroken PS5 with Forward+ Vulkan rendering, DualSense support and both GDScript and C# — letting anyone build and run their own 3D homebrew games.",
+    "body": [
+      "Godot-PS5 by tibelchior is an unofficial port of the Godot 4.7.2 game engine to jailbroken PS5. It runs the Forward+ renderer on Vulkan through RADV and the PS5 Vulkan stack, with DualSense support (sticks, triggers, buttons and rumble), stereo sound and save files. Both GDScript and C# (.NET 8, compiled ahead of time with NativeAOT) are supported. The project was developed while porting a mid-sized C# 3D game — about 70,000 lines of code and 54 shaders — and the documentation covers what was learned on the way.",
+      "The engine has been seen running on a console at 1080p 60 fps with shadows and glow (test scene), and a full C# game with menus, 3D missions and a long play session. 1440p and 4K output are not yet verified, and 4K crashed once while loading. Networking over TLS, keyboard and mouse, multiple controllers, the Compatibility (OpenGL) renderer and GDExtension libraries are not supported. Two prebuilt test titles are included. No Sony SDK is used and the project needs a PS5 that already runs homebrew."
+    ],
+    "sources": [
+      {"name": "Godot-PS5 on GitHub", "url": "https://github.com/tibelchior/Godot-PS5"}
+    ]
+  },
+  {
+    "id": "i26-ps5-interstate-76-port",
+    "date": "2026-12-01",
+    "tag": "Port",
+    "title": "I26-PS5: Interstate '76 rebuilt in Godot running on PS5",
+    "summary": "tibelchior ports I26 — a Godot and C# rebuild of the 1997 vehicular combat classic Interstate '76 — to PS5, with 1080p at 58–60 fps using the Forward+ renderer on Vulkan.",
+    "body": [
+      "I26-PS5 by tibelchior is a PS5 homebrew port of I26, an open-source rebuild of the 1997 vehicular combat game Interstate '76 made in Godot 4.7.2 and C#. It runs the Forward+ renderer on RADV through the PS5 Vulkan stack, with C# compiled ahead of time via NativeAOT. On the console, the training mission runs at 1080p at 58–60 fps with DualSense controls. The game is assigned title ID PPSA99798.",
+      "You need your own copy of Interstate '76 (the GOG Arsenal edition files were used for development) and a PS5 that already runs homebrew. Copy the built PPSA99798 folder to /data/homebrew/ on the console. A known crash can occur while loading a mission — the .NET garbage collector encounters a damaged object — and the cause is still being investigated. No game data or Sony software is included in the repository. A shader cache builder is available to pre-compile shaders across all 40 missions."
+    ],
+    "sources": [
+      {"name": "I26-PS5 on GitHub", "url": "https://github.com/tibelchior/I26-PS5"}
+    ]
+  },
+  {
+    "id": "gta6-true-1440p-native-rendering",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "gta6-true-1440p: native 2560×1440 rendering for GTA VI on PS5",
+    "summary": "thegl0w's payload forces GTA VI on jailbroken PS5 to render at native 2560×1440 instead of upscaling, eliminating the upscaler pass for a sharper image — beta, with a HUD scaling fix in progress.",
+    "body": [
+      "gta6-true-1440p by thegl0w is a payload that patches GTA VI on a jailbroken PS5 to render the 3D scene at a true 2560×1440 instead of the stock behaviour, which renders at roughly two-thirds of 4K and upscales to 3840×2160. The result is a natively rendered image with no upscaling artefacts. The payload checks every original byte before writing and does nothing on any other game version — it is verified against GTA VI PPSA38500 version 01.002.001 on firmware 13.60. A \"True 1440p: ready\" notification confirms the patch is loaded, and a log file is written to /data/true1440p/log.txt.",
+      "This is a beta release (v0.2.0-beta). The loading screen issue from v0.1.0-alpha is fixed and now fills the screen, but the HUD is still about 1.5× too large (the minimap, for example). A fix is in progress and being tested. Frame generation is not included but a combined build with LPZ Framegen is planned. HDR is untested. With GTA VI closed, send true1440p.elf to the ELF loader on port 9021 — the payload stays loaded until the console restarts. Tested on PS5 firmware 13.60 with 4K video output."
+    ],
+    "sources": [
+      {"name": "gta6-true-1440p on GitHub", "url": "https://github.com/thegl0w/gta6-true-1440p"}
+    ]
+  },
+  {
+    "id": "trofy-v0346-in-app-updates-10-languages",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "Trofy v0.3.46: in-app updates, local companion and 10 languages",
+    "summary": "Trofy v0.3.46 adds on-demand in-app updates with SHA-256 verification, a Trofy Web local companion for phone and PC access via QR code, a redesigned PS5 capture viewer and six new languages.",
+    "body": [
+      "Trofy v0.3.46 by eudanh brings in-app updates to the PS5 homebrew library browser. From Settings → Update, you can check for new versions, download, verify (SHA-256 plus exFAT validation) and atomically apply updates, with a blue \"New version\" indicator in the header and ShadowMountPlus scan integration. Trofy Web, the local companion, lets you access your library, trophies and captures from your phone or PC on your local network via QR code and a custom 6-digit PIN, with a new Hero Banner game detail popup and fixed media pagination.",
+      "The PS5 media viewer gets a native blurred backdrop, D-pad Left/Right and L1/R1 navigation across all captures of a game, and a Square (□) fullscreen toggle. Six new languages join the existing four — German, Italian, Russian, Korean, Simplified Chinese and Japanese — bringing the total to ten. The splash screen now respects the selected language without flashing Portuguese, hidden games are listed most recently hidden first, and the preferences storage limit is raised for reliable persistence. Tested on firmware 13.60. Download Trofy.exfat from the GitHub release and place it in /data/homebrew/."
+    ],
+    "sources": [
+      {"name": "Trofy v0.3.46", "url": "https://github.com/eudanh/Trofy/releases/tag/v0.3.46"}
+    ]
+  },
+  {
     "id": "maxpack-v120-beta-exfat-image-support",
     "date": "2026-12-02",
     "tag": "Tool",

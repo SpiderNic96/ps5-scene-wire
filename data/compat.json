@@ -1085,6 +1085,12 @@
       "tested": [
         "13.00"
       ]
+    },
+    "thegl0w/gta6-true-1440p": {
+      "tested": [
+        "13.60"
+      ],
+      "note": "Beta v0.2.0. Patches GTA VI PPSA38500 01.002.001 only. Tested on FW 13.60 with 4K video output."
     }
   },
   "unstated": [
@@ -1208,6 +1214,8 @@
     "theghostonline/PS5VR",
     "thesmokesession-bit/perfect-eye",
     "tibelchior/Glide-PS5-GPU",
+    "tibelchior/Godot-PS5",
+    "tibelchior/I26-PS5",
     "tmghd272/ProsperoCraft",
     "tsuramatsu1/psp5",
     "waite1209rec/botw-recomp-ps5",
