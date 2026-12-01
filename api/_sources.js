@@ -127,6 +127,7 @@ export const SOURCES = [
   { cat: T, repo: 'ant-m13/ps5-save-backup', name: 'PS5 SaveBackup', about: 'Autonomous save backup and restore service' },
   { cat: T, repo: 'hadobedo/wup-ps5', name: 'wup-ps5', about: 'Stream PS5 to Wii U GamePad with controller input' },
   { cat: T, repo: 'percdotdev/ps5-discord-rpc', name: 'ps5-discord-rpc', about: 'Discord Rich Presence from the console' },
+  { cat: T, repo: 'tibelchior/Glide-PS5-GPU', name: 'Glide-PS5-GPU', about: 'Vulkan back-end for 3dfx Glide 2.x games' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },

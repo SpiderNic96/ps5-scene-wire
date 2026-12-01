@@ -1,5 +1,107 @@
 [
   {
+    "id": "ps5upload-v13015-file-pickers-play-rooms-network-shares",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.15: per-picker folders, Play Rooms over the internet and faster network copies",
+    "summary": "PS5 Upload 13.0.15 gives each file picker its own remembered folder, lets Play Rooms join over the internet without a home PC, speeds up network-share copies to near gigabit and improves Docker Play pairing.",
+    "body": [
+      "PS5 Upload v13.0.15 by phantomptr makes every file picker remember its own folder — payloads, Upload & Install, Files, the Workshop, Save Data and all others each reopen where they were last used instead of jumping to whatever folder another picker opened. Play Rooms on Docker Desktop can now pair through the helper correctly: containers made every device look local, breaking pairing, so the engine now identifies a PS5 by the app's one-time pass instead of its network address. Unsupported USB Ethernet adapters (RTL8153, the first RTL8156, non-Realtek-ID 2.5G adapters) are now named in Settings instead of saying \"No adapter plugged in,\" and the FAQ lists the supported chips.",
+      "The headline networking change is internet Play Rooms: public rooms, friend rooms, internet invites and Play Again now work from the PS5 alone without PS5Upload running on a home computer — only the host needs it. Network-share copies are also faster, with Minion now reading up to 8 MB concurrently and reaching 103–110 MB/s on gigabit; faster network copies are on by default. Bug-report transfer logs are accessible again, hidden .part files from interrupted downloads are cleaned up automatically, and the Back up button now explains what it is waiting for. Available on Windows, Mac, Linux, Android and iOS. Send the helper again after updating."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.15",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.15"
+      }
+    ]
+  },
+  {
+    "id": "portworld-v078-single-package-auto-spec-builder",
+    "date": "2026-12-01",
+    "tag": "Port",
+    "title": "PortWorld v0.78: single-package build, automatic NVIDIA spec generation and cross-platform builders",
+    "summary": "PortWorld 0.78 ships builder 1.1.0 for Mac, Linux and Windows that creates a single FPKG with everything inside and generates the NVIDIA SM86 shader spec automatically — no NVIDIA software to install.",
+    "body": [
+      "PortWorld v0.78 by elmonomalvad0 is a beta recomp of Mario Kart World (Switch 2) for jailbroken PS5, now in development for four weeks with over 550 console test runs. The builder (v1.1.0) produces a single 28 GB PPSA99180.ffpkg containing the title, your legally obtained game dump (version 1.8.0 .nup), translated shaders and player settings. Copy it to a ShadowMountPlus-scanned folder and launch from the home screen — saves and logs are created on first start.",
+      "Builder 1.1.0's headline change is automatic NVIDIA SM86 shader specification: on first use it downloads NVIDIA's own nvdisasm and ptxas tools (CUDA 12.8, about 80–120 MB, SHA-256 verified), runs them for a minute and caches the result. No C compiler, Docker or NVIDIA software to install. On macOS Apple Silicon it spins up a tiny Linux VM for the NVIDIA tools automatically. All three platforms (macOS .dmg, Linux .tar.gz, Windows .zip) produce byte-for-byte identical packages from the same dump, and interrupted builds resume safely. Requires a jailbroken PS5 and your own legally obtained game dump."
+    ],
+    "sources": [
+      {
+        "name": "PortWorld v0.78",
+        "url": "https://github.com/elmonomalvad0/PortWorld-PS5/releases/tag/v0.78"
+      }
+    ]
+  },
+  {
+    "id": "ps3-to-ps5-rpcs3-recompiler-v05-ppu-llvm-guarded-mode",
+    "date": "2026-12-01",
+    "tag": "Emulator",
+    "title": "PS3-TO-PS5 RPCS3 Recompiler v0.5: guarded PPU LLVM, isolated SPU compiler and Vulkan draw reuse",
+    "summary": "The PS3-TO-PS5 RPCS3 Recompiler v0.5 adds an opt-in guarded PPU LLVM mode with live module rebuilds, an isolated SPU compiler with crash recovery, and reduces redundant Vulkan render-pass transitions.",
+    "body": [
+      "PS3-TO-PS5 RPCS3 Recompiler v0.5 by Michele-M-Media is a source release of the per-title LLVM-based PS3 runtime for jailbroken PS5. The opt-in guarded PPU LLVM mode uses consistent code snapshots across guest aliases, CPU writes, SPU DMA and queued Vulkan writes — it can rebuild a changed LLVM module on the fly, switch the dispatcher and retire the old generation once active calls return. The SPU side gains an opt-in isolated compiler that moves LLVM translation to a helper thread and recovers from failed or stalled requests while the guest continues on the fallback path.",
+      "On the graphics side, RSX and Vulkan now reuse compatible draw state and resolved shaders, reducing shared-cache lookups and unnecessary render-pass transitions. FIFO command and semaphore ordering is preserved when handing work to the graphics queue. RADV and VideoOut get updated Mesa and Vulkan revisions with ordered native submit for completion tracking and swapchain buffer retirement. Guest services pick up ISO/Joliet names, savedata and guest dialog improvements from the upstream RPCS3 base. The standard profile remains the default; guarded PPU and isolated SPU each have separate opt-in validation. Requires a jailbroken PS5 and your own PS3 disc."
+    ],
+    "sources": [
+      {
+        "name": "PS3-TO-PS5 RPCS3 Recompiler v0.5",
+        "url": "https://github.com/Michele-M-Media/PS3-TO-PS5-LLVM-RPCS3-RECOMPILER/releases/tag/v0.5"
+      }
+    ]
+  },
+  {
+    "id": "wup-ps5-v020-smoother-streaming-presets",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "wup-ps5 v0.2.0: smoother Wii U GamePad streaming, three presets and gyro fix",
+    "summary": "wup-ps5 0.2.0 moves the GamePad encoder to its own thread to eliminate hitching in busy scenes, adds three quality presets and fixes gyro recalibration spam.",
+    "body": [
+      "wup-ps5 v0.2.0 by hadobedo overhauls the streaming pipeline for Wii U GamePad output on jailbroken PS5. The encoder now runs on its own thread with its own copy of each frame, so the decoder no longer overruns in busy scenes — that eliminates the hitching that caused keyframe skips and send-delay buildup (recovery is now about 20 seconds instead of three minutes). Three presets are included: Smooth (540p/16 Mbit CRF 15), Lowest Latency (540p/14 Mbit CRF 15) and Sharp (720p/18 Mbit CRF 13) for lighter games.",
+      "Several bugs are fixed: capture now stays at its set size after a video mode change such as a game starting or HDR switching, gyro calibrates once instead of recalibrating and announcing every few seconds, the overlay no longer rebuilds the encoder every 80 ms when holding a button at the row edge, and encoder switches open the new encoder beside the running one with a single keyframe instead of two. Supports PS5 firmware 4.00–4.51 (tested on 4.51); 9.20–13.60 should work but are untested."
+    ],
+    "sources": [
+      {
+        "name": "wup-ps5 v0.2.0",
+        "url": "https://github.com/hadobedo/wup-ps5/releases/tag/v0.2.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-discord-rpc-v030-auto-releases",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "ps5-discord-rpc v0.3.0: automated release pipeline",
+    "summary": "ps5-discord-rpc v0.3.0 adds an automated release pipeline with generated release notes for the PS5 Discord Rich Presence payload.",
+    "body": [
+      "ps5-discord-rpc v0.3.0 by percdotdev is a maintenance release for the standalone Discord Rich Presence payload on jailbroken PS5. The main change is an automated release pipeline that publishes releases with generated release notes, streamlining future updates. The payload shows the game you are playing on your Discord profile with cover art, talking to Discord directly from the console with no PC bridge or companion app needed.",
+      "Settings are managed through a small web page served by the console itself. Install by sending the ELF to port 9021 or through PS5 Payload Manager. Note that the payload uses your Discord user token, which Discord's terms of service do not allow for automated use — accounts may be suspended. Targets firmware 13.60 and requires elfldr."
+    ],
+    "sources": [
+      {
+        "name": "ps5-discord-rpc v0.3.0",
+        "url": "https://github.com/percdotdev/ps5-discord-rpc/releases/tag/v0.3.0"
+      }
+    ]
+  },
+  {
+    "id": "glide-ps5-gpu-vulkan-3dfx-backend",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "Glide-PS5-GPU: Vulkan back-end for 3dfx Glide games on PS5",
+    "summary": "A new open-source Vulkan back-end renders 3dfx Glide 2.x graphics on the PS5 GPU, turning a 1998 racing game from 23–35 fps software rendering to a steady 60 fps at 1440×1080.",
+    "body": [
+      "Glide-PS5-GPU by tibelchior is a new open-source library that replaces 3dfx Glide 2.x software rasterisation with Vulkan on the PS5 GPU. It was developed while porting a 1998 racing game, where the switch from CPU rendering at 23–35 fps (1280×720) to GPU rendering hit a steady 60 fps at 1440×1080 drawn at 2×, with about 1 ms of GPU time per frame. The library handles triangles, clears, textures, palettes, frame-buffer writes and depth read-back, with GLSL shaders for the full Glide pixel pipeline.",
+      "The repo includes a PS5 presenter (RADV, VK_KHR_display), an example scene with a desktop self-test, Docker-based PS5 toolchain scripts for building and signing, and documentation on PS5 Vulkan, Glide GPU rendering and pitfalls. The example title has not yet been run on a console in its current standalone form, though the renderer and presenter it is built from have been tested on hardware inside the original game port. No game code or data is included. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Glide-PS5-GPU",
+        "url": "https://github.com/tibelchior/Glide-PS5-GPU"
+      }
+    ]
+  },
+  {
     "id": "porpoise-v50-wii-remotes-frame-gen-dynamic-resolution",
     "date": "2026-12-01",
     "tag": "Emulator",
