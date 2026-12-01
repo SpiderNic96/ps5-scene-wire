@@ -1,5 +1,43 @@
 [
   {
+    "id": "ps5-medic-v062-onetime-notices-snapshot-fix",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "PS5 Medic v0.6.2: one-time notices, false-alarm cleanup and snapshot export fix",
+    "summary": "PS5 Medic 0.6.2 shows past events (restarts, crashes, failed launches) only once instead of repeating them, removes several false alarms, and fixes a snapshot export bug that could write outside its target folder.",
+    "body": [
+      "PS5 Medic v0.6.2 by strongt1me overhauls how historical events are presented. Past events — restarts without shutting down, the console's error history, game crashes recorded by Kraken Mount or PS5_DevTools, failed launches and certain log messages — now appear as one-time notices. The next check-up shows only what has happened since, again once, and these notices never count as \"fixed.\" The Options button on a notice marks it as done. Reports and support packages still list all events. Several false alarms have been removed: a download task for an already-installed game, a fakelib warning that contradicted hints for kstuff-a53 and autokstuff, findings from old kstuff-a53 start logs, doubled-slash scan paths and a misleading system-application error text. New checks catch a nearly full /data partition, an empty autokstuff delay file and new crashes when over 20 were already recorded.",
+      "A security fix addresses the snapshot export: when a ShadowMount+ scan path began with //, the export could write outside its target folder and truncate real files under that path — it now only ever writes inside the target folder. The rule set grows to 158 rules (catalog 2026.11.71), and 57 rules gain short titles in all five languages. Robustness improvements include handling overlong log lines, a tighter rule-download time limit, and protection against check-ups deleting each other after a clock reset. Tested with 10,074 PC checks under address and undefined-behaviour sanitizers, plus a second console on firmware 12.00."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Medic v0.6.2",
+        "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/tag/v0.6.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5-discord-rpc-v040-v041-game-switching-play-history",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "ps5-discord-rpc v0.4.0–v0.4.1: show another game, play history and game-matching fix",
+    "summary": "ps5-discord-rpc v0.4.0 lets you show a different game on Discord, pause sharing, hide titles and keep a play history — v0.4.1 fixes game matching to use name and title ID instead of a store search.",
+    "body": [
+      "ps5-discord-rpc v0.4.0 by percdotdev adds several features to the standalone Discord Rich Presence payload for jailbroken PS5. You can now show a game other than the one currently running, pause sharing so nothing appears on your Discord profile, and hide specific games so they never show up. A play history records what you have played and when. The payload still talks directly to Discord from the console with no PC bridge or companion app.",
+      "Version 0.4.1, released the same day, fixes how the payload identifies a game: it now matches by the game's name and title ID rather than searching the PlayStation Store, which was unreliable for homebrew, delisted titles and regional variants. Send the ELF to your ELF loader on port 9021 or install through Payload Manager. The developer continues to warn that the daemon logs in with a user token, which Discord's terms of service do not allow for automated use."
+    ],
+    "sources": [
+      {
+        "name": "ps5-discord-rpc v0.4.0",
+        "url": "https://github.com/percdotdev/ps5-discord-rpc/releases/tag/v0.4.0"
+      },
+      {
+        "name": "ps5-discord-rpc v0.4.1",
+        "url": "https://github.com/percdotdev/ps5-discord-rpc/releases/tag/v0.4.1"
+      }
+    ]
+  },
+  {
     "id": "ps5-fsr-framegen-amd-fsr3-frame-generation",
     "date": "2026-12-01",
     "tag": "Tool",
