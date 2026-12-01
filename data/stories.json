@@ -1,5 +1,56 @@
 [
   {
+    "id": "ps5-fsr-framegen-amd-fsr3-frame-generation",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "ps5-fsr-framegen: AMD FSR 3 frame generation on jailbroken PS5",
+    "summary": "Darkatek7's ps5-fsr-framegen injects AMD FidelityFX Super Resolution 3 frame generation into a running PS5 game, adding interpolated frames with optical flow — experimental, one title, one firmware.",
+    "body": [
+      "ps5-fsr-framegen by Darkatek7 brings AMD's FSR 3 frame generation to a jailbroken PS5. Built on top of LPZ-Framegen, it compiles the full FidelityFX SDK v2.4.0 frame interpolation and optical flow passes (22 optical-flow and 10 interpolation) to run on the PS5's GPU using the game's own motion vectors and depth buffer. Both SDR and HDR are supported — in HDR the payload copies motion vectors right after the game's upscaler runs, before they are discarded. The HUD layer is left untouched so overlays do not get dragged along with interpolated scene motion.",
+      "This is an early experimental build tested on a single PS5 Slim on firmware 13.00 with one title (PPSA38500 version 01.002.001). Frame generation adds 7–8 ms of GPU time per frame at 4K, which can drop a 30 fps game to around 27 fps in heavy scenes. Fast camera turns produce artefacts including stepped edges and displaced fragments. There is no scene-change detection, no FSR upscaler integration yet, and no PS5 Pro support. FSR 4 is not possible since it ships only as signed Windows binaries. Build with Docker; no game code or data is included."
+    ],
+    "sources": [
+      {
+        "name": "ps5-fsr-framegen on GitHub",
+        "url": "https://github.com/Darkatek7/ps5-fsr-framegen"
+      }
+    ]
+  },
+  {
+    "id": "ps5-disable-hdcp-toggle-hdcp",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "ps5-disable-hdcp: toggle HDCP on and off with a payload",
+    "summary": "A new payload by Gl0ttis disables or toggles HDCP on jailbroken PS5, updating both the HDMI encryption state and the Settings UI toggle.",
+    "body": [
+      "ps5-disable-hdcp by Gl0ttis is a lightweight payload that lets you turn HDCP off (or toggle it on and off) on a jailbroken PS5. Two ELF variants are provided: ps5-disable-hdcp.elf always disables HDCP and is safe to run multiple times, while ps5-toggle-hdcp.elf flips the state each time — run it once to disable, again to re-enable. Both the live HDMI encryption state and the Settings › System › HDMI › Enable HDCP toggle are updated, and a toast notification confirms the new state.",
+      "Under the hood the payload attaches to SceShellUI via ptrace and calls sceAvSettingSetHdcpStatus in that process's context, since SceSysAvControl only accepts the call from SceShellUI. The registry value persists across payload runs but the live HDCP state resets on reboot (which also loses the jailbreak), so the payload must be sent again after each jailbreak session. Send the ELF to your ELF loader on port 9020. Requires the ps5-payload-sdk to build from source. Licensed under MIT."
+    ],
+    "sources": [
+      {
+        "name": "ps5-disable-hdcp on GitHub",
+        "url": "https://github.com/Gl0ttis/ps5-disable-hdcp"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13016-drive-space-tray-fix",
+    "date": "2026-12-01",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.16: per-drive free space in the install queue and tray-close fix",
+    "summary": "PS5 Upload 13.0.16 shows free space on every drive in the install queue and fixes window-close to keep the app running in the menu bar or tray.",
+    "body": [
+      "PS5 Upload v13.0.16 by phantomptr overhauls how free space is shown during installs. The queue previously showed \"free on internal storage\" even when the PS5 was set to install games to its M.2 drive, so a Stream & Install going to the M.2 showed the wrong drive's space. The PS5 installs to whichever drive is set in Settings › Storage › Installation location, which PS5Upload cannot read, so the queue now names each drive with its free space (for example \"Internal storage (80 GB free), M.2 drive (900 GB free)\") and flags which drives an install would not fit on.",
+      "The other fix restores close-to-tray behaviour that broke in 13.0.0: with \"Keep running in the menu bar when the window is closed\" enabled, the red close button was quitting the whole app. Closing now hides the window (and on a Mac its Dock icon too), and Show from the icon brings it back — Quit in the tray menu (or Cmd+Q) quits for real. Available on Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.16",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.16"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13015-file-pickers-play-rooms-network-shares",
     "date": "2026-12-01",
     "tag": "Tool",

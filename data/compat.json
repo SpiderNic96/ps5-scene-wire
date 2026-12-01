@@ -1080,6 +1080,11 @@
       "needs": [
         "elfldr"
       ]
+    },
+    "Darkatek7/ps5-fsr-framegen": {
+      "tested": [
+        "13.00"
+      ]
     }
   },
   "unstated": [
@@ -1096,6 +1101,7 @@
     "ChaosTheory1075/mp3-ps5",
     "EchoStretch/kstuff",
     "EchoStretch/kstuff-lite",
+    "Gl0ttis/ps5-disable-hdcp",
     "ItsJokerZz/BetterLAN-Client",
     "JJBurtenshaw/OutRunners-PS5",
     "KongaTime/Dantes-Inferno-PS5-Port",
