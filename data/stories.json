@@ -1,5 +1,56 @@
 [
   {
+    "id": "regaliant-v0110-us-release-shader-fixes",
+    "date": "2026-12-02",
+    "tag": "PC & Linux",
+    "title": "Regaliant v0.1.10: US Demon's Souls support, faster shaders and wide-screen HUD",
+    "summary": "Regaliant 0.1.10 adds support for the US release of Demon's Souls (PS5), cuts shader preparation time, fixes DLSS and GTX 10-series startup issues, and adds a HUD Area setting for ultrawide screens.",
+    "body": [
+      "Regaliant v0.1.10 by SulphurS16 adds support for the US release of Demon's Souls (PPSA01342, version 1.07) alongside the existing Japanese/EU release. DLSS is offered again where it was previously missing, and no longer crashes on startup on some PCs. GTX 10-series cards can start the game again after a regression in earlier builds. Shader preparation is faster — each level's shaders are built while it loads, unused ones are freed when memory runs low, and prepared shaders load more quickly. The Shaders page can now move prepared shaders and logs to another drive.",
+      "A new HUD Area setting keeps the HUD in a 16:9 or 21:9 area on ultrawide screens. Language Region offers the game's other language lists, including Thai, Korean and Chinese. 6 GB GPUs no longer lose the graphics device — large textures render at half resolution instead of turning black. The game also recovers automatically when the graphics driver stops producing frames, and sound dropouts in busy moments are reduced. Requires a decrypted copy of the PS5 game files."
+    ],
+    "sources": [
+      {
+        "name": "Regaliant v0.1.10 release",
+        "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.1.10"
+      }
+    ]
+  },
+  {
+    "id": "maxpack-v130-beta1-ffpkg-support",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "MaxPack v1.3.0-beta.1: .ffpkg (UFS2) image support on the console",
+    "summary": "MaxPack for the console v1.3.0-beta.1 adds the ability to mount and play .ffpkg (UFS2) images from the internal SSD, M.2 and USB drives, with SHA-256 verification on receive.",
+    "body": [
+      "MaxPack for the console v1.3.0-beta.1 by DeLFuS77 adds .ffpkg (UFS2) image support. MaxPack now plays .ffpkg images from the internal SSD, M.2 drive and USB drives the same way it plays .exfat images. It reads each image before mounting, rejects a renamed .pkg or .exfat file, mounts it read-only with ShadowMountPlus's UFS2 profile, shows it with an FFPKG tag, and leaves images already mounted by another loader alone.",
+      "MaxPack for the PC (v1.4.0-beta.2 or later) can send .ffpkg images directly to the console from its Console tab, with SHA-256 verification on arrival. This is a pre-release that has passed CI tests but has not been run on a console yet — the self-update stays on v1.1.0, so it won't be offered automatically. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "MaxPack v1.3.0-beta.1 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.3.0-beta.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5-backport-gui-v035-test7-tmnt-cpu-mask-fix",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "PS5 Backport GUI v0.3.5-test7: TMNT Splintered Fate and low-energy CPU mask fixes",
+    "summary": "PS5 Backport GUI v0.3.5-test7 fixes builds that failed when games had data files in an executable format, and prevents crashes on firmware below 12.70 from the low-energy CPU mask function.",
+    "body": [
+      "PS5 Backport GUI v0.3.5-test7 by kerrdec97 fixes two issues. Games with data files stored in an executable format — such as TMNT: Splintered Fate — could not be built because the program mistook them for encrypted game files and stopped. These files are now left out of the build and named in the log; the game folder is not changed. This is the same class of fix as the dump_runner launcher issue in test6.",
+      "The second fix prevents a crash at startup (PRX_NOT_RESOLVED_FUNCTION) in games that ask for the low-energy CPU mask, a function that only exists on firmware 12.70 and later. On older firmware the program now puts in a stand-in that returns the normal value. Neither fix has been tested on a console yet. Available for Windows, Linux (AppImage) and Mac (Apple Silicon and Intel)."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Backport GUI v0.3.5-test7 release",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test7"
+      }
+    ]
+  },
+  {
     "id": "xps360-v12-nis-frame-generation",
     "date": "2026-12-02",
     "tag": "Emulator",
