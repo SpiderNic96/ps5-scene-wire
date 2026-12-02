@@ -1,5 +1,73 @@
 [
   {
+    "id": "playden-v0130-beta1-denuvo-ceg-support",
+    "date": "2026-12-02",
+    "tag": "PC & Linux",
+    "title": "Playden v0.13.0-beta.1: experimental Denuvo and Steam CEG games support",
+    "summary": "Playden 0.13.0-beta.1 brings experimental support for Denuvo-protected games on jailbroken PS5, with Hi-Fi RUSH, Yakuza: Like a Dragon, Sonic Frontiers and more reaching gameplay through a new kstuff-ng build with Syscall User Dispatch.",
+    "body": [
+      "Playden v0.13.0-beta.1 by leolobato is the first Playden release to run Denuvo-protected PC games on a jailbroken PS5. Hi-Fi RUSH, Yakuza: Like a Dragon, Sonic Frontiers, SONIC X SHADOW GENERATIONS, Mad Max and Shin Megami Tensei V: Vengeance have all reached gameplay. The beta also starts Steam CEG games such as DeathSpank and Aliens vs. Predator, and gives games the CD key Steam holds for them. Each game's page now lists its DRM and anti-cheat information. Runtime kit 0.38 is included.",
+      "Denuvo support requires an experimental build of kstuff-ng with Syscall User Dispatch (EchoStretch/kstuff-ng commit e065672 from the sud-pr9-test branch, GPL-3.0), which is attached to the release and loaded in place of regular kstuff. This feature is not yet merged upstream. To get the beta, enable Settings > Updates > Beta updates in Playden 0.7.0 or newer, then tap Check now. This is beta software — new bugs are possible. Playden runs PC and Linux games on a jailbroken PS5 through Proton and Wine."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.13.0-beta.1 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5-fsr-framegen-v020-hud-menu-fixes",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "ps5-fsr-framegen v0.2.0: HUD and menu fixes, FSR 3 preset",
+    "summary": "The second build of ps5-fsr-framegen fixes HUD ghosting, menu button drops and adds an FSR 3 preset alongside LPZ-Framegen's own modes — still experimental, one title on firmware 13.00.",
+    "body": [
+      "ps5-fsr-framegen v0.2.0 by Darkatek7 is the second experimental build of AMD FSR 3 frame generation on jailbroken PS5. The main fix targets HUD elements: icons that moved or faded between frames were previously reprojected as scene geometry, causing ghosting — the previous frame's HUD coverage is now preserved and excluded from interpolation. The strip between a HUD element and the screen edge also no longer smears during camera turns. LPZ-Framegen's on-screen menu, which lost most button presses during the motion vector copy setup, now responds correctly in the first minute of play.",
+      "A new FSR 3 preset sits alongside LPZ's Balanced and Responsive modes, and switching away from FSR and back now works without corrupting memory. HDR only for this build; SDR was last tested with v0.1.0. As before, the tool patches the memory of a running game — tested on PS5 Slim (base model), firmware 13.00, title PPSA38500 version 01.002.001 only. No PS5 Pro support. Use at your own risk."
+    ],
+    "sources": [
+      {
+        "name": "ps5-fsr-framegen v0.2.0 release",
+        "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v0.2.0"
+      }
+    ]
+  },
+  {
+    "id": "nanodns-v04-ipv6-quiet-mode",
+    "date": "2026-12-02",
+    "tag": "Exploit",
+    "title": "nanoDNS 0.4: IPv6 support, quiet mode and Yandex.DNS fix",
+    "summary": "nanoDNS 0.4 adds IPv6 DNS query support, a quiet mode for fewer log messages, and fixes Yandex.DNS resolution — covers PS5 firmware 1.00 to 13.60.",
+    "body": [
+      "nanoDNS 0.4 by drakmor adds three things to the DNS proxy payload: IPv6 support so the console's IPv6 DNS traffic is handled properly, a quiet mode that reduces log output, and a fix for Yandex.DNS resolution (users should remove any old nanodns.ini configuration file). The release covers PS5 firmware 1.00 through 13.60 and PS4 firmware 1.00 through 14.02.",
+      "nanoDNS is a DNS proxy that runs directly on the PS5 as a payload, intercepting and redirecting DNS queries to block update servers and control network traffic. It requires a jailbroken PS5 with a kernel exploit active. Install by loading the payload through your jailbreak's payload loader."
+    ],
+    "sources": [
+      {
+        "name": "nanoDNS 0.4 release",
+        "url": "https://github.com/drakmor/nanoDNS/releases/tag/0.4"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v012-appimage-fixes",
+    "date": "2026-12-02",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.2: Linux AppImage packaging and shader fixes",
+    "summary": "TOTK PS5 Recomp v0.1.2 bundles all Linux AppImage fixes — writable work directories, complete Python dependencies, faster shader translation and a step-by-step GUI workflow.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.2 by Cloudiny is a dedicated release tag that bundles all the Linux AppImage packaging, dependency, shader and extraction fixes accumulated since v0.1.1. The build directory now lives outside the read-only SquashFS mount, Python dependencies (cryptography, ninja and a PEP 784 compression.zstd shim for Python 3.13) are fully bundled, and loose shaders are pre-translated in a fast local scratch directory — cutting shader processing from hours on NTFS/SMB to about 35 seconds.",
+      "The GUI gains an ordered four-step sidebar workflow (Build & Shaders, PS5 Layout & Art, Mods & GameBanana, Deploy to PS5) with /mnt and /media sidebar bookmarks and automatic invalidation of stale v0 extraction manifests when switching base ROM files. As always, the builder contains zero copyrighted Nintendo files, ROMs, keys, artwork or game assets. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "TOTK PS5 Recomp v0.1.2 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.2"
+      }
+    ]
+  },
+  {
     "id": "godot-ps5-game-engine-port",
     "date": "2026-12-01",
     "tag": "Tool",
