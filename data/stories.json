@@ -1,5 +1,107 @@
 [
   {
+    "id": "kraken-mount-v044-files-tab-scan-rules",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "Kraken Mount v0.4.4: file manager, scan rules and smaller payload",
+    "summary": "Kraken Mount 0.4.4 adds a Files tab for browsing, renaming, copying and deleting files on the console, plus granular scan rules, a loopback-only web UI mode and proper shutdown handling.",
+    "body": [
+      "Kraken Mount v0.4.4 by quer3q adds a Files tab that lets you browse the console's drives, rename, move, copy and delete files, unpack images and install .pkg files directly from the web UI. A new Scan rules screen in Settings puts a switch on every folder and file so you can control exactly what the scanner picks up, and scan paths can be added or removed from the same screen. A new scan_depth setting (1–5, default 2) controls how many folder levels below a scan path are searched.",
+      "Other additions include a Disable scanning switch, a loopback-only web UI mode (web_ui = \"loopback\") that serves only to the console's own browser, and toast notifications in 27 languages. On the stability side, game mounts are now properly released before shutdown and rest mode — previously they could hang the console at power-off. Failed builds retry after 10 minutes, and the pushed ELF has been trimmed from 8.36 MB to 5.95 MB. Update from the web UI or send kraken-mount.elf to elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Kraken Mount v0.4.4 release",
+        "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.4.4"
+      }
+    ]
+  },
+  {
+    "id": "ps5-backport-gui-v035-test8-crash-explainer",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "PS5 Backport GUI v0.3.5-test8: crash explainer and test-result reporter",
+    "summary": "PS5 Backport GUI v0.3.5-test8 adds four new tools including a crash explainer that reads console logs and tells you in plain words what stopped a game, plus a one-click GitHub test-result reporter.",
+    "body": [
+      "PS5 Backport GUI v0.3.5-test8 by kerrdec97 adds four new tools on top of test7's engine (backport output is unchanged). \"Explain a console crash\" (under More tools, or right-click a game) reads a live console log, a saved klog, or a Log Sender ZIP and says in plain words what stopped the game, which firmware and console model the log came from, and — for PRX_NOT_RESOLVED_FUNCTION crashes — which system function the game called. It also flags common harmless errors such as PSN sign-in and M.2 messages. The output has no file paths, so it can be pasted into an issue.",
+      "\"Report a test result\" (right-click a game) opens a pre-filled GitHub test-result form with the game name, build version and options used. Two more new tools round out the release. This is a testing build, not a stable release — none of the new tools has console results yet. Available for Windows, Linux (AppImage) and Mac (Apple Silicon and Intel)."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Backport GUI v0.3.5-test8 release",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test8"
+      }
+    ]
+  },
+  {
+    "id": "kid-icarus-uprising-v11-4k-achievements",
+    "date": "2026-12-02",
+    "tag": "Port",
+    "title": "Kid Icarus: Uprising v1.1: plug-and-play 4K release with achievements",
+    "summary": "Kid Icarus: Uprising PS5 Port v1.1 is the first plug-and-play release — just drop your .3ds file and play at 4K/60 FPS with 18 achievements, gyro aiming and an on-screen keyboard.",
+    "body": [
+      "Kid Icarus: Uprising PS5 Port v1.1 by KongaTime is the first release that ships a prebuilt eboot.bin — no PC build step needed. Copy the PPSA99423 folder to /data/homebrew/, drop your own decrypted USA .3ds into it, and launch. The port runs at 4K and 60 FPS (1440p in Settings), merges the 3DS's two screens into one widescreen picture, and includes DualSense controls with optional gyro aiming toggled by L3+R3. Stereo audio timing has been steadied across battles and menus.",
+      "18 achievements are built in with styled banners, a chime and a list on the title menu. An on-screen keyboard handles name entry, and your PS5 username appears as the in-game player name. To update from v1.0, copy the new folder over the old one — your .3ds, saves and achievements are kept. Requires a homebrew-enabled PS5 and an ELF loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Kid Icarus: Uprising v1.1 release",
+        "url": "https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port/releases/tag/v1.1"
+      }
+    ]
+  },
+  {
+    "id": "xbc-recomp-v11-black-screen-fix",
+    "date": "2026-12-02",
+    "tag": "Port",
+    "title": "Xenoblade Chronicles V1.1: black-screen fix and faster game preparation",
+    "summary": "Xenoblade Chronicles PS5 Recomp V1.1 fixes the black screen with sound on fresh installations and cuts Prepare Game time to under three minutes.",
+    "body": [
+      "XBC Recomp V1.1 by KongaTime fixes a shader-compiler error that caused a black screen with sound after selecting Play on a fresh installation of Xenoblade Chronicles: Definitive Edition. The bug has been reproduced and confirmed fixed. Prepare Game is also faster — full PS5 preparation tests completed in 2 minutes 33–36 seconds after upload, with output matching the previous working build byte for byte.",
+      "Improved out-of-space handling now removes incomplete staged RomFS data and preserves the active installation. To update from V1.0, replace eboot.bin and launcher/prepare.elf with the new files; keep your existing settings, prepared data and saves. Already-prepared installations do not need to prepare again. Requires a homebrew-enabled PS5 with an ELF loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "XBC Recomp V1.1 release",
+        "url": "https://github.com/KongaTime/XBC-Recomp-PS5-Port/releases/tag/V1.1"
+      }
+    ]
+  },
+  {
+    "id": "playden-v0130-beta2-far-cry-ubisoft-connect",
+    "date": "2026-12-02",
+    "tag": "PC & Linux",
+    "title": "Playden v0.13.0-beta.2: Far Cry 3 starts, Ubisoft Connect games and 8-channel audio",
+    "summary": "Playden 0.13.0-beta.2 starts Far Cry 3 and Blood Dragon by handling Ubisoft Connect offline, ships runtime kit 0.39 with fixes for Metal Gear Solid V and games with more than eight audio channels, and fixes Steam CEG and launcher sign-in issues.",
+    "body": [
+      "Playden v0.13.0-beta.2 by leolobato adds Ubisoft Connect support: Playden takes Ubisoft Connect's files from the official installer and answers the games itself, offline, with no Ubisoft sign-in required. Far Cry 3 and Far Cry 3 Blood Dragon both start. Runtime kit 0.39 gets Metal Gear Solid V past the \"Failed to load SteamAPI\" error and gives sound to games with more than eight audio channels, such as Sonic Racing: CrossWorlds.",
+      "Beta 2 also fixes Steam CEG games such as DeathSpank closing at start, online games started through a launcher failing to sign in, and ARK: Survival Evolved closing Playden. This is beta software — enable Settings > Updates > Beta updates and tap Check now to get it. Playden signs in to your real Steam account and reads and writes your Steam Cloud saves. Requires a jailbroken PS5 with kstuff-ng for Denuvo games."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.13.0-beta.2 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13020-kstuff-ng-pairing-tailscale",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.20: kstuff-ng in payloads, pairing fix and Tailscale improvements",
+    "summary": "PS5 Upload 13.0.20 adds kstuff-ng to the payload catalogue, tells you when the PS5 has forgotten its pairing, and fixes Tailscale connection checks and device authorisation.",
+    "body": [
+      "PS5 Upload v13.0.20 by phantomptr adds kstuff-ng to the Payloads library alongside existing kstuff builds, each with its own notes so you can pick the one that fits your firmware. The image-mount tip now notes that mounting speed depends on the kstuff build and links to the library. Play now detects when the PS5 has forgotten its pairing — after a console reset or removing paired devices — and offers a Pair again button instead of a cryptic \"HTTP 403 / 80108b26\" error.",
+      "Tailscale away-from-home checks are clearer: the Connection check no longer shows both ports as answering when the PS5 is listed online but nothing is actually responding, and your device stays authorised on the PS5 across sessions. Available on Windows, Mac, Linux, Android and iOS. Send the helper again after updating."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.20 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.20"
+      }
+    ]
+  },
+  {
     "id": "regaliant-v0110-us-release-shader-fixes",
     "date": "2026-12-02",
     "tag": "PC & Linux",
