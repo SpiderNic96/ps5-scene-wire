@@ -1097,6 +1097,12 @@
         "13.60"
       ],
       "note": "Beta v0.2.0. Patches GTA VI PPSA38500 01.002.001 only. Tested on FW 13.60 with 4K video output."
+    },
+    "LightningMods/Itemzflow": {
+      "tested": [
+        "14.00"
+      ],
+      "note": "v1.09 adds fuse (USB mounting) support for fw 7.xx, 8.xx, 13.04, 13.5x, 14.00 and 14.02."
     }
   },
   "unstated": [
@@ -1124,7 +1130,6 @@
     "KongaTime/Wario-Land-Shake-It-PS5",
     "KongaTime/XBC-Recomp-PS5-Port",
     "KongaTime/pokopia-ps5-port",
-    "LightningMods/Itemzflow",
     "LoZazaMastro/TheSimpsonsGame-PS5-Builder",
     "MasterShivnath007/nimbus-ps5",
     "Michele-M-Media/PS3-TO-PS5-LLVM-RPCS3-RECOMPILER",
@@ -1224,6 +1229,10 @@
     "tmghd272/ProsperoCraft",
     "tsuramatsu1/psp5",
     "waite1209rec/botw-recomp-ps5",
-    "yeistark/Longshot_ps5"
+    "yeistark/Longshot_ps5",
+    "KongaTime/Kid-Icarus-Uprising-PS5-Port",
+    "KongaTime/Astral-Chain-PS5-Port",
+    "Cloudiny/hwai-ps5-recomp",
+    "diyforfun/ps5-cn-home"
   ]
 }

@@ -132,6 +132,7 @@ export const SOURCES = [
   { cat: T, repo: 'tibelchior/Glide-PS5-GPU', name: 'Glide-PS5-GPU', about: 'Vulkan back-end for 3dfx Glide 2.x games' },
   { cat: T, repo: 'tibelchior/Godot-PS5', name: 'Godot-PS5', about: 'Godot 4.7.2 engine port for building PS5 homebrew games' },
   { cat: T, repo: 'thegl0w/gta6-true-1440p', name: 'GTA VI True 1440p', about: 'Native 2560×1440 rendering for GTA VI' },
+  { cat: T, repo: 'diyforfun/ps5-cn-home', name: 'ps5-cn-home', about: 'Chinese language switch for Japan-region PS5' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },
@@ -273,6 +274,9 @@ export const SOURCES = [
   { cat: R, repo: 'Noentiendosw2/Galaxydog-ps5', name: 'Galaxydog PS5 (Star Fox)', about: 'Star Fox Switch 2 recomp, up to 4K, bring your own copy' },
   { cat: R, repo: 'elmonomalvad0/PortWorld-PS5', name: 'PortWorld', about: 'Mario Kart World (Switch 2) recomp, beta, bring your own dump' },
   { cat: R, repo: 'tibelchior/I26-PS5', name: 'Interstate 76 (I26)', about: 'Interstate \'76 rebuilt in Godot, bring your own GOG copy' },
+  { cat: R, repo: 'KongaTime/Kid-Icarus-Uprising-PS5-Port', name: 'Kid Icarus: Uprising', about: '3DS recomp, 4K 60fps with gyro aiming, bring your own .3ds' },
+  { cat: R, repo: 'KongaTime/Astral-Chain-PS5-Port', name: 'Astral Chain', about: 'Switch recomp, Vulkan, up to 4K, bring your own copy' },
+  { cat: R, repo: 'Cloudiny/hwai-ps5-recomp', name: 'Hyrule Warriors: Age of Imprisonment', about: 'Switch 2 recomp, 1080p 60fps, offline shader cache, bring your own dump' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },

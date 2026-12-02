@@ -1,5 +1,162 @@
 [
   {
+    "id": "ps5upload-v13017-v13018-tailscale-remote-play",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.17–v13.0.18: Tailscale failover and bug-report improvements",
+    "summary": "PS5 Upload v13.0.18 adds automatic Tailscale failover when the PS5 stops answering on the local network, and v13.0.17 improves bug-report filing and storage-space error messages.",
+    "body": [
+      "PS5 Upload v13.0.18 by phantomptr improves Tailscale support. When the PS5 stops answering on the home network, the app now immediately checks the Tailscale address instead of waiting — Play, the helper and the Connection check no longer get stuck saying the PS5 does not answer. Remote Play pairing also works over Tailscale now, fixing an \"os error 11\" when pairing got no answer over the home address. The PS5 gets more time to respond over a relay before being marked offline, and the Connection check reports when Tailscale was not tried.",
+      "Version 13.0.17 fixes the Post to GitHub bug-report form so that each field goes to the right place and platform names match the issue form. Install failures due to lack of storage now say so explicitly and point to Settings › Storage › Installation location. Before a stream install, games that need more space than is available are caught up front. Both releases are available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.18 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.18"
+      },
+      {
+        "name": "PS5 Upload v13.0.17 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.17"
+      }
+    ]
+  },
+  {
+    "id": "onionhen-v100-beta1-first-beta",
+    "date": "2026-12-02",
+    "tag": "Exploit",
+    "title": "OnionHEN v1.0.0-beta1: first 1.0 beta of the modular PS5 HEN",
+    "summary": "OnionHEN reaches its first 1.0.0 beta, marking the HEN and toolbox as feature-complete for testing ahead of a stable release.",
+    "body": [
+      "OnionHEN v1.0.0-beta1 by aydencharles is the first beta of the 1.0 release line for the modular PS5 homebrew enabler. OnionHEN is an all-in-one payload stack that prepares the system, injects a ShellUI Toolbox, and runs overlays, cheats, payloads and background services. Features include a game overlay with FPS and temperature monitoring, a cheat engine supporting JSON and SHN formats, XML game patches, a custom PKG installer, Remote Play pairing, and a plugin runtime for extensions like FTP and ShadowMount+.",
+      "The nightly build workflow has been removed in favour of tagged releases going forward. OnionHEN is a drop-in alternative to etaHEN — load it as a payload through your exploit chain. It requires a jailbroken PS5 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "OnionHEN v1.0.0-beta1 release",
+        "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta1"
+      }
+    ]
+  },
+  {
+    "id": "gta6-true-1440p-v030-beta-hud-fix",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "GTA VI True 1440p v0.3.0-beta: HUD finally at the right size",
+    "summary": "The v0.3.0-beta build of gta6-true-1440p fixes the oversized HUD — the minimap, pause menu, map and loading screen now draw at the correct proportions at native 1440p.",
+    "body": [
+      "gta6-true-1440p v0.3.0-beta by thegl0w fixes the HUD scaling issue from earlier builds. The game's UI is authored in 4K pixels and had no provision for 1440p, so at native 1440p everything was drawn 1.5× too large. The fix lays the UI out in its original 3840×2160 design space and sets a 2/3 render scale to map it onto the 2560×1440 screen. The minimap is now about 402 pixels wide (15.7% of the screen, matching its 4K proportion), the pause menu and map are full-screen with prompts in the right places, and the loading screen fills the display.",
+      "The 3D scene still renders at the full native 2560×1440 with no upscaling. The release build was confirmed on a PS5 console with the payload log showing every patch applied. Requirements remain the same: GTA VI PPSA38500 version 01.002.001, PS5 video output set to 2160p (4K), HDR off. Tested on firmware 13.60. Send true1440p.elf to the ELF loader with the game closed."
+    ],
+    "sources": [
+      {
+        "name": "gta6-true-1440p v0.3.0-beta release",
+        "url": "https://github.com/thegl0w/gta6-true-1440p/releases/tag/v0.3.0-beta"
+      }
+    ]
+  },
+  {
+    "id": "pokopia-ps5-port-v121-compressed-nup-fix",
+    "date": "2026-12-02",
+    "tag": "Port",
+    "title": "Pokopia PS5 Port v1.2.1: fix for compressed .nup files",
+    "summary": "Pokopia PS5 Port v1.2.1 fixes an issue where zstd-compressed .nup files failed to install on PS5 with a \"game files not found\" error.",
+    "body": [
+      "Pokopia PS5 Port v1.2.1 by KongaTime fixes a bug where some .nup files that store game data with zstd compression could not be used on PS5. The PC launcher could read compressed .nup files fine, but the PS5 title expected uncompressed data and would fail with \"The game files were not found (no /app0/exefs/rtld)\". The launcher now detects compressed .nup files and sends the unpacked game files (exefs/ and romfs/, about 7 GB) instead, and always bundles the exefs/ directory (37 MB) with the .nup so the title never has to write those files itself.",
+      "A compressed .nup already on the console from a v1.2 install is renamed to <name>.nup.compressed so the game no longer tries to use it — nothing is deleted. To update, unzip 1.2.1 over 1.2, run the new launcher, and press Install on PS5 again. Finished work is kept and only missing files are sent. No game files are included; a jailbroken PS5 with FTP is required."
+    ],
+    "sources": [
+      {
+        "name": "Pokopia PS5 Port v1.2.1 release",
+        "url": "https://github.com/KongaTime/pokopia-ps5-port/releases/tag/v1.2.1"
+      }
+    ]
+  },
+  {
+    "id": "itemzflow-109-fuse-firmware-support",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "Itemzflow 1.09: fuse support for 7.xx through 14.02",
+    "summary": "Itemzflow 1.09 adds USB fuse mounting support for firmware 7.xx, 8.xx, 13.04, 13.5x, 14.00 and 14.02, and fixes a libdumper hang on missing PlayGo files.",
+    "body": [
+      "Itemzflow 1.09 by LightningMods adds fuse support for PS5 firmware 7.xx, 8.xx, 13.04, 13.5x, 14.00 and 14.02, expanding the USB mounting feature to more firmware versions. The libdumper module also no longer hangs when it encounters PlayGo files that are not installed — it now skips them instead.",
+      "Itemzflow is a visual game launcher and manager for jailbroken PS5 that lets you browse, install and launch games and homebrew with cover art and organisation features. Download the PKG from the release page. A jailbreak service such as etaHEN or OnionHEN is required."
+    ],
+    "sources": [
+      {
+        "name": "Itemzflow PS4-1.09 release",
+        "url": "https://github.com/LightningMods/Itemzflow/releases/tag/PS4-1.09"
+      }
+    ]
+  },
+  {
+    "id": "kid-icarus-uprising-ps5-port",
+    "date": "2026-12-02",
+    "tag": "Port",
+    "title": "Kid Icarus: Uprising ported to PS5 at 4K and 60 FPS",
+    "summary": "A new PS5 port of Kid Icarus: Uprising runs the 3DS game through UprisingHack's emulator core at 4K and 60 FPS with DualSense controls and gyro aiming.",
+    "body": [
+      "Kid Icarus: Uprising PS5 Port by KongaTime brings the 3DS classic to jailbroken PS5 at 4K and 60 FPS. Built on UprisingHack's Zakuro emulator core and 3dsrecomp's native code, it renders through the PS5's own Vulkan driver. The 3DS's two screens are merged into one widescreen picture. DualSense controls are fully mapped with optional gyro aiming toggled by L3+R3, and the port includes 18 achievements with styled banners, an on-screen keyboard for names, and stereo audio.",
+      "You need your own decrypted USA .3ds cartridge image — place it in the app's folder and it plays directly without conversion. The port includes a title menu with Play, Achievements, Settings and Exit. 1440p is available in Settings. No game files are included; this is an unofficial fan port and requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Kid Icarus: Uprising PS5 Port on GitHub",
+        "url": "https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port"
+      }
+    ]
+  },
+  {
+    "id": "astral-chain-ps5-port",
+    "date": "2026-12-02",
+    "tag": "Port",
+    "title": "Astral Chain: native PS5 recompilation port",
+    "summary": "Astral Chain has been recompiled for PS5 with a Vulkan renderer, DualSense controls and resolution options up to 4K — the port runs at 60 FPS at 720p.",
+    "body": [
+      "Astral Chain PS5 Port by KongaTime brings PlatinumGames' Switch action title to jailbroken PS5 as native recompiled code. It renders through Mesa/RADV and PS5 Vulkan with resolution settings for 720p, 1080p, 1440p and 4K. A tested gameplay sample averaged 59.9 FPS at the 720p default. Features include DualSense controls with PlayStation button prompts, stereo audio, shader caching between sessions, and an illustrated launcher with a Prepare Game step that verifies your game files.",
+      "You need a jailbroken PS5 and your own copy of Astral Chain updated to version 1.0.1. Build the title on a PC using the PS5 homebrew toolchain, then copy the PPSA99430 folder to /data/homebrew/ and register it with ShadowMount+. No game files, keys or prebuilt binaries are included in the repository."
+    ],
+    "sources": [
+      {
+        "name": "Astral Chain PS5 Port on GitHub",
+        "url": "https://github.com/KongaTime/Astral-Chain-PS5-Port"
+      }
+    ]
+  },
+  {
+    "id": "hyrule-warriors-aoi-ps5-recomp",
+    "date": "2026-12-02",
+    "tag": "Port",
+    "title": "Hyrule Warriors: Age of Imprisonment recompiled for PS5",
+    "summary": "A native PS5 static recompilation of Hyrule Warriors: Age of Imprisonment runs at 1080p and 60 FPS with an offline shader cache and DualSense button prompts.",
+    "body": [
+      "Hyrule Warriors: Age of Imprisonment PS5 Recomp by Cloudiny is a native static recompilation port of the Nintendo Switch 2 Musou title, built on Alano6678's hwaoi-recomp. It runs at 1080p and 60 FPS on PS5 Fat and Slim using Mesa RADV NAVI21 Vulkan 1.4. Heavy areas with large enemy hordes can dip to around 40 FPS before recovering. The build includes 100% offline shader pre-translation — all 1,537 unique shader stages from the game's 363 shader bundles are compiled on your PC before deployment, so there is no live shader compilation on the console.",
+      "Non-destructive DualSense button prompt mods replace the Switch layout across UI, tutorials and all 44 combo diamond glyphs. Per-user PS5 saves are supported with isolated folders per profile. You need your own legally dumped decrypted copy of the game, a PC with the builder tool (AppImage provided) and a jailbroken PS5. No game files, keys or pre-built binaries are included."
+    ],
+    "sources": [
+      {
+        "name": "Hyrule Warriors PS5 Recomp on GitHub",
+        "url": "https://github.com/Cloudiny/hwai-ps5-recomp"
+      }
+    ]
+  },
+  {
+    "id": "ps5-cn-home-language-switch",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "ps5-cn-home: one-tap Chinese language switch for Japan-region PS5",
+    "summary": "ps5-cn-home is an ELF payload that switches a Japan-region PS5 to Simplified or Traditional Chinese and silently returns to the home screen — bypassing the hidden menu path.",
+    "body": [
+      "ps5-cn-home by diyforfun is an ELF payload for Japan-region PS5 consoles where Chinese is not visible in the system language menu. Instead of navigating the workaround through Settings › Accessories › Keyboard Type, the payload calls the ShellUI language-change method directly and returns to the home screen in under two seconds. Two ELF files are provided: one for Simplified Chinese and one for Traditional Chinese.",
+      "The payload uses ShellUI injection to call LanguageModule.ChangeSystemLanguage, then sends a home-screen URI equivalent to pressing the PS button. It works with elfldr v0.25 or newer (port 9021) or Payload Manager, and can be placed in an autoloader. Based on owendswang/ps5-syslang with home-screen return inspired by etaHEN. A jailbroken PS5 is required."
+    ],
+    "sources": [
+      {
+        "name": "ps5-cn-home on GitHub",
+        "url": "https://github.com/diyforfun/ps5-cn-home"
+      }
+    ]
+  },
+  {
     "id": "playden-v0130-beta1-denuvo-ceg-support",
     "date": "2026-12-02",
     "tag": "PC & Linux",
@@ -78,7 +235,10 @@
       "The engine has been seen running on a console at 1080p 60 fps with shadows and glow (test scene), and a full C# game with menus, 3D missions and a long play session. 1440p and 4K output are not yet verified, and 4K crashed once while loading. Networking over TLS, keyboard and mouse, multiple controllers, the Compatibility (OpenGL) renderer and GDExtension libraries are not supported. Two prebuilt test titles are included. No Sony SDK is used and the project needs a PS5 that already runs homebrew."
     ],
     "sources": [
-      {"name": "Godot-PS5 on GitHub", "url": "https://github.com/tibelchior/Godot-PS5"}
+      {
+        "name": "Godot-PS5 on GitHub",
+        "url": "https://github.com/tibelchior/Godot-PS5"
+      }
     ]
   },
   {
@@ -92,7 +252,10 @@
       "You need your own copy of Interstate '76 (the GOG Arsenal edition files were used for development) and a PS5 that already runs homebrew. Copy the built PPSA99798 folder to /data/homebrew/ on the console. A known crash can occur while loading a mission — the .NET garbage collector encounters a damaged object — and the cause is still being investigated. No game data or Sony software is included in the repository. A shader cache builder is available to pre-compile shaders across all 40 missions."
     ],
     "sources": [
-      {"name": "I26-PS5 on GitHub", "url": "https://github.com/tibelchior/I26-PS5"}
+      {
+        "name": "I26-PS5 on GitHub",
+        "url": "https://github.com/tibelchior/I26-PS5"
+      }
     ]
   },
   {
@@ -106,7 +269,10 @@
       "This is a beta release (v0.2.0-beta). The loading screen issue from v0.1.0-alpha is fixed and now fills the screen, but the HUD is still about 1.5× too large (the minimap, for example). A fix is in progress and being tested. Frame generation is not included but a combined build with LPZ Framegen is planned. HDR is untested. With GTA VI closed, send true1440p.elf to the ELF loader on port 9021 — the payload stays loaded until the console restarts. Tested on PS5 firmware 13.60 with 4K video output."
     ],
     "sources": [
-      {"name": "gta6-true-1440p on GitHub", "url": "https://github.com/thegl0w/gta6-true-1440p"}
+      {
+        "name": "gta6-true-1440p on GitHub",
+        "url": "https://github.com/thegl0w/gta6-true-1440p"
+      }
     ]
   },
   {
@@ -120,7 +286,10 @@
       "The PS5 media viewer gets a native blurred backdrop, D-pad Left/Right and L1/R1 navigation across all captures of a game, and a Square (□) fullscreen toggle. Six new languages join the existing four — German, Italian, Russian, Korean, Simplified Chinese and Japanese — bringing the total to ten. The splash screen now respects the selected language without flashing Portuguese, hidden games are listed most recently hidden first, and the preferences storage limit is raised for reliable persistence. Tested on firmware 13.60. Download Trofy.exfat from the GitHub release and place it in /data/homebrew/."
     ],
     "sources": [
-      {"name": "Trofy v0.3.46", "url": "https://github.com/eudanh/Trofy/releases/tag/v0.3.46"}
+      {
+        "name": "Trofy v0.3.46",
+        "url": "https://github.com/eudanh/Trofy/releases/tag/v0.3.46"
+      }
     ]
   },
   {
@@ -134,8 +303,14 @@
       "This is a pre-release — it passes CI but has not been tested on a console yet. The payload's self-update and payloads.json stay on v1.1.0, so the beta is only installed if you download it manually. Running the beta means the self-update will offer the final v1.2.0 when it ships. Downloads can be verified with gh attestation verify. Requires a jailbroken PS5 with elfldr."
     ],
     "sources": [
-      {"name": "MaxPack v1.2.0-beta.2", "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.2.0-beta.2"},
-      {"name": "MaxPack v1.2.0-beta.1", "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.2.0-beta.1"}
+      {
+        "name": "MaxPack v1.2.0-beta.2",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.2.0-beta.2"
+      },
+      {
+        "name": "MaxPack v1.2.0-beta.1",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.2.0-beta.1"
+      }
     ]
   },
   {
@@ -149,7 +324,10 @@
       "Several large-text-size overflow issues are fixed, the sixth card in the hidden list no longer collides with the hint bar, and backup usage in settings now refreshes properly. Rule updates are rejected if older than the app's built-in files. Database queries now time out after five seconds (counted as not checked rather than broken), and exFAT image reads have an upper limit to prevent crafted files from stalling a check-up. Tested on PS5 Pro at firmware 12.00. Install by copying PS5MEDIC and FAKE42007 folders to /data/homebrew/ over FTP, or send ps5medic-launcher.elf to the ELF loader on port 9021."
     ],
     "sources": [
-      {"name": "PS5 Medic v0.6.3", "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/tag/v0.6.3"}
+      {
+        "name": "PS5 Medic v0.6.3",
+        "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/tag/v0.6.3"
+      }
     ]
   },
   {
