@@ -1,5 +1,56 @@
 [
   {
+    "id": "xps360-v12-nis-frame-generation",
+    "date": "2026-12-02",
+    "tag": "Emulator",
+    "title": "XPS360 v1.2: NVIDIA Image Scaling, frame generation and Assassin's Creed fix",
+    "summary": "XPS360 v1.2 adds NVIDIA Image Scaling (NIS) as a new upscaler option, AMD FSR 3 and Lossless Scaling frame generation, and fixes visual glitches in Assassin's Creed games.",
+    "body": [
+      "XPS360 v1.2 by ZiZc3 adds two major display features to the Xbox 360 emulator for PS5. NVIDIA Image Scaling (NIS) joins Standard and AMD FSR 1 as an upscaling option in Settings > Display > Upscaling, in per-game Game Options and in the Guide. NIS scales the game to the TV's native resolution and then sharpens at that resolution, keeping the background clean without specks. Frame generation is also new: Settings > Display > Frame generation offers AMD FSR 3 and Lossless Scaling alongside Off. Lossless Scaling requires your own Lossless.dll placed in /data/xps360/lossless/.",
+      "The release also fixes a flickering issue in Assassin's Creed II where rooms would vanish for a frame and the background flashed white — the same fix applies to all Assassin's Creed games. XPS360 includes no Microsoft files; use your own games dumped from discs you own. Install by extracting PPSA93442.zip to /data/homebrew/ and launch from the home screen. Requires kstuff and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "XPS360 v1.2 release",
+        "url": "https://github.com/ZiZc3/XPS360/releases/tag/v1.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13019-play-capture-rooms-pkg",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.19: Play keyboard capture, rooms redesign and .pkg packaging",
+    "summary": "PS5 Upload v13.0.19 fixes keyboard and mouse capture in Play streams, redesigns the Join rooms page on PS5, and starts shipping PS5 Upload Play as a .pkg.",
+    "body": [
+      "PS5 Upload v13.0.19 by phantomptr fixes keyboard and mouse capture during Play streams. On Windows, a stream could keep the mouse while none of your keys reached it, leaving Ctrl+Alt and holding Esc unable to give them back. Now Ctrl+Alt (press and release) or holding Esc for about 1.5 seconds always reclaims the mouse and keyboard by reading those keys from the system directly. They are also released when another window comes to the front, when the stream ends, or when the app closes or crashes, and every key and button held on the PS5 is let go.",
+      "The Join page on PS5 now shows rooms as cards with the game, host, player count, password lock, and connection quality. Triangle opens filters, L1/R1 change sort, and the list updates every 30 seconds. Private rooms appear as locked cards with no name or host. Each release now also includes PS5 Upload Play as a .pkg for consoles set up to install fake packages. Available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.19 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.19"
+      }
+    ]
+  },
+  {
+    "id": "sono-ps5-bluetooth-audio",
+    "date": "2026-12-02",
+    "tag": "Tool",
+    "title": "Sono PS5: Bluetooth audio streaming for headphones and speakers",
+    "summary": "Sono is a new PS5 payload that adds Bluetooth audio streaming — pair any A2DP headphones or speakers through a single-page web UI and play audio over Bluetooth.",
+    "body": [
+      "Sono PS5 by diyforfun is a new payload that enables Bluetooth audio on jailbroken PS5 consoles, bypassing the console's lack of native Bluetooth audio support. It streams A2DP audio with SBC encoding and AVRCP volume control. Features include scanning, pairing, connecting, reconnecting and unpairing Bluetooth devices, support for both the PS5's built-in Bluetooth chip and USB Bluetooth adapters (including CSR and Realtek), two quality levels, and automatic reconnection to the last paired device on boot.",
+      "The entire interface is a single web page at http://<console-IP>:8686, showing device status, real-time signal strength, volume, audio quality and logs. Access can be restricted to localhost only. Load the sono.elf payload through elfldr (port 9021) or Payload Manager after jailbreaking. A home-screen entry is created automatically."
+    ],
+    "sources": [
+      {
+        "name": "Sono PS5 on GitHub",
+        "url": "https://github.com/diyforfun/Sono-PS5"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13017-v13018-tailscale-remote-play",
     "date": "2026-12-02",
     "tag": "Tool",
