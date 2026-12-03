@@ -279,6 +279,7 @@ export const SOURCES = [
   { cat: R, repo: 'KongaTime/Kid-Icarus-Uprising-PS5-Port', name: 'Kid Icarus: Uprising', about: '3DS recomp, 4K 60fps with gyro aiming, bring your own .3ds' },
   { cat: R, repo: 'KongaTime/Astral-Chain-PS5-Port', name: 'Astral Chain', about: 'Switch recomp, Vulkan, up to 4K, bring your own copy' },
   { cat: R, repo: 'Cloudiny/hwai-ps5-recomp', name: 'Hyrule Warriors: Age of Imprisonment', about: 'Switch 2 recomp, 1080p 60fps, offline shader cache, bring your own dump' },
+  { cat: R, repo: 'Cloudiny/eow-ps5-recomp', name: 'Echoes of Wisdom PS5 Recomp', about: 'Switch recomp, 1440p 60fps, FSR 1, ShadowMountPlus .ffpkg, bring your own dump' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },

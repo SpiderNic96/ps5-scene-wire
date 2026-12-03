@@ -1,5 +1,56 @@
 [
   {
+    "id": "eow-ps5-recomp-echoes-of-wisdom",
+    "date": "2026-12-03",
+    "tag": "Port",
+    "title": "Echoes of Wisdom PS5 Recomp: Zelda top-down adventure at 1440p 60 FPS",
+    "summary": "Cloudiny's latest PS5 recomp brings The Legend of Zelda: Echoes of Wisdom to jailbroken PS5 consoles at a locked 59.9 FPS median at 1440p, with AMD FSR 1 upscaling, DualSense prompts and all-in-one ShadowMountPlus packaging.",
+    "body": [
+      "Echoes of Wisdom PS5 Recomp v0.1.0 by Cloudiny is a native static recompilation port of The Legend of Zelda: Echoes of Wisdom (v1.0.0) for PS5 Fat, Slim and Pro. It runs at a locked 59.9 FPS median (59.7 average) at 1440p over 35-minute playtests with zero crashes or stalls. HDMI output supports 1080p (default), 1440p and experimental 4K (3840×2160). The in-game overlay (L1+R1+Options) lets you switch resolution, toggle AMD FSR 1 and SMAA 1x, and choose shader mode. DualSense button prompts are generated locally from your own decrypted RomFS, and cutscenes play back as real 1080p VP9 WebM video.",
+      "The Linux x86_64 AppImage builder (PS5EowBuilder) bundles the PS5 Homebrew SDK and all tools — no copyrighted game files or keys are included. You supply your own legally dumped, decrypted copy of the game. The builder outputs a single .ffpkg (UFS2) image for ShadowMountPlus that packs eboot.bin, shaders, romfs and 4K artwork into one file. Per-user isolated saves are stored in /saves/user_<uid>/. FTP deployment is also supported for iterative updates."
+    ],
+    "sources": [
+      {
+        "name": "Echoes of Wisdom PS5 Recomp v0.1.0 release",
+        "url": "https://github.com/Cloudiny/eow-ps5-recomp/releases/tag/v0.1.0"
+      }
+    ]
+  },
+  {
+    "id": "pstube-native-v100-beta1",
+    "date": "2026-12-03",
+    "tag": "Media",
+    "title": "PStube native-v1.0.0-beta.1: YouTube client goes fully native on PS5",
+    "summary": "PStube drops the OnionHEN and websrv dependency and launches as a native PS5 application from the home screen, with ad-free YouTube, up to 4K sources, Google sign-in, SponsorBlock and DeArrow.",
+    "body": [
+      "PStube native-v1.0.0-beta.1 by leetlamer moves the YouTube client to a native PS5 codebase. OnionHEN and websrv are no longer required — PStube launches from the PS5 home screen after setting up a native application loader such as ShadowMount. The app offers ad-free YouTube browsing with controller-friendly navigation, source quality up to 2160p (4K) at 60 FPS (screen output is currently 1080p SDR), Google sign-in with code or QR, subscriptions, playlists, liked videos, local favorites and viewing history. Seek previews show storyboard thumbnails, and L2/R2 provide fast-seek.",
+      "SponsorBlock automatically skips community-marked sponsor sections with colored timeline markers and category settings. DeArrow replaces clickbait titles and thumbnails with community alternatives. Closed captions, like/dislike/subscribe actions during playback, and optional community dislike counts are all supported. This beta is based on the internal V163 build — remaining playback, seeking, live and menu issues will be addressed in later native builds. Requires a jailbroken PS5 with a native app loader like ShadowMount."
+    ],
+    "sources": [
+      {
+        "name": "PStube native-v1.0.0-beta.1 release",
+        "url": "https://github.com/leetlamer/PStube/releases/tag/native-v1.0.0-beta.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13022-fast-verify-usb-speed",
+    "date": "2026-12-03",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.22: big uploads verify faster, USB adapters get a speed boost",
+    "summary": "PS5 Upload v13.0.22 eliminates the minutes-long \"Checking on the PS5\" wait after big file transfers and boosts default USB adapter speeds — a 16 GB copy dropped from 203 to 122 seconds.",
+    "body": [
+      "PS5 Upload v13.0.22 by phantomptr fixes the post-transfer verification delay for large files. With file checking enabled (the default), the PS5 reads each file back from the drive as it arrives. Previously, when data came in faster than the drive could also verify, the check fell behind and ran for minutes after the last byte — a 64 GB file that arrived in 3 minutes then took 2 more minutes to verify. The PS5 now asks the app to pause when verification falls more than 1 GB behind, so writing and checking finish together. A 16 GB copy on the internal drive went from 203 to 122 seconds. Every byte is still verified against what was sent.",
+      "USB Ethernet adapter speeds are improved: Automatic now uses 128 KiB USB transfers on RTL8157 and RTL8159 adapters (a tester's RTL8159 went from 260 to 350 MB/s). A new Maximum speed (experimental) switch under Settings gives the adapter more memory (4 MB instead of 1.5 MB) and keeps more USB transfers queued. The 16K packet setting now warns that it needs a direct cable to your computer. Available on Windows, Mac, Linux, Android and iOS. Send the helper again after updating."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.22 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.22"
+      }
+    ]
+  },
+  {
     "id": "maxpack-v140-beta1-ffpfs-pfs-support",
     "date": "2026-12-03",
     "tag": "Tool",
