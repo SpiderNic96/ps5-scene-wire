@@ -1,5 +1,73 @@
 [
   {
+    "id": "maxpack-v140-beta1-ffpfs-pfs-support",
+    "date": "2026-12-03",
+    "tag": "Tool",
+    "title": "MaxPack v1.4.0-beta.1: .ffpfs and .ffpfsc (PFS) image support",
+    "summary": "MaxPack for the console v1.4.0-beta.1 adds the ability to mount and play .ffpfs (PFS) and .ffpfsc (PFS container) images, with SHA-256 verification on receive from MaxPack for the PC.",
+    "body": [
+      "MaxPack for the console v1.4.0-beta.1 by DeLFuS77 adds .ffpfs and .ffpfsc image support. MaxPack now plays PFS images created by tools such as MaxPack for the PC's Convert > To .ffpfs and To .ffpfsc, or MkPFS. It reads each image before mounting, rejects a renamed .pkg, .exfat or .ffpkg file, and mounts it read-only with ShadowMountPlus's PFS profiles. Images are shown with an FFPFS or FFPFSC tag. An .ffpfsc (PFS container) is mounted in two steps — the container first, then the image inside it — and released in reverse order. Unsupported images are listed under \"Images MaxPack does not play\" with the reason.",
+      "MaxPack for the PC (v1.5.0-beta.1 or later) can send .ffpfs and .ffpfsc images from its Console tab, with SHA-256 verification on arrival. This is a pre-release that passes CI tests but has not been run on a console yet — the self-update stays on v1.1.0, so it won't be offered automatically. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "MaxPack v1.4.0-beta.1 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.4.0-beta.1"
+      }
+    ]
+  },
+  {
+    "id": "kid-icarus-uprising-v12-shader-cache",
+    "date": "2026-12-03",
+    "tag": "Port",
+    "title": "Kid Icarus: Uprising v1.2: shader stutter nearly eliminated",
+    "summary": "Kid Icarus: Uprising v1.2 rebuilds the shader pipeline so new areas no longer tank the frame rate — a first run of the ground stage now starts at 56–60 FPS instead of 36.",
+    "body": [
+      "Kid Icarus: Uprising v1.2 by KongaTime overhauls shader compilation on PS5. Shaders are now built in reusable parts on background threads and linked together the moment a draw needs them, so entering a new area no longer stalls the game while shaders compile. On a first run the ground stage now starts at 56–60 FPS, where v1.1 sat around 36 FPS for close to 20 seconds. The shader cache saves and updates as you play (and when you quit), so places you've been stay at a steady 60 on the next visit — a second run averaged 59.9 FPS with a lowest point of 54.5. Audio timing is also steadier on a first run.",
+      "All existing features carry over: 4K at 60 FPS (1440p in Settings), DualSense controls with optional gyro aiming, 18 achievements, and a single widescreen view combining both 3DS screens. Install by copying the PPSA99423 folder to /data/homebrew/ and placing your own decrypted USA .3ds (title 0004000000030100) in the same folder. Updating from v1.1: copy the new folder over the old one — saves, achievements and shader cache are kept."
+    ],
+    "sources": [
+      {
+        "name": "Kid Icarus: Uprising v1.2 release",
+        "url": "https://github.com/KongaTime/Kid-Icarus-Uprising-PS5-Port/releases/tag/v1.2"
+      }
+    ]
+  },
+  {
+    "id": "sono-ps5-v011-volume-bluetooth-fixes",
+    "date": "2026-12-03",
+    "tag": "Tool",
+    "title": "Sono PS5 v0.1.1: volume slider, device icons and rest-mode reconnect",
+    "summary": "Sono PS5 v0.1.1 fixes the volume slider not tracking correctly, headphone and speaker icons being swapped, and adds automatic Bluetooth reconnection after rest mode.",
+    "body": [
+      "Sono PS5 v0.1.1 by diyforfun fixes several issues with the Bluetooth audio payload. The volume slider now updates instantly with debounced serial writes — it waits for the device to confirm the value before unlocking, preventing the polling loop from resetting the slider. Bluetooth Class of Device is now used to correctly distinguish headphones from speakers, with the scanned CoD persisted so already-paired devices also display the right icon.",
+      "The PS5 rest-mode wake cycle is now handled properly: Sono reopens the invalidated USB HCI after the console wakes, restoring automatic Bluetooth reconnection. The home-screen Sono icon now launches the plugin directly. The companion WebUI has layout and text adjustments. All 411 tests pass. Load sono.elf through elfldr (port 9021) or Payload Manager after jailbreaking."
+    ],
+    "sources": [
+      {
+        "name": "Sono PS5 v0.1.1 release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v0.1.1"
+      }
+    ]
+  },
+  {
+    "id": "magpie-ps5-payload-manager",
+    "date": "2026-12-03",
+    "tag": "Tool",
+    "title": "Magpie: payload manager with auto-updates and boot autoload",
+    "summary": "Magpie is a new PS5 payload manager that watches GitHub releases for updates, downloads them with checksum verification, and loads an ordered list of payloads at boot with a TV progress screen.",
+    "body": [
+      "Magpie by astkxfour is a new payload manager for jailbroken PS5 consoles. It watches GitHub releases for payloads like elfldr, kstuff and ftpsrv, notifies you when a new version is available, and downloads it with GitHub's checksum verified. An ordered autoload list loads your payloads at boot with a progress screen on the TV. Magpie also shows what's currently running and lets you stop payloads, and you can sideload your own .elf or .bin files from a phone, PC or USB drive.",
+      "Everything is controlled from a web page on your phone or PC (port 8890). First-time setup uses a USB stick with the WebKit Autoloader — after the initial install, Magpie runs from the console and the stick can be removed. A home-screen icon under Media opens the manager in the PS5's browser. Repositories can be added by typing owner/name or pasting a GitHub URL, and MediaFire, Dropbox and direct download links are also supported."
+    ],
+    "sources": [
+      {
+        "name": "Magpie on GitHub",
+        "url": "https://github.com/astkxfour/magpie"
+      }
+    ]
+  },
+  {
     "id": "xps360-v13-120hz-frame-gen-lossless-scaling",
     "date": "2026-12-03",
     "tag": "Emulator",

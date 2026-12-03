@@ -134,6 +134,7 @@ export const SOURCES = [
   { cat: T, repo: 'thegl0w/gta6-true-1440p', name: 'GTA VI True 1440p', about: 'Native 2560×1440 rendering for GTA VI' },
   { cat: T, repo: 'diyforfun/ps5-cn-home', name: 'ps5-cn-home', about: 'Chinese language switch for Japan-region PS5' },
   { cat: T, repo: 'diyforfun/Sono-PS5', name: 'Sono', about: 'Bluetooth audio streaming to headphones and speakers' },
+  { cat: T, repo: 'astkxfour/magpie', name: 'Magpie', about: 'Payload manager with auto-updates and boot autoload' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },

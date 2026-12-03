@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1117,12 +1117,15 @@
     "CHI-GETSU/GTA-SA-PS5-Homebrew",
     "ChaDea1/Bedlam2-PS5",
     "ChaosTheory1075/mp3-ps5",
+    "Cloudiny/hwai-ps5-recomp",
     "EchoStretch/kstuff",
     "EchoStretch/kstuff-lite",
     "Gl0ttis/ps5-disable-hdcp",
     "ItsJokerZz/BetterLAN-Client",
     "JJBurtenshaw/OutRunners-PS5",
+    "KongaTime/Astral-Chain-PS5-Port",
     "KongaTime/Dantes-Inferno-PS5-Port",
+    "KongaTime/Kid-Icarus-Uprising-PS5-Port",
     "KongaTime/PS5_EdgeOfTimeTitle",
     "KongaTime/The-Darkness-Recomp-PS5",
     "KongaTime/The-Nightmare-Before-Christmas-PS5-Port",
@@ -1156,6 +1159,7 @@
     "ZiZc3/XPS360",
     "ZiZc3/XPSemu",
     "ant-m13/ps5-save-backup",
+    "astkxfour/magpie",
     "aydencharles/onionHEN",
     "bizkut/ps5-pokemmo",
     "bizkut/ps5-runescape",
@@ -1171,6 +1175,8 @@
     "dannyboyjaros/ps5classof09",
     "dannyboyjaros/ps5classof09theflipside",
     "dannyboyjaros/ps5classof09thereup",
+    "diyforfun/Sono-PS5",
+    "diyforfun/ps5-cn-home",
     "drakmor/kstuff-lite",
     "eladharels/ps5-60FPS",
     "elmonomalvad0/PortWorld-PS5",
@@ -1229,11 +1235,6 @@
     "tmghd272/ProsperoCraft",
     "tsuramatsu1/psp5",
     "waite1209rec/botw-recomp-ps5",
-    "yeistark/Longshot_ps5",
-    "KongaTime/Kid-Icarus-Uprising-PS5-Port",
-    "KongaTime/Astral-Chain-PS5-Port",
-    "Cloudiny/hwai-ps5-recomp",
-    "diyforfun/ps5-cn-home",
-    "diyforfun/Sono-PS5"
+    "yeistark/Longshot_ps5"
   ]
 }
