@@ -1,5 +1,39 @@
 [
   {
+    "id": "xps360-v13-120hz-frame-gen-lossless-scaling",
+    "date": "2026-12-03",
+    "tag": "Emulator",
+    "title": "XPS360 v1.3: 120 Hz frame generation and Lossless Scaling quality mode",
+    "summary": "XPS360 v1.3 enables 120 Hz output when frame generation is active, switches Lossless Scaling to its quality mode, and tones down NIS sharpening to reduce flicker.",
+    "body": [
+      "XPS360 v1.3 by ZiZc3 adds 120 Hz frame generation for Xbox 360 games on PS5. When AMD FSR 3 or Lossless Scaling is active and the TV supports it, the console switches to 120 Hz — a 60 fps game now displays at 120 and a 30 fps game at 60. This can be turned off under Settings > Display > 120 Hz. Lossless Scaling now uses its quality mode (matching the PC version), producing a noticeably cleaner image in fast motion. NVIDIA Image Scaling (NIS) sharpens half as hard as before, reducing flicker on trees, grass and fine detail — 50 % now looks like AMD CAS / FSR 1 at 50 %.",
+      "A bug causing Torchlight to get stuck on a black screen at the logo after a few launches has been fixed, and XPS360 now checks for updates on every launch instead of once a day. Install by extracting PPSA93442.zip to /data/homebrew/ and placing your own game dumps in /data/xps360/games/. Requires kstuff and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "XPS360 v1.3 release",
+        "url": "https://github.com/ZiZc3/XPS360/releases/tag/v1.3"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13021-play-package-clip-progress",
+    "date": "2026-12-03",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.0.21: Play package detection, clip download progress and install-drive info",
+    "summary": "PS5 Upload v13.0.21 fixes PS5Upload Play detection after package installs, adds download progress bars for clips, and shows which drive installs go to.",
+    "body": [
+      "PS5 Upload v13.0.21 by phantomptr fixes the detection of PS5Upload Play when it was installed from its .pkg package. Previously the Play Together card and Settings still offered to install it as a folder on top of an existing package install — now they correctly show the installed version and offer Update (via the install queue) or Remove. PS5 packages with a non-PPSA title ID (like PS5Upload Play's own package) are also now identified correctly and no longer end up as 'unverified' after install.",
+      "Screenshots and Clips now show real download progress: each clip has a bar with size, percentage, speed and time remaining, plus a Stop button. Downloading multiple clips shows which one is in progress ('Downloading 2 of 5'). The Upload and Install screen now displays which drive installs go to (your PS5's Installation location under Settings > Storage) with a link explaining how to change it. The kstuff builds in the Payloads list have clearer naming and descriptions."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.0.21 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.21"
+      }
+    ]
+  },
+  {
     "id": "kraken-mount-v044-files-tab-scan-rules",
     "date": "2026-12-02",
     "tag": "Tool",
