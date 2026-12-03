@@ -1,5 +1,56 @@
 [
   {
+    "id": "onionhen-v100-beta2-kstuff-unbundled",
+    "date": "2026-12-03",
+    "tag": "Exploit",
+    "title": "OnionHEN v1.0.0-beta2: kstuff unbundled, XML game patches and 120 Hz options",
+    "summary": "OnionHEN's second 1.0 beta drops the bundled kstuff, adds standalone XML game-patch and cheat-format support, 120 Hz/HFR/VRR toggles, a file browser, SPRX module loading, and 4.03 OTA home screen support.",
+    "body": [
+      "OnionHEN v1.0.0-beta2 by aydencharles is the second beta of the 1.0 release line for the modular PS5 homebrew enabler. The biggest change is that kstuff is no longer bundled — load your own kstuff first, then send OnionHEN.elf. If kstuff is not running, OnionHEN shows a notice and stops. A standalone XML Game Patches menu reads PS-Game-Patch XML files from /data/OnionHEN/patches/xml/, saves per-game choices, and applies them automatically at launch. Additional cheat formats include Illusion XML and pattern patches, with fixes for PS2 master codes, large SHN patches and multi-module JSON cheats. Two new Game Tools switches — Unlock HFR/VRR and Force 120Hz — enable smoother output in supported and legacy titles. A unified file browser lets you install PS4 PKGs, import payloads or plugins, and launch files from /data and USB. An experimental SPRX menu can scan, load, and bind modules to specific or all games.",
+      "Plugin communication was updated, so v0.0.1/v0.0.2 plugins must be upgraded to v0.0.3 (FTP and NTP plugins are available). OnionHEN now supports the 4.03 OTA home screen shortcut and has improved startup reliability, Rest Mode recovery, and game overlay CPU readings. The embedded WebUI and experimental 11.6 Control Center patch have been removed. Firmware support spans 4.03 through 13.60 (same range as v0.9.0 plus the 4.03 OTA addition). Requires a jailbroken PS5 with an external elfldr on port 9021 and your own kstuff loaded first."
+    ],
+    "sources": [
+      {
+        "name": "OnionHEN v1.0.0-beta2 release",
+        "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta2"
+      }
+    ]
+  },
+  {
+    "id": "ps5-playtime-tracker-v131-firmware-reporting",
+    "date": "2026-12-03",
+    "tag": "Tool",
+    "title": "PS5 Playtime Tracker v1.3.1: console firmware now shown on gowithme.club",
+    "summary": "PS5 Playtime Tracker v1.3.1 reports the console's firmware version to gowithme.club, where it appears next to the console's name in your settings.",
+    "body": [
+      "PS5 Playtime Tracker v1.3.1 by gowithme-club adds firmware reporting. The console now tells gowithme.club which firmware it is running, and your account settings page shows it beside the console's name — for example \"PS5-263 (13.40)\". This makes it easier to keep track of which firmware each of your consoles is on without checking the console itself.",
+      "To update, load the new gowithme.club_v1.3.1.elf file with your payload loader; the console stays linked to your existing gowithme.club account. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Playtime Tracker v1.3.1 release",
+        "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/tag/v1.3.1"
+      }
+    ]
+  },
+  {
+    "id": "pkgsnag-file-downloader",
+    "date": "2026-12-03",
+    "tag": "Tool",
+    "title": "pkgSnag: download files from the internet straight onto your PS5",
+    "summary": "pkgSnag is a PS5 payload that downloads files from URLs directly to the console's storage or a USB drive, with a web-based UI, download queue, captcha-aware browser integration and Gofile/1fichier support.",
+    "body": [
+      "pkgSnag 1.7.1 by astkxfour is a payload that turns a jailbroken PS5 into a download station. Load the ELF, then open the downloader from its home screen icon or from any device at http://<PS5 address>:8892. The web UI has tabs for entering links, monitoring progress with pause/resume/stop, browsing download history, and configuring settings. Downloads write as .part files and rename on completion, resume after dropped connections, and the queue survives restarts. Files can be saved to internal storage, USB or an extended drive.",
+      "For sites behind a captcha (ViKiNG FiLE, AkiraBox), paste the page link and use Open in Browser — pkgSnag watches the browser's memory for the real download link and grabs it automatically. Gofile folder links work the same way, including multi-file folders with token authentication. 1fichier links download directly without needing the browser. Settings let you choose the download folder, set duplicate-file behaviour, configure retry attempts and manage notifications. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "pkgSnag on GitHub",
+        "url": "https://github.com/astkxfour/pkgSnag"
+      }
+    ]
+  },
+  {
     "id": "eow-ps5-recomp-echoes-of-wisdom",
     "date": "2026-12-03",
     "tag": "Port",

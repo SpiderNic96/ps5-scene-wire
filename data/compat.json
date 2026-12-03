@@ -363,6 +363,14 @@
         "kstuff"
       ]
     },
+    "aydencharles/onionHEN": {
+      "range": ["4.03", "13.60"],
+      "needs": [
+        "elfldr",
+        "kstuff"
+      ],
+      "note": "v0.0.13 stated 4.03–12.70; v0.9.0 added 13.0–13.6 and some 5.50; v1.0.0-beta2 added 4.03 OTA home screen. kstuff no longer bundled from v1.0.0."
+    },
     "blackbearreloaded/ProsperoEden": {
       "tested": [
         "6.02",
@@ -1161,7 +1169,7 @@
     "ZiZc3/XPSemu",
     "ant-m13/ps5-save-backup",
     "astkxfour/magpie",
-    "aydencharles/onionHEN",
+    "astkxfour/pkgSnag",
     "bizkut/ps5-pokemmo",
     "bizkut/ps5-runescape",
     "blackbearreloaded/ProsperoTube",

@@ -135,6 +135,7 @@ export const SOURCES = [
   { cat: T, repo: 'diyforfun/ps5-cn-home', name: 'ps5-cn-home', about: 'Chinese language switch for Japan-region PS5' },
   { cat: T, repo: 'diyforfun/Sono-PS5', name: 'Sono', about: 'Bluetooth audio streaming to headphones and speakers' },
   { cat: T, repo: 'astkxfour/magpie', name: 'Magpie', about: 'Payload manager with auto-updates and boot autoload' },
+  { cat: T, repo: 'astkxfour/pkgSnag', name: 'pkgSnag', about: 'Download files from the internet to the PS5' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },
