@@ -134,6 +134,7 @@ export const SOURCES = [
   { cat: T, repo: 'thegl0w/gta6-true-1440p', name: 'GTA VI True 1440p', about: 'Native 2560×1440 rendering for GTA VI' },
   { cat: T, repo: 'diyforfun/ps5-cn-home', name: 'ps5-cn-home', about: 'Chinese language switch for Japan-region PS5' },
   { cat: T, repo: 'diyforfun/Sono-PS5', name: 'Sono', about: 'Bluetooth audio streaming to headphones and speakers' },
+  { cat: T, repo: 'extoverflow/ps5-lightgun', name: 'ps5-lightgun', about: 'Light gun support for RS3 Reaper and Sinden in homebrew titles' },
   { cat: T, repo: 'astkxfour/magpie', name: 'Magpie', about: 'Payload manager with auto-updates and boot autoload' },
   { cat: T, repo: 'astkxfour/pkgSnag', name: 'pkgSnag', about: 'Download files from the internet to the PS5' },
 

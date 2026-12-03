@@ -1,5 +1,73 @@
 [
   {
+    "id": "ps5-lightgun-reaper-sinden",
+    "date": "2026-12-03",
+    "tag": "Tool",
+    "title": "ps5-lightgun: Retro Shooter RS3 Reaper and Sinden light guns on PS5",
+    "summary": "A new homebrew project brings native light gun support to jailbroken PS5 consoles, with working aim, buttons, calibration and recoil for the RS3 Reaper and Sinden Lightgun.",
+    "body": [
+      "ps5-lightgun by extoverflow adds native light gun support to jailbroken PS5 consoles without Linux. Two guns are supported: the Retro Shooter RS3 Reaper, which computes aim internally and stores calibration in the gun, and the Sinden Lightgun, which films the screen and tracks a white border drawn around the picture at 60 fps to determine aim. Because PS5 titles cannot access USB from their sandbox, the work is split between a bridge payload (reaperd.elf) that runs outside the sandbox and reads the gun over USB, and your homebrew title that communicates with the bridge over localhost UDP.",
+      "The project includes Reaper Range, a test range title (PPSA99733) with a menu, shooting range, calibration screen, button test and recoil modes. It was tested on firmware 12.70 with both the RS3 Reaper and Sinden (blue, firmware 2.1). Building requires Clang 18 and the PS5 payload SDK. Known limits include the Sinden needing all four border sides in view and a small kernel USB memory leak when replugging the Sinden."
+    ],
+    "sources": [
+      {
+        "name": "ps5-lightgun on GitHub",
+        "url": "https://github.com/extoverflow/ps5-lightgun"
+      }
+    ]
+  },
+  {
+    "id": "longshot-oberon-v300-frame-generation",
+    "date": "2026-12-03",
+    "tag": "Port",
+    "title": "Longshot Oberon v3.0.0: FSR 3.1 frame generation brings Ocarina of Time to 60 fps",
+    "summary": "The Ocarina of Time PS5 recomp jumps to v3.0.0 with AMD FSR 3.1 frame generation that doubles the locked 30 to a steady 60, per-actor motion vectors, HUD tracking, optional motion blur, and handheld LOD/foliage/fog settings.",
+    "body": [
+      "Longshot Oberon v3.0.0 by rimidalv333 adds frame generation to the Ocarina of Time Switch 2 recomp tuned for the base PS5. AMD FSR 3.1 frame interpolation inserts a frame between each two of the game's own, applied to the 3D scene while the HUD is composited on top whole so text and icons never smear. Camera cuts, menus, loads and area fades get a clean repeat instead of a guessed frame, and low-latency pacing is on by default. Per-actor motion vectors for Link's hair, limbs, held objects, moving props and boulders prevent smearing between interpolated frames. HUD tracking stops speech bubbles, pickups and button prompts from sliding or scrambling at 60. An optional motion blur setting adds a light blur on camera pans for profiles without frame generation. The shipped default is now profile 3b: docked 1080p with FSR 3.1 upscale and frame generation to 60.",
+      "Additional changes include handheld LOD, foliage and fog switches that use the game's own lower-detail settings docked for less CPU and GPU load, a skip-hash-check default that stops false \"your dump is wrong\" errors, and fixes for crashes in busy areas, world-unloading bugs after using the Load menu, freezes during low-memory hitches, and visual flashing on Bongo Bongo and water. Premade profiles have been redone so every switch is explicit. To update, build from a fresh unzip and copy the new PPSA93339 folder to the console; keep your cache folder if the shader stamp matches."
+    ],
+    "sources": [
+      {
+        "name": "Longshot Oberon v3.0.0 release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.0.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-cn-home-v030-payload-manager-redirect",
+    "date": "2026-12-03",
+    "tag": "Tool",
+    "title": "ps5-cn-home v0.3.0: language-switch ELFs now redirect to Payload Manager",
+    "summary": "ps5-cn-home v0.3.0 adds new ELF variants that switch the Japan-region PS5 Slim to Chinese and then silently redirect to the Payload Manager auto-start page instead of the home screen.",
+    "body": [
+      "ps5-cn-home v0.3.0 by diyforfun updates the one-click Chinese language switch for Japan-region locked PS5 Slim consoles. This release ships ELF-only (no source code) with four files: ps5-chs.elf and ps5-cht.elf switch the system language to Simplified or Traditional Chinese and then silently exit, while ps5-chs-payload.elf and ps5-cht-payload.elf switch the language and then redirect to the Payload Manager auto-start page instead of the home screen, with no prohibition icon shown.",
+      "The plain language ELFs suit users who run ps5-cn-home as the last item in Payload Manager's auto-start list, while the payload-redirect variants are designed to run first so users can check whether all plugins started correctly. Users who need the language switch to return to the home screen should continue using the v0.2.0 chs/cht-home ELFs. The system language resets to Japanese on reboot, so the ELF must be re-injected each time — adding it to Payload Manager's auto-start list handles this automatically. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ps5-cn-home v0.3.0 release",
+        "url": "https://github.com/diyforfun/ps5-cn-home/releases/tag/v0.3.0"
+      }
+    ]
+  },
+  {
+    "id": "sono-ps5-v012-builtin-bluetooth-fixes",
+    "date": "2026-12-03",
+    "tag": "Tool",
+    "title": "Sono v0.1.2: built-in Bluetooth chip connection and audio-quality fixes",
+    "summary": "Sono v0.1.2 fixes connection failures and static noise when using the PS5's internal Bluetooth chip, corrects SBC bitpool calculation, and adds auto-start support for the built-in adapter.",
+    "body": [
+      "Sono v0.1.2 by diyforfun focuses on fixing Bluetooth audio issues with the PS5's built-in Bluetooth chip. When the PS5 system grabs an AVDTP response before Sono can handle it, the app now automatically disconnects and retries up to three times while showing \"connecting\" instead of falsely reporting a connection. The SBC bitpool calculation was corrected to use the media MTU instead of the signaling MTU, raising audio quality on devices like the i7S-TWS from bitpool 4 (static/hiss) to bitpool 34. A bitpool floor of 16 prevents near-inaudible output, and AVDTP and media link timeouts were extended (4→9 seconds and 1.5→5 seconds) to support slower devices.",
+      "Bluetooth throughput improves with four USB transfer pipelines (up from one), and flow control was tightened (recovery interval 31→17 ms, in-flight threshold lowered) to avoid false congestion detection. The auto-start toggle now supports the built-in Bluetooth chip (VID/PID 0:0), so Sono can automatically open the internal adapter and reconnect to the last device at boot. Known limitation: the built-in chip shares HCI with the PS5 system, so some headphones may still experience dropouts — an external USB Bluetooth adapter is recommended for the best experience."
+    ],
+    "sources": [
+      {
+        "name": "Sono v0.1.2 release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v0.1.2"
+      }
+    ]
+  },
+  {
     "id": "onionhen-v100-beta2-kstuff-unbundled",
     "date": "2026-12-03",
     "tag": "Exploit",

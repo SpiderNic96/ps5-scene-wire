@@ -364,7 +364,10 @@
       ]
     },
     "aydencharles/onionHEN": {
-      "range": ["4.03", "13.60"],
+      "range": [
+        "4.03",
+        "13.60"
+      ],
       "needs": [
         "elfldr",
         "kstuff"
@@ -1111,6 +1114,11 @@
         "14.00"
       ],
       "note": "v1.09 adds fuse (USB mounting) support for fw 7.xx, 8.xx, 13.04, 13.5x, 14.00 and 14.02."
+    },
+    "extoverflow/ps5-lightgun": {
+      "tested": [
+        "12.70"
+      ]
     }
   },
   "unstated": [
