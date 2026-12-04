@@ -1,5 +1,48 @@
 [
   {
+    "id": "ps5-fsr-framegen-v030-driving-shadows",
+    "date": "2026-12-05",
+    "tag": "Tool",
+    "title": "ps5-fsr-framegen v0.3.0: driving fixes eliminate vehicle ghosting and shadow artifacts",
+    "summary": "The third experimental build of ps5-fsr-framegen fixes most ghosting behind vehicles, keeps shadows in place while driving, and no longer interpolates frames without the game's motion vectors.",
+    "body": [
+      "ps5-fsr-framegen v0.3.0 by Darkatek7 is the third build of AMD FSR 3 frame generation (FidelityFX SDK v2.4.0) injected into a running game on jailbroken PS5, built on LPZ-Framegen. This release focuses on driving. The vehicle's rear is no longer dragged onto the road — FSR's disocclusion mask now rejects the previous frame where its sample lands on a stationary object. Vehicle shadows stay in place instead of being displaced or doubled, with per-block and per-pixel rules that take the light from where the shadow stands still. The bottom-of-screen tear from missing motion vectors in the exit band is fixed by continuing the vector field past that edge. Frame generation no longer runs without the game's motion vectors at all — it waits about 40 seconds after load until the vector copy is armed, and shows the current frame during menus, loading and camera cuts instead of smearing on zero vectors.",
+      "The menu now only offers FSR 3 at 60% render resolution (67% crashed the game at load), presented as a frosted glass panel correctly lit in HDR. LPZ's FPS counter and menu no longer flicker in generated frames. If the game dies within 15 seconds of a start, the next start runs without frame generation and the one after retries. GPU cost per game frame is 6.4–8.3 ms. Still experimental, tested on PS5 Slim (base PS5) on firmware 13.00 with title PPSA38500 version 01.002.001 only, HDR. Should run on firmware 1.00–13.60 per the payload SDK. No PS5 Pro support."
+    ],
+    "sources": [
+      {"name": "ps5-fsr-framegen v0.3.0 release", "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v0.3.0"}
+    ]
+  },
+  {
+    "id": "ps5-mcp-v103-shellui-eboot-fix",
+    "date": "2026-12-05",
+    "tag": "Tool",
+    "title": "ps5-mcp v1.0.2–v1.0.3: SceShellUI eboot detection fix and cleanup",
+    "summary": "ps5-mcp v1.0.2 fixes finding the SceShellUI eboot when it isn't the largest executable mapping, and v1.0.3 cleans up post-merge nits.",
+    "body": [
+      "ps5-mcp v1.0.2 by Gl0ttis fixes a bug where the MCP server couldn't find the SceShellUI eboot if it wasn't the largest executable mapping in the process. This could prevent screenshot capture and other shell-related tools from working on some PS5 configurations. v1.0.3 follows with minor post-merge cleanup from the same pull request.",
+      "ps5-mcp turns a jailbroken PS5 into an MCP server that any MCP client on the same network (Claude Code, Claude Desktop, Cursor and others) can drive directly. Tools include virtual DualSense input, native 4K screenshot capture, process inspection, kernel-log filtering and the ability to launch or close titles and ELF payloads. Requires elfldr on a jailbroken PS5."
+    ],
+    "sources": [
+      {"name": "ps5-mcp v1.0.2 release", "url": "https://github.com/Gl0ttis/ps5-mcp/releases/tag/v1.0.2"},
+      {"name": "ps5-mcp v1.0.3 release", "url": "https://github.com/Gl0ttis/ps5-mcp/releases/tag/v1.0.3"}
+    ]
+  },
+  {
+    "id": "longshot-oberon-v300-bugfix-lowlat",
+    "date": "2026-12-05",
+    "tag": "Port",
+    "title": "Longshot Oberon v3.0.0-bugfix: low-latency Vulkan on by default",
+    "summary": "The Ocarina of Time PS5 recomp patches its Windows builder LLVM issue and ships all profiles with RX_VK_LOWLAT=1 enabled by default for lower input lag.",
+    "body": [
+      "Longshot Oberon v3.0.0-bugfix by rimidalv333 patches the v3.0.0 release with two changes. The Windows builder script's LLVM check (llvm-config.exe) was failing on some systems, most likely from antivirus interference. That check is now skipped entirely since the required LLVM versions are already packaged in the release. All profiles now ship with RX_VK_LOWLAT=1 enabled by default, which reduces input latency through the Vulkan driver's low-latency path.",
+      "The core v3.0.0 feature set is unchanged: AMD FSR 3.1 frame generation that doubles the locked 30 fps to a steady 60, per-actor motion vectors, HUD tracking, optional motion blur, and handheld LOD/foliage/fog settings. The default profile remains 3b (docked 1080p with FSR upscale and frame generation). For full build steps and changelog, see the original v3.0.0 release."
+    ],
+    "sources": [
+      {"name": "Longshot Oberon v3.0.0-bugfix release", "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.0.0-bugfix"}
+    ]
+  },
+  {
     "id": "pstube-native-v100-stable-release",
     "date": "2026-12-04",
     "tag": "Media",
