@@ -1,5 +1,48 @@
 [
   {
+    "id": "pstube-native-v100-stable-release",
+    "date": "2026-12-04",
+    "tag": "Media",
+    "title": "PStube native-v1.0.0: ad-free YouTube client reaches stable on PS5",
+    "summary": "PStube native-v1.0.0 is the first stable release of the ad-free YouTube client for PS5. It runs natively from the home screen — OnionHEN and websrv are no longer required.",
+    "body": [
+      "PStube native-v1.0.0 by leetlamer is the first stable release of the native PS5 YouTube client, based on the owner-approved V171 build. The app launches directly from the PS5 home screen using a compatible jailbreak and native loader such as ShadowMount — the previous OnionHEN and websrv dependency has been dropped entirely. It offers ad-free YouTube with native VP9 playback at 1080p, 2K and 4K sources up to 60 fps, Google sign-in by code or QR, subscriptions, playlists, liked videos, history, and optional SponsorBlock and DeArrow integration.",
+      "New since beta 1: working live broadcasts with corrected audio/video timing, reactions (Like, Dislike, Subscribe) without interrupting playback, watched-progress bars, play-next/loop/stop controls, chapter marks in the seek bar, app-only DNS-over-HTTPS and proxy settings, and a video-detail side panel. Current output is 1080p SDR; HDR, AV1 and native 4K HDMI output are not yet implemented. Live streams are capped at 720p30. Tested on PS5 Pro firmware 13.00. Requires a jailbroken PS5 with a native loader."
+    ],
+    "sources": [
+      {"name": "PStube native-v1.0.0 release", "url": "https://github.com/leetlamer/PStube/releases/tag/native-v1.0.0"}
+    ]
+  },
+  {
+    "id": "miami-ytradio-v103-firmware-fix-vipatch-compat",
+    "date": "2026-12-04",
+    "tag": "Media",
+    "title": "Miami YTRadio v1.0.2–v1.0.3: firmware 13.40 fix and VI-Patch compatibility",
+    "summary": "Miami YTRadio v1.0.2 fixes a startup failure on firmware 13.40 (and likely 12.x), while v1.0.3 adds compatibility with VI-Patch's Gyro aim and No clothing patches.",
+    "body": [
+      "Miami YTRadio v1.0.2 by tepaseointenso fixes the payload failing to start on firmware 13.40 and likely 12.x. The app imported sceAppInstUtilAppInstallTitleDir, which those firmwares don't have, causing the ELF loader to refuse to start it. The function is now resolved at run time — if it's missing, only the home screen tile is skipped while the radio and settings page continue to work normally.",
+      "v1.0.3, released an hour later, adds compatibility with VI-Patch patches from Patch Manager. The Gyro aim patch no longer causes the radio station to disappear, and the No clothing patch no longer breaks the station's custom icon. All addresses Miami YTRadio writes were checked against every patch in Patch Manager's list for game version 01.002.001. Note that the First person patch crashes the game during loading even without Miami YTRadio. Requires a jailbroken PS5 with elfldr and kstuff, plus Miami Simulator (PPSA38500)."
+    ],
+    "sources": [
+      {"name": "Miami YTRadio v1.0.2 release", "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.2"},
+      {"name": "Miami YTRadio v1.0.3 release", "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.3"}
+    ]
+  },
+  {
+    "id": "psbox-cloud-gaming-v192-loft-economy-online-stability",
+    "date": "2026-12-04",
+    "tag": "Media",
+    "title": "PSBox Cloud Gaming v1.9.2: Loft economy rebalanced and online stability improved",
+    "summary": "PSBox Cloud Gaming v1.9.2 rebalances the PSBox Loft economy, improves online server responsiveness, and brings clearer sign-in error messages across all five platforms.",
+    "body": [
+      "PSBox Cloud Gaming v1.9.2 by RafaelNGP rebalances the PSBox Loft economy — passive PSBox Gold earnings are now 1 Gold every 5 minutes (up to 100 Gold per day), with updated shop catalog balance and groundwork for fairer reward tuning across UNO, Poker, PSBox Kart and PSBox TCG. Online sync performance is improved with faster and more reliable server responses when syncing Loft profiles, items and avatars.",
+      "Sign-in errors now distinguish an unsupported region (HTTP 403) from temporary rate limits (HTTP 429), making it easier to troubleshoot. Problem report diagnostics include better context for identifying platform-specific issues. Available on PS5, PS4, Windows, Linux/Steam Deck and Android. PS5 installation via Settings → Updates, ProsperoStore, or manual extraction to /data/homebrew/. Requires a jailbroken PS5 with ShadowMountPlus."
+    ],
+    "sources": [
+      {"name": "PSBox Cloud Gaming v1.9.2 release", "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.2"}
+    ]
+  },
+  {
     "id": "ps5upload-v1312-usb-adapter-old-version-warning",
     "date": "2026-12-04",
     "tag": "Tool",
