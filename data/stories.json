@@ -1,5 +1,43 @@
 [
   {
+    "id": "magpie-v160-catalog-rebrand",
+    "date": "2026-12-04",
+    "tag": "Tool",
+    "title": "Magpie v1.6.1: built-in payload catalog, rebrand and USB update fix",
+    "summary": "Magpie v1.6 replaces the external PS5 Payloads Atlas with its own hand-picked catalog of roughly 200 payloads in 12 categories, completes the rebrand from Payload Watcher, and fixes USB stick updates being overwritten on boot.",
+    "body": [
+      "Magpie v1.6.0 by astkxfour introduces the Magpie Catalog, the app's own curated repository list replacing the PS5 Payloads Atlas. The catalog contains about two hundred hand-picked payloads organized in twelve categories — Jailbreak & HEN, Loaders & Managers, Game Tools, Files & Transfers, Network & Remote, Controllers, Audio & Bluetooth, Media & Apps, Emulators & Linux, Customisation, System & Maintenance and Developer Tools — each with its own description and download links refreshed every six hours. Settings that pointed to the Atlas address are migrated automatically; a custom address you set yourself is kept.",
+      "Version 1.5.0 completed the rebrand from Payload Watcher: the payload file is now magpie.elf, and the autoload setup migrates automatically on first launch. This release also added an uninstall feature that shows a checklist of everything a payload left on the console and a simpler settings panel. Version 1.5.1 added a new home-screen icon, and v1.6.1 fixes a bug where plugging in Magpie's USB stick caused the stick's older copy to overwrite a newer console update — the stick now gets updated to the console's newer version instead."
+    ],
+    "sources": [
+      {
+        "name": "Magpie v1.6.1 release",
+        "url": "https://github.com/astkxfour/magpie/releases/tag/v1.6.1"
+      },
+      {
+        "name": "Magpie v1.6.0 release",
+        "url": "https://github.com/astkxfour/magpie/releases/tag/v1.6.0"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v014-decrypted-only",
+    "date": "2026-12-04",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.4: decrypted-files-only builder, all previous builds retired",
+    "summary": "TOTK PS5 Recomp v0.1.4 removes all container extraction and decryption options — the builder now only accepts already-decrypted exefs and romfs folders, with a leaner UI and smaller AppImage.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.4 by Cloudiny is a significant cleanup release. All previous builds (v0.1.0 through v0.1.3) are retired, and every option other than using already-decrypted game directories has been completely removed. The builder's Step 1 now accepts only your own exefs/ and romfs/ folders (game version 1.4.3), producing a cleaner GUI, CLI and AppImage. The release contains zero copyrighted Nintendo files, ROMs, artwork, game assets or decryption tools.",
+      "This version also includes the shader scratch fix from v0.1.3 (the builder now requires at least 8 GiB free before using /tmp as shader scratch, with automatic fallback to ~/.cache/ps5-totk-builder, /var/tmp or the stage directory), the built-in MacNativeGames shader list, PEP 784 compression.zstd shim and a PS5 M.2 /mnt/ext1 storage selector. Linux x64 AppImage only. Requires a jailbroken PS5 and the Tears of the Kingdom recomp runtime."
+    ],
+    "sources": [
+      {
+        "name": "TOTK PS5 Recomp v0.1.4 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.4"
+      }
+    ]
+  },
+  {
     "id": "ps5-lightgun-reaper-sinden",
     "date": "2026-12-03",
     "tag": "Tool",
