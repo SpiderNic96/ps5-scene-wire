@@ -1,5 +1,90 @@
 [
   {
+    "id": "ps5upload-v1312-usb-adapter-old-version-warning",
+    "date": "2026-12-04",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.2: USB adapter uploads fixed, old-version internet warning",
+    "summary": "PS5 Upload v13.1.1 and v13.1.2 fix USB adapter uploads that stopped working in v13.1.0, add a clear warning when an outdated version tries to use internet rooms, and fix a false 'another install is running' error.",
+    "body": [
+      "PS5 Upload v13.1.1 by phantomptr fixes USB adapter uploads that broke in v13.1.0 — the app's new live sync kept the connection busy, preventing it from switching to the adapter. Uploads now move to the adapter once a read-only connection is in place, and the log explains why the adapter wasn't used if that happens. The 'Stream & Install' feature no longer falsely says 'Another install is running' when nothing is installing. Versions older than 13.0.17 now show a clear message in the Rooms list explaining they need to update for internet play, instead of a confusing 'rooms list refused' error.",
+      "v13.1.2 is a quick follow-up patch. PS5 Upload requires a jailbroken PS5 with an ELF loader. The app is available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {"name": "PS5 Upload v13.1.1 release", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.1"},
+      {"name": "PS5 Upload v13.1.2 release", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.2"}
+    ]
+  },
+  {
+    "id": "playden-v0130-beta3-full-speed-no-denuvo",
+    "date": "2026-12-04",
+    "tag": "PC & Linux",
+    "title": "Playden v0.13.0-beta.3: non-Denuvo games run at full speed again",
+    "summary": "Playden beta 3 ships runtime kit 0.41 which fixes the performance regression from beta 1 — Cyberpunk 2077 goes from 9 fps back to 34, and Child of Light and Max Payne 3 now start.",
+    "body": [
+      "Playden v0.13.0-beta.3 by leolobato addresses the major performance regression introduced in runtime kit 0.38. Since beta 1 added Denuvo support, every game paid the CPU cost of system-call handling that only Denuvo games need. CPU-heavy titles like Cyberpunk 2077 dropped from about 34 fps to 9 fps. Runtime kit 0.41 restricts that handling to Denuvo games only, restoring full speed for everything else. The kit also gets Dungeons & Dragons: Chronicles of Mystara past its first frame.",
+      "Beta 3 also adds automatic Ubisoft Connect detection — Playden turns it on when a game's Steam page names Ubisoft Connect or Uplay, so Child of Light now starts without manual configuration. Max Payne 3 starts through the Rockstar Games Launcher. Other fixes include game settings surviving FTP tool rewrites, Dragon Ball Xenoverse 2 installation, and Steam DRM notices no longer showing raw HTML. Denuvo games still require kstuff-ng with Syscall User Dispatch. Requires kstuff-lite, elfldr and ShadowMountPlus on a jailbroken PS5."
+    ],
+    "sources": [
+      {"name": "Playden v0.13.0-beta.3 release", "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.3"}
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v015-auto-romfs-packing",
+    "date": "2026-12-04",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.5: automatic RomFS packing and full shader pre-translation",
+    "summary": "TOTK PS5 Recomp v0.1.5 automatically packs loose decrypted RomFS directories, enables PlayStation button prompts and all 45,214 shaders out of the box — no manual prep needed.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.5 by Cloudiny adds automatic packing for loose decrypted RomFS directory trees. Standard romfs/ folders containing files like Actor/, Font/, Pack/ and UI/ are streamed into 4 MB chunks with SHA-256 verification and caching across rebuilds. Pre-packed directories with existing romfs.bin and index.json files continue to work with zero overhead. The RomFS hash is now included in the build stamp, so any previously compiled eboot.bin is automatically rebuilt when the RomFS changes.",
+      "With this release, romfs_index.py, PlayStation button prompt generation and full 45,214-shader pre-translation work out of the box for any set of decrypted exefs/ and romfs/ folders. The project contains no copyrighted Nintendo files — users must provide their own legally dumped, already-decrypted game folders."
+    ],
+    "sources": [
+      {"name": "TOTK PS5 Recomp v0.1.5 release", "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.5"}
+    ]
+  },
+  {
+    "id": "fceuxs5-v12-43000-cheats-built-in",
+    "date": "2026-12-04",
+    "tag": "Emulator",
+    "title": "fceuxs5 v1.2: 43,000 built-in cheats for 2,180 NES games",
+    "summary": "fceuxs5 v1.2 ships a built-in cheat database from the libretro collection — press L3+R3 to browse cheats matched to your game by ROM checksum, plus support for Game Genie, Pro Action Replay and raw codes.",
+    "body": [
+      "fceuxs5 v1.2 by Richie133 adds about 43,000 cheats for 2,180 NES games, sourced from the libretro-database collection. The emulator identifies your game by its ROM checksum, so cheats work even if the file has an unusual name. During gameplay, press L3+R3 and choose Cheats to see the available codes. Press X to toggle a cheat on or off (takes effect immediately) and Triangle to turn them all off. Your selections are remembered for each game.",
+      "Players can also enter their own codes: Game Genie (6 or 8 letters), Pro Action Replay (8 hex digits) or raw AAAA:VV codes, joined with + for multiples. This release also fixes ROM hack detection — BPS or UPS patches now work even when the filename doesn't match the game. Install or update from Settings, unzip to /data/homebrew/, or send the ELF to your loader on port 9021."
+    ],
+    "sources": [
+      {"name": "fceuxs5 v1.2 release", "url": "https://github.com/Richie133/fceuxs5/releases/tag/01.002.000"}
+    ]
+  },
+  {
+    "id": "psbox-cloud-gaming-v191-auto-reconnect-session-timer",
+    "date": "2026-12-04",
+    "tag": "Media",
+    "title": "PSBox Cloud Gaming v1.9.1: automatic reconnection and session timer",
+    "summary": "PSBox Cloud Gaming v1.9.1 adds automatic reconnection for time-limited cloud sessions, a session timer, improved Call of Duty catalog detail, and better sign-in error handling.",
+    "body": [
+      "PSBox Cloud Gaming v1.9.1 by RafaelNGP adds automatic reconnection for time-limited cloud streaming sessions with a customisable session timer (found under General in the in-game menu, with appearance options). Remote Play sign-in no longer gets stuck on 'Connecting' after checking your Xbox. The Call of Duty catalog now distinguishes between opening the launcher and having access to a specific game, with Modern Warfare III showing applicable cloud access options including Premium, Ultimate or ad-supported play.",
+      "Sign-in improvements include preview feature activation from 'Verify my login' with a five-minute retry timer, better Android watchdog behaviour when switching to the browser for authorisation, and improved clock warnings with tailored DNS guidance for PS4 and PS5. Bug reports can now select multiple platforms, and automatic reporting groups recurring failures with optional session logs. Available for PS5, PS4, Linux, Windows and Android."
+    ],
+    "sources": [
+      {"name": "PSBox Cloud Gaming v1.9.1 release", "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.1"}
+    ]
+  },
+  {
+    "id": "miami-ytradio-v101-smaller-binary-startup-notification",
+    "date": "2026-12-04",
+    "tag": "Media",
+    "title": "Miami YTRadio v1.0.1: 70% smaller payload and startup notifications",
+    "summary": "Miami YTRadio v1.0.1 drops from 35.6 MB to 10.7 MB by shipping audio-only FFmpeg, adds startup and error notifications, and clarifies firmware and setup requirements.",
+    "body": [
+      "Miami YTRadio v1.0.1 by tepaseointenso shrinks the payload from 35.6 MB to 10.7 MB by switching to an audio-only FFmpeg build with just Opus, AAC and Vorbis codecs — all that YouTube Music needs. The payload now shows a notification as soon as it starts ('Miami YTRadio: starting...') and explains why it can't start if something is wrong, such as another copy already running or ports UDP 9112 / TCP 9201 being busy, instead of closing silently.",
+      "The README clarifies that ShadowMount or KrakenMount is not needed by the payload, and that firmware newer than 10.01 is untested. If no notification appears after sending the ELF, check that your ELF loader is running on port 9021. The settings page is at http://<PS5-IP>:9201. Requires a jailbroken PS5 with Miami Simulator PPSA38500 v01.002.001."
+    ],
+    "sources": [
+      {"name": "Miami YTRadio v1.0.1 release", "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.1"}
+    ]
+  },
+  {
     "id": "miami-ytradio-v100-youtube-music-in-game-radio",
     "date": "2026-12-04",
     "tag": "Port",
