@@ -199,6 +199,7 @@ export const SOURCES = [
   { cat: M, repo: 'leetlamer/PStube', name: 'PStube', about: 'Ad-free YouTube client with Google account support' },
   { cat: M, repo: 'ramalhoboss/XPS5', name: 'XPS5', about: 'Native X (Twitter) client for PS5' },
   { cat: M, repo: 'Valevixi/chiaki4ps5', name: 'chiaki4ps5', about: 'Remote Play from PS5 to PS5 with frame gen' },
+  { cat: M, repo: 'tepaseointenso/miami-ytradio', name: 'Miami YTRadio', about: 'YouTube Music on Miami Simulator in-game radio' },
 
   // Recomps and ports
   { cat: R, repo: 'Nazky/UnleashedRecomp-Prospero', name: 'Sonic Unleashed Recompiled', about: 'Xbox 360 recomp, bring your own copy' },

@@ -1,5 +1,43 @@
 [
   {
+    "id": "miami-ytradio-v100-youtube-music-in-game-radio",
+    "date": "2026-12-04",
+    "tag": "Port",
+    "title": "Miami YTRadio: YouTube Music on Miami Simulator's in-game radio",
+    "summary": "Miami YTRadio is a new PS5 payload that adds a YouTube Music station to Miami Simulator's radio wheel — search songs, sign in with your account, and control it from your phone.",
+    "body": [
+      "Miami YTRadio v1.0.0 by tepaseointenso adds a custom radio station to Miami Simulator (PPSA38500 v01.002.001) on jailbroken PS5 consoles. The station appears as the last entry on the in-game radio wheel, works in vehicles and with the character's headphones, and shows the song title and artist. You can sign in with a YouTube TV code to access your playlists (including private ones and Liked Music), search for songs or artists, or paste a link to any public or unlisted playlist. The PS5 handles all downloading and decoding — no computer needs to stay on.",
+      "The payload requires elfldr on port 9021 and kstuff loaded. It was tested on firmware 10.01. A web control page served by the PS5 lets you manage playback from your phone or computer, and a home-screen tile opens the console browser with a QR code for quick phone setup. Controller shortcuts (L2/R2 on the open wheel) change songs. The UI supports English and Spanish. Based on VI-Patch's Custom Radio work and built as a hobby project."
+    ],
+    "sources": [
+      {
+        "name": "Miami YTRadio v1.0.0 release",
+        "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.0"
+      },
+      {
+        "name": "GitHub repository",
+        "url": "https://github.com/tepaseointenso/miami-ytradio"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1310-play-together-background-controller",
+    "date": "2026-12-04",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.0: Play Together friend detection, background controller and light bar colors",
+    "summary": "PS5 Upload v13.1.0 fixes Play Together detection of friend controller issues on some PS5 firmwares, lets the controller keep playing while the app is in the background, and adds DualShock 4 light bar and DualSense player-light support.",
+    "body": [
+      "PS5 Upload v13.1.0 by phantomptr requires version 13.0.17 or newer for internet rooms (older versions can no longer reach the rooms list or accept internet invites). Play Together now properly detects when a friend's controller is refused by the PS5 — on some consoles (reported on firmware 4.03) the console accepted the controller but ignored all input, causing the app to misinterpret a later button press. Both your page and the friend's page now report the issue instead of falsely showing \"Your controller is ready\". The top bar on a friend's page no longer runs under the ping and chat buttons.",
+      "A new \"Controller keeps playing when PS5Upload is not in front\" option lets you use the controller on a second screen while doing other work on the PC (DualSense or DUALSHOCK 4 on Windows, any controller on Linux — not yet on Mac or in a browser). DualShock 4 controllers now follow the game's light-bar color via USB or Bluetooth, and DualSense player indicator lights show which player number the PS5 assigned. The Accounts page now labels the account ID's base64 and decimal forms plainly with copy buttons."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.0 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.0"
+      }
+    ]
+  },
+  {
     "id": "magpie-v160-catalog-rebrand",
     "date": "2026-12-04",
     "tag": "Tool",
