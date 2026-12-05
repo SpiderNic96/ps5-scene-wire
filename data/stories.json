@@ -1,5 +1,107 @@
 [
   {
+    "id": "longshot-oberon-v301-save-fix-lowlat-reactive",
+    "date": "2026-12-06",
+    "tag": "Port",
+    "title": "Longshot Oberon v3.0.1: save import fix, skip-title fix and low-latency pacing by default",
+    "summary": "Longshot Oberon 3.0.1 fixes saves imported with wrong permissions that stuck on \"Saving…\" forever, stops skip-title-screen from pressing A repeatedly after a save loads, and turns on low-latency pacing and reactive mask by default.",
+    "body": [
+      "Longshot Oberon v3.0.1 by rimidalv333 fixes a bug where save files imported with another owner or read-only permissions caused the game to hang on \"Saving…\" forever. The title now takes ownership of such files itself and names the problem file in its log. The skip_title_screen setting, which pressed A every two seconds for up to two minutes on PS5, now stops as soon as the game loads. Linux and WSL builds that failed with a locale-dependent sort error now run in the C locale.",
+      "Low-latency pacing (RX_VK_FG_LOWLAT=1) and the reactive mask (RX_VK_REACTIVE=1) are on by default in every profile. Low latency shows each frame a few milliseconds sooner with frame generation, while the reactive mask keeps rain, smoke, fire and water distortion visible under FSR 3.1 upscaling instead of averaging them away. The shader stamp has not changed, so existing cache folders can be kept. Build from a fresh unzip of the release archive."
+    ],
+    "sources": [
+      {
+        "name": "Longshot Oberon v3.0.1 release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.0.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5-backport-gui-v035-test9-import-check-dlc",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "PS5 Backport GUI 0.3.5-test9: per-firmware import check and DLC fixes",
+    "summary": "PS5 Backport GUI test build 9 adds a pre-build import check that flags missing console functions per firmware from 4.03 to 13.60, a target-firmware setting, a dump integrity check, and DLC build fixes.",
+    "body": [
+      "PS5 Backport GUI 0.3.5-test9 by kerrdec97 is a testing build that adds a per-firmware import check. Before anything is built, the program looks up every function a game requests on each firmware from 4.03 to 13.60 and reports what is missing, on which firmware, and which file asks for it. The check also runs during every build — when a function is missing for any firmware in the target range, the program asks before writing anything. A new \"Target SDK\" firmware setting lets you pick the firmware your console runs, and the build uses it to decide which replacement functions to apply.",
+      "A dump integrity check runs before each build and warns if the game files have been modified or are incomplete. DLC builds that failed or produced broken output in earlier test builds are fixed. This is a testing build — not an official release — and nothing here has console confirmation yet. Available for Windows, Linux (AppImage) and macOS (Intel and Apple Silicon). Report results with your game, firmware, console model and OS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Backport GUI 0.3.5-test9 release",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test9"
+      }
+    ]
+  },
+  {
+    "id": "jelly5-v091-subtitle-line-order",
+    "date": "2026-12-06",
+    "tag": "Media",
+    "title": "Jelly5 v0.9.1: subtitle line ordering fix",
+    "summary": "Jelly5 0.9.1 fixes split subtitle lines that appeared in the wrong order — when an SRT file split one caption over two entries with the same timing, the second half was shown above the first.",
+    "body": [
+      "Jelly5 v0.9.1 by 02dnot is a single-fix release for the PS5 media player. When an SRT subtitle file split one caption across two entries with identical timing, the second half was displayed above the first. Lines now read top to bottom in file order.",
+      "To update, close Jelly5 with the PS button, then upload the new PPSA99505 folder's files over the old ones in /data/homebrew/PPSA99505/ using PS5 Upload or FTP. Accounts and settings are preserved."
+    ],
+    "sources": [
+      {
+        "name": "Jelly5 v0.9.1 release",
+        "url": "https://github.com/02dnot/Jelly5/releases/tag/v0.9.1"
+      }
+    ]
+  },
+  {
+    "id": "maxpack-v141-p5z-execute-permission-fix",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "MaxPack v1.4.1: games installed from .p5z now start",
+    "summary": "MaxPack v1.4.1 fixes games installed from a .p5z archive that did not launch because the install wrote eboot.bin and game modules without execute permission.",
+    "body": [
+      "MaxPack for the console v1.4.1 by DeLFuS77 fixes a bug where games installed from a .p5z archive refused to start with \"The game or app cannot be started\" or closed seconds after launching. The installer wrote eboot.bin and the game's modules without the execute permission bits, and the console rejected them. Each scan now adds execute bits to every file in a game folder that lacks them, so games already installed with v1.4.0 also start after updating.",
+      "Tested on a console with firmware 13.60. The fix is offered through the self-update mechanism and payloads.json. The release is built by the repository's CI workflow and can be verified with gh attestation verify. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "MaxPack v1.4.1 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.4.1"
+      }
+    ]
+  },
+  {
+    "id": "pstube-native-v110-4k-hdr-watch-history",
+    "date": "2026-12-06",
+    "tag": "Media",
+    "title": "PStube native-v1.1.0: 4K HDR10 playback and YouTube watch history sync",
+    "summary": "PStube 1.1.0 adds 4K at 60 fps and HDR10 output on compatible TVs, syncs your watch history to your YouTube account, and brings TV remote control, comment reading and performance improvements.",
+    "body": [
+      "PStube native-v1.1.0 by leetlamer is a major update to the ad-free YouTube player for PS5. Regular videos can now display at up to 4K and 60 frames per second on a compatible TV, with HDR10 toggled on or off in the player for supported 1440p and 4K videos. Stats shows the source picture size and what the PS5 sends to the TV. Watch history now syncs to your YouTube account when signed in, so videos appear on other devices. Live broadcasts reached 1080p in release testing, up from 720p.",
+      "Playback controls draw faster — especially at 4K — and the player buffers ahead, handles larger frames and retries temporary connection failures. Comments can be read alongside the video with clearer text and emoji support. Compatible TV remotes can navigate and control playback with HDMI Device Link enabled. Nearby thumbnails load first and are cached, so returning to a list is faster. Download Full.zip for a first native installation or Update.zip to upgrade an existing install while keeping accounts and settings."
+    ],
+    "sources": [
+      {
+        "name": "PStube native-v1.1.0 release",
+        "url": "https://github.com/leetlamer/PStube/releases/tag/native-v1.1.0"
+      }
+    ]
+  },
+  {
+    "id": "playden-v0130-beta4-selaco-save-size-uninstall",
+    "date": "2026-12-06",
+    "tag": "PC & Linux",
+    "title": "Playden v0.13.0-beta.4: Selaco setup, smaller saves and uninstall fixes",
+    "summary": "Playden beta 4 fixes games like Selaco whose store lists only programs the console can't start, reduces leftover save sizes from ~500 MB, and lets a partial uninstall always finish.",
+    "body": [
+      "Playden v0.13.0-beta.4 by leolobato is a fix release on the same runtime kit (0.41) as beta 3. Games whose Steam store page lists only programs the PS5 console cannot start, such as Selaco, now set up with the game's own executable instead. Saves kept after an uninstall no longer take roughly 500 MB each, and an uninstall that stopped part way can always be finished. A game already on the PS5 Home screen no longer offers \"Finish setup\" again.",
+      "The beta uses the same kstuff-ng build as betas 1–3 for Denuvo games, loaded in place of kstuff with Steam features set to Online. Updating from beta 3 is offered in Settings › System and downloads only the app (~61 MB); the runtime kit stays at 0.41. Sign-in, games, saves and Game Settings are kept. This is beta software on alpha foundations — back up saves before testing."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.13.0-beta.4 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.4"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v1316-resumable-downloads-https-cert",
     "date": "2026-12-06",
     "tag": "Tool",
