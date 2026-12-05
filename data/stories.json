@@ -1,5 +1,77 @@
 [
   {
+    "id": "ps5-cleanup-v15-spanish-portuguese-auto-update",
+    "date": "2026-12-05",
+    "tag": "Tool",
+    "title": "PS5 Cleanup v1.5: Spanish and Portuguese, self-updating app and improved scanning",
+    "summary": "PS5 Cleanup v1.5 adds Spanish and Portuguese translations, automatically updates the installed app when a newer ELF is loaded, and fixes scanning edge cases reported by the community.",
+    "body": [
+      "PS5 Cleanup v1.5 by xXBneutzerNameXx adds two new languages — Spanish and Portuguese — alongside the existing German and English. The language follows the PS5's system setting, with a manual switch on the start screen or in Options. The log stays in English for support purposes. If the app tile from v1.4 is installed, loading the new ELF once updates both the app and the ELF inside it automatically; a v1.4 background process still running is replaced. The start screen now shows the console model series (PS5, PS5 Slim or PS5 Pro) and drive pairing status more accurately — previously every standard PS5 was shown as 'first model' and the CFI-22xx Slim as 'unknown'.",
+      "Scanning is improved: a program file of an app with a short name is now grouped correctly if the file itself names that app, and data folders whose names match a game's internal name are placed in that game's block instead of 'Other'. After sending feedback, the console shows a feedback number to quote if a deletion is requested. The same safety rules from v1.3 and v1.4 apply: PS5 Cleanup never touches system software, drive pairing, user accounts, activation or real licenses. Requires a jailbroken PS5 with an ELF loader; the optional app tile needs ShadowMount+."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Cleanup v1.5 release",
+        "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/tag/v1.5"
+      }
+    ]
+  },
+  {
+    "id": "maxpack-v140-stable-exfat-ffpkg-pfs",
+    "date": "2026-12-05",
+    "tag": "Tool",
+    "title": "MaxPack v1.4.0: stable release with .exfat, .ffpkg and PFS image support",
+    "summary": "MaxPack for the console v1.4.0 is the first stable release since v1.1.0, combining all pre-release additions — .exfat, .ffpkg, .ffpfs and .ffpfsc image mounting, receive-and-verify from the PC companion, and .p5z support.",
+    "body": [
+      "MaxPack for the console v1.4.0 by DeLFuS77 graduates the v1.2.0 through v1.4.0-beta.1 pre-releases to a stable build. MaxPack now mounts .exfat, .ffpkg (UFS2), .ffpfs (PFS) and .ffpfsc (PFS container) images from the internal SSD, M.2 drive and USB drives. Each image is validated before mounting — renamed or misidentified files are rejected — and shown with its format tag. PFS container images are mounted in two steps (container first, then the image inside) and released in reverse. Images that MaxPack cannot play are listed with the reason.",
+      "MaxPack for the PC (v1.5.0) can send images directly to the console from its Console tab, with SHA-256 verification on arrival; Verify on the game's sheet rechecks later without mounting. The self-update and payloads.json now offer v1.4.0. The release is built by the repository's CI workflow and can be verified with gh attestation verify. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "MaxPack v1.4.0 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.4.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1315-install-stuck-save-copy-fix",
+    "date": "2026-12-05",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.5: install no longer sticks after restart and save copy fix",
+    "summary": "PS5 Upload v13.1.5 fixes installs that stayed stuck with 'Another install is running' after a PS5 restart, and restores cross-console save copying that broke with a 'writing not allowed' error.",
+    "body": [
+      "PS5 Upload v13.1.5 by phantomptr fixes two bugs. When the PS5 restarted while the app was waiting for a large package to finish preparing (up to about 30 minutes for a 50 GB game), the app kept waiting and refused every other install to that PS5 until the timeout expired. The app now detects that the PS5 went away within a couple of minutes. Copying a save to another PS5 also works again — the copy had been failing with 'writing there is not allowed' because a finished delete was still counted as running, blocking the next part of the operation.",
+      "The release also includes security housekeeping: build workflows now get write access only in the job that needs it, and the PS5Upload Play build image is pinned to an exact version. Both fixes require the updated helper on the PS5. PS5 Upload is available for Windows, Mac, Linux, Android and iOS. Requires a jailbroken PS5 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.5 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.5"
+      }
+    ]
+  },
+  {
+    "id": "ps5-vrr-unlock-v10-freesync-old-firmware",
+    "date": "2026-12-05",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock: VRR for PS5 firmware 4.51 and older consoles without the system toggle",
+    "summary": "ps5-vrr-unlock is a new payload that enables Variable Refresh Rate (FreeSync / HDMI VRR) on PS5 firmware 5.00 and below, which shipped without Sony's VRR toggle.",
+    "body": [
+      "ps5-vrr-unlock v1.0 by hadobedo is a payload that turns on Variable Refresh Rate on PS5 firmware versions that lack Sony's built-in VRR setting — currently firmware 4.51 only, with a probe tool for adding other pre-5.00 firmwares. After jailbreaking and running kstuff, sending vrr-enable.elf through the ELF loader on port 9021 enables VRR until the next reboot; vrr-disable.elf turns it off again. The developer tested it on a base PS5 at 4.51 with a 48–165 Hz FreeSync monitor at 120 Hz output, using ps5-mvfg frame generation which paces its frames for VRR.",
+      "Only firmware 4.51 is supported so far. A read-only vrr-probe.elf writes a report to /data/vrr-probe.txt with the video service's memory map, VRR-related code locations and settings table — the developer is asking for probe reports from other pre-5.00 firmwares to extend support. The payload patches the SceSysAvControl video service in memory. Requires a jailbroken PS5 with kstuff and an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "ps5-vrr-unlock on GitHub",
+        "url": "https://github.com/hadobedo/ps5-vrr-unlock"
+      },
+      {
+        "name": "ps5-vrr-unlock v1.0 release",
+        "url": "https://github.com/hadobedo/ps5-vrr-unlock/releases/tag/v1.0"
+      }
+    ]
+  },
+  {
     "id": "ps3-to-ps5-recompiler-studio-v10-windows-gui",
     "date": "2026-12-05",
     "tag": "Emulator",

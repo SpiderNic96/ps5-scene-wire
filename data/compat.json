@@ -1129,6 +1129,18 @@
         "kstuff"
       ],
       "note": "Requires Miami Simulator PPSA38500 v01.002.001. v1.0.2 fixed startup on 13.40."
+    },
+    "hadobedo/ps5-vrr-unlock": {
+      "only": [
+        "4.51"
+      ],
+      "tested": [
+        "4.51"
+      ],
+      "needs": [
+        "kstuff"
+      ],
+      "note": "Enables VRR on pre-5.00 firmware. Currently 4.51 only; probe tool available for adding other firmwares."
     }
   },
   "unstated": [

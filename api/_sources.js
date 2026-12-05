@@ -127,6 +127,7 @@ export const SOURCES = [
   { cat: T, repo: 'gangouskhan/ps5-restart-dashboard', name: 'Restart Dashboard', about: 'Remote dashboard recovery payload for Payload Manager' },
   { cat: T, repo: 'Adon1s/ps5-wake-fix', name: 'PS5 Wake Fix', about: 'Rest-mode black screen recovery payload' },
   { cat: T, repo: 'ant-m13/ps5-save-backup', name: 'PS5 SaveBackup', about: 'Autonomous save backup and restore service' },
+  { cat: T, repo: 'hadobedo/ps5-vrr-unlock', name: 'ps5-vrr-unlock', about: 'VRR (FreeSync / HDMI VRR) for pre-5.00 firmware' },
   { cat: T, repo: 'hadobedo/wup-ps5', name: 'wup-ps5', about: 'Stream PS5 to Wii U GamePad with controller input' },
   { cat: T, repo: 'percdotdev/ps5-discord-rpc', name: 'ps5-discord-rpc', about: 'Discord Rich Presence from the console' },
   { cat: T, repo: 'tibelchior/Glide-PS5-GPU', name: 'Glide-PS5-GPU', about: 'Vulkan back-end for 3dfx Glide 2.x games' },
