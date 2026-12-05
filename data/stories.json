@@ -1,5 +1,56 @@
 [
   {
+    "id": "ps5upload-v1316-resumable-downloads-https-cert",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.6: resumable downloads, HTTPS certificate checking and OnionHEN support",
+    "summary": "PS5 Upload v13.1.6 adds resumable multi-connection downloads to the PS5, verifies HTTPS certificates, falls back to public DNS when the console's DNS fails, and includes OnionHEN in the payload list.",
+    "body": [
+      "PS5 Upload v13.1.6 by phantomptr adds resumable downloads to the PS5. The console now downloads files in pieces over up to four connections at once when the server allows it, which is faster on servers that limit each connection. If a connection drops, the PS5 retries and continues from where it stopped; if the download is interrupted entirely, restarting it with the same link picks up the saved pieces for up to seven days. HTTPS links now verify the server's certificate against the same trusted authority list browsers use, with an option to skip the check for self-signed servers.",
+      "When the PS5's own DNS cannot resolve a download server (or answers with a blocked address), the app falls back to public DNS (1.1.1.1, then 8.8.8.8) for that name. OnionHEN, a homebrew enabler with a Settings-based Toolbox, is now available from the Payloads tab — load kstuff first and use one homebrew enabler at a time. Stream & Install now only suggests checking the firewall when the connection actually failed, and the game-patch collection's new address is used directly. Available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.6 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.6"
+      }
+    ]
+  },
+  {
+    "id": "ps5-fsr-framegen-v040-1080p-render-resolution",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "PS5 FSR Frame Generation v0.4.0: selectable 1080p render resolution and shadow fixes",
+    "summary": "The fourth experimental build of PS5 FSR Frame Generation adds an in-menu choice between 1080p (50%) and 60% render resolution, helps the game hold 30 fps at 1080p, and reduces light wedge artifacts in thin shadows while driving.",
+    "body": [
+      "PS5 FSR Frame Generation v0.4.0 by Darkatek7 is the fourth experimental release of AMD FSR 3 frame generation (FidelityFX SDK v2.4.0) injected into a running game on a jailbroken PS5, built on LPZ-Framegen. The game can now render at 1080p (50% resolution) or 60%, selectable from the in-game Advanced Settings menu. At 50%, the game held its 30 fps target on a test drive while producing 58–60 interpolated frames per second; at 60% the frame rate dipped to 52–57 fps with more late frames. The setting saves immediately and applies on the next game start. At 1080p, FSR reads the depth buffer from the game's own upscaler.",
+      "Thin shadow artifacts from FSR's light rule are reduced: the fix catches cases where both samples land on sunlit road on either side of a shadow narrower than the motion vector, such as a pickup cab's shadow lobe. A depth test keeps the correction away from fences and railings. Tested on a PS5 Slim on firmware 13.00 with title PPSA38500 v01.002.001. The payload SDK supports firmware 1.00–13.60 but only 13.00 has been tested. No PS5 Pro support. This is experimental software — use on your own console at your own risk."
+    ],
+    "sources": [
+      {
+        "name": "PS5 FSR Frame Generation v0.4.0 release",
+        "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v0.4.0"
+      }
+    ]
+  },
+  {
+    "id": "nor-studio-v120-phone-layout-languages-hdmi-swap",
+    "date": "2026-12-06",
+    "tag": "PC & Linux",
+    "title": "NOR Studio v1.2.0: phone layout, six languages, HDMI chip swap guide and identity checksum check",
+    "summary": "NOR Studio v1.2.0 adds a phone-friendly layout, Simplified and Traditional Chinese alongside Portuguese and two Spanish variants, an HDMI chip swap guide for Slim boards, identity block checksum verification, and a wiring check for the CH341A programmer.",
+    "body": [
+      "NOR Studio v1.2.0 by gmorb is a major update to the browser-based PS5 NOR editor, CH341A programmer and UART diagnostics toolkit. The app now works on phones with a bottom tab bar, stacked buttons and scrollable status pills. Six languages are supported — English, Portuguese (Brazil), Latin American Spanish, Spain's Spanish, Simplified Chinese and Traditional Chinese — each with localized terminology used by repair techs in that region. A new HDMI chip swap guide walks through converting a Slim's NOR from Realtek RTD2175P to Panasonic MN864739 for converter boards. The identity block checksum is now verified: a NOR whose 16-bit words at 0x1C4000–0x1C41FF don't sum to zero gives 3 beeps on plug-in, and the health check can pinpoint and fix a single corrupted byte.",
+      "The CH341A programmer gains a wiring check that tests each of the six connections when the chip ID fails, naming the broken wire. A \"no beeps and no UART\" troubleshooting guide covers cases where a corrupted NOR leaves the console completely silent. Restore identity now copies serial, motherboard serial, model, Kiban ID, WiFi MAC block and board ID with LAN MAC check bytes in one step. A PDF user manual is included in all six languages. WiFi MAC editing is clarified as three consecutive addresses, the LAN MAC is locked to prevent 3-beep mismatches, and UART reconnection after power loss is fixed. Download nor-studio.html and open offline in Chrome or Edge, or use the hosted copy."
+    ],
+    "sources": [
+      {
+        "name": "NOR Studio v1.2.0 release",
+        "url": "https://github.com/gmorb/nor-studio/releases/tag/v1.2.0"
+      }
+    ]
+  },
+  {
     "id": "ps5-cleanup-v15-spanish-portuguese-auto-update",
     "date": "2026-12-05",
     "tag": "Tool",
