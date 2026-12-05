@@ -1,5 +1,39 @@
 [
   {
+    "id": "ps3-to-ps5-recompiler-studio-v10-windows-gui",
+    "date": "2026-12-05",
+    "tag": "Emulator",
+    "title": "PS3-TO-PS5 Recompiler Studio v1.0: Windows GUI for preparing PS3 games on PS5",
+    "summary": "Michele-M-Media's Recompiler Studio wraps the PS3-TO-PS5 RPCS3 Recompiler in a point-and-click Windows tool that handles disc preparation, graphics profiles, updates, DLC and DualSense configuration in one window.",
+    "body": [
+      "PS3-TO-PS5 Recompiler Studio v1.0 by Michele-M-Media is a new Windows GUI that sits on top of the existing PS3-TO-PS5 LLVM RPCS3 Recompiler runtime. Instead of scripting the disc-preparation pipeline manually, users point Studio at an extracted PS3 disc folder and configure title ID, graphics preset (base or Pro), resolution scale, frame limit, VBlank, optional frame generation, SPU compilation mode and CPU decoder from dropdown menus. The tool also imports game updates and DLC, applies RPCS3 YAML patches, handles ICON0 and PIC artwork, converts SND0 audio, and maps DualSense motion and touchpad zones to PS3 Sixaxis controls.",
+      "Studio ships as a single self-contained EXE — no separate RPCS3, Python or compiler install is needed. On first launch it downloads PS3 firmware 4.93 from PlayStation's official site for the runtime's dev_flash files. It backs up replaced preparation files in a .recompiler-backups folder. Requires the PS3-TO-PS5 LLVM RPCS3 Recompiler runtime on a jailbroken PS5 with kstuff and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "PS3-TO-PS5 Recompiler Studio v1.0",
+        "url": "https://github.com/Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO/releases/tag/v1.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1314-write-refusal-logging-share-scan",
+    "date": "2026-12-05",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.4: write-refusal diagnostics and full share scanning",
+    "summary": "PS5 Upload v13.1.4 logs the reason when the PS5 refuses a file copy and raises the share-scan limit from 500 to 5 000 packages so large add-on libraries show every game.",
+    "body": [
+      "PS5 Upload v13.1.4 by phantomptr improves diagnostics and large-library handling. When the PS5 refuses a copy — for example moving a save to another console — the helper's log now names the target folder, the rule that blocked the write, and the folder's real location. Previously a refused write left no trace in the log, making bug reports harder to diagnose.",
+      "The release also fixes share scanning for libraries with many add-ons. The scan previously stopped after 500 packages, so on a share with large add-on packs a single game's 246 DLC entries could crowd out later folders. The limit is now 5 000, and the helper logs a warning if it still hits the cap. A package too short to read is logged with its size. Both fixes require the updated helper. PS5 Upload requires a jailbroken PS5 with an ELF loader and is available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.4 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.4"
+      }
+    ]
+  },
+  {
     "id": "xps360-v14-17-languages-aim-assist-arcade",
     "date": "2026-12-05",
     "tag": "Emulator",
