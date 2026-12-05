@@ -1,5 +1,94 @@
 [
   {
+    "id": "xps360-v14-17-languages-aim-assist-arcade",
+    "date": "2026-12-05",
+    "tag": "Emulator",
+    "title": "XPS360 v1.4: 17 languages, aim assist, arcade games and frame generation fixes",
+    "summary": "The PS5 Xbox 360 emulator adds 17 UI languages that follow the console setting, enables auto-aim by default, runs arcade games as full games from every format, and smooths out frame generation hitches.",
+    "body": [
+      "XPS360 v1.4 by ZiZc3 brings the dashboard, Guide overlay and launcher to 17 languages — English, Chinese (Simplified and Traditional), Japanese, Korean, French, German, Spanish, Italian, Portuguese (Brazil), Russian, Polish, Dutch, Turkish, Thai, Vietnamese and Arabic (right-to-left). The language follows the PS5's own setting automatically. Auto Aim is now enabled by default in the controller profile, matching real Xbox 360 behaviour. Arcade games now launch as the full game from every format (package, ZAR or folder) instead of running as a trial. Frame generation no longer pauses briefly during short hitches. The FPS counter shows both the native and generated frame rates (e.g. 30 → 60) while generating.",
+      "Additional fixes include black triangles on characters in Gears of War 2, pink clothes in Soulcalibur V at 2× and 4K, and Ninja Gaiden II cutscene audio desyncing at 4K. XPS360 includes no Microsoft files — users supply their own dumped games. Requires kstuff and ShadowMountPlus on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "XPS360 v1.4 release",
+        "url": "https://github.com/ZiZc3/XPS360/releases/tag/v1.4"
+      }
+    ]
+  },
+  {
+    "id": "miami-ytradio-v104-in-world-radios-shuffle",
+    "date": "2026-12-05",
+    "tag": "Media",
+    "title": "Miami YTRadio v1.0.4: in-world radios and shuffle playback",
+    "summary": "Miami YTRadio now plays YouTube Music through the radios found around the game world, adds shuffle mode, matches the native station look, and fixes song-change crashes.",
+    "body": [
+      "Miami YTRadio v1.0.4 by tepaseointenso extends YouTube Music playback to the in-world radios scattered around the GTA VI map — picking up a radio in the game world now shows the playlist station with the current song, artist and L2/R2 controls, just like the radio wheel. A new shuffle mode plays the playlist in random order with no repeats, toggled from the settings page or with Square on the wheel. The station display now matches the native look: playlist name on top, song and artist in a smaller font below, and transport controls underneath. Text updates instantly when skipping tracks.",
+      "This release also fixes crashes that occurred when changing songs or after extended playback, and restores the Copy button for the YouTube sign-in code. Requires a jailbroken PS5 with elfldr. Built on the custom-radio work of VI-Patch by ZiZc3."
+    ],
+    "sources": [
+      {
+        "name": "Miami YTRadio v1.0.4 release",
+        "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.4"
+      }
+    ]
+  },
+  {
+    "id": "ps5-playtime-tracker-v150-28-languages",
+    "date": "2026-12-05",
+    "tag": "Tool",
+    "title": "PS5 Playtime Tracker v1.4.0–v1.5.0: notification toggle and 28 languages",
+    "summary": "PS5 Playtime Tracker v1.4.0 adds a switch to silence routine notifications, and v1.5.0 brings support for 28 languages that follow the console's language setting.",
+    "body": [
+      "PS5 Playtime Tracker v1.5.0 by gowithme.club adds support for 28 languages: notifications and the home-screen tile now follow the PS5's language setting automatically. v1.4.0, released shortly before, adds a Notifications toggle in the tile's footer that turns off routine messages — the tracker starting, minutes recorded after a game, and new-version alerts. The pairing code and warnings about an unlinked console or profile still show regardless of the setting.",
+      "To update, load the new ELF file on the console; the existing pairing stays linked. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Playtime Tracker v1.5.0 release",
+        "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/tag/v1.5.0"
+      },
+      {
+        "name": "PS5 Playtime Tracker v1.4.0 release",
+        "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/tag/v1.4.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-payload-manager-v066-service-restored-dns-fix",
+    "date": "2026-12-05",
+    "tag": "Tool",
+    "title": "Payload Manager v0.6.6: fixes repeated \"Service Restored\" notifications and DNS lookup failures",
+    "summary": "Payload Manager v0.6.6 removes the web server health check that caused constant restart notifications, and fixes DNS staying broken after one failure in NanoDNS setups.",
+    "body": [
+      "Payload Manager v0.6.6 by itsPLK addresses two bugs from the v0.6.4 cycle. The web server health check introduced in v0.6.4 kept restarting the server on some setups and showing \"Service Restored\" notifications every few seconds — it has been removed entirely. A DNS lookup that failed once could stay broken for the rest of the session when the secondary DNS was set to 127.0.0.2, which is common in NanoDNS configurations. That failure is now handled correctly so subsequent lookups work.",
+      "To update, install the new version from the repository inside the Payload Manager app itself — no need to replace the original ELF file manually. The updated version launches automatically on every subsequent startup. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "Payload Manager v0.6.6 release",
+        "url": "https://github.com/itsPLK/ps5-payload-manager/releases/tag/v0.6.6"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1313-game-library-split-archives",
+    "date": "2026-12-05",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.3: unified game library, split archives and deeper folder scanning",
+    "summary": "PS5 Upload v13.1.3 unifies how the app and PS5 page read game libraries, adds support for split .7z/.zip archives, scans up to 12 folders deep, and fixes duplicate-game counting on the PS5 page.",
+    "body": [
+      "PS5 Upload v13.1.3 by phantomptr brings the app and the PS5 page into sync on how they read a game library. The app now finds games packed as split archives (.7z.001, .7z.002, …), detects packages kept next to a backport folder's sce_sys, reads title IDs between dashes and underscores in file names, and scans up to 12 folders deep (up from 6). It also stops counting games found in a NAS recycle bin or snapshot folder as extra copies. On the PS5 page, the same game at another version is no longer counted as a second copy, archives are joined to the game named in their folder, and split archives show their whole size.",
+      "An extracted game folder whose metadata names no title ID no longer appears as a separate card. Games registered from a folder restart after the PS5 page is refreshed. Available on Windows, macOS (Apple Silicon and Intel), Linux (AppImage, .deb, .rpm), Android and iOS (unsigned .ipa via AltStore or Sideloadly). Requires a jailbroken PS5 for the console-side features."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.3 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.3"
+      }
+    ]
+  },
+  {
     "id": "ps5-fsr-framegen-v030-driving-shadows",
     "date": "2026-12-05",
     "tag": "Tool",
@@ -10,7 +99,10 @@
       "The menu now only offers FSR 3 at 60% render resolution (67% crashed the game at load), presented as a frosted glass panel correctly lit in HDR. LPZ's FPS counter and menu no longer flicker in generated frames. If the game dies within 15 seconds of a start, the next start runs without frame generation and the one after retries. GPU cost per game frame is 6.4–8.3 ms. Still experimental, tested on PS5 Slim (base PS5) on firmware 13.00 with title PPSA38500 version 01.002.001 only, HDR. Should run on firmware 1.00–13.60 per the payload SDK. No PS5 Pro support."
     ],
     "sources": [
-      {"name": "ps5-fsr-framegen v0.3.0 release", "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v0.3.0"}
+      {
+        "name": "ps5-fsr-framegen v0.3.0 release",
+        "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v0.3.0"
+      }
     ]
   },
   {
@@ -24,8 +116,14 @@
       "ps5-mcp turns a jailbroken PS5 into an MCP server that any MCP client on the same network (Claude Code, Claude Desktop, Cursor and others) can drive directly. Tools include virtual DualSense input, native 4K screenshot capture, process inspection, kernel-log filtering and the ability to launch or close titles and ELF payloads. Requires elfldr on a jailbroken PS5."
     ],
     "sources": [
-      {"name": "ps5-mcp v1.0.2 release", "url": "https://github.com/Gl0ttis/ps5-mcp/releases/tag/v1.0.2"},
-      {"name": "ps5-mcp v1.0.3 release", "url": "https://github.com/Gl0ttis/ps5-mcp/releases/tag/v1.0.3"}
+      {
+        "name": "ps5-mcp v1.0.2 release",
+        "url": "https://github.com/Gl0ttis/ps5-mcp/releases/tag/v1.0.2"
+      },
+      {
+        "name": "ps5-mcp v1.0.3 release",
+        "url": "https://github.com/Gl0ttis/ps5-mcp/releases/tag/v1.0.3"
+      }
     ]
   },
   {
@@ -39,7 +137,10 @@
       "The core v3.0.0 feature set is unchanged: AMD FSR 3.1 frame generation that doubles the locked 30 fps to a steady 60, per-actor motion vectors, HUD tracking, optional motion blur, and handheld LOD/foliage/fog settings. The default profile remains 3b (docked 1080p with FSR upscale and frame generation). For full build steps and changelog, see the original v3.0.0 release."
     ],
     "sources": [
-      {"name": "Longshot Oberon v3.0.0-bugfix release", "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.0.0-bugfix"}
+      {
+        "name": "Longshot Oberon v3.0.0-bugfix release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.0.0-bugfix"
+      }
     ]
   },
   {
@@ -53,7 +154,10 @@
       "New since beta 1: working live broadcasts with corrected audio/video timing, reactions (Like, Dislike, Subscribe) without interrupting playback, watched-progress bars, play-next/loop/stop controls, chapter marks in the seek bar, app-only DNS-over-HTTPS and proxy settings, and a video-detail side panel. Current output is 1080p SDR; HDR, AV1 and native 4K HDMI output are not yet implemented. Live streams are capped at 720p30. Tested on PS5 Pro firmware 13.00. Requires a jailbroken PS5 with a native loader."
     ],
     "sources": [
-      {"name": "PStube native-v1.0.0 release", "url": "https://github.com/leetlamer/PStube/releases/tag/native-v1.0.0"}
+      {
+        "name": "PStube native-v1.0.0 release",
+        "url": "https://github.com/leetlamer/PStube/releases/tag/native-v1.0.0"
+      }
     ]
   },
   {
@@ -67,8 +171,14 @@
       "v1.0.3, released an hour later, adds compatibility with VI-Patch patches from Patch Manager. The Gyro aim patch no longer causes the radio station to disappear, and the No clothing patch no longer breaks the station's custom icon. All addresses Miami YTRadio writes were checked against every patch in Patch Manager's list for game version 01.002.001. Note that the First person patch crashes the game during loading even without Miami YTRadio. Requires a jailbroken PS5 with elfldr and kstuff, plus Miami Simulator (PPSA38500)."
     ],
     "sources": [
-      {"name": "Miami YTRadio v1.0.2 release", "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.2"},
-      {"name": "Miami YTRadio v1.0.3 release", "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.3"}
+      {
+        "name": "Miami YTRadio v1.0.2 release",
+        "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.2"
+      },
+      {
+        "name": "Miami YTRadio v1.0.3 release",
+        "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.3"
+      }
     ]
   },
   {
@@ -82,7 +192,10 @@
       "Sign-in errors now distinguish an unsupported region (HTTP 403) from temporary rate limits (HTTP 429), making it easier to troubleshoot. Problem report diagnostics include better context for identifying platform-specific issues. Available on PS5, PS4, Windows, Linux/Steam Deck and Android. PS5 installation via Settings → Updates, ProsperoStore, or manual extraction to /data/homebrew/. Requires a jailbroken PS5 with ShadowMountPlus."
     ],
     "sources": [
-      {"name": "PSBox Cloud Gaming v1.9.2 release", "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.2"}
+      {
+        "name": "PSBox Cloud Gaming v1.9.2 release",
+        "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.2"
+      }
     ]
   },
   {
@@ -96,8 +209,14 @@
       "v13.1.2 is a quick follow-up patch. PS5 Upload requires a jailbroken PS5 with an ELF loader. The app is available for Windows, Mac, Linux, Android and iOS."
     ],
     "sources": [
-      {"name": "PS5 Upload v13.1.1 release", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.1"},
-      {"name": "PS5 Upload v13.1.2 release", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.2"}
+      {
+        "name": "PS5 Upload v13.1.1 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.1"
+      },
+      {
+        "name": "PS5 Upload v13.1.2 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.2"
+      }
     ]
   },
   {
@@ -111,7 +230,10 @@
       "Beta 3 also adds automatic Ubisoft Connect detection — Playden turns it on when a game's Steam page names Ubisoft Connect or Uplay, so Child of Light now starts without manual configuration. Max Payne 3 starts through the Rockstar Games Launcher. Other fixes include game settings surviving FTP tool rewrites, Dragon Ball Xenoverse 2 installation, and Steam DRM notices no longer showing raw HTML. Denuvo games still require kstuff-ng with Syscall User Dispatch. Requires kstuff-lite, elfldr and ShadowMountPlus on a jailbroken PS5."
     ],
     "sources": [
-      {"name": "Playden v0.13.0-beta.3 release", "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.3"}
+      {
+        "name": "Playden v0.13.0-beta.3 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.3"
+      }
     ]
   },
   {
@@ -125,7 +247,10 @@
       "With this release, romfs_index.py, PlayStation button prompt generation and full 45,214-shader pre-translation work out of the box for any set of decrypted exefs/ and romfs/ folders. The project contains no copyrighted Nintendo files — users must provide their own legally dumped, already-decrypted game folders."
     ],
     "sources": [
-      {"name": "TOTK PS5 Recomp v0.1.5 release", "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.5"}
+      {
+        "name": "TOTK PS5 Recomp v0.1.5 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.5"
+      }
     ]
   },
   {
@@ -139,7 +264,10 @@
       "Players can also enter their own codes: Game Genie (6 or 8 letters), Pro Action Replay (8 hex digits) or raw AAAA:VV codes, joined with + for multiples. This release also fixes ROM hack detection — BPS or UPS patches now work even when the filename doesn't match the game. Install or update from Settings, unzip to /data/homebrew/, or send the ELF to your loader on port 9021."
     ],
     "sources": [
-      {"name": "fceuxs5 v1.2 release", "url": "https://github.com/Richie133/fceuxs5/releases/tag/01.002.000"}
+      {
+        "name": "fceuxs5 v1.2 release",
+        "url": "https://github.com/Richie133/fceuxs5/releases/tag/01.002.000"
+      }
     ]
   },
   {
@@ -153,7 +281,10 @@
       "Sign-in improvements include preview feature activation from 'Verify my login' with a five-minute retry timer, better Android watchdog behaviour when switching to the browser for authorisation, and improved clock warnings with tailored DNS guidance for PS4 and PS5. Bug reports can now select multiple platforms, and automatic reporting groups recurring failures with optional session logs. Available for PS5, PS4, Linux, Windows and Android."
     ],
     "sources": [
-      {"name": "PSBox Cloud Gaming v1.9.1 release", "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.1"}
+      {
+        "name": "PSBox Cloud Gaming v1.9.1 release",
+        "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.1"
+      }
     ]
   },
   {
@@ -167,7 +298,10 @@
       "The README clarifies that ShadowMount or KrakenMount is not needed by the payload, and that firmware newer than 10.01 is untested. If no notification appears after sending the ELF, check that your ELF loader is running on port 9021. The settings page is at http://<PS5-IP>:9201. Requires a jailbroken PS5 with Miami Simulator PPSA38500 v01.002.001."
     ],
     "sources": [
-      {"name": "Miami YTRadio v1.0.1 release", "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.1"}
+      {
+        "name": "Miami YTRadio v1.0.1 release",
+        "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.1"
+      }
     ]
   },
   {
