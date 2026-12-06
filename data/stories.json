@@ -1,5 +1,39 @@
 [
   {
+    "id": "ps5-fsr-framegen-v100-stable-marker-motion",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "ps5-fsr-framegen v1.0.0: first stable release with marker motion",
+    "summary": "ps5-fsr-framegen v1.0.0 promotes the AMD FSR 3 frame generation payload to its first stable release and adds world-marker motion so map icons no longer stutter at 30 fps in generated frames.",
+    "body": [
+      "ps5-fsr-framegen v1.0.0 by Darkatek7 is the first stable release of the AMD FSR 3 frame generation payload for jailbroken PS5 consoles, built on LPZ-Framegen and FidelityFX SDK v2.4.0. The payload injects frame interpolation and optical flow into a running game, doubling the apparent frame rate. It is v0.4.0 with one addition: world-space markers — shop icons, vehicle markers and other HUD elements anchored to places in the game world — now move with the world in generated frames instead of holding still and jumping at 30 fps. A per-tile classifier compares the HUD between consecutive game frames using motion vectors, and moving tiles are drawn halfway along their motion while FSR fills the vacated area with the scene.",
+      "The game renders at 1080p (50% resolution) by default, with 60% selectable in the menu. Tested on a PS5 Slim on firmware 13.00; it should work on any base PS5 (Fat, Slim or Digital) on firmware 1.00 to 13.60, though only 13.00 has been confirmed. PS5 Pro is not supported. Tied to GTA V (PPSA38500) title version 01.002.001 and HDR. This is test software — use it on your own console and game at your own risk."
+    ],
+    "sources": [
+      {
+        "name": "ps5-fsr-framegen v1.0.0 release",
+        "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "parallax-browser-v061-live-hls-faster-downloads",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "Parallax Browser v0.6.1: live stream fix and faster downloads from distant servers",
+    "summary": "Parallax Browser v0.6.1 fixes three HLS live-stream bugs that caused playback failures and makes downloads from distant servers 2–4× faster by increasing the receive buffer.",
+    "body": [
+      "Parallax Browser v0.6.1 by rikleigh fixes three problems with live HLS streams. Sites that hide video segments behind a small image header (such as strmfree.pk) no longer cause an error — the player now skips non-video data before the stream, as Chrome and Safari do. Streams with a short live window no longer loop endlessly; the player finishes the current segment and moves on instead of jumping back. Recovering from a jump while buffering no longer freezes downloads. Live streams now show a LIVE badge and a running clock, and when a broadcast ends and becomes a recording, its length appears and seeking is enabled.",
+      "Downloads from distant servers are 2–4× faster. The console previously kept too little data in flight per connection, limiting throughput on long routes. The browser now requests a larger receive buffer — a Singapore server went from 0.6 to 2.4 MB/s and Cloudflare from 2.3 to 5–9 MB/s in testing. Pages that set many cookies also load faster because cookie writes are now batched, cutting a cold load of a cookie-heavy news site from about 7 seconds to under 3. Update through ProsperoStore or the in-app update prompt."
+    ],
+    "sources": [
+      {
+        "name": "Parallax Browser v0.6.1 release",
+        "url": "https://github.com/rikleigh/parallax-browser/releases/tag/v0.6.1"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v1319-usb-dedupe-room-cancel",
     "date": "2026-12-06",
     "tag": "Tool",
