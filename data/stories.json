@@ -1,5 +1,60 @@
 [
   {
+    "id": "ps5upload-v1319-usb-dedupe-room-cancel",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.9: USB adapter efficiency fix, smarter duplicate cleanup and room cancel button",
+    "summary": "PS5 Upload v13.1.9 eliminates up to 28% redundant traffic when installing through a USB adapter, lets you choose which duplicate copy to keep, and adds a cancel button to the room join page.",
+    "body": [
+      "PS5 Upload v13.1.9 by phantomptr fixes a USB adapter inefficiency where Stream & Install fetched parts of a package twice. The PS5 fetched data ahead but freed it before the installer read it, causing refetches — a 64.6 GB install moved 73.6 GB over the adapter. Data fetched ahead now stays until the installer has read it, and the console only fetches ahead as far as it has room for, eliminating the extra traffic entirely in testing. Bug reports now show how much was fetched twice.",
+      "Duplicate cleanup no longer auto-keeps the largest copy, which could keep a large game image while trashing a smaller package of the same game. It now lists each copy with its kind, size and location so you can pick the one that stays; the others go to the Trash, and updates and DLC are kept. PS5 Upload only removes a duplicate automatically when the copies are exactly the same. The room join page now has a Cancel button to return to the Rooms list. Available on Windows, Mac, Linux, Android and iOS. The USB adapter change has not been tested on a PS5 yet."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.9 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.9"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v018-builder-fix-hud-polish",
+    "date": "2026-12-06",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.7–v0.1.8: builder bugfix and control polish",
+    "summary": "TOTK PS5 Recomp v0.1.7 fixes a Python import error that broke the desktop builders, and v0.1.8 adds minor control and HUD polish.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.7 by Cloudiny fixes a \"name 'os' is not defined\" error in CommandWorker that broke both the Linux and Windows desktop builders. The missing import is added to builder/gui.py, and on Windows the builder now resolves pythonw.exe to its sibling python.exe with CREATE_NO_WINDOW so subprocess output streams cleanly into the GUI log without flashing a terminal window. Static undefined-name and live subprocess unit tests are added to prevent regressions.",
+      "v0.1.8 follows with minor control and HUD polish. Both updates are for the desktop builder and the PS5 build itself — no firmware requirements change. Contains zero copyrighted Nintendo files; bring your own legally dumped, already-decrypted exefs and romfs folders."
+    ],
+    "sources": [
+      {
+        "name": "TOTK PS5 Recomp v0.1.8 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.8"
+      },
+      {
+        "name": "TOTK PS5 Recomp v0.1.7 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.7"
+      }
+    ]
+  },
+  {
+    "id": "ps5-backport-gui-v035-test10-library-import-check",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "PS5 Backport GUI 0.3.5-test10: clearer import check for missing game libraries",
+    "summary": "PS5 Backport GUI test build 10 improves the import check so a library the game ships itself is reported as a missing file instead of a firmware limitation.",
+    "body": [
+      "PS5 Backport GUI 0.3.5-test10 by kerrdec97 is a testing build with one change from test9: the import check now correctly identifies libraries that the game ships itself (such as sce_module files) rather than counting all their functions as missing across every firmware. Previously, a game using a library that no firmware includes — like libSceNpCppWebApi.prx — showed 151 functions as \"missing on FW 4.03–13.60\", which made it look like no firmware could run the game. It now says the game needs that library and the game folder doesn't have it, with instructions to copy the file from a complete dump.",
+      "The backport engine is unchanged from test9, and results from that build still apply. This is a testing build, not a stable release — the developer asks testers to report results with their game, firmware, console model and computer. Available on Windows, Linux (x86_64 AppImage), and Mac (Apple Silicon and Intel)."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Backport GUI 0.3.5-test10 release",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test10"
+      }
+    ]
+  },
+  {
     "id": "miami-ytradio-v105-weapon-wheel-volume-framegen",
     "date": "2026-12-06",
     "tag": "Media",
