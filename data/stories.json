@@ -1,5 +1,73 @@
 [
   {
+    "id": "miami-ytradio-v105-weapon-wheel-volume-framegen",
+    "date": "2026-12-06",
+    "tag": "Media",
+    "title": "Miami YTRadio v1.0.5: weapon wheel fix, frame generation compatibility and volume control",
+    "summary": "Miami YTRadio v1.0.5 stops weapon switching from changing the song, works alongside frame generation and Patch Manager, and adds a triangle-button volume control on the radio wheel.",
+    "body": [
+      "Miami YTRadio v1.0.5 by tepaseointenso fixes a problem where switching weapons or pressing R2 to accelerate changed the playing song. L2, R2 and Square now only control the radio while you hold D-pad left on the radio wheel, so the weapon wheel, the trunk and the accelerator leave the music alone. The radio station no longer disappears when other mods — including ps5-mvfg frame generation and Patch Manager patches — use the same part of the game's memory.",
+      "A shutdown when closing the game with the radio playing is fixed, along with a brief moment of loud distorted audio. Press Triangle on the radio wheel to cycle between low, medium and high volume when in a vehicle or wearing headphones; the in-world radios keep the game's own volume. Note: don't combine Patch Manager's Weather fix with ps5-mvfg, as those two clash even without the radio — use ps5-mvfg's Dynamic weather option instead. Send miami-ytradio.elf to port 9021. Requires Miami Simulator PPSA38500 and a jailbroken PS5 with kstuff."
+    ],
+    "sources": [
+      {
+        "name": "Miami YTRadio v1.0.5 release",
+        "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.5"
+      }
+    ]
+  },
+  {
+    "id": "pstube-native-v120-playback-controls-buffering",
+    "date": "2026-12-06",
+    "tag": "Media",
+    "title": "PStube v1.2.0: next/previous video, adjustable buffering and channel browsing fix",
+    "summary": "PStube v1.2.0 adds next and previous video controls, four buffering presets, a visual buffer indicator on the timeline, and fixes a 96-channel browsing cutoff.",
+    "body": [
+      "PStube v1.2.0 by leetlamer adds playback navigation: Next plays the next thumbnail in the list, Previous restarts the current video, and pressing Previous again within ten seconds opens the preceding video. Under Settings → Playback → Video buffer, choose Low (5 seconds), Medium (30), High (50) or Highest (100) — Medium is the default and the choice persists across restarts. A pale blue bar on the timeline now shows how much video is buffered ahead of the playback position.",
+      "Channel browsing is fixed past a 96-channel cutoff, names appear as they arrive with nearby avatars loading first, and pressing Right on a highlighted channel opens its video list. Audio dropouts and repeated 4K pauses are reduced by keeping extra audio ready and collecting more video after stalls. This is native build 200, tested on PS5 Pro firmware 13.00. Download Full.zip for a first install or Update.zip for an existing native installation. Requires a jailbroken PS5 with ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "PStube v1.2.0 release",
+        "url": "https://github.com/leetlamer/PStube/releases/tag/native-v1.2.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1318-save-filter-batch-install-keyboard",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.8: PS4 save filtering, batch package install and friend keyboard mapping",
+    "summary": "PS5 Upload v13.1.8 stops PS4 save exports from showing as games in the library, adds batch package installation from Files, and lets friends who join with a link remap their keyboard controls.",
+    "body": [
+      "PS5 Upload v13.1.8 by phantomptr fixes a scan issue where PS4 save exports appeared as games in the PS5 page, each named after a number. Folders that contain only save data are now skipped. Large folders with no games — such as emulator data or Minecraft add-ons — no longer exhaust their drive's scan share; each top-level folder now gets its own share and is skipped if it has nothing, without the \"scan stopped at its limit\" note. The updated helper is required: press Scan again after updating.",
+      "In Files, you can now select multiple packages and choose Install selected: the app sorts them with base games first, updates second and DLC third, and installs each in order — one failure doesn't stop the rest, and the results tell you which failed and why. Friends who join a session via link can now remap their keyboard controls from the invite page. Available on Windows, Mac, Linux, Android and iOS. Neither the batch install nor the keyboard mapping has been tested on a PS5 yet."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.8 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.8"
+      }
+    ]
+  },
+  {
+    "id": "zork-trilogy-01000002-new-cards-redistributable",
+    "date": "2026-12-06",
+    "tag": "Port",
+    "title": "Zork I, II and III v01.000.002: custom game picker cards and redistributable license",
+    "summary": "Zork I-II-III PS5 v01.000.002 replaces the original Infocom box covers with custom pixel-art cards and makes the entire app redistributable under MIT and GPL-3.0.",
+    "body": [
+      "Zork I-II-III PS5 v01.000.002 by M9k replaces the original Infocom box covers in the game picker with new hand-drawn cards showing \"ZORK\", the game's numeral and its year in the same 8×8 pixel font used for the icon and in-game text. With original artwork instead of scanned covers, the entire app is now redistributable: the games are MIT-licensed (from Microsoft's historicalsource releases), the icon and cards are the developer's own work, and the interpreter and app code are GPL-3.0-or-later.",
+      "The release also documents the native app runtime the app ships (startup code and libc.prx from ps5-native-app-boilerplate, GPL-3.0-or-later) in the license notices. The games, the Z-machine interpreter and the controls are unchanged from version 1.0. Install by extracting FAKE99603/ to /data/homebrew/ or by copying the .ffpfsc PFS image where ShadowMountPlus looks for images. Installing over an earlier version keeps saved games. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Zork I-II-III PS5 v01.000.002 release",
+        "url": "https://github.com/M9k/Zork-I-II-III-PS5/releases/tag/01.000.002"
+      }
+    ]
+  },
+  {
     "id": "playden-v0130-beta5-runtime-kit-042-wired-network",
     "date": "2026-12-06",
     "tag": "PC & Linux",
