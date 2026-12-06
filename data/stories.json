@@ -1,5 +1,73 @@
 [
   {
+    "id": "playden-v0130-epic-games-denuvo-ceg-ubisoft",
+    "date": "2026-12-06",
+    "tag": "PC & Linux",
+    "title": "Playden v0.13.0: Epic Games Store, Denuvo and Ubisoft Connect games",
+    "summary": "Playden v0.13.0 adds Epic Games Store sign-in so your Epic library installs and plays like Steam, starts experimental Denuvo and Steam CEG games, plays Ubisoft Connect games offline, and upgrades to runtime kit 0.42.",
+    "body": [
+      "Playden v0.13.0 by leolobato is the first stable release after the beta series and adds Epic Games Store integration. Sign in to Epic from your phone (scan a code or visit epicgames.com/activate), and your Windows Epic games appear in the Playden library. Epic games install, update and launch like Steam games, including from the PS5 Home screen, with community recipes and Game Settings support. Games that can run offline start without an Epic sign-in. Denuvo games are experimentally supported through a kstuff-ng build with Syscall User Dispatch (EchoStretch/kstuff-ng#9, loaded in place of regular kstuff). Steam CEG games such as Aliens vs. Predator now start, Ubisoft Connect games such as Far Cry 3 play offline, and Max Payne 3 launches.",
+      "Runtime kit 0.42 fixes Metal Gear Solid V past \"Failed to load SteamAPI\", gives sound to games with more than eight audio channels, and moves Direct3D 12 games to vkd3d-proton 3.1. Wired consoles now report Ethernet correctly so games like Fatal Fury: City of the Wolves see the right network type. Games missing a helper program no longer crash, and the storage picker scrolls on consoles with many drives. Updating from 0.6.0 or newer: Playden offers the update on its next start (about 518 MB total); from 0.13.0-beta.5, only the app downloads (about 61 MB). Requires a jailbroken PS5 with elfldr and kstuff."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.13.0 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13110-network-share-speed-resume-room-code",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.10: faster network share installs, resume unfinished uploads and room codes",
+    "summary": "PS5 Upload v13.1.10 makes installs from a network share several times faster, lets you resume an upload that stopped partway through, and adds join-by-room-code from anywhere.",
+    "body": [
+      "PS5 Upload v13.1.10 by phantomptr fixes a performance regression from v13.1.0 where installs from a network share read the package one piece at a time. The app now keeps several reads going at once and reads further ahead, restoring the speed of a direct copy. The helper's log reports how fast each install read and how long the PS5 waited. The Minion page's game details now fit a phone screen, and games show as installed as soon as the install finishes instead of requiring a page refresh. The Stop button is hidden once the PS5 is installing, since the console cannot stop an install it has started.",
+      "Unfinished uploads can now be resumed, even from another folder or drive. The Upload screen lists folders this computer started sending that stopped partway, and Resume copies only the files that don't already match what's on the PS5. You can also join any room by typing its room code from anywhere. Available on Windows, Mac, Linux, Android, iOS and as a PS5/PS4 on-console app. The network share and resume features need the updated helper and have not been tested on a PS5 yet."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.10 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.10"
+      }
+    ]
+  },
+  {
+    "id": "ps5-backport-gui-v035-test11-import-check-handled",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "PS5 Backport GUI 0.3.5-test11: import check skips functions the build already handles",
+    "summary": "PS5 Backport GUI test build 11 stops the import check from asking about sceSaveDataGetConvertProgress when the build already answers the save conversion another way.",
+    "body": [
+      "PS5 Backport GUI 0.3.5-test11 by kerrdec97 is a testing build with one change from test10: the import check no longer asks about sceSaveDataGetConvertProgress when the game cannot call it. Firmware below 8.00 does not have this function, so the check used to count it as missing and prompt before the build. Games only call it while a save conversion they started is running, and on that firmware the build already answers the conversion with \"no save to convert\". The program now reads the game's code — when every call sits behind that answer, the function is listed under \"HANDLED another way\" and no question is asked.",
+      "The backport engine is unchanged from test9 and test10, and results from those builds still apply. This is a testing build, not a stable release — the developer asks testers to report results with their game, firmware, console model and computer. Available on Windows, Linux (x86_64 AppImage), and Mac (Apple Silicon and Intel)."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Backport GUI 0.3.5-test11 release",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test11"
+      }
+    ]
+  },
+  {
+    "id": "novenc-disable-background-recording-payload",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "novenc: lightweight payload to disable background gameplay recording",
+    "summary": "novenc is a one-shot PS5 payload that disables continuous background video recording to reduce internal NVMe wear, refactored from Hush into a minimal single-purpose tool.",
+    "body": [
+      "novenc by TarrasqueOfTyr is a lightweight, zero-overhead PS5 payload that disables continuous background gameplay recording (SceAvCapture) in a single shot. The PS5 normally records gameplay in a rolling buffer on the internal NVMe drive; novenc stubs out all four capture slots and exits immediately, preventing unnecessary NAND writes for the rest of the session. It is a refactor of disco-trooper's Hush payload, stripped down to follow the Unix philosophy: do one thing, verify it, and exit.",
+      "Run novenc on cold boot before launching any game, for example through Payload Manager or an autoload list. A notification confirms when all four slots are stubbed. Remote Play is not supported while the payload is active. Building from source requires clang 14 or newer, lld and ps5-payload-sdk. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "novenc on GitHub",
+        "url": "https://github.com/TarrasqueOfTyr/novenc"
+      }
+    ]
+  },
+  {
     "id": "ps5-fsr-framegen-v100-stable-marker-motion",
     "date": "2026-12-07",
     "tag": "Tool",

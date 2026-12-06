@@ -90,6 +90,7 @@ export const SOURCES = [
   { cat: T, repo: '0xZ3n0x/BlueV', name: 'BlueV', about: 'Bluetooth audio streaming to speakers and headphones' },
   { cat: T, repo: 'xXBneutzerNameXx/PS5-Cleanup', name: 'PS5 Cleanup', about: 'Clean up a jailbroken PS5 without reinstalling' },
   { cat: T, repo: 'disco-trooper/hush', name: 'Hush', about: 'Turns off continuous gameplay recording' },
+  { cat: T, repo: 'TarrasqueOfTyr/novenc', name: 'novenc', about: 'One-shot payload to disable background recording' },
   { cat: T, repo: 'AldySan/SM-Toolbox', name: 'SM+ Toolbox', about: 'Desktop companion for building ShadowMountPlus images' },
   { cat: T, repo: 'omerbicer/ps5-pkg-folderizer', name: 'PKG Folderizer', about: 'Convert debug PKGs to ShadowMountPlus folders on-console' },
   { cat: T, repo: 'kauansilvalopes/trophy', name: 'Trophy Manager', about: 'View, unlock, lock and back up PS5 trophies on-console' },
