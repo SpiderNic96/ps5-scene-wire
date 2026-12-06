@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1131,16 +1131,15 @@
       "note": "Requires Miami Simulator PPSA38500 v01.002.001. v1.0.2 fixed startup on 13.40."
     },
     "hadobedo/ps5-vrr-unlock": {
-      "only": [
-        "4.51"
-      ],
+      "any": true,
       "tested": [
-        "4.51"
+        "4.51",
+        "13.60"
       ],
       "needs": [
-        "kstuff"
+        "elfldr"
       ],
-      "note": "Enables VRR on pre-5.00 firmware. Currently 4.51 only; probe tool available for adding other firmwares."
+      "note": "Enables FreeSync VRR on HDMI 2.0(b) monitors and VRR on pre-5.00 firmware. One payload finds what it needs on any firmware."
     }
   },
   "unstated": [
@@ -1173,6 +1172,7 @@
     "KongaTime/XBC-Recomp-PS5-Port",
     "KongaTime/pokopia-ps5-port",
     "LoZazaMastro/TheSimpsonsGame-PS5-Builder",
+    "M9k/Zork-I-II-III-PS5",
     "MasterShivnath007/nimbus-ps5",
     "Michele-M-Media/PS3-TO-PS5-LLVM-RPCS3-RECOMPILER",
     "Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO",

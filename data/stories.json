@@ -1,5 +1,175 @@
 [
   {
+    "id": "playden-v0130-beta5-runtime-kit-042-wired-network",
+    "date": "2026-12-06",
+    "tag": "PC & Linux",
+    "title": "Playden v0.13.0-beta.5: runtime kit 0.42 fixes wired network, missing-program crashes and storage picker",
+    "summary": "Playden beta 5 upgrades to runtime kit 0.42 so games report a wired PS5 as wired instead of Wi-Fi, games no longer close when a bundled helper is missing, and the storage picker scrolls with more than a screenful of drives.",
+    "body": [
+      "Playden v0.13.0-beta.5 by leolobato upgrades the runtime kit from 0.41 to 0.42. Games that check the network interface type — such as Fatal Fury: City of the Wolves reporting to online opponents — now see a wired console as Ethernet and Wi-Fi ports as wireless, instead of everything being reported as \"other\". A game that tries to launch a program it doesn't ship, like an installer helper left out of a download, no longer closes; runtime kit 0.42 tells the game the program isn't there, and it continues. The storage picker now scrolls when the console has more drives than fit on screen.",
+      "Games set up with runtime kit 0.41 show \"Runtime kit update available\" and can be updated individually or all at once from Manage installed games › Runtimes. Saves and game files stay where they are. Denuvo games still need kstuff-ng loaded in place of kstuff with Steam features set to Online. Update from 0.7.0 or newer through Settings › System › Beta updates. Requires a jailbroken PS5 with kstuff."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.13.0-beta.5 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.13.0-beta.5"
+      }
+    ]
+  },
+  {
+    "id": "prosperostore-v1000122-download-controls-list-view",
+    "date": "2026-12-06",
+    "tag": "Store",
+    "title": "ProsperoStore v1.000.122: download pause/resume, list view and app page redesign",
+    "summary": "ProsperoStore v1.000.122 adds pause and resume for downloads, a new list view for browsing, a tabbed app page with backdrop images, and a Stores category.",
+    "body": [
+      "ProsperoStore v1.000.122 by blackbearreloaded adds download controls: press X to pause or resume a running download, and Square to cancel it. A new setting lets you skip keeping the previous version's folder when an app is updated. The app page is redesigned with tabs (Description first), a wider reading area and a backdrop image that fades in behind each app. L3 opens the app's GitHub page in the browser, and Comment opens its discussion thread.",
+      "Browsing gets a new list view toggled with L3, showing version, update date, size, downloads, likes and comments per app. A new \"Stores\" category appears first in the grid. Under the hood, the release vendors the libwebp 1.6.0 decoder for backdrop image support. Update through ProsperoStore on your PS5. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ProsperoStore v1.000.122 release",
+        "url": "https://github.com/darkxex/ProsperoStore/releases/tag/v1.000.122"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v016-windows-builder-progress-bar",
+    "date": "2026-12-06",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.6: Windows desktop builder and live progress bar",
+    "summary": "TOTK PS5 Recomp v0.1.6 adds a portable Windows x64 desktop builder with embedded Python and PyQt6, and upgrades the Linux AppImage with a measured live progress bar and process-group cancellation.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.6 by Cloudiny adds a portable Windows x64 desktop builder (PS5TotkBuilder) bundled with CPython 3.14.10 and PyQt6 6.12.1 — no separate Python install needed. Both the Windows builder and the Linux AppImage now share a measured live progress bar that tracks Ninja compile counts, RomFS packing and shader translation without fabricating percentages. A Cancel button cleanly terminates the full build process group and unlocks the UI.",
+      "The release also adds strict UI locking during builds, parameterized metadata via port_config.json, an AppDir hygiene gate, and SHA-256 sidecar checksums alongside every artifact. Contains zero copyrighted game files — bring your own legally dumped, decrypted exefs and romfs folders."
+    ],
+    "sources": [
+      {
+        "name": "TOTK PS5 Recomp v0.1.6 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.6"
+      }
+    ]
+  },
+  {
+    "id": "ps5-vrr-unlock-v11-freesync-hdmi20-all-firmware",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock v1.1: FreeSync over HDMI 2.0(b) on any PS5 firmware",
+    "summary": "ps5-vrr-unlock v1.1 enables FreeSync VRR on PS5 for HDMI 2.0(b) monitors on firmware 5.02 and above, and unifies the payload so one ELF works on every firmware.",
+    "body": [
+      "ps5-vrr-unlock v1.1 by hadobedo is a major update that enables FreeSync over HDMI 2.0(b) on firmware 5.02 and above. The PS5 has FreeSync support built in but keeps it off; vrr-on.elf switches it on so Sony's own VRR setting works with HDMI 2.0 FreeSync monitors. On pre-5.02 firmware, the payload enables VRR directly as before. One payload now works on every firmware — vrr-on.elf finds what it needs automatically and changes nothing if it can't. The separate vrr-enable.elf and vrr-disable.elf from v1.0 are replaced by vrr-on.elf; to turn VRR off, reboot.",
+      "Tested on firmware 4.51 and 13.60. Your monitor needs FreeSync over HDMI; VRR works within its HDMI FreeSync range. HDMI 2.1 VRR displays on firmware 5.02 and above don't need this payload. Send vrr-on.elf to elfldr on port 9021 once per boot, then launch your game. A read-only vrr-probe.elf writes a diagnostic report to /data/vrr-probe.txt for troubleshooting."
+    ],
+    "sources": [
+      {
+        "name": "ps5-vrr-unlock v1.1 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.1"
+      }
+    ]
+  },
+  {
+    "id": "eow-ps5-recomp-v011-windows-builder-artwork-fix",
+    "date": "2026-12-06",
+    "tag": "Port",
+    "title": "Echoes of Wisdom PS5 Recomp v0.1.1: Windows builder and artwork fix",
+    "summary": "Echoes of Wisdom PS5 Recomp v0.1.1 adds a portable Windows x64 desktop builder, fixes the logo and cover artwork, and hardens the Linux AppImage with safe fPKG packaging and atomic FTP deployment.",
+    "body": [
+      "Echoes of Wisdom PS5 Recomp v0.1.1 by Cloudiny adds a portable Windows x64 desktop builder (PS5EowBuilder) with embedded CPython 3.14, PyQt6 and Pillow, plus a private WSL2 offline packaging toolkit. The artwork is fixed so pic0.dds now carries the logo composition and pic1.dds carries the clean full-bleed cover background.",
+      "The Linux AppImage gets safe fPKG packaging with isolated TemporaryDirectory staging, a broken-symlink guard and empty romfs.bin rejection. FTP deployment is atomic — monolith files upload via a .part temporary with SIZE verification and error cleanup, while strictly protecting save directories. The release also adds PyQt6 GUI safety with thread-safe widget capture and a measured progress bar. Contains zero copyrighted game files — bring your own legally dumped, decrypted exefs and romfs."
+    ],
+    "sources": [
+      {
+        "name": "Echoes of Wisdom PS5 Recomp v0.1.1 release",
+        "url": "https://github.com/Cloudiny/eow-ps5-recomp/releases/tag/v0.1.1"
+      }
+    ]
+  },
+  {
+    "id": "hwai-ps5-recomp-v030-stability-463-shaders-builders",
+    "date": "2026-12-06",
+    "tag": "Port",
+    "title": "Hyrule Warriors: Age of Imprisonment v0.3.0: stability hardening, 463 shader variants and desktop builders",
+    "summary": "HWAI PS5 Recomp v0.3.0 adds 310 new offline shader variants, PS5 DMEM pressure eviction, Zstd background packing that reclaims up to 1.1 GiB of memory, and portable Windows and Linux desktop builders.",
+    "body": [
+      "Hyrule Warriors: Age of Imprisonment PS5 Recomp v0.3.0 by Cloudiny is a stability-focused update. 677 ARMv8.1 spin-wait patches plus a YieldThread fix eliminate cooperative-scheduling deadlocks under the game's async preempt mode. Unified PS5 DMEM pressure eviction queries real device memory and accelerates texture eviction above 93% usage, while background Zstd command-copy packing compresses idle copies at ~8x ratio, reclaiming 500 MiB to 1.1 GiB in real time. The build has been hardware-verified for over 53,000 continuous frames with zero hangs or out-of-memory errors.",
+      "The shader variant count rises from 153 to 463 (metadata-only, all legal). A new portable Windows x64 builder (PS5HwaiBuilder) bundles CPython 3.14 and PyQt6 with an isolated WSL2 backend that never touches personal WSL distros. The updated Linux AppImage adds PS5 Homebrew SDK folder detection, live dual progress bars, and atomic FTP deployment. The open-source ps5-kit-v1 SDK is now hosted directly under this repo. Contains zero copyrighted game files — bring your own legally dumped copy."
+    ],
+    "sources": [
+      {
+        "name": "HWAI PS5 Recomp v0.3.0 release",
+        "url": "https://github.com/Cloudiny/hwai-ps5-recomp/releases/tag/v0.3.0"
+      }
+    ]
+  },
+  {
+    "id": "trofy-v0347-holiday-theme-sound-settings",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "Trofy v0.3.47: holiday theme, sound settings and gallery improvements",
+    "summary": "Trofy v0.3.47 adds an optional holiday theme and sound/volume controls in Settings, with improved Trofy Web gallery ordering and better offline artwork caching.",
+    "body": [
+      "Trofy v0.3.47 by eudanh adds an optional Holiday Theme toggle in Settings → Interface, along with Sound and Volume options in the same menu. The Trofy Web companion gets improved gallery ordering, more stable image loading, and an \"Outside games\" filter.",
+      "Offline artwork and trophy caching is improved, with better recovery for deleted games. The release also includes general UI, audio, focus and font fixes. Download Trofy.exfat from the GitHub release and place it in /data/homebrew/. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Trofy v0.3.47 release",
+        "url": "https://github.com/eudanh/Trofy/releases/tag/v0.3.47"
+      }
+    ]
+  },
+  {
+    "id": "snes9x-ps5-v212-netplay-four-players",
+    "date": "2026-12-06",
+    "tag": "Emulator",
+    "title": "Snes9x PS5 v2.12: netplay with up to four players on four consoles",
+    "summary": "Snes9x PS5 v2.12 adds netplay — up to four players on up to four PS5 consoles over the network, with rollback-based input prediction and no live shader compilation.",
+    "body": [
+      "Snes9x PS5 v2.12 by MisterTemaki adds netplay. Up to four players on up to four PS5 consoles can play together: one console hosts, the others join by IP address and TCP port. Every console runs the game itself — only controller inputs travel over the network. Input that hasn't arrived yet is predicted, and when the prediction is wrong, frames are replayed from a saved state unseen and unheard (rollback), so the game waits for the network only when a console falls more than eight frames behind.",
+      "During a session, joining and leaving sends the host's game state to everyone. Any console can pause and all pause together. Only the host can load a state or reset, and it syncs to everyone. Cheats and fast-forward are off during netplay. Over the internet, forward TCP port 55435 on the host's router or use a VPN — there is no lobby or relay server, and the connection is not encrypted. The app's start-up and runtime functions are now GPL-free (MIT, ps5/mitrt/). Requires a jailbroken PS5 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "Snes9x PS5 v2.12 release",
+        "url": "https://github.com/MisterTemaki/snes9xPS5/releases/tag/v2.12"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1317-save-copy-fix-library-drive-scan",
+    "date": "2026-12-06",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.7: save copy always works, shared-edition names and per-drive library scanning",
+    "summary": "PS5 Upload v13.1.7 fixes save copies that could still fail after v13.1.5, names saves that belong to another edition of the same game, and gives each PS5 drive its own scan limit so large libraries show every game.",
+    "body": [
+      "PS5 Upload v13.1.7 by phantomptr fixes save copying that could still fail with \"writing there is not allowed\" after v13.1.5. A deleted part of a save could remain counted as busy for a few seconds depending on timing; it now frees its folder the moment the delete ends. Copying a save onto one already there also works for games like Minecraft that keep an empty part. Saves belonging to another edition of the same game (for example an Asian edition saving under the European ID) now show the installed game's name and cover in Save Data.",
+      "The PS5 page's library scan now gives each drive its own scan limit, so a busy internal drive can no longer use up the allowance before USB and M.2 drives are looked at. A single folder with thousands of files is skipped past instead of ending the scan. Add-on packs for one game no longer crowd out other games' cover art. Both the save copy and library fixes require the updated helper on the PS5. Available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.7 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.7"
+      }
+    ]
+  },
+  {
+    "id": "zork-trilogy-ps5-zmachine-interpreter",
+    "date": "2026-12-06",
+    "tag": "Port",
+    "title": "Zork I, II and III: Infocom's text adventures come to PS5",
+    "summary": "A new PS5 homebrew app brings Zork I, II and III to the console with a native Z-machine interpreter, box-art game picker and USB keyboard or DualSense controller input.",
+    "body": [
+      "Zork I-II-III PS5 by M9k is a native Z-machine version 3 interpreter that runs Infocom's original Zork trilogy — The Great Underground Empire, The Wizard of Frobozz and The Dungeon Master — on jailbroken PS5 consoles. The app opens on a game picker showing the three original box covers; pick a game and type commands with a USB keyboard or build them from two-word menus on the DualSense controller. The interpreter is written from scratch against the Z-Machine Standards Document 1.1 and includes save/restore, the status line and checksum verification.",
+      "The terminal draws directly on the PS5 framebuffer at 76×33 characters with word wrap and 600 lines of scrollback. All three story files and covers are embedded in the executable, so there is nothing else to copy. The game remembers which title you played last. The stories are MIT-licensed by Microsoft's 2025 release of Infocom's original ZIL source code. Requires a jailbroken PS5 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "Zork I-II-III PS5 on GitHub",
+        "url": "https://github.com/M9k/Zork-I-II-III-PS5"
+      }
+    ]
+  },
+  {
     "id": "longshot-oberon-v301-save-fix-lowlat-reactive",
     "date": "2026-12-06",
     "tag": "Port",
