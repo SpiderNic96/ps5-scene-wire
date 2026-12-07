@@ -1,5 +1,94 @@
 [
   {
+    "id": "onionhen-v100-beta3-shellui-rest-mode-fixes",
+    "date": "2026-12-07",
+    "tag": "Loader",
+    "title": "OnionHEN v1.0.0-beta3: ShellUI stability and Rest Mode recovery fixes",
+    "summary": "OnionHEN v1.0.0-beta3 eliminates ShellUI UI-thread hangs, fixes false Rest Mode recovery triggers, and prevents duplicate injections from helper processes.",
+    "body": [
+      "OnionHEN v1.0.0-beta3 by aydencharles is a stability-focused update for the modular PS5 homebrew enabler. The main fix targets ShellUI hangs: blocking pthread_join calls are removed from the UI main thread in plugin progress dialogs and Remote Play pairing, a 100 ms pairing poll interval is added, PUI/UILib scene bindings are deferred to OnRender_Hook on worker fallback, and the foreground main-thread handoff window is widened. False Rest Mode recovery is also fixed — the payload now distinguishes genuine standby/resume cycles from mid-session SceShellUI restarts, so awake restarts no longer trigger unnecessary delays or notifications.",
+      "Duplicate ShellUI injections are prevented by ignoring non-SceShellUI child helper processes (such as WebProcess) under NPXS40087, adding a per-PID ShelluiInstanceLock with O_CLOEXEC flock, and making daemon ShellUI recovery queueing non-blocking with prompt exit abort. Unused legacy code, headers and obsolete icon assets are cleaned up. Firmware support is the same range as v0.9.0 plus 4.03 OTA home screen consoles. Requires a jailbroken PS5 with an external elfldr on port 9021 and your own kstuff loaded first."
+    ],
+    "sources": [
+      {
+        "name": "OnionHEN v1.0.0-beta3 release",
+        "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta3"
+      }
+    ]
+  },
+  {
+    "id": "psbox-cloud-gaming-v193-tcg-opponents-kart-fix",
+    "date": "2026-12-07",
+    "tag": "Media",
+    "title": "PSBox Cloud Gaming v1.9.3: TCG with 12 opponents and kart crash fix",
+    "summary": "PSBox Cloud Gaming v1.9.3 adds 12 TCG opponents across four difficulty levels, a weekly card shop, Gold rewards for Kart podiums and minigames, and fixes a PS5 kart crash.",
+    "body": [
+      "PSBox Cloud Gaming v1.9.3 by RafaelNGP expands PSBox Loft with a full TCG experience. Twelve opponents are available across four difficulty levels, with wins earning 1, 3, 5 or 8 Gold depending on difficulty, and practice matches available at no cost. A booster shop rotates three featured cards each week, priced at 35, 90 or 250 Gold. PSBox Kart now rewards podium finishers — first place earns 2 Gold in 50 cc, 4 in 100 cc and 9 in 150 cc — and UNO and Poker wins pay 2 and 3 Gold respectively. All minigames are capped at 60 Gold per 60 minutes and 120 Gold per day.",
+      "A crash when starting a Kart cup on PS5 is fixed, along with an issue that could leave a podium finish without its prize. The Loft menu adds a feedback option and a Support the Project link, and automatic crash reports now appear directly below automatic reconnection in Settings. Available for PS5, PS4 (fPKG), Linux/Steam Deck, Windows and Android."
+    ],
+    "sources": [
+      {
+        "name": "PSBox Cloud Gaming v1.9.3 release",
+        "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.3"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13111-room-creation-walkthrough",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.11: guided room creation and PS4 player support",
+    "summary": "PS5 Upload v13.1.11 adds a step-by-step room creation walkthrough with live PS5 readiness checks, automatic user assignment for returning players, and one-click H.264 switching for PS4 guests.",
+    "body": [
+      "PS5 Upload v13.1.11 by phantomptr overhauls the Play Rooms setup with a guided Create Room flow. The walkthrough covers stopping Remote Play if it is running, setting up the room, getting the PS5 ready (with live checks that tick off each requirement as it is met and exact steps for anything left), choosing who can join, and opening. For multi-player rooms the guide shows how many PS5 user accounts are needed and walks through signing them in. The host chooses which PS5 user each player controls, with returning players getting their previous user suggested for quick confirmation.",
+      "PS4 players can now join rooms via PS5Upload Play PS4. When a PS4 joins an HEVC stream, the host sees a Switch to H.264 button — the stream restarts in the compatible format and the room stays open. PS4 guests are labelled as such everywhere, and the room list on PS4 marks rooms whose host must switch first. The invite page button now sends a Play link to the other PS5 or PS4. Available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.11 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.11"
+      }
+    ]
+  },
+  {
+    "id": "ps5-fsr-framegen-v111-menu-fix-fat-1360",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "ps5-fsr-framegen v1.1.1: menu fix for PS5 Fat on firmware 13.60",
+    "summary": "ps5-fsr-framegen v1.1.1 fixes the in-game menu that never opened on a base PS5 Fat on firmware 13.60, adds L3+R3 as a second shortcut set, and improves controller hold detection.",
+    "body": [
+      "ps5-fsr-framegen v1.1.1 by Darkatek7 fixes the in-game menu that never opened on a base PS5 Fat on firmware 13.60, as reported in issue #1. The GPU work and frame generation are identical to v1.1.0. The menu hold now survives single controller reads — previously the shortcut had to be held in every controller read for 0.4 seconds and a single gap restarted the count; now every button state seen since the last read counts, and a gap of up to 0.1 seconds does not break the hold. Second shortcut sets from LPZ-Framegen v1.2.1 are added: L3+R3+Right opens and closes the menu, L3+R3+Left toggles frame generation, and both can be chosen in the menu's Advanced page.",
+      "Controller diagnostic lines now appear in /data/lpz/mihawk.txt about 20 seconds after the hook is installed, then every 60 seconds, to help diagnose setups where the menu still does not open. Tested on a PS5 Slim on firmware 13.00 and confirmed working on the PS5 Fat on 13.60 that reported the original issue. No PS5 Pro support. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ps5-fsr-framegen v1.1.1 release",
+        "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v1.1.1"
+      }
+    ]
+  },
+  {
+    "id": "ps-export-bridge-v0482-duplicate-stop-text-updates",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "PS Export Bridge v0.48.1–v0.48.2: duplicate payload stop and text updates",
+    "summary": "PS Export Bridge v0.48.2 makes a new copy of the payload stop the previous one automatically, and v0.48.1 updates on-screen text to say PS5 and refreshes screenshots.",
+    "body": [
+      "PS Export Bridge v0.48.2 by corgan2222 adds automatic cleanup when a new copy of the payload is sent to the console — the new instance stops the older one before starting, so only one copy runs at a time. This follows v0.48.1, which updated on-screen text from generic \"console\" references to say PS5 explicitly, and refreshed the project screenshots.",
+      "Both updates are minor follow-ups to the first public release (v0.48.0) of the Home Assistant integration payload. No other features or firmware support changes are included."
+    ],
+    "sources": [
+      {
+        "name": "PS Export Bridge v0.48.2 release",
+        "url": "https://github.com/corgan2222/ps-export-bridge/releases/tag/v0.48.2"
+      },
+      {
+        "name": "PS Export Bridge v0.48.1 release",
+        "url": "https://github.com/corgan2222/ps-export-bridge/releases/tag/v0.48.1"
+      }
+    ]
+  },
+  {
     "id": "ps-export-bridge-v0480-home-assistant-payload",
     "date": "2026-12-07",
     "tag": "Tool",
