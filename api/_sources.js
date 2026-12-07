@@ -138,6 +138,7 @@ export const SOURCES = [
   { cat: T, repo: 'diyforfun/ps5-cn-home', name: 'ps5-cn-home', about: 'Chinese language switch for Japan-region PS5' },
   { cat: T, repo: 'diyforfun/Sono-PS5', name: 'Sono', about: 'Bluetooth audio streaming to headphones and speakers' },
   { cat: T, repo: 'extoverflow/ps5-lightgun', name: 'ps5-lightgun', about: 'Light gun support for RS3 Reaper and Sinden in homebrew titles' },
+  { cat: T, repo: 'extoverflow/ps5-powerctl', name: 'ps5-powerctl', about: 'Restart or rest mode from a web page or HTTP API' },
   { cat: T, repo: 'astkxfour/magpie', name: 'Magpie', about: 'Payload manager with auto-updates and boot autoload' },
   { cat: T, repo: 'astkxfour/pkgSnag', name: 'pkgSnag', about: 'Download files from the internet to the PS5' },
 
@@ -288,6 +289,7 @@ export const SOURCES = [
   { cat: R, repo: 'Cloudiny/hwai-ps5-recomp', name: 'Hyrule Warriors: Age of Imprisonment', about: 'Switch 2 recomp, 1080p 60fps, offline shader cache, bring your own dump' },
   { cat: R, repo: 'Cloudiny/eow-ps5-recomp', name: 'Echoes of Wisdom PS5 Recomp', about: 'Switch recomp, 1440p 60fps, FSR 1, ShadowMountPlus .ffpkg, bring your own dump' },
   { cat: R, repo: 'M9k/Zork-I-II-III-PS5', name: 'Zork I, II and III', about: 'Infocom Z-machine interpreter with box-art picker' },
+  { cat: R, repo: 'xani02/srb2-ps5', name: 'Sonic Robo Blast 2', about: 'Doom-engine Sonic fan game, software-rendered 1080p' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },

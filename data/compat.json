@@ -1151,6 +1151,16 @@
         "12.20",
         "13.60"
       ]
+    },
+    "extoverflow/ps5-powerctl": {
+      "tested": [
+        "12.70"
+      ]
+    },
+    "xani02/srb2-ps5": {
+      "tested": [
+        "13.40"
+      ]
     }
   },
   "unstated": [

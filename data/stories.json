@@ -1,5 +1,56 @@
 [
   {
+    "id": "ps5upload-v13112-quick-play-chat-voice",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.12: Quick Play rooms, in-game chat and voice",
+    "summary": "PS5 Upload v13.1.12 replaces per-user room setup with Quick Play, raises the viewer limit to 16, adds in-game text chat and voice across all devices, and fixes PS4 save backups and converted-game black screens.",
+    "body": [
+      "PS5 Upload v13.1.12 by phantomptr overhauls Play Rooms with Quick Play. Players joining a room now choose Quick Play on the PS5's own controller picker instead of needing a dedicated user account per friend — creating a room only requires Remote Play set up and you in front of the console. Your own profile is protected: if a player selects it, their controller is returned to the picker, and after three attempts in ten minutes their controller stays off until the host gives it back. Returning players keep their previous user automatically, rooms now support up to 16 viewers (up from 4), and new Take back / Give controller back buttons let the host manage players from their card.",
+      "In-game chat arrives in PS5Upload Play (TOUCHPAD + △ to open, R2 to send), with messages appearing over the game for a few seconds. Voice works two ways on every device: Mic on/off sends only your voice when you speak, and Push to talk sends while you hold the key. On desktop, Enter opens chat and backtick toggles the mic. PS4 save backups are fixed — saves that looked unchanged to PS5Upload are now detected by checking file timestamps. Converted games that showed a black screen after starting (#1122) are fixed by adding at least 100 PlayGo chunks per package. All PS5Upload Play shortcuts are consolidated to TOUCHPAD + one button. Available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.12 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.12"
+      }
+    ]
+  },
+  {
+    "id": "ps5-powerctl-rest-restart-payload",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "ps5-powerctl: restart or rest mode your PS5 from a web page",
+    "summary": "ps5-powerctl is a lightweight ELF payload that exposes Restart and Rest Mode controls through a local web page and HTTP API on port 18990.",
+    "body": [
+      "ps5-powerctl by extoverflow is a small payload that lets you restart your PS5 or put it into rest mode from any browser on the same network. Once launched, it listens on port 18990 and serves a web page with Restart and Rest Mode buttons, each requiring confirmation. An HTTP API is also available for scripting and automation — POST to /api/reboot or /api/rest, with GET requests returning 405 so link previews cannot accidentally trigger an action. The underlying calls use the same system paths as the PS5's own power menu.",
+      "The payload survives rest mode: when the console wakes, it rebuilds its listening socket and answers again within seconds. It does not survive a full restart, so it must be relaunched after the jailbreak. There is no authentication — anyone on the local network can use it, so keep the port off untrusted networks. Tested on firmware 12.70. Requires a jailbroken PS5 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "ps5-powerctl on GitHub",
+        "url": "https://github.com/extoverflow/ps5-powerctl"
+      }
+    ]
+  },
+  {
+    "id": "srb2-ps5-sonic-robo-blast-2-port",
+    "date": "2026-12-07",
+    "tag": "Port",
+    "title": "Sonic Robo Blast 2: community Doom-engine Sonic fan game ported to PS5",
+    "summary": "srb2-ps5 brings the fan-made Sonic Robo Blast 2 (v2.2.15) to PS5 as a native software-rendered port at 1080p, with saving, add-on loading and a full build pipeline.",
+    "body": [
+      "srb2-ps5 by xani02 ports Sonic Robo Blast 2 version 2.2.15 — the open-source Doom-engine Sonic fan game — to the PS5 as a native homebrew title (PPSA99233). The port uses the software renderer presenting directly to 1080p VideoOut and retains SRB2's in-game resolution settings. Saving and loading, browsing and loading add-ons from /data/srb2/addons/, and quitting back to the PS5 home menu all work. The build pipeline produces a ready-to-install exFAT image from the official SRB2 2.2.15 game-data ZIP.",
+      "The author describes this as a barebones but playable release built with Codex, intended as a starting point for others to improve or as inspiration for a more optimized port. The source archive includes the patched engine, native build tools and the exFAT writer. Tested on a PS5 Slim running firmware 13.40. Requires a PS5 homebrew setup and you must supply your own SRB2 2.2.15 game data."
+    ],
+    "sources": [
+      {
+        "name": "srb2-ps5 on GitHub",
+        "url": "https://github.com/xani02/srb2-ps5"
+      }
+    ]
+  },
+  {
     "id": "onionhen-v100-beta3-shellui-rest-mode-fixes",
     "date": "2026-12-07",
     "tag": "Loader",
