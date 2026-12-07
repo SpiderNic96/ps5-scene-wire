@@ -1161,6 +1161,11 @@
       "tested": [
         "13.40"
       ]
+    },
+    "MasterShivnath007/earthritu-ps5": {
+      "tested": [
+        "8.20"
+      ]
     }
   },
   "unstated": [
@@ -1194,7 +1199,6 @@
     "KongaTime/pokopia-ps5-port",
     "LoZazaMastro/TheSimpsonsGame-PS5-Builder",
     "M9k/Zork-I-II-III-PS5",
-    "MasterShivnath007/nimbus-ps5",
     "Michele-M-Media/PS3-TO-PS5-LLVM-RPCS3-RECOMPILER",
     "Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO",
     "MisterTemaki/beetlepcePS5",

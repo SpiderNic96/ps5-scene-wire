@@ -120,7 +120,7 @@ export const SOURCES = [
   { cat: T, repo: 'ramalhoboss/BrowserPS5', name: 'BrowserPS5', about: 'Full web browser with WebKit JIT, tabs, ad blocker and DualSense controls' },
   { cat: T, repo: '0xFlan/prospero-vault', name: 'Prospero Vault', about: 'On-console FPKG library with Mac-side package building' },
   { cat: T, repo: 'yecheng770/PS5-rdp-client', name: 'PSrdp', about: 'Native PS5 RDP client for Windows remote desktop' },
-  { cat: T, repo: 'MasterShivnath007/nimbus-ps5', name: 'Nimbus', about: 'Live Earth viewer with weather, flights and satellites' },
+  { cat: T, repo: 'MasterShivnath007/earthritu-ps5', name: 'EarthRitu', about: 'Live Earth weather app with NOAA data, isobars and screensaver' },
   { cat: T, repo: 'slashbot28/Kinect-driver-for-PS5', name: 'Kinect Driver', about: 'Xbox 360 Kinect v1 USB driver and hand tracking bridge' },
   { cat: T, repo: 'slashbot28/Buzz-USB-drivers-for-PS5', name: 'Buzz! USB Drivers', about: 'Sony Buzz quiz controller driver and LED bridge' },
   { cat: T, repo: 'Edigax/PS5Rec', name: 'PS5Rec', about: 'Native screen and audio recorder with web dashboard' },

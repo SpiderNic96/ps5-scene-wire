@@ -1,5 +1,115 @@
 [
   {
+    "id": "pstube-v200-ps-react-living-room-ui",
+    "date": "2026-12-07",
+    "tag": "Media",
+    "title": "PStube v2.0.0: PS React living-room interface and 4K live-stream support",
+    "summary": "PStube v2.0.0 replaces the native UI with a PS React living-room interface featuring category rows, a TV keyboard with search history, 4K VP9 live streams and simplified settings.",
+    "body": [
+      "PStube v2.0.0 by leetlamer rebuilds the browsing interface with PS React (PS5 React). Home, Gaming, Music, News and Live tabs present named rows, with the selected row centering on screen and Shorts displayed as tall phone-shaped cards. A TV keyboard with saved search history (up to 32 per account) rises from the bottom of Search. Live video support gains 1440p and 4K VP9 playback when YouTube offers a compatible source, with automatic quality negotiation. A clock and date appear in the side menu, channel pages show newest uploads first with any active broadcast pinned, and thumbnail/detail loading is now asynchronous with cached details reused across cards.",
+      "Settings are reorganized into Playback, SponsorBlock, DeArrow, Accounts and Network groups, with SponsorBlock and DeArrow enabled by default for new installs. Regular videos retain native VP9 at up to 4K 60 fps with HDR10, plus the existing buffer presets, seek previews, chapter marks and captions from v1.2.0. PStube v2.0.0 uses a new title ID (PPSA99922) and can sit alongside v1.2.0. Download PStube-2.0.0-PS5.zip and extract to /data/homebrew/ with a compatible native PS5 loader. The app launches without OnionHEN or websrv."
+    ],
+    "sources": [
+      {
+        "name": "PStube v2.0.0 release",
+        "url": "https://github.com/leetlamer/PStube/releases/tag/v2.0.0"
+      }
+    ]
+  },
+  {
+    "id": "longshot-oberon-v310-gyro-mic-surround-async",
+    "date": "2026-12-07",
+    "tag": "Port",
+    "title": "Longshot Oberon v3.1.0: gyro aiming, DualSense microphone, 5.1 surround and async frame gen",
+    "summary": "Longshot Oberon v3.1.0 adds DualSense gyro for slingshot and bow aiming, microphone input for the ocarina, native 5.1 surround sound, a PS5-safe in-game settings menu and async compute frame generation.",
+    "body": [
+      "Longshot Oberon v3.1.0 by rimidalv333 brings several hardware features from the DualSense to the Ocarina of Time recomp. Gyro aiming (ported from PS5_Grapnel v0.2.1) lets you tilt the controller for slingshot and bow, while the DualSense microphone handles the ocarina — your voice stays on the console. Native 5.1 surround sound opens the PS5's 8-channel audio port, with automatic stereo fold-down. AMD FSR 3.1 frame interpolation now runs on the PS5's dedicated async compute queue, saving roughly 3–4.5 ms per frame on the graphics queue with zero late frames. A new reactive mask keeps water, rain, smoke and fire from ghosting in generated frames.",
+      "Press Touchpad + Options to open the new in-game settings menu, which hides PC-only rows and lets you change render scale (down to 0.35), sharpness, frame generation and frame rate cap live. Output resolution (1080p or 1440p) applies on restart. Build from a fresh unzip of longshot-oberon-3.1.0.zip; the shader stamp is unchanged so keep your existing cache/ folder, but replace longshot_env.txt and longshot_options.ini with the shipped 3.1.0 versions so menu controls work correctly."
+    ],
+    "sources": [
+      {
+        "name": "Longshot Oberon v3.1.0 release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.1.0"
+      }
+    ]
+  },
+  {
+    "id": "webkit-autoloader-v090-relapse-only-offline",
+    "date": "2026-12-07",
+    "tag": "Loader",
+    "title": "WebKit Autoloader v0.9.0: Relapse-only, fully offline and elfldr v0.28",
+    "summary": "WebKit Autoloader v0.9.0 drops the Poops payload, makes Wobkot Relapse work fully offline, bundles Payload Manager v0.6.6 and updates elfldr to v0.28.",
+    "body": [
+      "WebKit Autoloader v0.9.0 by itsPLK simplifies the exploit chain by dropping the Poops payload entirely — Wobkot Relapse is now the only kernel exploit. The bundled Wobkot is updated to commit 728f988, which makes Relapse work fully offline without needing to fetch anything after the initial install. The unified autoloader is updated to v0.1.8, which includes Payload Manager v0.6.6, and elfldr is bumped to v0.28.",
+      "Available as an installer payload for the PS5, a Python host script for Linux, macOS and WSL, or a Windows executable. The supported firmware range remains 3.00 through 13.60. Requires a jailbroken PS5 with an external elfldr on port 9021 and kstuff loaded first."
+    ],
+    "sources": [
+      {
+        "name": "WebKit Autoloader v0.9.0 release",
+        "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.9.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-fsr-framegen-v121-adaptive-gpu-load-pm",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "ps5-fsr-framegen v1.2.1: adaptive GPU load and Payload Manager integration",
+    "summary": "ps5-fsr-framegen v1.2.0 adds an adaptive GPU load mode that lightens frame generation when the game runs late, and v1.2.1 makes the payload installable through PS5 Payload Manager.",
+    "body": [
+      "ps5-fsr-framegen v1.2.0 by Darkatek7 introduces a GPU load setting on the menu's Advanced page with three modes: Auto (default) measures frame times once a second and switches to a lighter pass list when two consecutive seconds exceed 34.2 ms; Slim always uses the lighter list, saving about 1.7 ms of GPU time per frame; Full keeps every pass as in v1.1.1. In testing on a PS5 Slim at 60% render scale on firmware 13.00, Auto stayed on the slim list for 718 of 794 seconds of driving, with GPU time averaging 5.7 ms slim versus 7.4 ms full. The choice is saved to /data/lpz/config.txt and applies within a second.",
+      "Version 1.2.1 adds a Payload Manager source file — add the raw GitHub JSON URL once under Settings → Multiple Payload Sources → Manage Sources → Add Source, and Payload Manager offers each new release as an update with SHA-256 verification. The payload itself is identical to v1.2.0, byte for byte. Tested on firmware 13.00; the v1.1.1 menu fix for firmware 13.60 is unchanged. Requires a jailbroken PS5 with elfldr and kstuff."
+    ],
+    "sources": [
+      {
+        "name": "ps5-fsr-framegen v1.2.1 release",
+        "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v1.2.1"
+      },
+      {
+        "name": "ps5-fsr-framegen v1.2.0 release",
+        "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v1.2.0"
+      }
+    ]
+  },
+  {
+    "id": "sono-v013-usb-bt-resume-ugreen-bt6",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "Sono v0.1.3: USB Bluetooth adapter resume fix and UGREEN BT6 support",
+    "summary": "Sono v0.1.3 fixes USB Bluetooth adapters failing to restart after PS5 rest mode and adds support for the UGREEN BT6 dongle.",
+    "body": [
+      "Sono v0.1.3 by diyforfun fixes a problem where USB Bluetooth adapters would not restart after the PS5 wakes from rest mode. When the HCI Reset command fails on wake, the payload now falls back to a read-only probe (HCI Read Local Version) to check whether the adapter is still responsive. For the UGREEN BT6 (VID 33fa, PID 0012), if both reset and probe fail, Sono performs a USB port software power cycle — equivalent to unplugging and re-plugging the adapter — then re-enumerates by VID/PID and reinitializes. The auto-start retry window after wake is extended from 30 to 60 seconds.",
+      "The update also adds an on-screen warning when selecting the PS5's built-in Bluetooth chip, reminding that the shared HCI bus can cause controller disconnections, reduced audio quality and slow pairing, and recommending a USB adapter instead. An AppCache page-load fix ensures the PS5 browser loads the new version rather than serving a cached old page."
+    ],
+    "sources": [
+      {
+        "name": "Sono v0.1.3 release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v0.1.3"
+      }
+    ]
+  },
+  {
+    "id": "earthritu-nimbus-rebrand-weather",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "EarthRitu: Nimbus renamed and released as a standalone PS5 weather app",
+    "summary": "The PS5 live-globe app Nimbus is renamed to EarthRitu and receives its first versioned release (01.200.009), with NOAA weather data, isobars, city readings, search and a screensaver widget.",
+    "body": [
+      "MasterShivnath007's Nimbus — the native PS5 live Earth viewer — has been renamed to EarthRitu and moved to a new repository. The first versioned release, 01.200.009, describes EarthRitu as a weather app built on a living globe with NOAA GFS temperature, rain, pressure and wind filters, isobars with inline labels, city readings, search, a surprise-destination feature and a frosted screensaver widget. Data comes from NOAA GFS via UCAR THREDDS, Open-Meteo, Esri/EOX/OpenStreetMap imagery, NASA GIBS and Natural Earth.",
+      "EarthRitu is built and tested on PS5 system software 8.20. The app is licensed under GPL-3.0-or-later. The original nimbus-ps5 repository now redirects to MasterShivnath007/earthritu-ps5 on GitHub."
+    ],
+    "sources": [
+      {
+        "name": "EarthRitu repository",
+        "url": "https://github.com/MasterShivnath007/earthritu-ps5"
+      },
+      {
+        "name": "EarthRitu 01.200.009 release",
+        "url": "https://github.com/MasterShivnath007/earthritu-ps5/releases/tag/01.200.009"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13113-host-mic-free-user-room-code",
     "date": "2026-12-07",
     "tag": "Tool",
