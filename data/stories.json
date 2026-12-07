@@ -1,5 +1,73 @@
 [
   {
+    "id": "ps5upload-v13113-host-mic-free-user-room-code",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.13: host mic from TV, automatic free-user assignment and room codes",
+    "summary": "PS5 Upload v13.1.13 lets the host talk and listen from the TV via PS5Upload Play, hands free PS5 users to joining players automatically, adds short room codes for console-to-console joins, and fixes PS5Upload Play crashing on close.",
+    "body": [
+      "PS5 Upload v13.1.13 by phantomptr adds host-side voice to PS5Upload Play. My Room now has My mic, How I talk and per-person volume and mute, so the host can hear the room and talk to it from the TV using TOUCHPAD + L1 for mic toggle and TOUCHPAD + R1 for push-to-talk. Players joining a room now get a free PS5 user automatically when one is available — no picker on the TV — with the host still able to reassign. Picking your own profile on the PS5's controller picker can no longer end everyone's game: a player's X there is blocked, and they are told to move to Add User instead.",
+      "PS5Upload Play on PS4 no longer crashes with CE-34878-0 when closed from the PS4 menu, and Close PS5Upload Play no longer leaves a frozen screen on slow closes. A new short code (like 7KM-29P) appears on PS5Upload Play's home screen for joining from another console — type it on your phone after choosing Play on my PS5/PS4, and the console joins the room. Each code works once and rotates every 30 minutes. If the host's stream stops, the room stays open and offers Restart with the same settings. Available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.13 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.13"
+      }
+    ]
+  },
+  {
+    "id": "maxpack-v150-tv-page-batch-install-copy",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "MaxPack v1.5.0: TV-ready page, batch install queue and p5z copy/move",
+    "summary": "MaxPack v1.5.0 adds a controller-driven TV interface, lets you queue and install several games one after the other, and can copy or move a .p5z to another drive without installing it.",
+    "body": [
+      "MaxPack v1.5.0 by DeLFuS77 introduces a new page designed for use on a TV with the DualSense controller. L1/R1 switches between Library, Install and Settings tabs, L2/R2 steps through Settings sections, and a bottom bar shows controller shortcuts. The layout adapts to any number of connected drives, with only the game list scrolling inside its card. In Install, pressing games queues them with an install order; Install sends them all and they install one after the other. A large overlay shows the current game's cover, progress, speed and time left alongside covers of remaining queued games. Cancel stops the current install and deletes what it copied, the X on a cover removes a game from the queue, and Cancel All stops everything.",
+      "Copy and move support arrives for .p5z files. Copy the .p5z in Install copies a compressed game to another drive's homebrew folder with a quick verify before giving it its final name. With Delete the original enabled (on by default), it works as a move — the original is removed once the copy checks out and the game cache follows, so nothing needs extracting again. A fix prevents collisions when the PS5's Package Installer installs a .pkg at the same time as MaxPack: MaxPack now rechecks for an installed copy before registering a game and rolls back its own staging if one is found. Partly tested on firmware 13.60."
+    ],
+    "sources": [
+      {
+        "name": "MaxPack v1.5.0 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.5.0"
+      }
+    ]
+  },
+  {
+    "id": "arkhamorigins-ps5-recomp",
+    "date": "2026-12-07",
+    "tag": "Port",
+    "title": "Batman: Arkham Origins: Xbox 360 recomp reaches PS5 as experimental r12 build",
+    "summary": "arkhamorigins-ps5 is a completed r12 source candidate that recompiles Batman: Arkham Origins from Xbox 360 to PS5, booting to the main menu with partially playable gameplay.",
+    "body": [
+      "arkhamorigins-ps5 by emporeoo is an ahead-of-time PowerPC-to-x86-64 static recompilation of Batman: Arkham Origins (Xbox 360) for the PS5, built on top of the ReXGlue SDK and the gta4-ps5 runtime. The r12 build is reported to boot to the main menu, play cutscenes, accept controller input, save and reload on a base PS5. Known issues include graphical corruption with black overlap and wrong colours, initial menu stutter, and unfinished occlusion and audio/cinematic sync. Development is concluded at r12 with further work left to forks.",
+      "Users must supply their own legally acquired Xbox 360 Disc 1 and Title Update 4 — the repository contains no game code, executable assets, keys or Sony files. The project is an unofficial, non-commercial fan research effort. No DLC, language-pack, launcher or 60 FPS mode is validated. Requires a jailbroken PS5 with homebrew support."
+    ],
+    "sources": [
+      {
+        "name": "arkhamorigins-ps5 on GitHub",
+        "url": "https://github.com/emporeoo/arkhamorigins-ps5"
+      }
+    ]
+  },
+  {
+    "id": "gles-ps5-gpu-opengl-es-layer",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "GLES-PS5-GPU: OpenGL ES 3.0 layer for PS5 homebrew via Vulkan",
+    "summary": "GLES-PS5-GPU provides an OpenGL ES 3.0 compatibility layer on PS5 by translating GL calls to Vulkan through Mesa's RADV driver, enabling ports of OpenGL-based games.",
+    "body": [
+      "GLES-PS5-GPU by tibelchior is a thin translation layer that lets programs written for OpenGL ES 3.0 draw on the PS5 through Vulkan using Mesa's RADV driver. It implements roughly 100 GL functions — enough to port a 2004 first-person shooter that runs at mostly 60 fps at 1440p on the console. The library includes a PS5 presenter for display output, a DualSense controller reader, run-time GLSL ES 3.00 to SPIR-V translation via glslang, an optional SDL3 GL context redirect, and a pipeline cache for compiled shaders. An example title with a 3D scene and controller input panel is included.",
+      "Everything builds in Docker: a self-test runs on a software GPU (lavapipe) with pixel checks, and the PS5 build produces an installable homebrew title (PPSA99804) for /data/homebrew/. The toolchain build takes one to two hours the first time. The project is BSD 2-Clause licensed and intended as a reusable static library for homebrew developers porting OpenGL-based games to PS5. It is not a full OpenGL ES driver — only desktop GL ES 3.0 functions needed by its reference renderer are covered."
+    ],
+    "sources": [
+      {
+        "name": "GLES-PS5-GPU on GitHub",
+        "url": "https://github.com/tibelchior/GLES-PS5-GPU"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13112-quick-play-chat-voice",
     "date": "2026-12-07",
     "tag": "Tool",

@@ -132,6 +132,7 @@ export const SOURCES = [
   { cat: T, repo: 'hadobedo/ps5-vrr-unlock', name: 'ps5-vrr-unlock', about: 'VRR (FreeSync / HDMI VRR) for pre-5.00 firmware' },
   { cat: T, repo: 'hadobedo/wup-ps5', name: 'wup-ps5', about: 'Stream PS5 to Wii U GamePad with controller input' },
   { cat: T, repo: 'percdotdev/ps5-discord-rpc', name: 'ps5-discord-rpc', about: 'Discord Rich Presence from the console' },
+  { cat: T, repo: 'tibelchior/GLES-PS5-GPU', name: 'GLES-PS5-GPU', about: 'OpenGL ES 3.0 layer for PS5 via Vulkan RADV' },
   { cat: T, repo: 'tibelchior/Glide-PS5-GPU', name: 'Glide-PS5-GPU', about: 'Vulkan back-end for 3dfx Glide 2.x games' },
   { cat: T, repo: 'tibelchior/Godot-PS5', name: 'Godot-PS5', about: 'Godot 4.7.2 engine port for building PS5 homebrew games' },
   { cat: T, repo: 'thegl0w/gta6-true-1440p', name: 'GTA VI True 1440p', about: 'Native 2560×1440 rendering for GTA VI' },
@@ -290,6 +291,7 @@ export const SOURCES = [
   { cat: R, repo: 'Cloudiny/eow-ps5-recomp', name: 'Echoes of Wisdom PS5 Recomp', about: 'Switch recomp, 1440p 60fps, FSR 1, ShadowMountPlus .ffpkg, bring your own dump' },
   { cat: R, repo: 'M9k/Zork-I-II-III-PS5', name: 'Zork I, II and III', about: 'Infocom Z-machine interpreter with box-art picker' },
   { cat: R, repo: 'xani02/srb2-ps5', name: 'Sonic Robo Blast 2', about: 'Doom-engine Sonic fan game, software-rendered 1080p' },
+  { cat: R, repo: 'emporeoo/arkhamorigins-ps5', name: 'Batman: Arkham Origins', about: 'Xbox 360 recomp, experimental r12, bring your own disc' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },
