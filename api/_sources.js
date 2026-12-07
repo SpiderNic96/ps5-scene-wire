@@ -72,6 +72,7 @@ export const SOURCES = [
   { cat: T, repo: 'ShaneBreazeale/ps5-homebrew-tools', name: 'PS5 Homebrew Tools', about: 'Diagnostic payloads for PS5 development' },
   { cat: T, repo: 'ghost1372/WelcomeHubActivator', name: 'WelcomeHubActivator', about: 'Enables the Welcome Hub on FW 10.00–13.60' },
   { cat: T, repo: 'Marice/ps5-homeassistant', name: 'PS5 Home Assistant', about: 'MQTT bridge to Home Assistant' },
+  { cat: T, repo: 'corgan2222/ps-export-bridge', name: 'PS Export Bridge', about: 'Live telemetry, trophies and control for Home Assistant' },
   { cat: T, repo: 'shcheglovnd/ps5-m2unmount', name: 'ps5-m2unmount', about: 'Unmounts M.2 for clean PS5-Linux sessions' },
   { cat: T, repo: 'Xnos666/SoundBridge-PS5', name: 'SoundBridge', about: 'Stream PS5 game audio to PC headset' },
   { cat: T, repo: 'Alexandre78500/xpad-ps5', name: 'xpad-ps5', about: 'Wired Xbox controller as virtual DualSense' },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1098,6 +1098,10 @@
       ]
     },
     "Darkatek7/ps5-fsr-framegen": {
+      "range": [
+        "1.00",
+        "13.60"
+      ],
       "tested": [
         "13.00"
       ]
@@ -1140,6 +1144,12 @@
         "elfldr"
       ],
       "note": "Enables FreeSync VRR on HDMI 2.0(b) monitors and VRR on pre-5.00 firmware. One payload finds what it needs on any firmware."
+    },
+    "corgan2222/ps-export-bridge": {
+      "tested": [
+        "12.20",
+        "13.60"
+      ]
     }
   },
   "unstated": [

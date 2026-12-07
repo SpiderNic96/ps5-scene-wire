@@ -1,5 +1,90 @@
 [
   {
+    "id": "ps-export-bridge-v0480-home-assistant-payload",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "PS Export Bridge: PS5 as a Home Assistant device",
+    "summary": "PS Export Bridge is a payload that turns a jailbroken PS5 into a Home Assistant device, reporting live temperatures, power, frame rate, games, trophies, screenshots and control — over MQTT or a custom integration.",
+    "body": [
+      "PS Export Bridge v0.48.0 by corgan2222 is the first public release of a payload that exposes everything a PS5 knows about itself to Home Assistant. The ELF payload reads live sensor data — every temperature sensor, power rails, fan speed, CPU load per core, CPU and GPU clocks and the running game's frame rate — along with installed games and play time, trophy progress with icons, screenshots and videos, and free storage on internal, extended and USB drives. Control includes rest mode, power off, starting games and payloads, and sending notifications to the TV with an optional camera picture. A built-in web page at http://<console-ip>:9161 shows every value live in 19 languages.",
+      "Two paths into Home Assistant are supported: MQTT (publish to your Mosquitto broker and a PS5 device appears automatically) or the PS Export Bridge integration (adds a media player entity, screenshots in the media browser, and wake-from-rest). Prometheus metrics on /metrics come with a ready Grafana dashboard. Home Assistant discovers the console by mDNS and pairs with a six-digit code. Tested on firmware 12.20 (base PS5) and 13.60 (PS5 Pro). The project was formerly called ps5-ha; it migrates settings automatically on first start."
+    ],
+    "sources": [
+      {
+        "name": "PS Export Bridge v0.48.0 release",
+        "url": "https://github.com/corgan2222/ps-export-bridge/releases/tag/v0.48.0"
+      }
+    ]
+  },
+  {
+    "id": "genesis-plus-gx-v240-retroachievements-netplay",
+    "date": "2026-12-07",
+    "tag": "Emulator",
+    "title": "Genesis Plus GX PS5 v2.4.0: RetroAchievements and netplay",
+    "summary": "Genesis Plus GX v2.4.0 adds RetroAchievements for Mega Drive, Sega CD, Master System, Game Gear and SG-1000 games, and four-player netplay across PS5 consoles with rollback.",
+    "body": [
+      "Genesis Plus GX PS5 v2.4.0 by MisterTemaki is a major update that bundles everything new since v2.2.2: RetroAchievements (from unreleased 2.3.0's netplay and 2.2.3's cover fix, neither shipped on its own). RetroAchievements uses rcheevos 12.5.0 and supports Mega Drive/Genesis, Sega CD, Master System, Game Gear and SG-1000 games. Log in from the shelf under Settings → RetroAchievements; your password is sent once and never stored — only the server token is kept. Games are recognised the same way RetroArch identifies them, and memory is read the same way RetroArch reads it from Genesis Plus GX, so existing achievement sets work identically. In-game notifications show unlocks, leaderboards, progress and mastery. Hardcore mode is on by default: no state loading, cheats, rewind or netplay.",
+      "Netplay supports up to four players on up to four PS5 consoles using the same rollback engine as Snes9x PS5. One console hosts, the others join with its address and TCP port. The host's router must forward the port. Settings that affect emulation (region, FM chip, sprite limit, add-on, and for Sega CD the BIOS and RAM cartridge) must match across all consoles. During a netplay session, fast forward, rewind, cheats and power cycle are disabled. Version 2.2.3's fix for WebP-only covers from hasheous.org is also included. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "Genesis Plus GX PS5 v2.4.0 release",
+        "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/tag/v2.4.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-fsr-framegen-v110-multi-payload-compat",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "ps5-fsr-framegen v1.1.0: multi-payload compatibility and VI-Patch coexistence",
+    "summary": "ps5-fsr-framegen v1.1.0 adapts six changes from LPZ-Framegen so the frame generation payload runs safely alongside other payloads and game patches, including VI-Patch options.",
+    "body": [
+      "ps5-fsr-framegen v1.1.0 by Darkatek7 adapts six changes from LPZ-Framegen v1.2 through v1.3.3 that let the AMD FSR 3 frame generation payload coexist with other payloads and game patches. Frame generation itself is unchanged from v1.0.0. The payload now detects when a second copy is sent (for example by an autoload and a manual send) and exits the duplicate before it touches anything. A memory check before the display routine verifies that target addresses are free; if another patch occupies them, frame generation is skipped for that session with a toast and log entry. VI-Patch's 1080p option now works — the payload runs its 50% pass list on it instead of turning frame generation off. Quick taps in the menu each count as a separate step, and a 120 Hz display gets a warning toast since frame generation is designed for 60 Hz.",
+      "A test build v1.1.1-test.1 is also available for base PS5 Fat owners on firmware 13.60 who reported that the in-game menu never opens — it adds one controller change (FSRPADFIX=2). Users for whom the menu works should stay on v1.1.0. Tested on a PS5 Slim on firmware 13.00; the developer states it should run on any base PS5 (Fat, Slim or Digital) on firmware 1.00 to 13.60. No PS5 Pro support. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ps5-fsr-framegen v1.1.0 release",
+        "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v1.1.0"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v019-windows-wsl2-bundled-kit",
+    "date": "2026-12-07",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.9: bundled PS5 runtime and automatic WSL2 backend on Windows",
+    "summary": "TOTK PS5 Recomp v0.1.9 bundles the prebuilt PS5 runtime and tools inside the Windows ZIP and provisions a private WSL2 distribution automatically, eliminating manual setup.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.9 by Cloudiny is a Windows builder fix release. The Windows ZIP now bundles all prebuilt PS5 runtime objects and tools inside a kit_bundle/ folder — libtotkrt_ps5.a, totk-src, shader_list.tsv, Vulkan/VMA/compat headers, and Linux tools (prep_mvprev, totk_xlate) — eliminating the 'Missing compiled runtime objects in build/probe_rt_obj' error that tripped up first-time users.",
+      "Compilation, kit checks and shader pre-translation on Windows now run inside an isolated private WSL2 distribution (PS5TotkBuilder-v2 under %LOCALAPPDATA%) that never touches your personal WSL distros. On first run, the builder provisions Ubuntu 24.04 and downloads the open-source ps5-kit-v1 SDK with SHA-256 verification. FTP-only pushes to the console still run natively on Windows. Prerequisites: WSL2 enabled (wsl --install --no-distribution in an Administrator PowerShell, then reboot), and extract the ZIP to a short local path such as C:\\PS5TotkBuilder\\."
+    ],
+    "sources": [
+      {
+        "name": "TOTK PS5 Recomp v0.1.9 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.9"
+      }
+    ]
+  },
+  {
+    "id": "trofy-v0348-exfat-updater-holiday-theme",
+    "date": "2026-12-07",
+    "tag": "Tool",
+    "title": "Trofy v0.3.48: more reliable .exfat updater and holiday theme polish",
+    "summary": "Trofy v0.3.48 improves the in-app .exfat updater reliability, optimizes the holiday theme, and includes bug fixes and stability improvements.",
+    "body": [
+      "Trofy v0.3.48 by eudanh is a maintenance release for the PS5 trophy manager. The in-app .exfat updater is now more reliable, reducing failed update attempts when updating Trofy from a USB drive formatted as exFAT. The holiday theme introduced in v0.3.47 has been optimized for smoother performance.",
+      "Additional bug fixes and stability improvements round out the release. Trofy is a trophy viewer and manager for jailbroken PS5 consoles that displays earned and unearned trophies, tracks progress and syncs with the Trofy Web companion gallery. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Trofy v0.3.48 release",
+        "url": "https://github.com/eudanh/Trofy/releases/tag/v0.3.48"
+      }
+    ]
+  },
+  {
     "id": "playden-v0130-epic-games-denuvo-ceg-ubisoft",
     "date": "2026-12-06",
     "tag": "PC & Linux",
