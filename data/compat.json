@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1166,6 +1166,23 @@
       "tested": [
         "8.20"
       ]
+    },
+    "Cloudiny/bayo3-ps5-recomp": {
+      "tested": [
+        "13.40"
+      ],
+      "needs": [
+        "ShadowMountPlus"
+      ]
+    },
+    "Edigax/PS5-LiteJB": {
+      "range": [
+        "3.00",
+        "13.60"
+      ],
+      "needs": [
+        "Relapse"
+      ]
     }
   },
   "unstated": [
@@ -1227,6 +1244,7 @@
     "ant-m13/ps5-save-backup",
     "astkxfour/magpie",
     "astkxfour/pkgSnag",
+    "bemfavivaEC807E52/gtavi-ps5-qol-payloads",
     "bizkut/ps5-pokemmo",
     "bizkut/ps5-runescape",
     "blackbearreloaded/ProsperoTube",

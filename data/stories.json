@@ -1,5 +1,98 @@
 [
   {
+    "id": "bayo3-ps5-recomp-v010-native-4k-60fps",
+    "date": "2026-12-08",
+    "tag": "Port",
+    "title": "Bayonetta 3 PS5 Recomp: native 1440p–4K at 60 FPS via static recompilation",
+    "summary": "bayo3-ps5-recomp by Cloudiny brings Bayonetta 3 to PS5 as a native static recompilation running at up to 4K 60 FPS, with an in-game settings menu, synchronized cutscene audio and GameBanana mod support.",
+    "body": [
+      "bayo3-ps5-recomp by Cloudiny is a native PlayStation 5 static recompilation of Bayonetta 3 (Switch v1.2.0), built on the aoxzh/bayo3-recomp upstream and ps5-switch-recomp-template. The v0.1.0 release runs at native 1440p (default), 4K or 1080p at 60 FPS without frame generation, selectable live from the in-game Umbran Menu (L1+R1+Options or L3+R3). Cutscene audio and video are synchronized through hardware-paced triple-queue present, FFmpeg PTS frame timestamping and automatic audio pause while the menu is open. A configurable 5-position FPS HUD defaults to top-right to avoid the HP bar. The same developer previously released TOTK PS5 Recomp, Hyrule Warriors: Age of Imprisonment and Echoes of Wisdom for PS5.",
+      "The cross-platform Desktop Builder (Linux AppImage and Windows x64 WSL2 ZIP) handles everything from decrypted game files: SPIR-V shader translation, .ffpkg packaging via ShadowMountPlus, and procedural cover art generation. A four-page build UI covers shaders, PS5 layout, art, and GameBanana mod integration. The repository contains zero copyrighted files — you must supply your own legally obtained, decrypted Bayonetta 3 v1.2.0 exefs and romfs dump. Tested on a jailbroken PS5 Fat on firmware 13.40. Requires ShadowMountPlus for installation."
+    ],
+    "sources": [
+      {
+        "name": "bayo3-ps5-recomp on GitHub",
+        "url": "https://github.com/Cloudiny/bayo3-ps5-recomp"
+      }
+    ]
+  },
+  {
+    "id": "gtavi-ps5-qol-payloads-v100-face-swap-outfit",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "GTA VI PS5 QoL Payloads v1.0.0: Mandy face swap and anywhere outfit switching",
+    "summary": "gtavi-ps5-qol-payloads provides two standalone ELF companion payloads for GTA VI on PS5 — one swaps Lucia’s face model to Mandy while keeping her full wardrobe, and the other lets you change outfits and weapons on foot anywhere.",
+    "body": [
+      "gtavi-ps5-qol-payloads by bemfavivaEC807E52 is a pair of independent ELF payloads for GTA VI (PPSA38500 v01.002.001) on jailbroken PS5. The mandy-face-only.elf payload replaces only Lucia’s head and eye models with Mandy’s while keeping 100% of Lucia’s wardrobe, hairstyles and animations intact — the swap persists through outfit changes, cutscenes and save reloads. The anywhere-outfit.elf (v3.0.0) payload lets you switch trunk outfits and weapons on foot anywhere via the L1 item wheel, without needing to be near your personal vehicle. Both payloads are save-safe, modify no game files, and can be toggled or uninstalled at runtime.",
+      "The face swap uses an isolated code cave (500 bytes at 0x08F6A980) and is fully compatible with VI-Patch (40 FPS / 120 Hz) and the outfit payload. The outfit switcher uses pure runtime VM bytecode patching (5 targeted GameModes script points, 24 bytes total) with zero eboot writes, and includes a background watchdog thread that re-applies patches within one second after a save reload, respawn or protagonist switch. Launch either payload through elfldr on port 9021 or Payload Manager. Settings are stored in /data/ and support real-time enable/disable."
+    ],
+    "sources": [
+      {
+        "name": "gtavi-ps5-qol-payloads on GitHub",
+        "url": "https://github.com/bemfavivaEC807E52/gtavi-ps5-qol-payloads"
+      }
+    ]
+  },
+  {
+    "id": "ps5-litejb-v102-offline-webkit-autoloader",
+    "date": "2026-12-08",
+    "tag": "Loader",
+    "title": "PS5-LiteJB: fully offline WebKit autoloader with a home screen shortcut",
+    "summary": "PS5-LiteJB by Edigax is a minimal offline WebKit exploit loader that installs as a home screen shortcut, powered by the latest Wobkot Relapse engine for firmware 3.00 to 13.60.",
+    "body": [
+      "PS5-LiteJB by Edigax is a fully offline PS5 jailbreak loader that runs the WebKit exploit from a cached page on the console itself, with no dependency on external DNS servers. After a one-time setup, it creates a \"PS5 LiteJB\" tile on the home screen that launches the exploit with a single tap. It is powered by the latest Wobkot Relapse engine with the full offline 3.00–13.60 fix and no legacy fallback code. After the exploit runs, it automatically loads your autoload.txt payload chain (such as kstuff-ng or ShadowMountPlus) or falls back to Payload Manager v0.6.6.",
+      "Setup works two ways: if already jailbroken, send the PS5_LiteJB_v1.0.2.elf installer through elfldr or Payload Manager, which opens the browser to cache the page and creates the home screen tile. If not yet jailbroken, run the included Python host script on a PC or Mac on the same network, set the PS5’s DNS to that machine’s IP, and open Settings → User’s Guide to trigger the installer. After one reboot the tile is permanent and works fully offline. Compatible with firmware 3.00 through 13.60. The project is 132 stars on GitHub with an active release history."
+    ],
+    "sources": [
+      {
+        "name": "PS5-LiteJB on GitHub",
+        "url": "https://github.com/Edigax/PS5-LiteJB"
+      }
+    ]
+  },
+  {
+    "id": "sono-v015-volume-signal-bilingual-layout",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "Sono v0.1.5: volume persistence, signal strength and bilingual layout fixes",
+    "summary": "Sono v0.1.4–v0.1.5 fix USB Bluetooth adapter signal strength not updating after connection, volume resetting to 100% on new devices, and polish the Chinese/English page layouts.",
+    "body": [
+      "Sono v0.1.4 by diyforfun fixes a bug where USB Bluetooth adapters (such as the UGREEN BT6) showed stale signal strength after connecting. The CSR chip returned positive RSSI values that the old code rejected — the full BR/EDR range (−127 to +20 dBm) is now accepted and displayed in real time. Connected devices show the same live reading in both the current-device and paired-device sections. The page also now shows live TX/RX packet rate alongside signal strength during streaming, and fixes English placeholder text appearing in the Chinese interface.",
+      "Version 0.1.5 fixes newly connected Bluetooth headphones defaulting to 100% volume even when a lower level was previously set. The volume from the settings file is now automatically applied once per new device connection when absolute volume control is available, without overriding subsequent headphone button adjustments. The Chinese and English page layouts receive additional polish: the signal line and Disconnect button are resized and aligned, and the LAN/Console-only toggle is merged into a single compact button. Both releases note that using the PS5’s built-in Bluetooth chip can cause controller disconnects and audio issues due to HCI sharing — USB adapters are recommended for stability."
+    ],
+    "sources": [
+      {
+        "name": "Sono v0.1.5 release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v0.1.5"
+      },
+      {
+        "name": "Sono v0.1.4 release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v0.1.4"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13116-ps4-close-fix-room-codes",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.16: PS4 clean close, self-hosted room codes and reliability fixes",
+    "summary": "PS5 Upload v13.1.15–v13.1.16 add room codes on self-hosted join pages, fix PS5Upload Play on PS4 crashing on close, and improve network share copying, install tracking and save backup durability.",
+    "body": [
+      "PS5 Upload v13.1.15 by phantomptr adds room-code support to self-hosted join pages. With your own hub, friends can type a room code on your join page just like on the public website, instead of needing a full invite link. The hub built into the engine works automatically; a standalone hub needs a small hub.json beside its pages (see SELF_HOSTING.md).",
+      "Version 13.1.16 fixes PS5Upload Play on PS4 crashing with error CE-34878-0 when closing after a room — Play now signals the PS4 that its graphics work is done, so closing mid-stream is clean. Leave Room now ends the stream immediately instead of waiting for the host to close the room. Internet friends’ audio stays in sync after a lost packet (late sound is dropped rather than pushing timing ahead). Copying from PS5 to a case-insensitive network share no longer silently merges files whose names differ only in capitalisation. Installs now track the PS5’s own install progress after a Stop, queued installs wait while a restore is running, and save backups are written atomically so they survive a power cut. Available for Windows, Mac, Linux, Android, iOS, PS5 and PS4."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.16 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.16"
+      },
+      {
+        "name": "PS5 Upload v13.1.15 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.15"
+      }
+    ]
+  },
+  {
     "id": "ps5-vrr-unlock-v12-v13-lfc-range-notification",
     "date": "2026-12-08",
     "tag": "Tool",

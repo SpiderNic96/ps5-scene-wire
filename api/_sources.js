@@ -35,6 +35,7 @@ export const SOURCES = [
   { cat: J, repo: 'drakmor/ppr-patch', name: 'ppr-patch', about: 'A53 PPR patcher' },
   { cat: J, repo: 'drakmor/nanoDNS', name: 'nanoDNS', about: 'DNS proxy payload' },
   { cat: J, repo: 'lvndry/ps5-firmware-pin', name: 'ps5-firmware-pin', about: 'Blocks firmware updates' },
+  { cat: J, repo: 'Edigax/PS5-LiteJB', name: 'PS5-LiteJB', about: 'Offline WebKit autoloader with home screen shortcut' },
   { cat: J, repo: 'pastawithpesto/PS5-14.10-Jailbreak-Research', name: 'PS5 14.10 Jailbreak Research', about: 'WebKit exploit research for firmware 14.10' },
   { cat: J, repo: 'logicalpeyote777/ps5-14.00-jailbreak-research', name: 'PS5 14.00 Jailbreak Research', about: 'Open research toward 14.00 jailbreak via User Guide browser' },
   { cat: J, repo: 'B4ckd0orl/PADRINO-FPKG', name: 'PADRINO FPKG', about: 'All-in-one HEN with fPKG installer, cheats and toolbox' },
@@ -135,6 +136,7 @@ export const SOURCES = [
   { cat: T, repo: 'tibelchior/GLES-PS5-GPU', name: 'GLES-PS5-GPU', about: 'OpenGL ES 3.0 layer for PS5 via Vulkan RADV' },
   { cat: T, repo: 'tibelchior/Glide-PS5-GPU', name: 'Glide-PS5-GPU', about: 'Vulkan back-end for 3dfx Glide 2.x games' },
   { cat: T, repo: 'tibelchior/Godot-PS5', name: 'Godot-PS5', about: 'Godot 4.7.2 engine port for building PS5 homebrew games' },
+  { cat: T, repo: 'bemfavivaEC807E52/gtavi-ps5-qol-payloads', name: 'GTA VI QoL Payloads', about: 'Face swap and outfit switching mods for GTA VI' },
   { cat: T, repo: 'thegl0w/gta6-true-1440p', name: 'GTA VI True 1440p', about: 'Native 2560×1440 rendering for GTA VI' },
   { cat: T, repo: 'diyforfun/ps5-cn-home', name: 'ps5-cn-home', about: 'Chinese language switch for Japan-region PS5' },
   { cat: T, repo: 'diyforfun/Sono-PS5', name: 'Sono', about: 'Bluetooth audio streaming to headphones and speakers' },
@@ -292,6 +294,7 @@ export const SOURCES = [
   { cat: R, repo: 'M9k/Zork-I-II-III-PS5', name: 'Zork I, II and III', about: 'Infocom Z-machine interpreter with box-art picker' },
   { cat: R, repo: 'xani02/srb2-ps5', name: 'Sonic Robo Blast 2', about: 'Doom-engine Sonic fan game, software-rendered 1080p' },
   { cat: R, repo: 'emporeoo/arkhamorigins-ps5', name: 'Batman: Arkham Origins', about: 'Xbox 360 recomp, experimental r12, bring your own disc' },
+  { cat: R, repo: 'Cloudiny/bayo3-ps5-recomp', name: 'Bayonetta 3', about: 'Switch recomp, native 4K 60fps, bring your own dump' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },
