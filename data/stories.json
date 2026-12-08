@@ -1,5 +1,111 @@
 [
   {
+    "id": "ps5-vrr-unlock-v12-v13-lfc-range-notification",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock v1.2–v1.3: low framerate compensation and VRR range notification",
+    "summary": "ps5-vrr-unlock v1.2 shows the display's VRR range in its notification and v1.3 adds low framerate compensation (LFC), so 30 fps games display as a steady 60 Hz instead of jumping between refresh rates.",
+    "body": [
+      "ps5-vrr-unlock v1.2 by hadobedo now shows the display's VRR range in its notification — for example \"VRR on (FreeSync 48–165 Hz)\" or \"VRR on (HDMI 2.1 VRR 48–120 Hz)\". A popup appears when you switch monitor, input or cable showing the new range. Create /data/ps5-vrr-unlock/nowatch to disable the monitoring. The release also includes safer pre-write checks and works on more firmware builds, with clearer notifications when something goes wrong.",
+      "Version 1.3 adds LFC (low framerate compensation). When a game drops below the display's VRR range, frames repeat evenly: 30 fps shows as a steady 60 Hz instead of jumping between 48 and 100 Hz, reducing visible flicker. LFC is built into vrr-on.elf and works on any firmware, including older ones like 4.51 where Sony's VRR is absent. Send vrr-on.elf again to toggle LFC on or off (VRR stays on until reboot). On newer firmware such as 13.60, Sony's own LFC also exists — to use Sony's instead, create /data/ps5-vrr-unlock/no-lfc."
+    ],
+    "sources": [
+      {
+        "name": "ps5-vrr-unlock v1.3 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.3"
+      },
+      {
+        "name": "ps5-vrr-unlock v1.2 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5-cleanup-v16-stability-shadowmount-backports",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "PS5 Cleanup v1.6: stability update with ShadowMount+ backport support",
+    "summary": "PS5 Cleanup v1.6 fully deletes program folders where v1.5 still failed, fully supports ShadowMount+ backports and recognizes the most common leftovers from community feedback.",
+    "body": [
+      "PS5 Cleanup v1.6 by xXBneutzerNameXx is a stability update driven by community logs and feedback. Program folders that v1.5 still failed to delete are now fully removed, and every deleted entry is rechecked — if a program recreates something right away, the entry shows as \"partly removed\" instead of done. ShadowMount+ backports are now fully supported: each backport appears as its own entry within its game's block, and while the game or its game file sits in a ShadowMount+ search folder the backport stays locked to prevent ShadowMount+ from re-creating the tile.",
+      "The \"content unclear\" entries are reduced: common leftovers from community feedback now show up under their program name, including VIVR, Playtendoh (cemu, azahar, melonDS, eden), EglantinePS5, Itemzflow, Y2JB Installer, Orbit Store, garlic-savemgr, Leonida Loader, LegacyJB and others. After \"Get update\", a new \"Start the new version\" button launches the freshly downloaded version immediately. Available as a standalone ELF, a zip with guides (English, German, Spanish, Portuguese) or an optional app with its own tile under Media. The same safety rules apply: PS5 Cleanup never touches system software, drive pairing, user accounts, activation or real licenses."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Cleanup v1.6 release",
+        "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/tag/v1.6"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13114-wsl-fix-ps4-close-room-menu",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.14: WSL network fix, PS4 clean close and full-screen room menus",
+    "summary": "PS5 Upload v13.1.14 fixes friends on other networks being unable to join Play Rooms on PCs with WSL or Hyper-V, fixes PS5Upload Play PS4 crashing on close, and makes the room menu and chat use the full screen.",
+    "body": [
+      "PS5 Upload v13.1.14 by phantomptr fixes a networking issue where friends could not join Play Rooms over the internet from Windows PCs with WSL or Hyper-V. The connection check and router requests were sent over the virtual adapter instead of the real network card, so nothing answered. PS5Upload now uses the address Windows reaches the internet with. PS5Upload Play on PS4 no longer crashes with CE-34878-0 when closed from the PS4's menu — the app now takes the video decoder only while a stream plays, so closing from the home screen is clean. The Leave room option in Play Rooms works again after a v13.1.12 regression that left the cursor stuck on \"Rules & responsibility\".",
+      "The Room menu, chat and controller cards on PS5 and PS4 now use the full screen instead of being cut off at the middle, so all quick messages and settings are visible. Games mounted with Kraken Mount 0.4.2 or later from disk images are now playable — they previously showed \"Needs SMP\" with Play turned off. A game's Add-ons tab now shows the add-ons actually installed on the PS5, not just packages staged for install. Available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.14 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.14"
+      }
+    ]
+  },
+  {
+    "id": "xps360-v15-sgsr-crt-custom-covers",
+    "date": "2026-12-08",
+    "tag": "Emulator",
+    "title": "XPS360 v1.5: Snapdragon SGSR upscaler, CRT filter and custom cover art",
+    "summary": "XPS360 v1.5 adds Snapdragon Game Super Resolution (SGSR) upscaling, Intel CMAA 2 and SMAA Ultra anti-aliasing, a CRT scanline filter, debanding, custom cover art and fixes for Sonic, Skate 2 and The Dishwasher games.",
+    "body": [
+      "XPS360 v1.5 by ZiZc3 adds several display options for Xbox 360 games on PS5. Snapdragon Game Super Resolution (SGSR) joins the upscaler choices in Settings > Display > Upscaling or per-game options. Intel CMAA 2 replaces FXAA as an anti-aliasing option, and SMAA Ultra is a new choice. A CRT filter (Off / Light / Strong) adds scanlines and darker corners for a retro TV look, and a debanding option in Performance settings smooths colour banding in dark skies, fog and glow while keeping edges sharp. Users can now set their own cover art and backgrounds for any game from USB or /data/xps360/covers/ on the console, with an in-app preview.",
+      "Bug fixes resolve Sonic the Hedgehog getting stuck on \"Now Loading\", Skate 2 crashing right after launch, and The Dishwasher: Dead Samurai and Vampire Smile failing to start. Crackling audio in games like Renegade Ops, Ninja Gaiden II and Metal Gear Rising is fixed, mostly with stereo output. The Xbox Guide now displays sharp and correctly shaped in games with non-16:9 aspect ratios. A game whose file is missing now shows a clear message instead of a black screen, and update notifications no longer double up. Install by extracting PPSA93442/ to /data/homebrew/ — requires kstuff and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "XPS360 v1.5 release",
+        "url": "https://github.com/ZiZc3/XPS360/releases/tag/v1.5"
+      }
+    ]
+  },
+  {
+    "id": "playden-v0140-beta1-ea-games-epic-tokens",
+    "date": "2026-12-08",
+    "tag": "PC & Linux",
+    "title": "Playden v0.14.0-beta.1: EA games from Steam and Epic ownership token support",
+    "summary": "Playden v0.14.0-beta.1 adds EA games from Steam — sign in to your EA account from your phone to play Mass Effect Legendary Edition, Titanfall 2 and Need for Speed Most Wanted — and Epic games that need an ownership token now install and play.",
+    "body": [
+      "Playden v0.14.0-beta.1 by leolobato brings EA games to the PS5 through Steam. Sign in to your EA account from your phone, and titles such as Mass Effect Legendary Edition, Titanfall 2 and Need for Speed Most Wanted launch through Playden's EA support. Epic Games Store titles that need an ownership token — such as F.I.S.T. and High On Life — now install and play, and an Epic download that stops mid-way keeps the parts it already has. New games share one copy of the runtime kit's files instead of each carrying their own, saving storage.",
+      "Runtime kit 0.43 fixes Death Stranding (Epic), CONTROL Resonant and the message box that Subnautica 2 opens behind its loading screen. This is a beta of alpha software — Playden signs in to your real Steam account and reads and writes Steam Cloud saves, so read the \"Before you use it\" guide first. Online play signs your account in to Steam from the console, and a game with Valve Anti-Cheat could get it banned from that game."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.14.0-beta.1 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.1"
+      }
+    ]
+  },
+  {
+    "id": "y2jb-autoloader-v120-dev-offline-relapse",
+    "date": "2026-12-08",
+    "tag": "Loader",
+    "title": "Y2JB Autoloader v1.2.0-dev: fully offline Relapse and elfldr v0.28",
+    "summary": "Y2JB Autoloader v1.2.0-dev makes Relapse's KASLR leak work fully offline with no active network interface required, sets Relapse as the default exploit on firmware 7.00–13.60, and updates to elfldr v0.28 and Payload Manager v0.6.6.",
+    "body": [
+      "Y2JB Autoloader v1.2.0-dev by itsPLK makes the Relapse kernel exploit's KASLR leak work fully offline — no active network interface is required. Relapse is now used by default on firmware 7.00 through 13.60 regardless of network state, except on firmware 9.05 which uses Lapse instead. The bundled elfldr is updated to v0.28 and the unified autoloader to v0.1.8, which includes Payload Manager v0.6.6.",
+      "This is a development build based on commit b8ac3b3. The autoloader loads via the YouTube WebKit vulnerability and handles the kernel exploit chain automatically. It supports firmware 3.00 through 13.60 with the firmware-appropriate exploit selected automatically. Install the payload on a jailbroken PS5 — available as a downloadable package or from an external host."
+    ],
+    "sources": [
+      {
+        "name": "Y2JB Autoloader v1.2.0-dev release",
+        "url": "https://github.com/itsPLK/ps5-y2jb-autoloader/releases/tag/v1.2.0-dev-b8ac3b3"
+      }
+    ]
+  },
+  {
     "id": "pstube-v200-ps-react-living-room-ui",
     "date": "2026-12-07",
     "tag": "Media",
