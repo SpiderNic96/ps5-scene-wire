@@ -102,6 +102,7 @@ export const SOURCES = [
   { cat: T, repo: 'Gl0ttis/ps5-mcp', name: 'ps5-mcp', about: 'MCP server payload for remote console control and diagnostics' },
   { cat: T, repo: 'Gl0ttis/ps5-disable-hdcp', name: 'ps5-disable-hdcp', about: 'Toggle HDCP on and off' },
   { cat: T, repo: 'Darkatek7/ps5-fsr-framegen', name: 'ps5-fsr-framegen', about: 'AMD FSR 3 frame generation for PS5 games' },
+  { cat: T, repo: 'sherkovpt/Prospero-SK-LSFG', name: 'Prospero-SK-LSFG', about: '2× LSFG frame generation for GTA VI' },
   { cat: T, repo: 'Phynix88/ps5-hass-payload', name: 'PS5 Home Assistant Bridge', about: 'Standalone Home Assistant bridge with TV pairing' },
   { cat: T, repo: 'gowithme-club/ps5-playtime-tracker', name: 'PS5 Playtime Tracker', about: 'Playtime and trophy tracker for gowithme.club' },
   { cat: T, repo: 'heydemoura/ps5-memcard', name: 'PS5 Memcard', about: 'Automatic save mirroring to USB drives' },

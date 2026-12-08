@@ -1,5 +1,56 @@
 [
   {
+    "id": "prospero-sk-lsfg-gta-vi-frame-gen",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "Prospero-SK-LSFG: 2× LSFG frame generation for GTA VI on PS5",
+    "summary": "Prospero-SK-LSFG by sherkovpt adds 2× Lossless Scaling frame generation to GTA VI on a jailbroken base PS5, doubling the visible frame rate with an in-game menu to toggle modes and game patches.",
+    "body": [
+      "Prospero-SK-LSFG is a new PS5 payload that brings Lossless Scaling Frame Generation (LSFG) to GTA VI on a jailbroken base PS5. It inserts one generated frame between every two real frames at a fixed 4K output, with the game's internal render scale adjusting between 40% and 50% to hold the target. Three frame-rate presets are available — 30/60, 40/80 and 50/100 (real/shown) — selectable from an in-game menu activated with L1+R1+Touchpad. A live status bar across the top shows game and LSFG FPS, the render scale, and CPU and GPU temperatures. The tool also applies PS Patch System XML game patches at launch without needing PS Patch System itself.",
+      "Tested on a base PS5 running firmware 13.60 with GTA VI PPSA38500 v01.002.001 and OnionHEN with kstuff 1.15. The display must be set to 4K, 120 Hz with VRR enabled. Crucially, the Lossless Scaling DLL and its shaders are not included — you must supply your own lossless.pack built from a Lossless Scaling 3.2.2 or newer DLL that you own. The project is open-source under GPL-3.0 and has reached v0.1.3 within its first day."
+    ],
+    "sources": [
+      {
+        "name": "Prospero-SK-LSFG on GitHub",
+        "url": "https://github.com/sherkovpt/Prospero-SK-LSFG"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13119-close-room-remote-play",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.19: close room now works with friends connected",
+    "summary": "PS5 Upload v13.1.19 fixes Close room in PS5Upload Play so it works while friends are still in the room, and ends Remote Play when the room closes.",
+    "body": [
+      "PS5 Upload v13.1.19 by phantomptr fixes the Close room function in PS5Upload Play. Previously, closing a room on the PS5 did nothing while friends were still connected. After this update, confirming Close room disconnects everyone and ends the session. Remote Play started by PS5Upload Play for the room now also ends when the room closes, though streams someone is watching in the app keep running.",
+      "The fix has not been tested on a PS5 yet. Available for Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (x64 and ARM AppImage, deb, rpm), Android, iOS (unsigned IPA via AltStore or Sideloadly), and as on-console packages for PS5 and PS4."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.19 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.19"
+      }
+    ]
+  },
+  {
+    "id": "ps5-sync-clock-v102-1040-1270-support",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "PS5 Sync Clock v1.0.2: firmware 10.40 and 12.70 support",
+    "summary": "PS5 Sync Clock v1.0.2 adds explicit support for firmware 10.40 and 12.70, expanding the range of consoles that can fix CMOS clock drift.",
+    "body": [
+      "PS5 Sync Clock v1.0.2 by Zubastic adds explicit firmware 10.40 and 12.70 support to the CMOS clock-fix payload. Combined with v1.0.1's dynamic offset detection and 13.60 support, the tool now has tested offsets for 10.40, 11.20, 12.70 and 13.60, plus automatic detection for other firmware versions.",
+      "PS5 Sync Clock fixes the system time after a dead CMOS battery reset — the problem that causes error 0x80B50001 and breaks trophies and NP services. The daemon payload (sync-clock-auto.elf) corrects the clock at startup and after every wake from rest mode. Send the ELF to your payload loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Sync Clock v1.0.2 release",
+        "url": "https://github.com/Zubastic/PS5-Sync-Clock/releases/tag/v1.0.2"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13118-tailscale-exit-node-elfldr-safety",
     "date": "2026-12-08",
     "tag": "Tool",
