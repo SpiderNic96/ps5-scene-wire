@@ -1,5 +1,39 @@
 [
   {
+    "id": "ps5upload-v13118-tailscale-exit-node-elfldr-safety",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.18: Tailscale exit node fix and safer elfldr swap",
+    "summary": "PS5 Upload v13.1.18 fixes Tailscale connections failing when the tailnet has an exit node and prevents the elfldr swap from running while a game is open.",
+    "body": [
+      "PS5 Upload v13.1.18 by phantomptr fixes a Tailscale connectivity issue where the PS5's Tailscale could route traffic to the tailnet's exit node instead of to the user's phone or computer, causing connections from outside the home network to fail while local connections worked fine. Traffic now goes to the intended device. The release also stops the app from replacing elfldr while a game is running — previously, the swap could happen a few seconds after the helper started, and one user reported their PS5 powering off when PS5Upload launched after a game. Neither fix has been tested on a PS5 yet.",
+      "Other improvements include reliable install-from-USB marking (packages no longer miss their Installed status when the list is scanned twice quickly), and expanded Docker web page functionality — Shell, Heal home-screen metadata, Send payload, and Suspend/Resume app list reading are now accessible from the web interface. The web page also no longer shows irrelevant iPhone/Mac Local Network permission hints when running from Docker on a NAS. Available for Windows, Mac, Linux, Android, iOS, PS5 and PS4."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.18 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.18"
+      }
+    ]
+  },
+  {
+    "id": "ps5-sync-clock-v101-1360-dynamic-offset",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "PS5 Sync Clock v1.0.1: firmware 13.60 support and dynamic offset detection",
+    "summary": "PS5 Sync Clock v1.0.1 adds firmware 13.60 support, dynamic SRTC offset detection for unknown firmware versions, and a button to dump kernel data.",
+    "body": [
+      "PS5 Sync Clock v1.0.1 by Zubastic extends the CMOS clock-fix payload beyond its original firmware 11.20 target. The update adds explicit 13.60 support and a dynamic detection mode that locates the SRTC kernel offset on unknown firmware versions automatically, so the payload can attempt to fix the clock on firmware releases that weren't available when it was built.",
+      "The release also adds a button to dump kernel data for debugging. PS5 Sync Clock fixes system time after a dead CMOS battery reset — the problem that causes 0x80B50001 errors and breaks trophies and NP services. The daemon payload (sync-clock-auto.elf) corrects the clock at startup and after every wake from rest mode. Send the ELF to your payload loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Sync Clock v1.0.1 release",
+        "url": "https://github.com/Zubastic/PS5-Sync-Clock/releases/tag/v1.0.1"
+      }
+    ]
+  },
+  {
     "id": "bayo2-ps5-recomp-v010-native-4k-60fps",
     "date": "2026-12-08",
     "tag": "Port",
