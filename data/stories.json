@@ -1,5 +1,73 @@
 [
   {
+    "id": "bayo2-ps5-recomp-v010-native-4k-60fps",
+    "date": "2026-12-08",
+    "tag": "Port",
+    "title": "Bayonetta 2 PS5 Recomp: native 1440p–4K at 60 FPS via static recompilation",
+    "summary": "bayo2-ps5-recomp by Cloudiny brings Bayonetta 2 to PS5 as a native static recompilation running at up to 4K 60 FPS, with 26,000+ prewarmed shaders and an in-game settings menu.",
+    "body": [
+      "bayo2-ps5-recomp by Cloudiny is a native PlayStation 5 static recompilation of Bayonetta 2 (Nintendo Switch v1.2), built on the K0NL/B2recomp upstream. The v0.1.0 release runs at native 1440p (default), 4K or 1080p at 60 FPS without frame generation, selectable live from the in-game Sapphire & Moonlit Gold Control Deck (Touchpad + Options). It ships with 26,299 offline prewarmed SPIR-V shaders — including auto-expanded skinned vertex variants and cross-BNSH combinations — for zero shader-compile stalls across Prologue, Chapter 1 Noatun and beyond. A configurable 6-position + OFF FPS HUD (L3+R3) defaults to top-right. Cloudiny has previously released TOTK, Hyrule Warriors: Age of Imprisonment, Echoes of Wisdom and Bayonetta 3 for PS5.",
+      "The cross-platform Desktop Builder (Linux AppImage and Windows x64 WSL2 ZIP) handles everything from decrypted game files: SPIR-V shader translation, .ffpkg packaging via ShadowMountPlus, and procedural 4K BC7_UNORM cover art generation. A four-page build UI covers shaders, PS5 layout, art, and GameBanana mod integration with auto-staged DualShock 4 button prompts. The repository contains zero copyrighted files — you must supply your own legally obtained, decrypted Bayonetta 2 v1.2 exefs and romfs dump. Requires the open-source ps5-kit-v1 SDK and ShadowMountPlus for installation."
+    ],
+    "sources": [
+      {
+        "name": "bayo2-ps5-recomp on GitHub",
+        "url": "https://github.com/Cloudiny/bayo2-ps5-recomp"
+      }
+    ]
+  },
+  {
+    "id": "ps5-nexus-manager-v100-payload-dashboard",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "PS5 Nexus Manager: on-console payload management dashboard",
+    "summary": "PS5 Nexus Manager by Edigax is a flat, low-memory web dashboard that runs on the PS5 for browsing, installing and autoloading curated payloads.",
+    "body": [
+      "PS5 Nexus Manager by Edigax runs an HTTP web dashboard directly on the PS5 at port 8084, providing a flat Indigo UI for managing payloads. It connects to PS5 Nexus Mirrors — a curated catalog of 15 verified payloads — for browsing, one-click installation, updates and category filtering. The interface strips heavy box shadows and backdrop blur to stay responsive inside PS5 WebKit and mobile browsers. A visual autoload.txt builder lets you reorder startup payloads, insert delay intervals, toggle home-screen return behavior, and monitor active processes and live console logs.",
+      "The app is distributed as a standalone ps5-nexus-manager-v1.0.0.elf that you send to a jailbroken PS5 via elfldr on port 9021, or it launches automatically when running PS5 Nexus WebKit without an autoload.txt config. Once running, open the dashboard from any browser on the same network. It supports custom repository URLs alongside the built-in Nexus Mirrors catalog. Part of the PS5 Nexus ecosystem by Edigax, which also includes PS5-LiteJB and PS5Rec."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Nexus Manager on GitHub",
+        "url": "https://github.com/Edigax/PS5-Nexus-Manager"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13117-newest-first-helper-wait",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.17: newest-first file picker and safer helper updates",
+    "summary": "PS5 Upload v13.1.17 adds a newest-first sort toggle for the file picker and fixes a PS5 Pro crash caused by helper updates arriving before the old helper fully stopped.",
+    "body": [
+      "PS5 Upload v13.1.17 by phantomptr adds a sort toggle to the file picker on phone and PC — a button at the top switches between alphabetical and newest-first ordering, so recently downloaded files appear at the top. Folders stay above files and the app remembers the choice. The release also fixes a timing issue when updating the helper: the app previously sent the new helper 3 seconds after the old one dropped its connection, but on a PS5 Pro the old helper could still be stopping, causing a crash. The helper now keeps a small port open until its very end, and the app waits for it to close before sending the replacement.",
+      "Additionally, the Saves page now shows when a PS4 save was last modified. Tested on PS5 Pro, firmware 13.60. Available for Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (AppImage, .deb, .rpm, ARM), Android, iOS, and as PS5/PS4 fPKG packages."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.17 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.17"
+      }
+    ]
+  },
+  {
+    "id": "ps5-vrr-unlock-v131-frame-gen-cpu-optimization",
+    "date": "2026-12-08",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock v1.31: improved frame gen compatibility and lighter CPU usage",
+    "summary": "ps5-vrr-unlock v1.31 makes LFC cooperate better with ps5-mvfg frame generation and reduces CPU overhead by checking the display 50 times per second instead of 1,500 when the frame rate is in range.",
+    "body": [
+      "ps5-vrr-unlock v1.31 by hadobedo improves compatibility with ps5-mvfg frame generation (contributed by ziernaht). LFC now steps aside only while frame gen measures the display refresh — during game loads and after menu switches to 120 Hz — instead of pausing for the entire load. This fixes frame gen sometimes getting stuck producing only one generated frame. The improvement requires a ps5-mvfg build with the handshake (Swordpdf/ps5-mvfg#242, also by ziernaht); older ps5-mvfg builds continue to work as before.",
+      "The release also reduces CPU overhead (also by ziernaht). While the frame rate is comfortably inside the VRR range, LFC now polls the display 50 times per second instead of roughly 1,500, switching back to full speed as soon as frames slow down. The release includes CI-built binaries: vrr-on.elf to enable VRR with LFC, and vrr-probe.elf for read-only diagnostics. Send vrr-on.elf via elfldr to your jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ps5-vrr-unlock v1.31 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.31"
+      }
+    ]
+  },
+  {
     "id": "bayo3-ps5-recomp-v010-native-4k-60fps",
     "date": "2026-12-08",
     "tag": "Port",

@@ -125,6 +125,7 @@ export const SOURCES = [
   { cat: T, repo: 'slashbot28/Kinect-driver-for-PS5', name: 'Kinect Driver', about: 'Xbox 360 Kinect v1 USB driver and hand tracking bridge' },
   { cat: T, repo: 'slashbot28/Buzz-USB-drivers-for-PS5', name: 'Buzz! USB Drivers', about: 'Sony Buzz quiz controller driver and LED bridge' },
   { cat: T, repo: 'Edigax/PS5Rec', name: 'PS5Rec', about: 'Native screen and audio recorder with web dashboard' },
+  { cat: T, repo: 'Edigax/PS5-Nexus-Manager', name: 'PS5 Nexus Manager', about: 'On-console web dashboard for browsing and autoloading payloads' },
   { cat: T, repo: 'DeLFuS77/maxpack-ps5', name: 'MaxPack', about: 'Mount, install and play compressed .p5z games' },
   { cat: T, repo: 'slashbot28/PS5-Xbox360-Wireless-Receiver', name: 'Xbox 360 Wireless Receiver', about: 'Wireless Xbox 360 controller and guitar driver for PS5' },
   { cat: T, repo: 'gangouskhan/ps5-restart-dashboard', name: 'Restart Dashboard', about: 'Remote dashboard recovery payload for Payload Manager' },
@@ -295,6 +296,7 @@ export const SOURCES = [
   { cat: R, repo: 'xani02/srb2-ps5', name: 'Sonic Robo Blast 2', about: 'Doom-engine Sonic fan game, software-rendered 1080p' },
   { cat: R, repo: 'emporeoo/arkhamorigins-ps5', name: 'Batman: Arkham Origins', about: 'Xbox 360 recomp, experimental r12, bring your own disc' },
   { cat: R, repo: 'Cloudiny/bayo3-ps5-recomp', name: 'Bayonetta 3', about: 'Switch recomp, native 4K 60fps, bring your own dump' },
+  { cat: R, repo: 'Cloudiny/bayo2-ps5-recomp', name: 'Bayonetta 2', about: 'Switch recomp, native 4K 60fps, bring your own dump' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },
