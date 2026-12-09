@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1248,6 +1248,7 @@
     "elripalda/wwe13-ps5",
     "emporeoo/arkhamorigins-ps5",
     "etaHEN/etaHEN",
+    "extoverflow/ps5-remote-monitor",
     "ghost1372/PS5-Payload-Template",
     "ghostyshell/godsend-ps5",
     "Gl0ttis/ps5-disable-hdcp",

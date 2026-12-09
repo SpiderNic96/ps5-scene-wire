@@ -1,5 +1,22 @@
 [
   {
+    "id": "ps5-remote-monitor-cpu-soc-temps",
+    "date": "2026-12-09",
+    "tag": "Tool",
+    "title": "ps5-remote-monitor: live CPU and SoC temperatures over HTTP",
+    "summary": "ps5-remote-monitor by extoverflow is a payload that serves a jailbroken PS5’s CPU and SoC temperatures as JSON over HTTP, refreshed every 30 seconds.",
+    "body": [
+      "ps5-remote-monitor by extoverflow is a small payload for jailbroken PS5 consoles that runs in the background and exposes the CPU and SoC temperatures, along with the current CPU clock speed, as a JSON endpoint on port 18999. The payload samples the sensors every 30 seconds and caches the result, so HTTP requests never trigger a hardware read or block. A failed sensor read returns null rather than an error. The same developer previously released ps5-powerctl and ps5-lightgun.",
+      "The payload requires the PS5 Payload SDK to build and an ELF loader such as elfldr to launch on the console. Only one instance runs at a time, enforced by a lock file. It can be stopped via POST /stop, by creating a stop file, or by the console’s own shutdown. No files are written to the console and nothing is logged to stdout."
+    ],
+    "sources": [
+      {
+        "name": "ps5-remote-monitor on GitHub",
+        "url": "https://github.com/extoverflow/ps5-remote-monitor"
+      }
+    ]
+  },
+  {
     "id": "ps5-cleanup-v17-permission-denied-fix",
     "date": "2026-12-09",
     "tag": "Tool",

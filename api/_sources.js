@@ -144,6 +144,7 @@ export const SOURCES = [
   { cat: T, repo: 'diyforfun/Sono-PS5', name: 'Sono', about: 'Bluetooth audio streaming to headphones and speakers' },
   { cat: T, repo: 'extoverflow/ps5-lightgun', name: 'ps5-lightgun', about: 'Light gun support for RS3 Reaper and Sinden in homebrew titles' },
   { cat: T, repo: 'extoverflow/ps5-powerctl', name: 'ps5-powerctl', about: 'Restart or rest mode from a web page or HTTP API' },
+  { cat: T, repo: 'extoverflow/ps5-remote-monitor', name: 'ps5-remote-monitor', about: 'Serve CPU and SoC temperatures as JSON over HTTP' },
   { cat: T, repo: 'astkxfour/magpie', name: 'Magpie', about: 'Payload manager with auto-updates and boot autoload' },
   { cat: T, repo: 'astkxfour/pkgSnag', name: 'pkgSnag', about: 'Download files from the internet to the PS5' },
 
