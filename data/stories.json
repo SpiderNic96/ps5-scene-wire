@@ -1,5 +1,141 @@
 [
   {
+    "id": "onionhen-v100-beta4-shortcuts-smaller-payload",
+    "date": "2026-12-09",
+    "tag": "Loader",
+    "title": "OnionHEN v1.0.0-beta4: customizable controller shortcuts and 60% smaller payload",
+    "summary": "OnionHEN v1.0.0-beta4 adds customizable button combinations for opening the Toolbox, Cheats and Game Overlay, cuts the payload size from 4.16 MiB to 1.61 MiB, and refreshes icons across all menus.",
+    "body": [
+      "OnionHEN v1.0.0-beta4 by aydencharles adds a Shortcuts menu under Preferences where you can assign custom button combinations (with selectable hold duration) or the Create button to open the Toolbox, open Cheats, or toggle the Game Overlay on the fly. The OnionHEN.elf payload is over 60% smaller — down from 4.16 MiB to 1.61 MiB — and the legacy 3-second startup wait has been removed for noticeably quicker loading.",
+      "Dedicated icons now appear across the Toolbox menus, Game Overlay items and controller button options, with unified translations across all languages. The Game Overlay respects the console's display area settings and resolution changes. OnionHEN supports PS5 firmware 4.03 through 13.60 and is built on etaHEN. kstuff must be loaded separately before OnionHEN — it is no longer bundled. Download OnionHEN.elf and send it to your PS5 with your ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "OnionHEN v1.0.0-beta4 release",
+        "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta4"
+      }
+    ]
+  },
+  {
+    "id": "playden-v0140-beta2-epic-dlc-language",
+    "date": "2026-12-09",
+    "tag": "PC & Linux",
+    "title": "Playden v0.14.0-beta.2: Epic DLC, language choice and runtime kit 0.44",
+    "summary": "Playden v0.14.0-beta.2 adds DLC support and per-language downloads for Epic Games Store titles, Steam friends list invites during Online play, and runtime kit 0.44 which fixes The Outer Worlds (Epic) and gets Warhammer 40K: Space Marine Anniversary Edition past CEG.",
+    "body": [
+      "Playden v0.14.0-beta.2 by leolobato brings DLC and language choice to Epic Games Store titles. Owned DLC now installs with the game or later from Manage DLC, and games whose builds split files by language download only yours. An \"Invite to Game\" from the Steam friends list now reaches a game running in Online mode, and GOG and Epic downloads stop with a clear message when the servers cannot be reached. GTA IV now starts its own program correctly.",
+      "New runtime kit 0.44 gets Warhammer 40,000: Space Marine — Anniversary Edition past Steam's CEG check and fixes The Outer Worlds (Epic) at its main menu. Games set up with an older runtime kit show \"Runtime kit update available\" — update them from the game's page or all at once from Manage Installed Games → Runtimes. Denuvo games still need kstuff-ng loaded in place of kstuff with Steam features set to Online. Download from the in-app beta updater or the release page."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.14.0-beta.2 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.2"
+      }
+    ]
+  },
+  {
+    "id": "prospero-sk-lsfg-v015-character-fix",
+    "date": "2026-12-09",
+    "tag": "Tool",
+    "title": "Prospero-SK-LSFG v0.1.5: camera-turn character fix for frame generation",
+    "summary": "Prospero-SK-LSFG v0.1.5 fixes character flickering and cutouts on fast camera turns by compositing the player from real frames into every generated frame, costing about 0.8 ms of GPU time.",
+    "body": [
+      "Prospero-SK-LSFG v0.1.5 by sherkovpt fixes a visual issue where the player's head and hair would cut or flicker in LSFG-generated frames during fast camera turns. In every generated frame the player is now taken from the real frame, and the pixels LSFG invents around the head are checked against the real frames and replaced when they do not appear in either. A new \"Character fix\" toggle in the menu (on by default) controls the feature, which applies instantly at every render scale from 40% to 50%.",
+      "The fix uses the game's own depth and motion vectors and costs about 0.8 ms of GPU time per real frame. It is a port of ps5-mvfg's LSFG Guard (Arctco's #153), itself built on LPZ Framegen's Guard and its v1.2.1 head fix. Tested on a base PS5 on firmware 13.60 with OnionHEN and kstuff 1.15 at 4K, 120 Hz with VRR. Your existing settings and lossless.pack carry over from v0.1.4."
+    ],
+    "sources": [
+      {
+        "name": "Prospero-SK-LSFG v0.1.5 release",
+        "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.5"
+      }
+    ]
+  },
+  {
+    "id": "trofy-v0349-custom-names-web-restart",
+    "date": "2026-12-09",
+    "tag": "Tool",
+    "title": "Trofy v0.3.49: custom names for uninstalled games and smoother web updates",
+    "summary": "Trofy v0.3.49 lets you set custom display names via Trofy Web for uninstalled games that only show a Title ID, and improves in-app updates to restart the Trofy Web service without a console reboot.",
+    "body": [
+      "Trofy v0.3.49 by eudanh adds the ability to set custom names through Trofy Web for games that have been uninstalled and only show their Title ID. Previously, uninstalled games appeared as bare IDs with no way to rename them from the browser interface — now you can assign a human-readable name that persists in Trofy's database.",
+      "In-app updates now gracefully restart the background Trofy Web service without requiring a full console reboot. Earlier versions could leave the web interface unreachable after an update until the console was restarted. Send the updated payload to your PS5 with your ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "Trofy v0.3.49 release",
+        "url": "https://github.com/eudanh/Trofy/releases/tag/v0.3.49"
+      }
+    ]
+  },
+  {
+    "id": "eternal-sonata-reprise-ps5-recomp",
+    "date": "2026-12-09",
+    "tag": "Port",
+    "title": "Eternal Sonata Reprise: Xbox 360 JRPG recompiled for PS5 at 60 FPS",
+    "summary": "EternalSonataReprise-PS5 by hitagila is a native static recompilation of the Xbox 360 version of Eternal Sonata, running at 60 FPS on jailbroken PS5 through RADV Vulkan — bring your own game.",
+    "body": [
+      "EternalSonataReprise-PS5 by hitagila is a native PS5 port of Eternal Sonata, the 2007 Bandai Namco JRPG, built as a static recompilation of the Xbox 360 PAL version using the EternalSonataReprise upstream project. It runs as a real PS5 title (PPSA99979) with no Wine and no emulator layer, rendering through RADV (Mesa's Vulkan driver for PS5 by PS5_Vulkan). A frame-pacing fix wraps sceAgcSuspendPoint on a helper thread to avoid a 1.5 ms per-call block that held the game at 55–58 FPS, bringing it to a stable 60 FPS.",
+      "The repository contains no game code, data or assets — at build time the game is recompiled from your own copy of the Xbox 360 PAL default.xex, and at run time the extracted game data is read from /data/eternalsonata/360-pal on the console. Builds run in WSL (Ubuntu 24.04) or plain Ubuntu. Copy the resulting PPSA99979 folder to /data/homebrew/ and use with ShadowMountPlus. The source includes the full ReXGlue runtime SDK, PS5_Vulkan and PS5 Mesa with no submodules."
+    ],
+    "sources": [
+      {
+        "name": "EternalSonataReprise-PS5 on GitHub",
+        "url": "https://github.com/hitagila/EternalSonataReprise-PS5"
+      }
+    ]
+  },
+  {
+    "id": "ps5-twitch-ng-stream-to-twitch",
+    "date": "2026-12-09",
+    "tag": "Media",
+    "title": "twitch-ng: stream your PS5 to Twitch with no capture card",
+    "summary": "twitch-ng by Tenno6 is a PS5 payload that captures screen and game audio and streams to Twitch at 1080p 60fps over RTMPS, controlled from your phone — no PSN link, no capture card, no PC required.",
+    "body": [
+      "twitch-ng by Tenno6 lets you stream a jailbroken PS5 directly to Twitch at 1080p 59.94 FPS, H.264 at up to 6 Mbps with AAC stereo audio at 160 kbps, over encrypted RTMPS. A payload runs in the background, captures the screen and game audio, and sends them to Twitch. You control everything from a web page on your phone at port 8098: go live, stop, set the stream title and category (which can auto-follow the current game), read and send chat, and moderate with bans, timeouts, raids and shoutouts.",
+      "A \"Be right back\" screen shows automatically when you leave the game or when a game blocks capture, so viewers never see your menus. The stream key and Twitch login are stored encrypted on the PS5 and tied to the console, so a copied file is useless elsewhere. The stream reconnects automatically on network drops and survives rest mode. Tested on firmware 13.60. Send twitch-ng.elf to your PS5 with your ELF loader — it runs in the background until power off or reboot."
+    ],
+    "sources": [
+      {
+        "name": "twitch-ng on GitHub",
+        "url": "https://github.com/Tenno6/ps5-twitch-ng"
+      }
+    ]
+  },
+  {
+    "id": "eclipse-ps5-pc-streaming",
+    "date": "2026-12-09",
+    "tag": "Media",
+    "title": "Eclipse PS5: stream PC games to your PS5 at up to 4K 120 Hz",
+    "summary": "Eclipse PS5 by shad0w77-code streams games from your PC to a jailbroken PS5 at up to 4K 120 Hz with HEVC, VRR and full DualSense support, built on ProsperoLight with quick profiles, a network speedometer and a three-level overlay.",
+    "body": [
+      "Eclipse PS5 by shad0w77-code is a native PS5 homebrew app (PPSA99770) for streaming PC games to the console via Apollo/Sunshine, supporting up to 4K at 120 Hz with HEVC encoding, VRR and full DualSense features including haptics and adaptive triggers. Built on the ProsperoLight base, it adds quick profiles for switching between PC hosts and resolution/bitrate presets, a real-time UDP network speedometer that measures actual throughput between the PS5 and PC (using a companion PowerShell helper), and a three-level overlay showing codec, resolution, FPS, bitrate and network stats.",
+      "A Bitrate Advisor analyses your network test results and recommends a bitrate for your connection. The app stores its data in /data/eclipse on the console. Eclipse is the PS5 edition of the cross-platform Eclipse family (Android / Android TV). The README and interface are in Portuguese. Install the PPSA99770 folder to /data/homebrew/ and launch from the home screen. Requires a Sunshine or Apollo host on the PC side."
+    ],
+    "sources": [
+      {
+        "name": "Eclipse PS5 on GitHub",
+        "url": "https://github.com/shad0w77-code/eclipse-ps5"
+      }
+    ]
+  },
+  {
+    "id": "ps5-web-file-manager-plus-enhanced",
+    "date": "2026-12-09",
+    "tag": "Tool",
+    "title": "PS5 Web File Manager Plus: redesigned UI with search, grid view and parallel transfers",
+    "summary": "PS5 Web File Manager Enhanced Edition v1.17 by ahmed-alghazali overhauls owendswang's web file manager with a new interface, file search, grid view with game covers, folder sizes, parallel transfers, checksums, ZIP/TAR support and two-pane mode.",
+    "body": [
+      "PS5 Web File Manager Enhanced Edition v1.17 by ahmed-alghazali is a comprehensive upgrade of owendswang's PS5 Web File Manager. The redesigned interface adds file and folder search, a grid view with game cover art, folder size calculation, parallel file transfers with a background task queue, SHA-256 and MD5 checksums, ZIP and TAR archive creation and extraction, and a two-pane split mode for dragging files between directories. Selection actions let you move, copy, rename or delete multiple items at once.",
+      "The enhanced edition builds directly on the original project (based on v1.15b) and all of owendswang's design, payload and features remain intact — the enhancements are offered back to the original. Install the payload on a jailbroken PS5 and access the file manager from your browser. Licensed under GPLv3+."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Web File Manager Enhanced Edition on GitHub",
+        "url": "https://github.com/ahmed-alghazali/ps5-web-file-manager-plus"
+      }
+    ]
+  },
+  {
     "id": "revolt-ps5-v100-4k-rc-racer",
     "date": "2026-12-09",
     "tag": "Port",

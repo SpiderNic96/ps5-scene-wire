@@ -148,6 +148,7 @@ export const SOURCES = [
   { cat: T, repo: 'astkxfour/magpie', name: 'Magpie', about: 'Payload manager with auto-updates and boot autoload' },
   { cat: T, repo: 'astkxfour/pkgSnag', name: 'pkgSnag', about: 'Download files from the internet to the PS5' },
   { cat: T, repo: 'katze6628/claudepsftpconnect', name: 'claudepsftpconnect', about: 'FTP toolkit with auto-discovery and agent scripting' },
+  { cat: T, repo: 'ahmed-alghazali/ps5-web-file-manager-plus', name: 'PS5 Web File Manager Plus', about: 'Enhanced web file manager with search, grid view and parallel transfers' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },
@@ -212,6 +213,8 @@ export const SOURCES = [
   { cat: M, repo: 'ramalhoboss/XPS5', name: 'XPS5', about: 'Native X (Twitter) client for PS5' },
   { cat: M, repo: 'Valevixi/chiaki4ps5', name: 'chiaki4ps5', about: 'Remote Play from PS5 to PS5 with frame gen' },
   { cat: M, repo: 'tepaseointenso/miami-ytradio', name: 'Miami YTRadio', about: 'YouTube Music on Miami Simulator in-game radio' },
+  { cat: M, repo: 'Tenno6/ps5-twitch-ng', name: 'twitch-ng', about: 'Stream PS5 to Twitch, no capture card' },
+  { cat: M, repo: 'shad0w77-code/eclipse-ps5', name: 'Eclipse PS5', about: 'Stream PC games to PS5 via Sunshine/Apollo' },
 
   // Recomps and ports
   { cat: R, repo: 'Nazky/UnleashedRecomp-Prospero', name: 'Sonic Unleashed Recompiled', about: 'Xbox 360 recomp, bring your own copy' },
@@ -301,6 +304,7 @@ export const SOURCES = [
   { cat: R, repo: 'Cloudiny/bayo3-ps5-recomp', name: 'Bayonetta 3', about: 'Switch recomp, native 4K 60fps, bring your own dump' },
   { cat: R, repo: 'Cloudiny/bayo2-ps5-recomp', name: 'Bayonetta 2', about: 'Switch recomp, native 4K 60fps, bring your own dump' },
   { cat: R, repo: 'tibelchior/ReVolt-PS5', name: 'Re-Volt (RVGL)', about: 'RC car racer port via RVGL, 4K 60fps' },
+  { cat: R, repo: 'hitagila/EternalSonataReprise-PS5', name: 'Eternal Sonata Reprise', about: 'Xbox 360 recomp, 60fps, bring your own copy' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },
