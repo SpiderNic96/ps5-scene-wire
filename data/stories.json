@@ -1,5 +1,39 @@
 [
   {
+    "id": "revolt-ps5-v100-4k-rc-racer",
+    "date": "2026-12-09",
+    "tag": "Port",
+    "title": "ReVolt-PS5 v1.0.0: Re-Volt (1999) ported to PS5 at 4K 60 FPS",
+    "summary": "ReVolt-PS5 by tibelchior brings the 1999 RC car racer Re-Volt to jailbroken PS5 via RVGL, running at up to 4K at 60 FPS with all cars and tracks unlocked by default.",
+    "body": [
+      "ReVolt-PS5 by tibelchior is a native PS5 homebrew port of Re-Volt, the 1999 radio-controlled car racing game, built on the RVGL engine. It takes the x86-64 slice of RVGL's macOS binary, rewrites its address references for an ELF linker, and renders through GLES-PS5-GPU (tibelchior's OpenGL ES on Vulkan layer) on RADV. The default resolution is 4K (2160p) at 60 FPS, with 720p, 900p, 1080p and 1440p selectable from the video options menu. All cars and tracks are unlocked from the start via an included unlock file, though championship cups still unlock by playing. An FPS and frame-time graph toggles with L3+R3.",
+      "The release zip contains the built title but no game data — you supply the files yourself from free downloads at RVGL.org and Re-Volt I/O. Files must come from RVGL macOS version 23.1030a exactly, as the port depends on its binary layout. Copy the assembled PPSA99806 folder (about 300 MB) to /data/homebrew/ on the console. tibelchior is the developer behind GLES-PS5-GPU, Glide-PS5-GPU, Godot-PS5 and the Interstate '76 port."
+    ],
+    "sources": [
+      {
+        "name": "ReVolt-PS5 v1.0.0 release",
+        "url": "https://github.com/tibelchior/ReVolt-PS5/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "patchdl-v0314-addon-data-fix",
+    "date": "2026-12-09",
+    "tag": "Tool",
+    "title": "PatchDL v0.3.14: add-on data no longer confused with game updates",
+    "summary": "PatchDL v0.3.14 fixes a bug where games with separate add-on data (like MGS3's texture pack) could have their update confused with the add-on's, and now shows a proper message when the install drive is full.",
+    "body": [
+      "PatchDL v0.3.14 by knutwurst fixes an issue where games with add-ons that share the game's title ID — such as the High Resolution Texture Pack for Metal Gear Solid 3 — could have the add-on's version picked up as the game update. PatchDL would then download and install the add-on's package, failing to confirm the game's new version afterwards. PatchDL now identifies the game's own content ID and only offers updates for the game itself, ignoring add-on packages that happen to share the title ID.",
+      "The update also improves the error message shown when the drive the game is installed on is too full for an update. Previously, the message told the user to pick another download drive, which does not help because updates install next to the game. The /api/diag/<title id> endpoint now also lists the console's app database entries. Send patchdl_0.3.14.elf to your PS5 with your ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "PatchDL v0.3.14 release",
+        "url": "https://github.com/knutwurst/ps5-patchdl/releases/tag/v0.3.14"
+      }
+    ]
+  },
+  {
     "id": "claudepsftpconnect-ftp-toolkit",
     "date": "2026-12-09",
     "tag": "Tool",

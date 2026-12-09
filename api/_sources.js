@@ -300,6 +300,7 @@ export const SOURCES = [
   { cat: R, repo: 'emporeoo/arkhamorigins-ps5', name: 'Batman: Arkham Origins', about: 'Xbox 360 recomp, experimental r12, bring your own disc' },
   { cat: R, repo: 'Cloudiny/bayo3-ps5-recomp', name: 'Bayonetta 3', about: 'Switch recomp, native 4K 60fps, bring your own dump' },
   { cat: R, repo: 'Cloudiny/bayo2-ps5-recomp', name: 'Bayonetta 2', about: 'Switch recomp, native 4K 60fps, bring your own dump' },
+  { cat: R, repo: 'tibelchior/ReVolt-PS5', name: 'Re-Volt (RVGL)', about: 'RC car racer port via RVGL, 4K 60fps' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },
