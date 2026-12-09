@@ -147,6 +147,7 @@ export const SOURCES = [
   { cat: T, repo: 'extoverflow/ps5-remote-monitor', name: 'ps5-remote-monitor', about: 'Serve CPU and SoC temperatures as JSON over HTTP' },
   { cat: T, repo: 'astkxfour/magpie', name: 'Magpie', about: 'Payload manager with auto-updates and boot autoload' },
   { cat: T, repo: 'astkxfour/pkgSnag', name: 'pkgSnag', about: 'Download files from the internet to the PS5' },
+  { cat: T, repo: 'katze6628/claudepsftpconnect', name: 'claudepsftpconnect', about: 'FTP toolkit with auto-discovery and agent scripting' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },

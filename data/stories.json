@@ -1,5 +1,22 @@
 [
   {
+    "id": "claudepsftpconnect-ftp-toolkit",
+    "date": "2026-12-09",
+    "tag": "Tool",
+    "title": "claudepsftpconnect: FTP toolkit with auto-discovery and agent scripting",
+    "summary": "claudepsftpconnect by katze6628 is a jailbroken-PS5 FTP toolkit that auto-discovers the console on the network and can be driven by an AI agent for batch file operations.",
+    "body": [
+      "claudepsftpconnect by katze6628 is a toolkit for browsing, backing up and sending payloads to a jailbroken PS5 over FTP. A payload (ps5-ftp.elf) runs on the console and opens an FTP server on port 1337 while broadcasting a UDP beacon every two seconds on port 1338, so the PC-side client (ps5fs.py) finds the console automatically — even after an IP change on reboot. The client supports listing, uploading, downloading, pulling entire directory trees, pushing local folders and sending additional ELF payloads to elfldr on port 9021.",
+      "The project requires the PS5 Payload SDK to build the payload and assumes the console is already jailbroken with elfldr running. It has only been tested on PS5 system software 13.60 on a single CFI-2016 console. An optional agent script (ps5-agent.sh) can automate multi-step file operations from the command line. The project explicitly contains no tools for decrypting or ripping games."
+    ],
+    "sources": [
+      {
+        "name": "claudepsftpconnect on GitHub",
+        "url": "https://github.com/katze6628/claudepsftpconnect"
+      }
+    ]
+  },
+  {
     "id": "ps5-remote-monitor-cpu-soc-temps",
     "date": "2026-12-09",
     "tag": "Tool",

@@ -1196,6 +1196,15 @@
         "OnionHEN"
       ],
       "note": "Tested on base PS5 only. Requires GTA VI PPSA38500 v01.002.001."
+    },
+    "katze6628/claudepsftpconnect": {
+      "tested": [
+        "13.60"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Only tested on a single CFI-2016 console on 13.60."
     }
   },
   "unstated": [
