@@ -1,5 +1,90 @@
 [
   {
+    "id": "ps5-cleanup-v17-permission-denied-fix",
+    "date": "2026-12-09",
+    "tag": "Tool",
+    "title": "PS5 Cleanup v1.7: locked-folder fix and two new languages",
+    "summary": "PS5 Cleanup v1.7 forces open folders with unusual permissions or owners that blocked deletion in earlier versions, and adds French and Italian.",
+    "body": [
+      "PS5 Cleanup v1.7 by xXBneutzerNameXx tackles the \"Permission denied\" errors that stopped earlier versions from fully removing certain program folders. When PS5 Cleanup encounters a folder it cannot delete — not even as the folder's owner — it now takes ownership, opens the folder and deletes it in one pass. The update also recognises half-registered and shared tiles in Sony's internal list, so leftovers that only appeared in the console's database are now caught and removed. French and Italian join the existing English, German, Spanish and Portuguese translations, with the language following the console's system setting.",
+      "Three download options are available: a standalone ELF, a zip with guides and checksums, or an optional app package that installs a Media tab tile. Updating from v1.6 is automatic — loading the new ELF once upgrades both the standalone version and the installed app. The same safety rules apply: PS5 Cleanup never touches system software, drive pairing, user accounts, activation or real licences, and nothing is deleted without confirmation."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Cleanup v1.7 release",
+        "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/tag/v1.7"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13120-install-tracking-network-name",
+    "date": "2026-12-09",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.20: install progress tracking and network share naming",
+    "summary": "PS5 Upload v13.1.20 makes the Add-ons and Updates tabs track an install in progress instead of staying on \"Install\", and lets you rename games installed from a network share.",
+    "body": [
+      "PS5 Upload v13.1.20 by phantomptr fixes a UI issue where a game's Add-ons and Updates tabs kept showing \"Install\" while a package was installing and still showed the item under \"Not installed\" afterwards until the page was reloaded. Rows now show Queued, then Installing, whichever screen started the install, and when it finishes the tab re-reads the console so the item moves to \"Installed on this PS5\". The Minion page's Install from the Library for fake PS5 packages on a network share now also lets you change the name the game shows on the console, as it already could for packages stored locally.",
+      "The install tracking change has been checked in unit tests only and has not been tested on a PS5 yet. Available for Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (x64 and ARM), Android, iOS (unsigned IPA) and as on-console packages for PS5 and PS4."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.20 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.20"
+      }
+    ]
+  },
+  {
+    "id": "ghostcontrol-8bitdo-v05-dualsense-behavior",
+    "date": "2026-12-09",
+    "tag": "Tool",
+    "title": "ghostcontrol-8bitdo v0.5: ghost pad fix and DualSense-like behaviour",
+    "summary": "ghostcontrol-8bitdo v0.5 fixes the ghost pad staying alive after sign-out, removes the system-process hook, and adds Payload Manager catalog support.",
+    "body": [
+      "ghostcontrol-8bitdo v0.5 by kh-mitya fixes the ghost pad that stayed alive after a user signed out, leaving it beeping on the \"Press the PS button\" screen. The pad now disconnects with its user. Turning the pad off in the console's controller menu actually turns it off (before it vanished from the menu but kept working), and switching users on a pad via PS long-press properly releases it. The pad now behaves like a DualSense: the Xbox button powers it on, and the console decides who gets a new pad. The old ptrace hook into SceShellUI has been removed entirely (143 lines of code deleted), with the pad's owner now read from the console's controller bus instead.",
+      "A Payload Manager source has been added — paste the source URL in Payload Manager's settings and GhostControl shows in the catalog with automatic updates. New buttons on the mapping page let you save a log (capped at 1 MB per run) and kill the process. Controller profiles and settings from v0.4 carry over. Power-off, restart and rest mode now release controllers and USB cleanly, with recovery about five seconds after wake. Tested on a PS5 Slim on firmware 12.60."
+    ],
+    "sources": [
+      {
+        "name": "ghostcontrol-8bitdo v0.5 release",
+        "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/tag/v0.5"
+      }
+    ]
+  },
+  {
+    "id": "ps5-fsr-framegen-v130-compact-fps-counter",
+    "date": "2026-12-09",
+    "tag": "Tool",
+    "title": "ps5-fsr-framegen v1.3.0: compact FPS counter below the HUD",
+    "summary": "ps5-fsr-framegen v1.3.0 shrinks the FPS counter and moves it below the game's HUD bars so it no longer covers health and stamina.",
+    "body": [
+      "ps5-fsr-framegen v1.3.0 by Darkatek7 adds a compact FPS counter mode that shows a single line like \"30 → 60\" (real frames → shown frames) instead of the previous two-line display with tenths. The menu's FPS counter row now cycles through Off, Compact and Full, with Compact as the default when the counter is on. Both modes start 256 pixels from the top of the 4K frame, below the game's health, stamina and focus bars — the old box covered them. The choice is saved to the config file and an existing config works unchanged.",
+      "Frame generation itself is unchanged from v1.2.0, with the same passes, settings and adaptive GPU load modes. Tested on a PS5 Slim on firmware 13.00 in HDR at 60% render scale. The payload is installable and updatable through PS5 Payload Manager. Requires GTA VI (PPSA38500 v01.002.001) on a jailbroken PS5 — no PS5 Pro support."
+    ],
+    "sources": [
+      {
+        "name": "ps5-fsr-framegen v1.3.0 release",
+        "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v1.3.0"
+      }
+    ]
+  },
+  {
+    "id": "prospero-sk-lsfg-v014-hdr-cpu-status-bar",
+    "date": "2026-12-09",
+    "tag": "Tool",
+    "title": "Prospero-SK-LSFG v0.1.4: HDR colour fix and CPU/RAM on the status bar",
+    "summary": "Prospero-SK-LSFG v0.1.4 fixes the menu and status bar being too bright in HDR, adds CPU usage and RAM to the live status bar, and shows full XML patch descriptions.",
+    "body": [
+      "Prospero-SK-LSFG v0.1.4 by sherkovpt fixes incorrect colours in HDR mode — the menu and status bar were too bright when the game ran in HDR, and they now display correctly. CPU usage and RAM readings join the existing CPU and GPU temperature readouts on the live status bar. LSFG also starts sooner after loading into the game, reducing the wait before frame generation kicks in.",
+      "The XML patches page now shows each patch's full description, and patches that conflict with each other (such as 60 FPS and 40 FPS, or 1080p and 720p, or the Ultrawide patches) are marked with a warning. Tested on a base PS5 on firmware 13.60 with OnionHEN and kstuff 1.15 at 4K, 120 Hz with VRR. Existing settings and lossless.pack carry over from earlier versions."
+    ],
+    "sources": [
+      {
+        "name": "Prospero-SK-LSFG v0.1.4 release",
+        "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.4"
+      }
+    ]
+  },
+  {
     "id": "prospero-sk-lsfg-gta-vi-frame-gen",
     "date": "2026-12-08",
     "tag": "Tool",
