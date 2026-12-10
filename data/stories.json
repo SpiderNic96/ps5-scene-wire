@@ -1,5 +1,73 @@
 [
   {
+    "id": "twitch-ng-v720-obs-style-scenes",
+    "date": "2026-12-10",
+    "tag": "Media",
+    "title": "twitch-ng v7.2.0: OBS-style scenes built and switched from your phone",
+    "summary": "twitch-ng v7.2.0 adds a scene editor — Starting soon, Be right back, custom backgrounds and text — made and switched from the phone control page, with automatic scene triggers and improved mic separation.",
+    "body": [
+      "twitch-ng v7.2.0 by Tenno6 adds OBS-style scenes to PS5 streaming. A new scene editor on the control page (Setup → Scenes) lets you start from templates — Starting soon, Be right back, Ending, Technical difficulties — or build a blank scene with a color, gradient or photo background and draggable text. Up to 8 custom scenes plus the built-in Be right back are available, switched with buttons on the Stream tab. Each scene can play nothing, mic-only or game audio for the viewers. Automatic scene triggers show a scene when you leave the game, when capture is blocked, at stream start and before stream end.",
+      "Scenes are lightweight: the PS5 encodes each picture into video once and they use only 0.1–1.5 Mbps on stream. Mic separation is also sturdier — it now measures the actual delay between the mic mix and game audio per session instead of assuming a fixed offset, so loud talking can no longer throw it off. Tested on PS5 firmware 13.60. Send twitch-ng-nopreview.elf (or twitch-ng.elf for a Twitch preview card via your own HTTPS domain) with your ELF loader. Settings and stream keys carry over from earlier versions."
+    ],
+    "sources": [
+      {
+        "name": "twitch-ng v7.2.0 release",
+        "url": "https://github.com/Tenno6/ps5-twitch-ng/releases/tag/v7.2.0"
+      }
+    ]
+  },
+  {
+    "id": "twitch-ng-v650-youtube-simulcast-mic",
+    "date": "2026-12-10",
+    "tag": "Media",
+    "title": "twitch-ng v6.5.0: YouTube streaming, simulcast and mic commentary with ducking",
+    "summary": "twitch-ng v6.5.0 adds YouTube as a streaming destination, Twitch + YouTube simulcast from one encode, and microphone commentary with adjustable game-audio ducking — all controlled from the phone.",
+    "body": [
+      "twitch-ng v6.5.0 by Tenno6 brings YouTube streaming and dual-destination simulcast to the PS5. You can now stream to Twitch, YouTube or both at once — the payload encodes once and sends a separate connection to each service, so one failing never interrupts the other. It works with Y2JB DNS blocks by routing only the stream server lookup through an alternate DNS, leaving the YouTube app blocked on the console.",
+      "Mic commentary is new: plug in a headset (controller, USB or controller mic) and enable Include Your Mic Audio in the PS5 Create menu. Game ducking dips the game volume while you talk, with adjustable dip amount, mic volume, sensitivity and timing on the live control page, plus a mic level meter and mute button. The daemon no longer quits on dropped connections, and startup steps are logged to boot.log. Tested on PS5 firmware 13.60. This build has not been tested on a console (pre-release)."
+    ],
+    "sources": [
+      {
+        "name": "twitch-ng v6.5.0 release",
+        "url": "https://github.com/Tenno6/ps5-twitch-ng/releases/tag/v6.5.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13124-payload-tabs-nas-install",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.24: redesigned payload manager, NAS game installs and touchpad mapping",
+    "summary": "PS5 Upload v13.1.24 overhauls the payload screen into three focused tabs, adds payload downloading and versioning, NAS-based game installs through a 2.5G adapter, ghost game cleanup and touchpad swipe mapping.",
+    "body": [
+      "PS5 Upload v13.1.24 by phantomptr redesigns the payload screen into three tabs: Library (every payload grouped by purpose), On the PS5 (what is in Payload Manager and running) and Send payload (send your own file). From Library you can download any payload version including pre-releases, update with one button and roll back. Downloaded or custom payloads can be added to Payload Manager, loaded at boot and removed from the same place. The separate updates list and Running tab are gone.",
+      "On the PS5 page, games can now install from a network share through a computer or NAS running PS5Upload, so the console can use a 2.5G USB adapter for faster transfers. Games that were removed but still show as installed (from Rebuild Database or a formatted drive) are flagged at the top of the game list, and Clean Up can remove them. Play mode adds touchpad swipe mapping — up, down, left, right can each be set to a controller button or keyboard key. Play Together and phone controllers now send real touchpad input. Available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.24 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.24"
+      }
+    ]
+  },
+  {
+    "id": "patchdl-v0315-ip-port-display",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "PatchDL v0.3.15: web UI address shown on the console overview",
+    "summary": "PatchDL v0.3.15 displays the console IP address and listening port on the overview screen, so you can open the web UI from another device without waiting for the notification.",
+    "body": [
+      "PatchDL v0.3.15 by knutwurst adds the console IP address and listening port to the overview screen, letting you open the web UI from a phone or PC right away without needing to wait for the PS5 notification. On wide screens the sidebar also shows the address above the firmware readout.",
+      "PatchDL downloads official, unmodified game updates for titles already installed on your PS5. Send patchdl_0.3.15.elf to your console with your ELF loader and open the address shown in the notification or on-screen. It is not affiliated with Sony Interactive Entertainment."
+    ],
+    "sources": [
+      {
+        "name": "PatchDL v0.3.15 release",
+        "url": "https://github.com/knutwurst/ps5-patchdl/releases/tag/v0.3.15"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13123-rest-wake-gamehub-cpu-sensors",
     "date": "2026-12-10",
     "tag": "Tool",
@@ -10,7 +78,10 @@
       "New nexHEN interoperability: if PS5Upload's own installer can't start and nexHEN is running, packages are installed through nexHEN's installer instead. The kernel log now reads from nexHEN's log server when another payload holds the kernel log. The fan card warns when nexHEN also sets a fan target to avoid the two overwriting each other. The Hardware page now shows every partition of a USB drive and an M.2 SSD on Console Storage. The companion tool on port 9028 is now correctly identified as nexHEN or etaHEN. PS5 Upload is available for Windows, Mac, Linux, Android, iOS and as a PS5/PS4 package."
     ],
     "sources": [
-      { "name": "PS5 Upload v13.1.23 release", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.23" }
+      {
+        "name": "PS5 Upload v13.1.23 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.23"
+      }
     ]
   },
   {
@@ -24,7 +95,10 @@
       "This is a pre-release beta — parts of it have not been tried on a console yet, as noted in the release. The release also fixes a bug where starting MaxPack after playing a game installed from a .pkg would hang the console on firmware 13.60 with kstuff-ng 1.04. It goes with MaxPack for the PC v1.7.0-beta.2, which provides the page for the saves. Tested on a PS5 on firmware 13.60 with kstuff-ng 1.04."
     ],
     "sources": [
-      { "name": "MaxPack v1.6.0-beta.1 release", "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.6.0-beta.1" }
+      {
+        "name": "MaxPack v1.6.0-beta.1 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.6.0-beta.1"
+      }
     ]
   },
   {
@@ -38,7 +112,10 @@
       "Requested files plus a dump report are packed into a zip for direct browser download, with copies also saved to /data/ and USB if mounted. The tool exits cleanly on 'Stop Dumper' or after 10 minutes of inactivity. It supports firmware 1.00 through 14.23 and is built with the ps5-payload-sdk. Licensed under GPLv3."
     ],
     "sources": [
-      { "name": "ps5-dev-dumper on GitHub", "url": "https://github.com/geodox/ps5-dev-dumper" }
+      {
+        "name": "ps5-dev-dumper on GitHub",
+        "url": "https://github.com/geodox/ps5-dev-dumper"
+      }
     ]
   },
   {
@@ -52,8 +129,14 @@
       "v13.1.22 is a follow-up hotfix released the same day. PS5 Upload is available for Windows, Mac, Linux, Android, and iOS (via AltStore or Sideloadly), with PS5Upload Play available as a PS5 or PS4 package. The PS5 payload is installable from ProsperoStore or directly from PS5Upload."
     ],
     "sources": [
-      { "name": "PS5 Upload v13.1.22 release", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.22" },
-      { "name": "PS5 Upload v13.1.21 release", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.21" }
+      {
+        "name": "PS5 Upload v13.1.22 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.22"
+      },
+      {
+        "name": "PS5 Upload v13.1.21 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.21"
+      }
     ]
   },
   {
@@ -67,8 +150,14 @@
       "v0.1.7 cuts about 0.5 ms more GPU time per real frame by no longer flushing the GPU's entire L2 cache after each motion pass — cache write-back now happens only at the start and end of each frame's work (about 0.81 ms, down from 1.09 ms). The character fix now searches only the middle half of the screen, cutting its cost to about 0.5 ms (down from 0.75 ms). Closing the menu is cleaner: the panel leaves the screen a moment before frame generation resumes, so no trace of it blends into the first generated frame. New optional tester switches in /data/lpz/switches/ include GPU profiling and a configurable character-fix window. Tested on a base PS5 on firmware 13.60 with OnionHEN and kstuff 1.15 at 4K, 120 Hz with VRR."
     ],
     "sources": [
-      { "name": "Prospero-SK-LSFG v0.1.7 release", "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.7" },
-      { "name": "Prospero-SK-LSFG v0.1.6 release", "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.6" }
+      {
+        "name": "Prospero-SK-LSFG v0.1.7 release",
+        "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.7"
+      },
+      {
+        "name": "Prospero-SK-LSFG v0.1.6 release",
+        "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.6"
+      }
     ]
   },
   {
@@ -82,7 +171,10 @@
       "The release includes vrr-on.elf (turns VRR on until reboot, with LFC) and vrr-probe.elf (read-only: checks firmware and writes /data/vrr-probe.txt for diagnostics). Requires a jailbroken PS5 with a FreeSync or HDMI 2.1 VRR compatible display."
     ],
     "sources": [
-      { "name": "ps5-vrr-unlock v1.3.2 release", "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.3.2" }
+      {
+        "name": "ps5-vrr-unlock v1.3.2 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.3.2"
+      }
     ]
   },
   {
@@ -96,7 +188,10 @@
       "FruityFish can be installed from FruitBasket (Get Apps) or by sending fruityfish.elf to port 9021 each time you start the game — the payload method gives you the radio without the phone app. Requires a jailbroken PS5 running GTA VI and a Jellyfin server on your local network. Based on mastersword64's GTA6-FM radio research. Licensed under GPL-3.0."
     ],
     "sources": [
-      { "name": "FruityFish on GitHub", "url": "https://github.com/hadobedo/FruityFish" }
+      {
+        "name": "FruityFish on GitHub",
+        "url": "https://github.com/hadobedo/FruityFish"
+      }
     ]
   },
   {
@@ -110,7 +205,10 @@
       "Available as an XML patch (recommended for use with ps-patch-system or similar patch loaders — survives game restarts and can be toggled) or as a standalone ELF payload sent to the running game. Requires GTA VI version 01.002.001 (PPSA38500) on a jailbroken PS5 with elfldr. All addresses are fixed to this game version. Tested driving with both turn directions working correctly."
     ],
     "sources": [
-      { "name": "gta6-blinker on GitHub", "url": "https://github.com/haki6661/gta6-blinker" }
+      {
+        "name": "gta6-blinker on GitHub",
+        "url": "https://github.com/haki6661/gta6-blinker"
+      }
     ]
   },
   {
