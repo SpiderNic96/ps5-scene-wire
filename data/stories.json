@@ -1,5 +1,47 @@
 [
   {
+    "id": "ps5upload-v13123-rest-wake-gamehub-cpu-sensors",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.23: rest-mode persistence, Game Hub launch, CPU sensors and nexHEN interop",
+    "summary": "PS5 Upload v13.1.23 keeps the helper reachable after the PS5 wakes from rest, adds Game Hub and CPU-usage readouts, and works alongside nexHEN for installs, kernel logs and fan control.",
+    "body": [
+      "PS5 Upload v13.1.23 by phantomptr brings a wide set of improvements. The PS5 helper now stays findable after the console wakes from rest mode — it reopens the port the app uses, so the app no longer mistakes a running helper for a stopped one. A game's page in the app now has a 'Game Hub on PS5' button that opens the game's page on the TV. When a PS5 game or update finishes installing, the console shows an 'Installed' notice with an Open button that launches the game. Hardware sensors can now show CPU usage, calculated from idle time across each core. Pairing now asks before turning on Remote Play if it was switched off. The rooms hub also answers at ps5hub.phantomptr.com as an official alias. Tested on a PS5 Pro on firmware 13.60.",
+      "New nexHEN interoperability: if PS5Upload's own installer can't start and nexHEN is running, packages are installed through nexHEN's installer instead. The kernel log now reads from nexHEN's log server when another payload holds the kernel log. The fan card warns when nexHEN also sets a fan target to avoid the two overwriting each other. The Hardware page now shows every partition of a USB drive and an M.2 SSD on Console Storage. The companion tool on port 9028 is now correctly identified as nexHEN or etaHEN. PS5 Upload is available for Windows, Mac, Linux, Android, iOS and as a PS5/PS4 package."
+    ],
+    "sources": [
+      { "name": "PS5 Upload v13.1.23 release", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.23" }
+    ]
+  },
+  {
+    "id": "maxpack-v160-beta1-save-management",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "MaxPack v1.6.0-beta.1: save backup, restore, cross-region transfer and console-to-console",
+    "summary": "MaxPack v1.6.0-beta.1 adds save management — backup, restore with undo, cross-region saves and transfer to a second PS5 without a jailbreak. It also fixes a hang after playing a .pkg game on firmware 13.60.",
+    "body": [
+      "MaxPack for the console v1.6.0-beta.1 by DeLFuS77 adds full save management. MaxPack now lists the saves of each user (PS5 and PS4 games), creates backups, restores them and keeps what a restore overwrites so it can be undone. A backup made for one user can be restored into the same game in another region (different title ID). The 'Transfer to another console' feature provides what MaxPack for the PC needs to send a save to a PS5 that has no jailbreak, using Sony's Data Transfer. The game list shows names, regions and icons, even for games that are no longer installed.",
+      "This is a pre-release beta — parts of it have not been tried on a console yet, as noted in the release. The release also fixes a bug where starting MaxPack after playing a game installed from a .pkg would hang the console on firmware 13.60 with kstuff-ng 1.04. It goes with MaxPack for the PC v1.7.0-beta.2, which provides the page for the saves. Tested on a PS5 on firmware 13.60 with kstuff-ng 1.04."
+    ],
+    "sources": [
+      { "name": "MaxPack v1.6.0-beta.1 release", "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.6.0-beta.1" }
+    ]
+  },
+  {
+    "id": "ps5-dev-dumper-on-console-file-dumper",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "ps5-dev-dumper: interactive on-console file dumper for homebrew development",
+    "summary": "ps5-dev-dumper is a standalone PS5 payload that serves a web UI for dumping specific files, decrypting SELF/SPRX binaries and reading Hermes bytecode — aimed at homebrew developers and firmware porters on FW 1.00–14.23.",
+    "body": [
+      "ps5-dev-dumper by geodox is a new tool for PS5 homebrew development and firmware porting. It runs directly on the PS5 as an ELF payload (sent via elfldr on port 9021) and serves a local web UI at port 8097 — no PC tools required beyond a browser. A developer generates a 'dump code' listing the exact file paths to collect; the tester pastes the code, reviews the file list and confirms before anything is copied. The tool decrypts SELF and SPRX binaries in memory via the kernel MAP_SELF pager, copies plain files as-is, and supports reading live Hermes bytecode from SceShellUI.",
+      "Requested files plus a dump report are packed into a zip for direct browser download, with copies also saved to /data/ and USB if mounted. The tool exits cleanly on 'Stop Dumper' or after 10 minutes of inactivity. It supports firmware 1.00 through 14.23 and is built with the ps5-payload-sdk. Licensed under GPLv3."
+    ],
+    "sources": [
+      { "name": "ps5-dev-dumper on GitHub", "url": "https://github.com/geodox/ps5-dev-dumper" }
+    ]
+  },
+  {
     "id": "ps5upload-v13122-trophy-exfat-save-fixes",
     "date": "2026-12-10",
     "tag": "Tool",

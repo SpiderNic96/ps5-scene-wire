@@ -52,6 +52,7 @@ export const SOURCES = [
   { cat: T, repo: 'VenezuelanBiggie24/MacheteSVG-PS5-Save-Manager', name: 'MacheteSVG', about: 'Save manager' },
   { cat: T, repo: 'LightningMods/Itemzflow', name: 'Itemzflow', about: 'Game launcher and manager' },
   { cat: T, repo: 'ps5-payload-dev/ftpsrv', name: 'ftpsrv', about: 'FTP server on port 2121' },
+  { cat: T, repo: 'geodox/ps5-dev-dumper', name: 'ps5-dev-dumper', about: 'Interactive on-console file dumper for homebrew development' },
   { cat: T, repo: 'ps5-payload-dev/websrv', name: 'websrv', about: 'Web server on port 8080' },
   { cat: T, repo: 'ps5-payload-dev/sdk', name: 'PS5 Payload SDK', about: 'Toolchain for payloads' },
   { cat: T, repo: 'notmaj0r/ProsperoMgr', name: 'ProsperoMgr', about: 'Web-based all-in-one manager, port 7070' },
