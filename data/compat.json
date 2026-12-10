@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1210,6 +1210,15 @@
       "tested": [
         "13.60"
       ]
+    },
+    "haki6661/gta6-blinker": {
+      "tested": [
+        "9.60"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Fixed to GTA VI v01.002.001 only"
     }
   },
   "unstated": [
@@ -1314,6 +1323,7 @@
     "griches/PS5_MarioGalaxy",
     "griches/PS5_Quake3e",
     "griches/PS5_SwitchWaker",
+    "hadobedo/FruityFish",
     "hitagila/EternalSonataReprise-PS5",
     "hollamhide/hollamhide.github.io",
     "itsPLK/ps5-payload-manager",

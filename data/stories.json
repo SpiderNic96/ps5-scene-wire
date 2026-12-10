@@ -1,5 +1,77 @@
 [
   {
+    "id": "ps5upload-v13122-trophy-exfat-save-fixes",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.21–v13.1.22: PS4 trophy fix, exFAT upload repair and save-backup deduplication",
+    "summary": "PS5 Upload v13.1.21 fixes PS4 games with trophies made in Workshop that stopped at start, repairs uploads over 1 GiB to exFAT USB drives, and stops automatic save backups from copying unchanged saves repeatedly. v13.1.22 is a follow-up hotfix.",
+    "body": [
+      "PS5 Upload v13.1.21 by phantomptr fixes three issues. PS4 games with trophies made with Workshop's PS4 fake-package builder now start again: the packages installed but stopped at launch with error NP-103284-8 because the trophy files were not in the location the console expects; the package now carries them there. Uploads of 1 GiB or more to an exFAT USB drive no longer fail after a few seconds — a failed reopen of the new file no longer stops the upload, and a failed attempt no longer leaves a full-size file behind that blocks the next one. Automatic save backups stop copying the same saves over and over: a save that no game had touched could be backed up again at every pass (every few minutes), and this is now prevented. Tested on a PS5 Pro on firmware 13.60.",
+      "v13.1.22 is a follow-up hotfix released the same day. PS5 Upload is available for Windows, Mac, Linux, Android, and iOS (via AltStore or Sideloadly), with PS5Upload Play available as a PS5 or PS4 package. The PS5 payload is installable from ProsperoStore or directly from PS5Upload."
+    ],
+    "sources": [
+      { "name": "PS5 Upload v13.1.22 release", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.22" },
+      { "name": "PS5 Upload v13.1.21 release", "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.21" }
+    ]
+  },
+  {
+    "id": "prospero-sk-lsfg-v017-gpu-lighter-explosion-fix",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "Prospero-SK-LSFG v0.1.6–v0.1.7: lighter GPU cost and character fix through explosions",
+    "summary": "Prospero-SK-LSFG v0.1.6 keeps the character fix working through explosions, fire and smoke, and v0.1.7 cuts about 0.5 ms of GPU time per frame by optimising L2 cache flushes and narrowing the character-fix search window.",
+    "body": [
+      "Prospero-SK-LSFG v0.1.6 by sherkovpt fixes the character fix dropping out during explosions, fire and smoke. An explosion breaks the game's motion vectors over much of the screen, which made the fix stop and the player's head cut again. Broken vectors are now replaced — the background gets the screen's mean good motion, the player gets none (since the camera follows the player) — so the fix keeps working. The character fix is lighter at about 0.6 ms of GPU time per real frame (down from 0.8 ms), and when toggled off its passes leave the GPU's work list entirely. The status bar is now a 48-pixel see-through bar at the top centre, only as wide as its text, so it no longer covers the game's health bar.",
+      "v0.1.7 cuts about 0.5 ms more GPU time per real frame by no longer flushing the GPU's entire L2 cache after each motion pass — cache write-back now happens only at the start and end of each frame's work (about 0.81 ms, down from 1.09 ms). The character fix now searches only the middle half of the screen, cutting its cost to about 0.5 ms (down from 0.75 ms). Closing the menu is cleaner: the panel leaves the screen a moment before frame generation resumes, so no trace of it blends into the first generated frame. New optional tester switches in /data/lpz/switches/ include GPU profiling and a configurable character-fix window. Tested on a base PS5 on firmware 13.60 with OnionHEN and kstuff 1.15 at 4K, 120 Hz with VRR."
+    ],
+    "sources": [
+      { "name": "Prospero-SK-LSFG v0.1.7 release", "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.7" },
+      { "name": "Prospero-SK-LSFG v0.1.6 release", "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.6" }
+    ]
+  },
+  {
+    "id": "ps5-vrr-unlock-v132-frame-gen-tearing-fix",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock v1.3.2: no more tearing with frame generation pauses",
+    "summary": "ps5-vrr-unlock v1.3.2 fixes tearing that happened when ps5-mvfg frame generation paused briefly for menus, maps or loading screens — LFC now waits three seconds before switching refresh rates.",
+    "body": [
+      "ps5-vrr-unlock v1.3.2 by hadobedo fixes screen tearing that occurred with ps5-mvfg frame generation. Short pauses in frame gen — opening a menu, the map, or hitting a loading screen — no longer make LFC (low framerate compensation) lock the refresh rate, which previously stalled or tore parts of the screen. LFC now waits three seconds, stays on the game's plane, and logs each switch with its timestamp to /data/vrr-lfcd.txt for debugging.",
+      "The release includes vrr-on.elf (turns VRR on until reboot, with LFC) and vrr-probe.elf (read-only: checks firmware and writes /data/vrr-probe.txt for diagnostics). Requires a jailbroken PS5 with a FreeSync or HDMI 2.1 VRR compatible display."
+    ],
+    "sources": [
+      { "name": "ps5-vrr-unlock v1.3.2 release", "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.3.2" }
+    ]
+  },
+  {
+    "id": "fruityfish-jellyfin-gta6-radio",
+    "date": "2026-12-10",
+    "tag": "Media",
+    "title": "FruityFish: your Jellyfin music on GTA VI's car radio",
+    "summary": "FruityFish by hadobedo adds a custom radio station to GTA VI on a jailbroken PS5, streaming your Jellyfin music library with album art on the radio wheel and a companion phone app.",
+    "body": [
+      "FruityFish by hadobedo (the developer of ps5-vrr-unlock) adds your Jellyfin music library as its own station on the GTA VI radio wheel, complete with album art. Point it at your Jellyfin server by putting the URL and API key in /data/fruityfish/jellyfin.txt on the PS5 over FTP, then get in a car and tune to FruityFish. R2/L2 skip tracks and L3 shuffles. The radio station joins about a minute after the game starts. It also comes with a companion phone app for FruitBasket showing now playing, up next, your library and a home screen widget.",
+      "FruityFish can be installed from FruitBasket (Get Apps) or by sending fruityfish.elf to port 9021 each time you start the game — the payload method gives you the radio without the phone app. Requires a jailbroken PS5 running GTA VI and a Jellyfin server on your local network. Based on mastersword64's GTA6-FM radio research. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      { "name": "FruityFish on GitHub", "url": "https://github.com/hadobedo/FruityFish" }
+    ]
+  },
+  {
+    "id": "gta6-blinker-turn-signals",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "gta6-blinker: automatic turn signals that follow GTA VI's navigation",
+    "summary": "gta6-blinker by haki6661 makes your vehicle's indicators follow the in-game navigation in GTA VI on a jailbroken PS5 — no button press needed, using the game's own indicator function.",
+    "body": [
+      "gta6-blinker by haki6661 is a small mod for GTA VI on a jailbroken PS5 that automatically activates the vehicle's turn signal when the navigation says to turn left or right. The mod reads the navigation display and switches the indicator through the same in-game function GTA VI uses for it, so no button press or external automation is needed. After installation no running payload is required — the mod hangs in the game and works on its own until GTA VI is closed.",
+      "Available as an XML patch (recommended for use with ps-patch-system or similar patch loaders — survives game restarts and can be toggled) or as a standalone ELF payload sent to the running game. Requires GTA VI version 01.002.001 (PPSA38500) on a jailbroken PS5 with elfldr. All addresses are fixed to this game version. Tested driving with both turn directions working correctly."
+    ],
+    "sources": [
+      { "name": "gta6-blinker on GitHub", "url": "https://github.com/haki6661/gta6-blinker" }
+    ]
+  },
+  {
     "id": "onionhen-v100-beta4-shortcuts-smaller-payload",
     "date": "2026-12-09",
     "tag": "Loader",

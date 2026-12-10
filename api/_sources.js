@@ -149,6 +149,7 @@ export const SOURCES = [
   { cat: T, repo: 'astkxfour/pkgSnag', name: 'pkgSnag', about: 'Download files from the internet to the PS5' },
   { cat: T, repo: 'katze6628/claudepsftpconnect', name: 'claudepsftpconnect', about: 'FTP toolkit with auto-discovery and agent scripting' },
   { cat: T, repo: 'ahmed-alghazali/ps5-web-file-manager-plus', name: 'PS5 Web File Manager Plus', about: 'Enhanced web file manager with search, grid view and parallel transfers' },
+  { cat: T, repo: 'haki6661/gta6-blinker', name: 'gta6-blinker', about: 'Automatic turn signals that follow GTA VI navigation' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },
@@ -215,6 +216,7 @@ export const SOURCES = [
   { cat: M, repo: 'tepaseointenso/miami-ytradio', name: 'Miami YTRadio', about: 'YouTube Music on Miami Simulator in-game radio' },
   { cat: M, repo: 'Tenno6/ps5-twitch-ng', name: 'twitch-ng', about: 'Stream PS5 to Twitch, no capture card' },
   { cat: M, repo: 'shad0w77-code/eclipse-ps5', name: 'Eclipse PS5', about: 'Stream PC games to PS5 via Sunshine/Apollo' },
+  { cat: M, repo: 'hadobedo/FruityFish', name: 'FruityFish', about: 'Jellyfin music on GTA VI car radio' },
 
   // Recomps and ports
   { cat: R, repo: 'Nazky/UnleashedRecomp-Prospero', name: 'Sonic Unleashed Recompiled', about: 'Xbox 360 recomp, bring your own copy' },
