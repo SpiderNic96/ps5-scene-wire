@@ -40,6 +40,7 @@ export const SOURCES = [
   { cat: J, repo: 'logicalpeyote777/ps5-14.00-jailbreak-research', name: 'PS5 14.00 Jailbreak Research', about: 'Open research toward 14.00 jailbreak via User Guide browser' },
   { cat: J, repo: 'devopscodepro/ps5-jailbreak-14.00-research', name: 'PS5 14.00 Research (devopscodepro)', about: 'Independent 14.00 research with kernel KASLR leak' },
   { cat: J, repo: 'B4ckd0orl/PADRINO-FPKG', name: 'PADRINO FPKG', about: 'All-in-one HEN with fPKG installer, cheats and toolbox' },
+  { cat: J, repo: 'EzioRamesha/MaxHEN', name: 'MaxHEN', about: 'Unified PS5 and PS4 HEN with WebUI Studio' },
 
   // Managers and tools
   { cat: T, repo: 'itsPLK/ps5-payload-manager', name: 'Payload Manager', about: 'Web dashboard for payloads and autoload' },
@@ -311,6 +312,9 @@ export const SOURCES = [
   { cat: R, repo: 'Cloudiny/bayo2-ps5-recomp', name: 'Bayonetta 2', about: 'Switch recomp, native 4K 60fps, bring your own dump' },
   { cat: R, repo: 'tibelchior/ReVolt-PS5', name: 'Re-Volt (RVGL)', about: 'RC car racer port via RVGL, 4K 60fps' },
   { cat: R, repo: 'hitagila/EternalSonataReprise-PS5', name: 'Eternal Sonata Reprise', about: 'Xbox 360 recomp, 60fps, bring your own copy' },
+  { cat: R, repo: 'Stormy-Dev/openmcm2-ps5', name: 'OpenMCM2 for PS5', about: 'Motocross Madness 2 engine, native 4K 120Hz' },
+  { cat: R, repo: 'hitagila/MarathonRecomp-PS5', name: 'MarathonRecomp PS5', about: 'Sonic 06 recomp, 1440p 60fps, bring your own copy' },
+  { cat: R, repo: 'OdobGames/roblox-ps5', name: 'Roblox PS5', about: 'Android client via Hydroid loader, bring your own APK' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },

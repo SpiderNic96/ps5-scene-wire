@@ -1240,6 +1240,15 @@
       "tested": [
         "13.60"
       ]
+    },
+    "Stormy-Dev/openmcm2-ps5": {
+      "tested": [
+        "13.60"
+      ],
+      "needs": [
+        "ShadowMountPlus"
+      ],
+      "note": "Motocross Madness 2 engine. Needs game files or free demo."
     }
   },
   "unstated": [
@@ -1260,6 +1269,7 @@
     "EchoStretch/kstuff",
     "EchoStretch/kstuff-lite",
     "Edigax/PS5-Nexus-Manager",
+    "EzioRamesha/MaxHEN",
     "Gl0ttis/ps5-disable-hdcp",
     "ItsJokerZz/BetterLAN-Client",
     "JJBurtenshaw/OutRunners-PS5",
@@ -1283,6 +1293,7 @@
     "MisterTemaki/snes9xPS5",
     "Nazky/UnleashedRecomp-Prospero",
     "NotSoTypicalGamer/ShadowPKG",
+    "OdobGames/roblox-ps5",
     "Richie133/fceuxs5",
     "Rufidj/MKW-RECOMP-PS5",
     "Starter-ps5/Common-FPS-for-PS5",
@@ -1347,6 +1358,7 @@
     "griches/PS5_SwitchWaker",
     "hadobedo/FruityFish",
     "hitagila/EternalSonataReprise-PS5",
+    "hitagila/MarathonRecomp-PS5",
     "hollamhide/hollamhide.github.io",
     "itsPLK/ps5-payload-manager",
     "jpemendonca/BlueBird",

@@ -1,5 +1,200 @@
 [
   {
+    "id": "prospero-sk-lsfg-v0111-aurora-glass-menu",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "Prospero-SK-LSFG v0.1.9–v0.1.11: HUD from the real frame, picture controls and aurora glass menu",
+    "summary": "Three rapid releases bring UI-aware frame generation that stops the minimap and subtitles wobbling, a Picture page with sharpness and colour toggles, and a frosted-glass settings menu with live stats.",
+    "body": [
+      "Prospero-SK-LSFG v0.1.9 adds HUD-aware frame generation for GTA VI. The payload now finds the game's 4K UI layer by its descriptor and runs five compute passes to build a 1-bit mask of 4×4 blocks. In generated frames, the real frame's HUD pixels are copied over wherever the mask has UI, eliminating the wobble and ghosting on the minimap, text and subtitles. The same release adds camera-cut detection: 16-bin colour histograms of two real frames distinguish a cut from normal motion, and on a cut the generated frame shows the previous real frame instead of a blend of two shots. v0.1.10 extends this by leaving the HUD out of the sharpening and colour pass entirely, so text and markers keep their own colours with no sharpening halo, and adds a Picture page to the menu with sharpness, colour, HUD mask and camera-cut toggles that take effect instantly.",
+      "v0.1.11 redesigns the settings menu as frosted glass with aurora lighting: the game behind the panel is dimmed, desaturated and tinted with grain, and each row is a card with toggle switches and pill values. The header shows real FPS, displayed FPS and HDR/SDR. A new tools/menu_preview.py script renders the menu on the CPU via Mesa lavapipe so it can be previewed without a PS5. All three versions are tested on a base PS5 on firmware 13.60 with OnionHEN and kstuff 1.15 at 4K 120 Hz with VRR. Existing settings and lossless.pack carry over."
+    ],
+    "sources": [
+      {
+        "name": "Prospero-SK-LSFG v0.1.11 release",
+        "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.11"
+      },
+      {
+        "name": "v0.1.10 release",
+        "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.10"
+      },
+      {
+        "name": "v0.1.9 release",
+        "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.9"
+      }
+    ]
+  },
+  {
+    "id": "onionhen-v100-beta5-kstuff-grace-cheats",
+    "date": "2026-12-10",
+    "tag": "Exploit",
+    "title": "OnionHEN v1.0.0-beta5: kstuff grace period, broader cheats and Remote Play reconnect fix",
+    "summary": "OnionHEN beta5 waits up to 30 seconds for kstuff to finish loading, fixes cheats that were skipped on firmware 13.60, and restores Remote Play reconnection without a reboot.",
+    "body": [
+      "OnionHEN v1.0.0-beta5 adds a 30-second startup grace period for kstuff so that slower setups can finish loading before OnionHEN gives up. Cheat compatibility is broadened: overlapping entries, master codes in any language and large cheat codes up to 64 KiB now apply correctly. Cheats that depend on additional game modules load correctly on firmware 13.60. XML game patches that keep entries in StartUP blocks now appear in the Game Patches menu.",
+      "A crash when toggling the Game Overlay in PS4 backward-compatible games is fixed, the Force 120 Hz output hooks are more reliable, and a regression from beta3 where Chiaki and PS Remote Play could not reconnect after a disconnect is resolved — reconnecting no longer requires a console restart. The READMEs are rewritten and split into separate Usage and Configuration guides in English and Simplified Chinese. Supports PS5 firmware 4.03–13.60."
+    ],
+    "sources": [
+      {
+        "name": "OnionHEN v1.0.0-beta5 release",
+        "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta5"
+      }
+    ]
+  },
+  {
+    "id": "miami-ytradio-v106-radio-station-behavior",
+    "date": "2026-12-10",
+    "tag": "Media",
+    "title": "Miami YTRadio v1.0.6: real radio station behavior, GTA classic stations and Like button",
+    "summary": "The GTA VI radio mod now plays continuously like a real station — tune back in and the song has moved on. A new GTA Radios tab streams Vice City, San Andreas, IV and V stations with DJs and ads from YouTube.",
+    "body": [
+      "Miami YTRadio v1.0.6 reworks the mod to behave like a real radio station: music keeps playing when you leave the car, so tuning back in after ten minutes picks up where the station is, not where you left it. Pausing the game pauses the music. The radio wheel icon now updates to show the cover art of the current playlist or the GTA station picture. A new GTA Radios tab on the web page plays full radio stations from GTA Vice City, San Andreas, IV and V — including their DJs and ads — from long YouTube recordings. The wheel and page show the actual song playing inside the station at each moment.",
+      "Holding R2/L2 now works on personal playlists too, cycling between YouTube playlists just like GTA stations. Next/previous on the web page navigates songs within a station instead of jumping to another one, and the queue lists the station's songs with upcoming stations below. Hold □ Square on the wheel or tap the heart on the page to add a song to your Liked Music. Requires GTA VI (PPSA38500) on a jailbroken PS5 with kstuff."
+    ],
+    "sources": [
+      {
+        "name": "Miami YTRadio v1.0.6 release",
+        "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v1.0.6"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13125-phone-touchpad-payload-rollback",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.25: phone as touchpad and keyboard, payload rollback fix",
+    "summary": "PS5 Upload turns your phone or tablet into a touchpad and keyboard for the PS5 without streaming video, and fixes rolling back .bin payloads like etaHEN.",
+    "body": [
+      "PS5 Upload v13.1.25 adds a Touchpad & Keyboard mode in the phone or tablet app under Play: the screen becomes a touchpad with a keyboard for a PS5 you are watching on its own TV, with no video stream involved. It works in games and apps that accept mouse or keyboard input. The phone keyboard now includes Esc, Tab, Ctrl, Alt, Shift, arrow keys and F1–F12. This feature has not been tested on a console yet.",
+      "Payload management gets several fixes: rolling back payloads that come as a .bin file (such as etaHEN) now works correctly, a slow download no longer blocks rolling back or deleting another payload, and choosing a different file from a release no longer shows a false 'Update available' badge. PS5 Upload is available for Windows, Mac, Linux, Android and iOS, with a PS5 and PS4 package for on-console use."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.25 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.25"
+      }
+    ]
+  },
+  {
+    "id": "longshot-oberon-v320-ending-textures-macos",
+    "date": "2026-12-10",
+    "tag": "Port",
+    "title": "Longshot Oberon v3.2.0: working ending, sharper textures and macOS builder",
+    "summary": "The PS5 Ocarina of Time port fixes 'The End' screen and Epona's cutscene, raises max texture size to 1536 texels, ports Longshot 4.1 texture and memory improvements, and adds a community macOS builder.",
+    "body": [
+      "Longshot Oberon v3.2.0 fixes the game's ending: 'The End' plays again and Epona's cutscene at Lon Lon Ranch is restored. Textures are sharper, with the largest texture side raised from 1024 to 1536 texels (set via RX_VK_TEX_MAX_DIM in longshot_env.txt). The release ports Longshot 4.1 texture and memory improvements and adds a community-contributed macOS builder for Apple Silicon alongside the existing Linux/WSL and Windows builders.",
+      "Updating from v3.1.0 requires replacing longshot_env.txt with the shipped 3.2.0 version (or adding HOS_PS5_CPU=0 to your existing one). Keep your cache/ folder: the shader stamp is pinned, so only the ~2,300 grass shaders are re-translated on first encounter, causing brief stalls in grassy areas like Kokiri Forest and Hyrule Field the first time. Those stalls don't recur. The cache also grows by about 1.2 GB. Build from a fresh unzip of the release."
+    ],
+    "sources": [
+      {
+        "name": "Longshot Oberon v3.2.0 release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.2.0"
+      }
+    ]
+  },
+  {
+    "id": "gta6-blinker-v124-paused-game-wait",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "gta6-blinker v1.2.4: waits for a paused game instead of refusing",
+    "summary": "The GTA VI turn signal payload now detects a paused game and waits up to two minutes instead of exiting with an error, so it can finally be loaded from Payload Manager on the console itself.",
+    "body": [
+      "gta6-blinker v1.2.4 fixes a problem that prevented loading the payload from Payload Manager on the console: while Payload Manager is on screen the game is in the background and its millisecond counter stands still, which the payload previously misread as a wrong game version. The payload now distinguishes a paused counter from a broken one — if the counter stands still it shows 'waiting for the game to run' and waits up to two minutes, hooking as soon as the game resumes.",
+      "A counter that moves but not at the expected rate is still refused. The XML patch and the read-only diagnostic payloads are unchanged from v1.2.3. The new waiting path itself has not yet been tested on a console; the first start from Payload Manager will be that test. Requires GTA VI (PPSA38500) on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "gta6-blinker v1.2.4 release",
+        "url": "https://github.com/haki6661/gta6-blinker/releases/tag/v1.2.4"
+      }
+    ]
+  },
+  {
+    "id": "playpod-v100-beta2-one-file-setup",
+    "date": "2026-12-10",
+    "tag": "Media",
+    "title": "PlayPod v1.0.0-beta.2: one-file setup, no computer needed",
+    "summary": "PlayPod's setup is now a single ELF file and an on-screen keyboard — enter your PC or NAS details directly on the PS5 with no computer required.",
+    "body": [
+      "PlayPod v1.0.0-beta.2 simplifies setup to one file: download playpod.elf, launch it with your payload launcher, and follow the install steps on the console. The on-screen keyboard lets you enter your PC or NAS details directly on the PS5. An address that doesn't respond no longer stalls the player.",
+      "To update from beta.1, restart the PS5 and launch the new playpod.elf. PlayPod streams music from a PC or NAS over SMB, plays from USB and internal storage, runs in the background over games, and turns your phone into a remote via QR code. Beta, tested on one PS5 on firmware 13.60."
+    ],
+    "sources": [
+      {
+        "name": "PlayPod v1.0.0-beta.2 release",
+        "url": "https://github.com/manchildtechnologies-ui/PlayPod/releases/tag/v1.0.0-beta.2"
+      }
+    ]
+  },
+  {
+    "id": "openmcm2-ps5-motocross-madness-2",
+    "date": "2026-12-10",
+    "tag": "Port",
+    "title": "OpenMCM2 for PS5: Motocross Madness 2 runs natively at 4K 120 Hz",
+    "summary": "The open-source Motocross Madness 2 engine is now a native PS5 app with DualSense support, 4K output at the display's refresh rate and your original game files or the free demo.",
+    "body": [
+      "OpenMCM2 for PS5 by Stormy-Dev brings the open-source Motocross Madness 2 engine (originally a PC game from 2000) to the PS5 as a native homebrew title (PPSA20002). It runs at 4K at the display's refresh rate — 120 Hz where the TV supports it — with DualSense controller input and console audio. No game files are included: you supply your own Motocross Madness 2 CD image, the free demo or OpenMCM2's Free Pack, and place the files in the app's GameData folder.",
+      "Installation is through Recomp Store or manually by extracting PPSA20002.zip into /data/homebrew/. The repository includes the PS5 title code, a diagnostics title (PPSA20003) for testing GPU, shaders, pad and sound, and build/deploy scripts. It is built with LLVM and Rust nightly in a containerised toolchain. Tested on firmware 13.60. Requires ShadowMountPlus for the home screen shortcut."
+    ],
+    "sources": [
+      {
+        "name": "OpenMCM2 for PS5 on GitHub",
+        "url": "https://github.com/Stormy-Dev/openmcm2-ps5"
+      }
+    ]
+  },
+  {
+    "id": "marathonrecomp-ps5-sonic-06",
+    "date": "2026-12-10",
+    "tag": "Port",
+    "title": "MarathonRecomp PS5: Sonic the Hedgehog 2006 recompiled for PS5 at 1440p 60 FPS",
+    "summary": "A static recompilation of Sonic the Hedgehog (2006) for Xbox 360 runs natively on PS5 at 1440p with 8× MSAA, enhanced reflections and a debug overlay showing FPS and console temperatures.",
+    "body": [
+      "MarathonRecomp PS5 by hitagila is a native PS5 port of the MarathonRecomp project, a static recompilation of Sonic the Hedgehog (2006) from Xbox 360. It runs as a PS5 title (PPSA90606) with Vulkan through RADV, launching from the home screen. Default settings are 2560×1440 at 100% render scale (upscaled to 4K), 8× MSAA with transparency anti-aliasing, 8192-resolution shadows, full reflections and enhanced radial blur. All settings are adjustable in the game's options menu and saved to a config file.",
+      "Press L3+R3 to toggle a debug overlay showing FPS, frame time and CPU/SoC temperatures — the temperatures use a small helper sent to elfldr on port 9021, and show n/a without an ELF loader. No game files are included: you need a legally obtained, decrypted copy of the game installed with MarathonRecomp's PC installer. Installation requires ftpsrv (port 2121) and ShadowMountPlus for the home screen shortcut."
+    ],
+    "sources": [
+      {
+        "name": "MarathonRecomp PS5 on GitHub",
+        "url": "https://github.com/hitagila/MarathonRecomp-PS5"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-ps5-ps4-homebrew-enabler-webui",
+    "date": "2026-12-10",
+    "tag": "Exploit",
+    "title": "MaxHEN: unified PS5 and PS4 homebrew enabler with WebUI Studio",
+    "summary": "MaxHEN by Ezio/Ramesh is a new all-in-one HEN for both PS5 and PS4 that adds a ShellUI Toolbox, Quick Panel shortcuts and a WebUI Studio on port 9080 — one payload for both consoles.",
+    "body": [
+      "MaxHEN is a new homebrew enabler by Ezio/Ramesh that works on both PS5 (MaxHEN.elf) and PS4 (MaxHEN-PS4.elf) from a single codebase. It prepares the console, injects a ShellUI Toolbox and Quick Panel shortcuts, and runs a WebUI Studio on port 9080 for managing the console from a browser. The project supports cheats, game patches, plugins, an in-game overlay and payload management — a feature set similar to etaHEN and OnionHEN but targeting both platforms.",
+      "MaxHEN is built with C/C++ and CMake, licensed under GPLv3. It can be launched from the console's browser. The project is new and in early development with 2 stars on GitHub. Requires a jailbroken PS5 or PS4 console."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN on GitHub",
+        "url": "https://github.com/EzioRamesha/MaxHEN"
+      }
+    ]
+  },
+  {
+    "id": "roblox-ps5-android-client-hydroid",
+    "date": "2026-12-10",
+    "tag": "Port",
+    "title": "Roblox PS5: Android client running on PS5 via Hydroid loader",
+    "summary": "A homebrew app wraps Roblox's Android ARM64 client in the Hydroid loader to run it on a jailbroken PS5 — you bring your own APK and the ARM code is translated on first launch.",
+    "body": [
+      "Roblox PS5 by OdobGames runs Roblox's Android client on a jailbroken PS5 via the Hydroid loader. The app (PPSA26384) is installed from Prospero Store or manually into /data/homebrew/, and the user supplies their own ARM64 APK or XAPK of Roblox for Android. The game file goes in /data/hydroid/games/ so it isn't overwritten by app updates. Tested with Roblox 2.748.1527; newer versions should work but are not verified.",
+      "The first launch takes longer as the ARM code is translated for the PS5's x86 processor; subsequent starts use the cached translation. Performance varies: lightweight games reach 55–60 FPS while demanding ones may stay around 30. Two interface sounds don't load. Session data, settings and cache are stored in /data/android-fast/games/ and survive app updates. This is an unofficial project, not affiliated with Roblox Corporation."
+    ],
+    "sources": [
+      {
+        "name": "Roblox PS5 on GitHub",
+        "url": "https://github.com/OdobGames/roblox-ps5"
+      }
+    ]
+  },
+  {
     "id": "ps5-litejb-v103-instant-payload-launch",
     "date": "2026-12-10",
     "tag": "Loader",
