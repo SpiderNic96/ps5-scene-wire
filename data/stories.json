@@ -1,5 +1,158 @@
 [
   {
+    "id": "ps5-litejb-v103-instant-payload-launch",
+    "date": "2026-12-10",
+    "tag": "Loader",
+    "title": "PS5-LiteJB v1.0.3: near-instant payload staging after jailbreak",
+    "summary": "The offline WebKit autoloader eliminates the post-jailbreak pause when staging payloads, making the transition from exploit to Payload Manager feel instant.",
+    "body": [
+      "PS5-LiteJB v1.0.3 focuses on a single, noticeable improvement: the post-jailbreak pause while payloads were staged is gone. After the exploit completes, the transition to the payload chain or Payload Manager is now virtually instantaneous. The release ships as an ELF payload for the PS5 and standalone PC host scripts for macOS, Linux, WSL and Windows.",
+      "PS5-LiteJB is an offline WebKit autoloader that creates a home screen shortcut for jailbreaking without an internet connection. When using the PC host through Settings → User's Guide, pressing △ Reload or performing a clean PS5 reboot is recommended if a timing error occurs, as the exploit runs only once per boot. SHA-256 checksums are provided for all files."
+    ],
+    "sources": [
+      {
+        "name": "PS5-LiteJB v1.0.3 release",
+        "url": "https://github.com/Edigax/PS5-LiteJB/releases/tag/v1.0.3"
+      }
+    ]
+  },
+  {
+    "id": "playpod-smb-music-player-ps5",
+    "date": "2026-12-10",
+    "tag": "Media",
+    "title": "PlayPod: SMB music player for PS5 with phone remote and synced lyrics",
+    "summary": "A new homebrew music player streams from a PC or NAS over SMB, plays in the background over games, shows synced lyrics and cover art, and turns your phone into a wireless remote via QR code.",
+    "body": [
+      "PlayPod is a music player for jailbroken PS5 that streams MP3, FLAC and WAV from a Windows, Mac or NAS share over SMB — nothing is copied to the console. It also plays from the PS5 internal storage and USB drives (adding OGG support). Music keeps playing in the background when the overlay is closed. The player opens with L3+R3 and shows cover art, a live spectrum visualiser and time-synced lyrics from .lrc files or LRCLIB. For large libraries, an alphabetical jump and L1/R1 page navigation keep things fast.",
+      "A phone remote is built in: scan the QR code displayed in the player and your phone becomes a controller with play, pause, skip, seek, volume, shuffle, repeat, library browsing and search — no app to install. Only phones that have scanned the code can control playback. PlayPod is currently in beta, tested on firmware 13.60. It requires a jailbreak with elfldr (port 9021) or Payload Manager."
+    ],
+    "sources": [
+      {
+        "name": "PlayPod GitHub repository",
+        "url": "https://github.com/manchildtechnologies-ui/PlayPod"
+      }
+    ]
+  },
+  {
+    "id": "dosyahan-browser-file-manager-ps5",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "Dosyahan: browser-based file manager with NTFS, archives and PKG install",
+    "summary": "A new all-in-one file manager payload serves a web UI on port 6006 for browsing the console, external drives and your PC, with NTFS read/write, archive extraction, PKG installation and payload launching.",
+    "body": [
+      "Dosyahan is a file manager for jailbroken PS5 that runs as a single ELF payload and serves a web interface at http://<PS5_IP>:6006/. It handles file transfers between the console, external drives and a computer, reads and writes NTFS-formatted drives, extracts archives, installs PKG files and launches ELF/BIN/JS payloads — all from one place. The UI includes a home dashboard with storage overview, a file browser with drag-and-drop, a system status page with NTFS details and logs, and a settings panel with themes and language options.",
+      "The v1.0.0 release targets firmware 13.60 and works in the PS5 browser or on any device on the same network. The interface is available in English and Turkish. Dosyahan requires a jailbreak and can be loaded via elfldr or Payload Manager."
+    ],
+    "sources": [
+      {
+        "name": "Dosyahan GitHub repository",
+        "url": "https://github.com/r00tastic/dosyahan"
+      }
+    ]
+  },
+  {
+    "id": "ps5-1400-research-kaslr-leak-devopscodepro",
+    "date": "2026-12-10",
+    "tag": "Scene",
+    "title": "PS5 14.00 research: second independent effort achieves kernel KASLR leak",
+    "summary": "A new documentation-only write-up demonstrates userland code execution and a kernel KASLR info-leak on firmware 14.00, adding the addressing primitive that parallel public research was missing. No exploit code is published.",
+    "body": [
+      "A second independent research effort targeting PS5 firmware 14.00 has been published as documentation-only notes. The work confirms reliable browser arbitrary read/write, full ASLR defeat with module base computation, end-to-end native code execution via ROP and native syscalls, and — critically — a kernel KASLR info-leak that reveals a kernel .text pointer. This last piece is the specific increment over the existing public 14.00 research by logicalpeyote777, which had the userland stage but explicitly listed its addressing primitive as missing.",
+      "The research was performed on the author's own console over Remote Play and no exploit code, payloads or offset tables are published. The gap that remains: no kernel memory-corruption bug yielding kernel read/write has been found, the known aio bugs were patched in 14.00, and reading native code at runtime is blocked by the console's execute-only memory (XOM). A decrypted 14.00 kernel for static analysis is not publicly available. The write-up includes a full syscall reachability map and detailed methodology so other researchers can build on it."
+    ],
+    "sources": [
+      {
+        "name": "ps5-jailbreak-14.00-research GitHub repository",
+        "url": "https://github.com/devopscodepro/ps5-jailbreak-14.00-research"
+      }
+    ]
+  },
+  {
+    "id": "twitch-ng-v730-reliable-ducking",
+    "date": "2026-12-10",
+    "tag": "Media",
+    "title": "twitch-ng v7.3.0: reliable mic ducking and scene audio every time",
+    "summary": "The PS5 Twitch/YouTube streamer fixes the random ducking and scene failures from v7.2.0 by measuring audio feed offset at every stream start.",
+    "body": [
+      "twitch-ng v7.3.0 replaces v7.2.0, where game ducking and \"only my mic\" scenes failed at random depending on each stream start. The root cause: the PS5's two audio feeds start out of step by a different amount each time, and v7.2 sometimes couldn't line them up. It then fell back to the plain PS5 mix, and mic-only scenes went silent. The fix measures the offset from the audio itself at every start. Tested across ten consecutive stream starts, ducking lined up within two seconds every time.",
+      "All v7.2.0 scene features remain: full-screen OBS-style scenes built and switched from your phone, templates for starting, BRB, ending and technical difficulties, background images and draggable text, and automatic scenes for capture blocks and stream start/end. Requires a full PS5 restart (not rest mode) when updating. Settings, stream keys, Twitch login, mic settings and scenes carry over from v7.2.0."
+    ],
+    "sources": [
+      {
+        "name": "twitch-ng v7.3.0 release",
+        "url": "https://github.com/Tenno6/ps5-twitch-ng/releases/tag/v7.3.0"
+      }
+    ]
+  },
+  {
+    "id": "ghostcontrol-8bitdo-v06-rest-mode-wired-xbox",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "ghostcontrol-8bitdo v0.6: rest mode fix, wired Xbox pads and clearer notifications",
+    "summary": "The 8BitDo Xbox-to-PS5 controller tool fixes the mapping page after rest mode, eliminates freezes when controllers connect, adds wired Xbox pad support and gets its own Payload Manager icon.",
+    "body": [
+      "ghostcontrol-8bitdo v0.6 fixes several issues: the mapping page no longer fails after the console wakes from rest mode (the Media tile could open a \"can't connect\" error until the next reboot), plugging in or turning off a controller no longer stalls other pads for up to a second, the crossed-out bubble when a pad was turned on is fixed, and the first Xbox press after a sign-out no longer ignores input for up to 15 seconds.",
+      "Wired Xbox pads are now tested alongside the 8BitDo adapter, with both connected at once on a PS5 Slim running firmware 12.60. Notifications are clearer with two-line format showing what happened, and GhostControl now has its own icon in Payload Manager. Install from Payload Manager via the catalog source, or load the ELF manually. Profiles and controller settings carry over from v0.5."
+    ],
+    "sources": [
+      {
+        "name": "ghostcontrol-8bitdo v0.6 release",
+        "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/tag/v0.6"
+      }
+    ]
+  },
+  {
+    "id": "kraken-mount-v045-process-name-sandbox-fix",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "Kraken Mount v0.4.5: proper process name and sandbox cleanup fix",
+    "summary": "The game mounter now identifies as kraken-mount.elf in the PS5 process list instead of payload.elf, and a stuck game sandbox no longer blocks launching, closing or scanning until a reboot.",
+    "body": [
+      "Kraken Mount v0.4.5 ships two fixes. The payload now shows up as kraken-mount.elf in the console's process list; before, it appeared as payload.elf, making it indistinguishable from other payloads. This lets other payloads and tools identify whether Kraken Mount is running.",
+      "The second fix addresses a scenario where a game's sandbox cleanup could get stuck after the game closed, blocking launch, close, shut down and scan operations until a full reboot. That stuck state is now handled gracefully. To update, use the Update button in the web UI or send kraken-mount.elf to elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Kraken Mount v0.4.5 release",
+        "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.4.5"
+      }
+    ]
+  },
+  {
+    "id": "prospero-sk-lsfg-v018-steady-subtitles",
+    "date": "2026-12-10",
+    "tag": "Tool",
+    "title": "Prospero-SK-LSFG v0.1.8: steady subtitles during conversations",
+    "summary": "The LSFG frame generation tool fixes subtitle ghosting caused by the character fix's depth mask, keeping subtitles still while preserving the head-and-hair fix for nearby characters.",
+    "body": [
+      "Prospero-SK-LSFG v0.1.8 fixes a visual artefact where subtitles shook and ghosted during conversation scenes. Subtitles are drawn over the scene with no depth or motion vectors of their own. When a character stood close to the camera, the character fix's depth mask misidentified the subtitle text as part of that character and moved it with the character's motion.",
+      "The fix adjusts the mask's centre window (charfix-window) to end at 80% of the screen height (about 84% including the mask's 48-pixel growth). The subtitles are left to LSFG while the player's head and hair keep the character fix. Users who created a custom /data/lpz/switches/charfix-window for testing should delete it to pick up the new default (250 750 0 800). Tested on a base PS5 (firmware 13.60, OnionHEN, kstuff 1.15) at 4K 120 Hz with VRR. Settings and lossless.pack are unchanged."
+    ],
+    "sources": [
+      {
+        "name": "Prospero-SK-LSFG v0.1.8 release",
+        "url": "https://github.com/sherkovpt/Prospero-SK-LSFG/releases/tag/v0.1.8"
+      }
+    ]
+  },
+  {
+    "id": "eternal-sonata-reprise-v140-ps5-build",
+    "date": "2026-12-10",
+    "tag": "Port",
+    "title": "Eternal Sonata Reprise v1.4.0: new reproducible PS5 build with MSAA and anisotropic filtering",
+    "summary": "The Xbox 360 JRPG recomp gets a new native PS5 build from upstream v1.4.0 with locked 60fps, 8x MSAA, 16x anisotropic filtering and byte-for-byte reproducible builds.",
+    "body": [
+      "Eternal Sonata Reprise has a new PS5 build from upstream version 1.4.0, packaged as title PPSA99979. The build ships with locked 60fps, vsync, 16x anisotropic filtering, 8x MSAA with FXAA, generated mipmaps and pixel (nearest-neighbour) scaling as defaults — all adjustable in the game's options menu. The source repository reproduces the build byte for byte from the same commit.",
+      "Installation requires a jailbroken PS5: extract the zip, copy PPSA99979 to /data/homebrew/PPSA99979 (for example with ftpsrv), and copy the Xbox 360 PAL game folder to /data/eternalsonata/360-pal. Launch from the home screen — ShadowMountPlus picks up new titles only while no other title is running. The title requires ownership of the original game and is distributed under GPL-3.0-or-later."
+    ],
+    "sources": [
+      {
+        "name": "Eternal Sonata Reprise v1.4.0-ps5 release",
+        "url": "https://github.com/hitagila/EternalSonataReprise-PS5/releases/tag/v1.4.0-ps5"
+      }
+    ]
+  },
+  {
     "id": "twitch-ng-v720-obs-style-scenes",
     "date": "2026-12-10",
     "tag": "Media",

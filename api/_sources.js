@@ -38,6 +38,7 @@ export const SOURCES = [
   { cat: J, repo: 'Edigax/PS5-LiteJB', name: 'PS5-LiteJB', about: 'Offline WebKit autoloader with home screen shortcut' },
   { cat: J, repo: 'pastawithpesto/PS5-14.10-Jailbreak-Research', name: 'PS5 14.10 Jailbreak Research', about: 'WebKit exploit research for firmware 14.10' },
   { cat: J, repo: 'logicalpeyote777/ps5-14.00-jailbreak-research', name: 'PS5 14.00 Jailbreak Research', about: 'Open research toward 14.00 jailbreak via User Guide browser' },
+  { cat: J, repo: 'devopscodepro/ps5-jailbreak-14.00-research', name: 'PS5 14.00 Research (devopscodepro)', about: 'Independent 14.00 research with kernel KASLR leak' },
   { cat: J, repo: 'B4ckd0orl/PADRINO-FPKG', name: 'PADRINO FPKG', about: 'All-in-one HEN with fPKG installer, cheats and toolbox' },
 
   // Managers and tools
@@ -57,6 +58,7 @@ export const SOURCES = [
   { cat: T, repo: 'ps5-payload-dev/sdk', name: 'PS5 Payload SDK', about: 'Toolchain for payloads' },
   { cat: T, repo: 'notmaj0r/ProsperoMgr', name: 'ProsperoMgr', about: 'Web-based all-in-one manager, port 7070' },
   { cat: T, repo: 'SvenGDK/Prospero-Explorer', name: 'Prospero Explorer', about: 'File explorer on SharpProspero' },
+  { cat: T, repo: 'r00tastic/dosyahan', name: 'Dosyahan', about: 'Browser-based file manager with NTFS, archives and PKG install' },
   { cat: T, repo: 'kerrdec97/PS5-Backport-GUI', name: 'PS5 Backport GUI', about: 'Batch backporting for lower firmware' },
   { cat: T, repo: 'theghostonline/007-First-Light-PS5', name: '007 First Light Online', about: 'Local backend for online features' },
   { cat: T, repo: 'theghostonline/Hitman-PS5', name: 'Hitman-PS5', about: 'Local backend for HITMAN online' },
@@ -218,6 +220,7 @@ export const SOURCES = [
   { cat: M, repo: 'Tenno6/ps5-twitch-ng', name: 'twitch-ng', about: 'Stream PS5 to Twitch, no capture card' },
   { cat: M, repo: 'shad0w77-code/eclipse-ps5', name: 'Eclipse PS5', about: 'Stream PC games to PS5 via Sunshine/Apollo' },
   { cat: M, repo: 'hadobedo/FruityFish', name: 'FruityFish', about: 'Jellyfin music on GTA VI car radio' },
+  { cat: M, repo: 'manchildtechnologies-ui/PlayPod', name: 'PlayPod', about: 'SMB music player with phone remote and synced lyrics' },
 
   // Recomps and ports
   { cat: R, repo: 'Nazky/UnleashedRecomp-Prospero', name: 'Sonic Unleashed Recompiled', about: 'Xbox 360 recomp, bring your own copy' },

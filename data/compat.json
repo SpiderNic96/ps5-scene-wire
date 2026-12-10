@@ -1230,6 +1230,16 @@
         "elfldr"
       ],
       "note": "Decrypts SELF/SPRX via MAP_SELF pager; offsets adapted from ftpsrv"
+    },
+    "r00tastic/dosyahan": {
+      "tested": [
+        "13.60"
+      ]
+    },
+    "manchildtechnologies-ui/PlayPod": {
+      "tested": [
+        "13.60"
+      ]
     }
   },
   "unstated": [
@@ -1309,6 +1319,7 @@
     "dannyboyjaros/ps5classof09",
     "dannyboyjaros/ps5classof09theflipside",
     "dannyboyjaros/ps5classof09thereup",
+    "devopscodepro/ps5-jailbreak-14.00-research",
     "diyforfun/Sono-PS5",
     "diyforfun/ps5-cn-home",
     "drakmor/kstuff-lite",
