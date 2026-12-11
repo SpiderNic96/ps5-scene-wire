@@ -143,6 +143,7 @@ export const SOURCES = [
   { cat: T, repo: 'tibelchior/Glide-PS5-GPU', name: 'Glide-PS5-GPU', about: 'Vulkan back-end for 3dfx Glide 2.x games' },
   { cat: T, repo: 'tibelchior/Godot-PS5', name: 'Godot-PS5', about: 'Godot 4.7.2 engine port for building PS5 homebrew games' },
   { cat: T, repo: 'bemfavivaEC807E52/gtavi-ps5-qol-payloads', name: 'GTA VI QoL Payloads', about: 'Face swap and outfit switching mods for GTA VI' },
+  { cat: T, repo: 'gabeparra/gta6-phone-menu', name: 'GTA VI Phone Mod Menu', about: 'In-game phone mod menu with cheats, vehicles, seasons and add-on detection' },
   { cat: T, repo: 'thegl0w/gta6-true-1440p', name: 'GTA VI True 1440p', about: 'Native 2560×1440 rendering for GTA VI' },
   { cat: T, repo: 'diyforfun/ps5-cn-home', name: 'ps5-cn-home', about: 'Chinese language switch for Japan-region PS5' },
   { cat: T, repo: 'diyforfun/Sono-PS5', name: 'Sono', about: 'Bluetooth audio streaming to headphones and speakers' },

@@ -1,5 +1,90 @@
 [
   {
+    "id": "gta6-phone-mod-menu-native-scaleform",
+    "date": "2026-12-11",
+    "tag": "Tool",
+    "title": "GTA VI Phone Mod Menu: cheats, vehicles and seasons from the in-game phone",
+    "summary": "A new GTA VI mod menu replaces the phone's News app with a native Cheats app offering 254 spawnable vehicles, instant cheats, weather and season switching, colour filters, and auto-detected add-on support — all rendered inside the game's own Scaleform UI.",
+    "body": [
+      "GTA VI Phone Mod Menu by gabeparra is a standalone .elf payload for GTA VI (PPSA38500 v01.002.001) on jailbroken PS5 and PS5 Pro. It replaces the News app tile on the in-game smartphone with a Cheats app rendered natively inside GTA VI's Scaleform phone movie, matching the game's own styling. Features include instant cheats (God Mode, No Fall Damage, Clear Wanted, Max Cash, Super Jump and more), 254 spawnable vehicles across 11 categories, direct season switching (Winter, Spring, Summer, Autumn), time and weather control, and seven built-in colour filters with adjustable strength. An opt-in AutoSave Guard clears the game's cheat-used save-disable flags, and Unlock All Cheats reversibly unlocks all 61 vanilla codes in RAM.",
+      "The menu auto-detects companion payloads when running alongside them: gta6-flying-cars adds a Flying Cars hub, VI-Patch adds camera, visuals and gore controls, and gta-vi-ps5-performance-tools adds tuning options — each submenu appears only when its payload is running. The payload uses zero-relocation code caves and a two-tier cave allocator to avoid collisions with other eboot patches. An HTTP diagnostics interface on port 9137 exposes live state. Requires a jailbroken PS5 with elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "GTA VI Phone Mod Menu on GitHub",
+        "url": "https://github.com/gabeparra/gta6-phone-menu"
+      }
+    ]
+  },
+  {
+    "id": "onionhen-v100-beta6-maintenance-file-browser-pkg",
+    "date": "2026-12-11",
+    "tag": "Loader",
+    "title": "OnionHEN v1.0.0-beta6: maintenance menu, file management and PKG install fix",
+    "summary": "OnionHEN beta6 adds a Maintenance menu to restart the shell or exit OnionHEN, file management in the File Browser (create, rename, delete), and fixes PKG installation from the browser.",
+    "body": [
+      "OnionHEN v1.0.0-beta6 by aydencharles adds a Maintenance group to the Toolbox with options to restart the PS5 shell or fully exit OnionHEN, each with a confirmation prompt. The File Browser gains full management capabilities — you can now create folders, rename files and folders, and delete items directly on internal storage and USB drives. Delete operations ask for confirmation and can be cancelled while running.",
+      "PKG installation from the File Browser now works (fixing issue #178) with a progress dialog while the installer starts. OnionHEN supports PS5 firmware 4.03 through 13.60 and requires kstuff to be loaded first — it is not bundled. If kstuff is not detected, OnionHEN waits up to 30 seconds before stopping. Plugins must be updated to v0.0.3 for compatibility with v1.0.0 builds. Load via elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "OnionHEN v1.0.0-beta6 release",
+        "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta6"
+      }
+    ]
+  },
+  {
+    "id": "ghostcontrol-8bitdo-v07-xinput-ds4-nso",
+    "date": "2026-12-11",
+    "tag": "Tool",
+    "title": "ghostcontrol-8bitdo v0.7: XInput, DualShock 4, NSO controllers and steadier USB",
+    "summary": "ghostcontrol-8bitdo v0.7-test adds XInput controller support (Xbox 360 pads, fight sticks, GP2040-CE boards), DualShock 4 and clones, Switch Online pads, more GIP Xbox vendors, and a steadier USB path that prevents ghost pads after console menu actions.",
+    "body": [
+      "ghostcontrol-8bitdo v0.7-test by kh-mitya significantly broadens controller support. XInput controllers are now picked up by their interface descriptor (ff/5d/01) rather than a vendor list, covering wired Xbox 360 pads, fight sticks, GP2040-CE boards and 8BitDo adapters in X-input mode. DualShock 4 and its clones are accepted on trial — if a valid report arrives within one second the pad is kept, otherwise it is handed back (Sony's own pads are left to the console). The GIP vendor list now matches the Linux xone driver, adding Razer, GameSir, PDP, PowerA, Hori, Nacon, Thrustmaster, Victrix and others. Switch Online SNES, N64 and Genesis NSO controllers are also claimed.",
+      "USB stability is improved across the board: a controller turned off from the console's menu no longer pops back as \"Connected\"; an XInput dongle whose pad is switched off releases the virtual pad after a minute of silence; the USB read path uses a single queued transfer with a descriptor wait; and endpoints are released on exit so restarting the payload no longer leaves a dongle silent. The pad is created only by the Guide button (or Start on XInput), never by button-mashing after a sign-out. This is a pre-release — install from Payload Manager or load the .elf manually. Tested on a PS5 Slim on firmware 12.60 with an 8BitDo USB Adapter 2."
+    ],
+    "sources": [
+      {
+        "name": "ghostcontrol-8bitdo v0.7-test release",
+        "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/tag/v0.7-test"
+      }
+    ]
+  },
+  {
+    "id": "gtavi-qol-gfx-unlock-base-ps5-presets",
+    "date": "2026-12-11",
+    "tag": "Tool",
+    "title": "GTA VI QoL Payloads gfx-unlock v1.0.0: graphics preset overrides for Base PS5",
+    "summary": "A new GTA VI companion payload unlocks per-field graphics presets on Base PS5 — raising reflections to Medium, global illumination to High, and enabling ray-traced local shadows — all configurable, save-safe and reversible at runtime.",
+    "body": [
+      "gfx-unlock v1.0.0 by bemfavivaEC807E52 is a standalone resident .elf payload for GTA VI (PPSA38500 v01.002.001) on Base PS5 that overrides the console's soft-locked graphics presets. It intercepts ApplyGraphicsSettings via a .text code-cave trampoline and .bss control block, raising ReflectionQuality from Low to Medium, GlobalIlluminationQuality from Medium to High, AlphaShadowQuality from Medium to High, and enabling RayTracedLocalShadows at High (stock is Off). LocalShadowQuality is lowered from High to Low to balance the ray-traced shadows. All 12 graphics fields are independently configurable in /data/gfx-unlock/config.txt.",
+      "The payload enforces hardware safety rails — it locks isPs5Pro, BVH8 and bvhQuality checks to prevent accidentally enabling PS5 Pro hardware pipelines, PSSR or BVH Ultra on a Base console. It coexists with VI-Patch (40 FPS, 120 Hz, No Motion Blur), ps5-mvexport, mandy-face-only and anywhere-outfit payloads. Installation is zero ptrace with no game-file modifications and no save impact. Set enabled=0 or unhook_and_exit=1 in config.txt for instant atomic restore. Load via elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "gfx-unlock v1.0.0 release",
+        "url": "https://github.com/bemfavivaEC807E52/gtavi-ps5-qol-payloads/releases/tag/gfx-unlock-v1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "ps-export-bridge-v0490-gtavi-completion",
+    "date": "2026-12-11",
+    "tag": "Tool",
+    "title": "PS Export Bridge v0.49.0: GTA VI 100% completion tracking",
+    "summary": "PS Export Bridge v0.49.0 adds an optional GTA VI measurement that reads the game's own 100% checklist once a minute, exposing twelve completion values on the web page, API and over MQTT.",
+    "body": [
+      "PS Export Bridge v0.49.0 by corgan2222 adds GTA VI completion as an optional measurement. Enable the gta6 measurement on the web page under Measurements, and while GTA VI is running the payload reads the game's own 100% checklist once a minute (read-only). Twelve values are exposed on the web page, in /api/state and as MQTT sensors: overall completion, story progress, robberies and fencing, activities and collecting, discovery, optional tasks, gang operations, vehicles, weapons, animals, play time and money earned. The box appears in all 19 languages.",
+      "The measurement is off by default and only supports GTA VI PPSA38500 version 01.002.001 — a different version is reported as unsupported. PS Export Bridge provides live telemetry, trophy tracking and control for Home Assistant and similar platforms. This release also bumps actions/checkout from v5 to v7 in the CI pipeline."
+    ],
+    "sources": [
+      {
+        "name": "PS Export Bridge v0.49.0 release",
+        "url": "https://github.com/corgan2222/ps-export-bridge/releases/tag/v0.49.0"
+      }
+    ]
+  },
+  {
     "id": "gtasa-ps5-recomp-xbox-san-andreas-native",
     "date": "2026-12-11",
     "tag": "Port",
