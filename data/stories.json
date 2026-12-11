@@ -1,5 +1,81 @@
 [
   {
+    "id": "ps5upload-v13130-nas-library-install-space",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.29–13.1.30: NAS library fix, Tailscale mobile and smarter installs",
+    "summary": "PS5 Upload ships two quick updates — v13.1.29 fixes Tailscale on mobile networks and v13.1.30 stops NAS game libraries from disappearing after a failed read and skips the space prompt when another drive has room.",
+    "body": [
+      "PS5 Upload v13.1.30 by phantomptr fixes game folders and disk images on a NAS going missing after one failed read — the app now retries them on the next scan so duplicates reappear. The first library scan on a network share is faster because the app no longer lists the whole folder a second time to find its name. When installing with one drive nearly full, PS5 Upload no longer pauses to ask about space if another drive has enough room — it shows a note and starts the install.",
+      "Version 13.1.29 fixes Tailscale on some mobile networks where the app took the phone's mobile address instead of making a real Tailscale connection — it now asks you to sign in. \"Try Tailscale now\" also works again at home after a failed away attempt. Available for Windows, Mac, Linux, Android, iOS and as a PKG for PS5 and PS4."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.30 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.30"
+      },
+      {
+        "name": "PS5 Upload v13.1.29 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.29"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v021-live-radio-updates-offline",
+    "date": "2026-12-12",
+    "tag": "Media",
+    "title": "FruityFish v0.2.1: live radio updates while playing and one-file offline install",
+    "summary": "FruityFish v0.2.1 lets the GTA VI radio update while you play, fixes game stations on the controller on foot, and adds a single-file offline installer.",
+    "body": [
+      "FruityFish v0.2.1 by hadobedo (the developer of ps5-vrr-unlock) brings live radio updates — the custom Jellyfin station can now refresh while you play instead of only on game start. Requires FruitBasket 0.2.1. Game stations on the controller while on foot now play again; they were staying silent when your own music was paused. When on a game station, the Prev/Next buttons show plain arrows since they change the station rather than skip tracks.",
+      "Installing offline is now a single file: send install-fruitymusic.elf from the Releases page. FruitBasket must be installed first. FruityFish streams your Jellyfin music library as a custom GTA VI radio station with album art on the radio wheel. Requires a jailbroken PS5 running GTA VI and a Jellyfin server on your local network."
+    ],
+    "sources": [
+      {
+        "name": "FruityFish v0.2.1 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.2.1"
+      }
+    ]
+  },
+  {
+    "id": "frequency-remaster-v100-widescreen-default-versioned",
+    "date": "2026-12-12",
+    "tag": "Port",
+    "title": "Frequency Remaster v1.0.0: widescreen by default and versioned releases",
+    "summary": "Frequency Remaster reaches v1.0.0 with widescreen enabled from the first launch and versioned releases — the in-game updater moves earlier builds forward automatically.",
+    "body": [
+      "Frequency Remaster v1.0.0 by thesmokesession-bit makes 16:9 widescreen the default from a fresh install — the HUD sits at the screen edges and there is no need to find the setting first. Earlier installs started in the original 4:3 until WIDESCREEN was turned on manually. To return to 4:3, open Options > Game Options, press Circle and disable WIDESCREEN and HUD AT EDGES in the DISPLAY section.",
+      "Releases now carry version numbers starting at 1.0.0, and the in-game updater moves earlier builds to 1.0.0 on their next start. The updater keeps the whole title current (icon, system module and all PPSA64010 files) and checks every file against a list signed with the release key — settings, saves and disc images are never touched. For a new install, unzip Frequency-PS5-1.0.0.zip, place your FreQuency (USA) disc image in the PPSA64010 folder, and copy it to /data/homebrew/ on the PS5."
+    ],
+    "sources": [
+      {
+        "name": "Frequency Remaster v1.0.0 release",
+        "url": "https://github.com/thesmokesession-bit/frequency-remaster/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "ps-export-bridge-v0500-gtavi-completion-lines",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "PS Export Bridge v0.50.0–0.50.1: GTA VI completion line by line with persistent values",
+    "summary": "PS Export Bridge v0.50.0 breaks GTA VI completion into 35 individual checklist lines across five groups, and v0.50.1 persists the last values when the game closes.",
+    "body": [
+      "PS Export Bridge v0.50.0 by corgan2222 breaks GTA VI completion tracking into five new opt-in measurement groups — Story, Tasks, Exploration, Activities and Discovery — each showing its checklist lines on the web page with name, progress bar and point contribution to the overall figure. The 35 lines add up to 100 points. Tasks, Exploration and Activities also send 29 new sensors to Home Assistant over MQTT. All GTA VI sections now fold, and the page remembers which are open. Sensor names are now prefixed \"GTA VI -\" while entity IDs from v0.49.0 stay unchanged.",
+      "Version 0.50.1 adds value persistence — when GTA VI closes, Home Assistant and the web page keep the last values read instead of going empty. The payload saves the data to gta6_last.bin on the PS5 so a restart of the payload or the console does not lose them. While the game loads, the last values stay until the first new reading. Only GTA VI PPSA38500 v01.002.001 is supported; other versions are reported as unsupported."
+    ],
+    "sources": [
+      {
+        "name": "PS Export Bridge v0.50.1 release",
+        "url": "https://github.com/corgan2222/ps-export-bridge/releases/tag/v0.50.1"
+      },
+      {
+        "name": "PS Export Bridge v0.50.0 release",
+        "url": "https://github.com/corgan2222/ps-export-bridge/releases/tag/v0.50.0"
+      }
+    ]
+  },
+  {
     "id": "gta6-phone-mod-menu-native-scaleform",
     "date": "2026-12-11",
     "tag": "Tool",
