@@ -1,5 +1,39 @@
 [
   {
+    "id": "ps5upload-v13127-scrollable-install-mouse-keyboard",
+    "date": "2026-12-11",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.27: scrollable install window, real mouse and keyboard from phone",
+    "summary": "PS5 Upload v13.1.27 makes the PS5 install page scroll when it has a lot to show, lets a Bluetooth or USB mouse and keyboard plugged into the phone work as real input devices on the PS5, and fixes renamed PS4 game installs.",
+    "body": [
+      "PS5 Upload v13.1.27 by phantomptr fixes the PS5 install page so it scrolls when there are too many items to fit on one screen — buttons stay in sight at the bottom instead of running off the TV. Installing a PS4 game you renamed no longer sits stuck at 100 percent for several minutes before finishing or starting its update.",
+      "Phone touchpad and keyboard mode gains full Bluetooth and USB mouse and keyboard support on Android 8 and newer: a mouse plugged into or paired with the phone moves freely without holding a button and no longer stops at the screen edge, while Alt, Esc, Ctrl and other modifier keys reach the PS5. App updates are also fixed: starting a transfer while a downloaded update is still being verified no longer lets that update install when you quit. Available for Windows, Mac, Linux, Android and iOS, with PS5 and PS4 packages."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.27 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.27"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v1095-rest-mode-mobile-streaming-ps4-bin",
+    "date": "2026-12-11",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.95: after-task Rest Mode, mobile streaming keep-alive and PS4 .bin builds",
+    "summary": "MaxHEN updates to v1.0.95 with after-task Rest Mode, PKG auto-renaming, a 1-click browser shortcut to WebUI Studio, mobile lock-screen streaming keep-alive and PS4 .bin builds alongside .elf.",
+    "body": [
+      "MaxHEN by Ezio/Ramesh ships several rapid updates from v1.0.92 through v1.0.95. Version 1.0.92 adds after-task Rest Mode so the console can enter rest mode automatically when a PKG install or file transfer finishes, plus a PKG auto-renamer and thermal and storage space monitoring. The ShellUI Toolbox gains a 1-click Open MaxHEN Studio Browser shortcut to launch WebUI Studio directly from the console UI. Mobile streaming gets a lock-screen keep-alive so music playback and file transfers continue in the background when the phone screen locks.",
+      "Version 1.0.94 adds PS4 .bin builds published alongside the .elf format for easier use with PS4 payload launchers. Version 1.0.95 fixes a stability issue where save-vault and crash-log writes could block the main thread by switching them to asynchronous disk I/O. All versions ship unified PS5 and PS4 payloads. Launch MaxHEN.elf on PS5 or MaxHEN-PS4.elf/.bin on PS4 through any payload loader."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.95 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.95"
+      }
+    ]
+  },
+  {
     "id": "fbneo-ps5-v25-tate-mode",
     "date": "2026-12-11",
     "tag": "Emulator",
