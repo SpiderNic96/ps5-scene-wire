@@ -1,5 +1,73 @@
 [
   {
+    "id": "fbneo-ps5-v25-tate-mode",
+    "date": "2026-12-11",
+    "tag": "Emulator",
+    "title": "FinalBurn Neo v2.5: TATE mode for vertical arcade games",
+    "summary": "FinalBurn Neo PS5 v2.5 adds TATE mode — rotate the picture a quarter turn for vertical arcade shooters on a sideways TV or monitor, filling a third more screen in each direction.",
+    "body": [
+      "FinalBurn Neo PS5 v2.5 by MisterTemaki adds TATE mode, requested by chanksworld, for playing vertical arcade games on a physically rotated screen. The option sits under Settings > VIDEO > TATE mode and offers four choices: Off leaves everything as before; Vertical games screen turned right or left rotates only vertical games while horizontal ones stay normal; Every game screen turned right or left rotates all titles. With a monitor standing up and Screen size on Fit to screen, a vertical game fills the full width — 1080×1440 instead of 810×1080, roughly a third larger in each direction.",
+      "Changing the TATE setting in the pause menu rotates the game picture immediately behind the menu. The menus themselves stay in their original orientation. Update from v2.4 through Settings > SYSTEM > Updates or by sending FBNeoPS5-v2.5.elf to a payload loader. The existing title ID (PPSA99924) is reused. Source code and a git bundle are included in the release."
+    ],
+    "sources": [
+      {
+        "name": "FBNeo PS5 v2.5 release",
+        "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/tag/v2.5"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13126-cleanup-notifications-folders",
+    "date": "2026-12-11",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.26: faster cleanup, PS5 notifications and custom upload folders",
+    "summary": "PS5 Upload v13.1.26 speeds up removing leftover updates, makes PS5 notifications visible, adds custom upload folder presets and game card size options.",
+    "body": [
+      "PS5 Upload v13.1.26 by phantomptr overhauls the clean-up process: removing an update the PS5 never actually deleted no longer blocks the whole operation for five minutes — it moves on after a minute and reports the skip. Leftover updates from uninstalled games can now be cleaned up too. PS5 system notifications for saves, uploads and Play Rooms now display properly on the console instead of being silently accepted.",
+      "Custom destination folders can be saved alongside the built-in presets for uploads, and removed when no longer needed. The PS5 page now defaults to computer-based installs when offered, shows progress with speed and time remaining, and lets you rename PS4 games during installation. Game cards on the PS5 page come in large, medium or small sizes so you can see more titles at once. Phone touchpad and keyboard mode gets a Paste key, reversible scrolling, sticky modifier keys, auto-recovery from dropped connections and clear status messages when the helper is not running. Available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.26 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.26"
+      }
+    ]
+  },
+  {
+    "id": "miami-ytradio-v20-gta-radios-podcasts",
+    "date": "2026-12-11",
+    "tag": "Media",
+    "title": "Miami YTRadio v2.0: 105 GTA radio stations from every game and podcast support",
+    "summary": "Miami YTRadio v2.0 brings all 105 radio stations from every GTA game — III through V — with DJs and ads, plus YouTube Music podcast playback and full language localization.",
+    "body": [
+      "Miami YTRadio v2.0 by tepaseointenso is a major update to the GTA VI radio mod. The GTA Radios tab now covers every station from every GTA title: 105 stations across GTA III, Vice City, San Andreas, Liberty City Stories, Vice City Stories, IV with its episodes, Chinatown Wars and V/Online, complete with their DJs, ads and talk stations. Pick a station on the page and it plays on the in-game radio wheel, which shows the current song title, artist and station picture. Shuffle inside a station plays random songs without recent repeats. Stations behave like live radio — leave the car and the music keeps going.",
+      "A new Podcasts tab searches YouTube Music podcasts and plays them like a station with cover art on the wheel, R2/L2 to change episodes, and episode queue memory that persists across game restarts. The entire interface now follows the game's language setting instead of the console's: a console set to English with the game in Spanish shows Aleatorio and Siguiente on the wheel. Requires GTA VI (PPSA38500) on a jailbroken PS5 with kstuff. Install by sending miami-ytradio.elf to a payload loader or update from the payload store."
+    ],
+    "sources": [
+      {
+        "name": "Miami YTRadio v2.0 release",
+        "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v2.0"
+      }
+    ]
+  },
+  {
+    "id": "psbox-cloud-gaming-v194-tcg-online-macos",
+    "date": "2026-12-11",
+    "tag": "Media",
+    "title": "PSBox Cloud Gaming v1.9.4: TCG online multiplayer, 12 AI opponents and macOS build",
+    "summary": "PSBox Cloud Gaming v1.9.4 adds experimental casual online TCG matches, 12 AI opponents across four difficulty tiers, redesigned card album and deck builder, and an Apple Silicon Mac build.",
+    "body": [
+      "PSBox Cloud Gaming v1.9.4 by RafaelNGP expands PSBox TCG with four AI difficulty levels — Apprentice, Knight, Archmage and Grandmaster — each with three opponents and their own decks. Vaelen freezes creatures, Morgath resurrects from the graveyard and Malakor steals Energy. Turn phases are reworked into Main Phase, Combat and Final Phase, with each Energy attached to a creature giving +100 ATK and +100 HP. Experimental casual online multiplayer lets you queue for a random opponent or create a private room with a four-digit PIN.",
+      "The card album is redesigned to show collection progress with filtering and full-art card inspection. The deck builder now lets you browse your collection while editing and inspect cards before adding them. Xbox cloud streaming messages are clearer about free session limits and cloud gaming hours. An experimental Apple Silicon macOS build is included alongside the existing PS5, PS4, Linux, Windows and Android packages. Update through Settings > Updates, ProsperoStore, or install the PPSA99810 folder manually."
+    ],
+    "sources": [
+      {
+        "name": "PSBox Cloud Gaming v1.9.4 release",
+        "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.4"
+      }
+    ]
+  },
+  {
     "id": "prospero-sk-lsfg-v0111-aurora-glass-menu",
     "date": "2026-12-10",
     "tag": "Tool",
