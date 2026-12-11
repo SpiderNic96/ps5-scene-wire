@@ -1,5 +1,60 @@
 [
   {
+    "id": "gtasa-ps5-recomp-xbox-san-andreas-native",
+    "date": "2026-12-11",
+    "tag": "Port",
+    "title": "GTA San Andreas PS5 Recomp: Xbox classic recompiled to run natively on PS5",
+    "summary": "cicalooo releases a static recompilation of the Original Xbox version of GTA San Andreas that runs as native PS5 code at 60 fps with DualSense features — bring your own USA disc.",
+    "body": [
+      "GTA San Andreas PS5 Recomp by cicalooo takes the Original Xbox version of Grand Theft Auto: San Andreas and statically recompiles it to run as native PS5 code rather than through an emulator. The game draws through the PS5 GPU directly, targeting 60 fps (the Xbox original ran at 30) with the physics corrected to match. It outputs at 1440p by default with an optional 1920p mode, in 16:9 widescreen that shows more to the sides while keeping the HUD in place. The PS2-era colour filter, radiosity glow, building lighting and gamma are reproduced. DualSense gets PlayStation button prompts and adaptive triggers.",
+      "Version 0.2.0 ships as a single payload (gtasa-ps5-0.2.0.elf) that installs the title, copies your game files and launches automatically. Place your USA (NTSC-U) Original Xbox disc files or ISO in /data/gtasa/ on the internal drive or a USB drive. The game is in early release — it plays through the early Los Santos missions, with busy streets and chases sometimes dipping into the 40s and 50s. Requires a jailbroken PS5 with a payload loader (etaHEN, elfldr or similar) and a homebrew launcher such as ShadowMountPlus. No game files are included."
+    ],
+    "sources": [
+      {
+        "name": "GTA San Andreas PS5 Recomp on GitHub",
+        "url": "https://github.com/cicalooo/gtasa-ps5-recomp"
+      },
+      {
+        "name": "v0.2.0 release",
+        "url": "https://github.com/cicalooo/gtasa-ps5-recomp/releases/tag/v0.2.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13128-play-rooms-old-firmware-controllers",
+    "date": "2026-12-11",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.28: Play Rooms controller fix for firmware 4.03–5.xx",
+    "summary": "PS5 Upload v13.1.28 fixes friends'  controllers in Play Rooms on firmware 4.03 and tries the same fix on 4.xx and 5.xx consoles that refuse a friend's controller.",
+    "body": [
+      "PS5 Upload v13.1.28 by phantomptr fixes a Play Rooms issue on older firmware. On firmware 4.03, friends' controllers now fully work in Play Rooms — previously they would connect but not register as input devices. The fix was confirmed on a 4.03 console (thanks to mindofkairo).",
+      "For firmware 4.xx and 5.xx, PS5 Upload now automatically tries the method that works on 4.03 whenever the PS5 refuses a friend's controller during a Play Room session. This is not yet confirmed on those firmwares. Available for Windows, Mac, Linux, Android and iOS, with PS5 and PS4 console packages."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.28 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.28"
+      }
+    ]
+  },
+  {
+    "id": "fceuxs5-v121-cheat-preview-library",
+    "date": "2026-12-11",
+    "tag": "Emulator",
+    "title": "fceuxs5 v1.2.1: preview cheats from the game library",
+    "summary": "fceuxs5 v1.2.1 lets you see and enable a game's cheats before launching it — press Square in the library to browse matching codes, plus Cheats now appears in the touchpad Settings overlay.",
+    "body": [
+      "fceuxs5 v1.2.1 by Richie133 brings cheat browsing into the game library. Press Square on any game to see a new Cheats row showing how many codes were found (for example, \"685 found\"). Open it to toggle cheats on before launching, and the game starts with them active. A notification at game start also tells you how many cheats are available. When fceuxs5 knows your exact game version it shows only that version's codes, hiding other regions' Game Genie codes that could break the game. Duplicate and broken entries in the collection are cleaned up automatically.",
+      "Cheats also moves to the top of the touchpad Settings overlay during gameplay, alongside the existing L3+R3 menu. The Channel interface no longer prints ROM hack names over cover art status text, and the library now shows \"Offline: covers next time\" instantly when there is no internet instead of a delayed downloading message. Spanish, Portuguese, French and German translations gain about 30 new strings covering cheat screens, library and Settings text. Update from v1.2 through Settings → Updates, or unzip into /data/homebrew/ or send the .elf to a payload loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "fceuxs5 v1.2.1 release",
+        "url": "https://github.com/Richie133/fceuxs5/releases/tag/01.002.001"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13127-scrollable-install-mouse-keyboard",
     "date": "2026-12-11",
     "tag": "Tool",

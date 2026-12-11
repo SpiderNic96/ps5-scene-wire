@@ -224,6 +224,7 @@ export const SOURCES = [
   { cat: M, repo: 'manchildtechnologies-ui/PlayPod', name: 'PlayPod', about: 'SMB music player with phone remote and synced lyrics' },
 
   // Recomps and ports
+  { cat: R, repo: 'cicalooo/gtasa-ps5-recomp', name: 'GTA San Andreas (Xbox Recomp)', about: 'Xbox recomp, 60 fps, bring your own disc' },
   { cat: R, repo: 'Nazky/UnleashedRecomp-Prospero', name: 'Sonic Unleashed Recompiled', about: 'Xbox 360 recomp, bring your own copy' },
   { cat: R, repo: 'LoZazaMastro/TheSimpsonsGame-PS5-Builder', name: 'The Simpsons Game', about: 'Xbox 360 recomp builder, bring your own copy' },
   { cat: R, repo: 'KongaTime/PS5_EdgeOfTimeTitle', name: 'Spider-Man: Edge of Time', about: 'Xbox 360 recomp, bring your own copy' },
