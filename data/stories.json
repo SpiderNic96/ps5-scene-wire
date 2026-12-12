@@ -1,5 +1,94 @@
 [
   {
+    "id": "psxnet-private-multiplayer-nexhen",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "psxnet: private multiplayer and social networking for PS5 nexHEN",
+    "summary": "psxnet by botopy-dev is a managed private network and PSN-replacement layer for jailbroken PS5 consoles running nexHEN, offering multiplayer rooms, messaging, presence and game-side NP interception — currently in beta.",
+    "body": [
+      "psxnet creates a private alternative to Sony's PSN for jailbroken PS5 consoles running nexHEN. Players install only a preconfigured client: a persistent daemon creates a unique console identity over pinned TLS, and a globally loaded PRX intercepts NP and networking calls in game processes. The service handles token enrollment with invite codes, persistent direct messages with offline delivery, online presence, multiplayer rooms with membership checks and binary relay, and game-side Matching2 callbacks, signaling metadata and virtual UDP socket interception. Auto-updates from verified GitHub releases use per-binary SHA-256 validation.",
+      "The project is in early beta (v0.2.0-beta) and no retail title is certified yet — every game needs an ABI/call-flow trace and two-console testing. Voice, trophies, entitlements and anti-cheat are not universally reproduced, and relayed UDP uses TCP so latency-sensitive action games are not yet suitable. The server is hosted by the project; optional self-hosting support and admin tooling are included in the repository. Requires nexHEN on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "psxnet on GitHub",
+        "url": "https://github.com/botopy-dev/psxnet"
+      },
+      {
+        "name": "psxnet project site",
+        "url": "https://kaziko.tech/psxnet/"
+      }
+    ]
+  },
+  {
+    "id": "ps5controller-iphone-aio-tool",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "PS5Controller: all-in-one iPhone app for jailbroken PS5 management",
+    "summary": "PS5Controller by bartektenDev is a free iPhone sideload app that sends payloads, autoloads ELFs with timed delays, browses files over FTP, controls fan speed and doubles as a PS5 controller — all from one rotary-menu interface.",
+    "body": [
+      "PS5Controller puts PS5 jailbreak management into one iPhone app. A rotary menu lets you scan the network for a PS5, send .elf payloads to the loader on port 9021, build an autoloader queue with custom time delays between steps, browse the console's filesystem over FTP with file operations (view, download, rename, copy, move, delete), and control the fan with live CPU/SoC temperature readouts and preset or custom fan targets. A remote mode turns the phone into a PS5 controller after sending a companion payload. Essential packages come bundled for one-tap deployment.",
+      "The app is sideloaded via IPA — it requires iOS 26.5 or newer with Developer Mode enabled. Download PS5Controller-1.0.ipa from the GitHub releases page and install with a free Apple Developer account. The PS5 must be jailbroken with an ELF loader running on port 9021. Fan control creates a backup of the fan configuration file before every change, with undo and restore options."
+    ],
+    "sources": [
+      {
+        "name": "PS5Controller on GitHub",
+        "url": "https://github.com/bartektenDev/PS5Controller"
+      }
+    ]
+  },
+  {
+    "id": "sono-ps5-v016-suspend-resume-fix",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "Sono PS5 v0.1.6: USB Bluetooth adapter no longer dies after suspend/resume",
+    "summary": "Sono v0.1.6 fixes the USB Bluetooth adapter freezing after PS5 suspend/resume, eliminating the need to physically unplug and replug the dongle.",
+    "body": [
+      "Sono v0.1.6 by diyforfun fixes a critical annoyance: USB Bluetooth adapters would stop responding after the PS5 woke from rest mode, with HCI Reset returning status 0x07 and requiring a physical unplug/replug cycle. The old code used USBSETPOWERMODE for a soft power-down that returned success but never triggered a real USB re-enumeration. The new logic uses USB_SET_CONFIG(0) followed by reconfiguration to force proper re-enumeration, with soft power-down only as a fallback. Recovery attempts are capped at two before advising the user to replug.",
+      "The update also fixes signal strength display for CSR-chipset adapters that return non-standard RSSI values (117–118 instead of the normal -127 to +20 dBm range) — these now clamp to +20 dBm and show full bars instead of nothing. All 446 unit tests pass. Verified on PS5 hardware with successful post-suspend Bluetooth reconnection. Send sono.elf to a jailbroken PS5 via an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "Sono PS5 v0.1.6 release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v0.1.6"
+      }
+    ]
+  },
+  {
+    "id": "gtavi-qol-gfx-unlock-v101-code-cave-relocation",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "GTA VI QoL gfx-unlock v1.0.1: code cave relocated for cheat coexistence",
+    "summary": "gfx-unlock v1.0.1 moves its .text code cave to 0x08F6BC70 to avoid address conflicts with PS5Upload cheat codes, verified with all 37 Chinese cheats plus VI-Patch, ps5-mvexport and other companion payloads.",
+    "body": [
+      "gfx-unlock v1.0.1 by bemfavivaEC807E52 relocates the .text code cave trampoline from 0x08F6BAA0 to 0x08F6BC70, moving out of the 0x08F6BA9E–0x08F6BC00 range that PS5Upload's commonly used cheat codes occupy. This eliminates address conflicts when running the graphics preset overrides alongside infinite fuel, passenger nitro boost, aggressive auto-drive and other cheats. The release adds exhaustive offline coexistence checks against the full cheat catalogue and has been verified on Base PS5 hardware running simultaneously with all 37 Chinese cheats, VI-Patch (40 FPS, 120 Hz, No Motion Blur), ps5-mvexport (VGA3), mandy-face-only.elf and anywhere-outfit.elf with zero conflicts.",
+      "The .bss control block address, config.txt format and all default graphics presets are unchanged from v1.0.0 — upgrading means replacing only gfx-unlock.elf. The only known incompatibility is with VI-Patch's Gyro Aim feature, which must remain disabled (Gyro aim=0). Built for GTA VI (PPSA38500) version 01.002.001 on Base PS5 only. Send gfx-unlock.elf via elfldr on port 9021 or through Payload Manager."
+    ],
+    "sources": [
+      {
+        "name": "gfx-unlock v1.0.1 release",
+        "url": "https://github.com/bemfavivaEC807E52/gtavi-ps5-qol-payloads/releases/tag/gfx-unlock-v1.0.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5-nexus-manager-v101-flat-indigo-ui",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "PS5 Nexus Manager v1.0.1: Flat Indigo UI refresh",
+    "summary": "PS5 Nexus Manager v1.0.1 by Edigax updates the dashboard to a Flat Indigo theme and wires it to PS5-Nexus-Mirrors for payload delivery.",
+    "body": [
+      "PS5 Nexus Manager v1.0.1 refreshes the web dashboard with a Flat Indigo visual theme and connects it to the PS5-Nexus-Mirrors repository for payload catalogue delivery. The update gives the manager a cleaner, modern look while keeping the same payload management and network-based installation workflow.",
+      "Send ps5-nexus-manager-v1.0.1.elf to a jailbroken PS5 via elfldr on port 9021 or through PS5 Nexus WebKit. Open the dashboard from any browser on the same network. Part of the PS5 Nexus ecosystem by Edigax."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Nexus Manager v1.0.1 release",
+        "url": "https://github.com/Edigax/PS5-Nexus-Manager/releases/tag/ps5-nexus-manager-v1.0.1"
+      }
+    ]
+  },
+  {
     "id": "gta6-water-sun-fix-payload",
     "date": "2026-12-12",
     "tag": "Tool",
