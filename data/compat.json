@@ -1336,6 +1336,11 @@
         "elfldr"
       ],
       "note": "Tested on 13.60 with Relapse, kstuff, ShadowMountPlus and etaHEN. Other firmware not tested yet."
+    },
+    "Diner0l/GTA6-Water-Sun-Fix": {
+      "tested": [
+        "13.60"
+      ]
     }
   },
   "unstated": [

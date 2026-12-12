@@ -1,5 +1,39 @@
 [
   {
+    "id": "gta6-water-sun-fix-payload",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "GTA VI Water Sun Fix: PS5 payload corrects water lighting under clouds",
+    "summary": "A new PS5 payload by Diner0l fixes a GTA VI rendering bug where the sun's reflection on water stays full-bright even when clouds cover the sun.",
+    "body": [
+      "GTA VI Water Sun Fix by Diner0l patches a visual bug in the game's water lighting. Under an overcast sky the land dims correctly, but the sun path on water — the bright streak across the sea, lakes and rivers — stays at full strength, making the water look wrong. The payload hooks the water resolve shaders and ties the sun path brightness to the cloud shadow value that the game already computes but doesn't apply to water. Under a clear sky nothing changes.",
+      "Download watersun.elf from the GitHub release and send it to your jailbroken PS5 via an ELF loader on port 9021 or through a payload manager. It waits in the background and applies the fix about 20 seconds after GTA VI starts, showing a 'Water sun fix: on' notification. Add it to autoload for a set-and-forget setup. The fix can be toggled at runtime by creating or deleting /data/watersun/disabled over FTP. Built for GTA VI (PPSA38500) version 01.002.001 only — it checks the exact bytes and does nothing on other versions. Tested on firmware 13.60."
+    ],
+    "sources": [
+      {
+        "name": "GTA VI Water Sun Fix on GitHub",
+        "url": "https://github.com/Diner0l/GTA6-Water-Sun-Fix"
+      }
+    ]
+  },
+  {
+    "id": "patchdl-v0316-redirect-handling",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "PatchDL v0.3.16: follows Sony server redirects for PS4 manifests",
+    "summary": "PatchDL v0.3.16 by knutwurst now follows HTTP-to-HTTPS redirects from Sony's CDN, fixing PS4 manifest fetches that stopped at a redirect.",
+    "body": [
+      "PatchDL v0.3.16 fixes an issue where PS4 game update manifest fetches failed when Sony's CDN answered with a redirect from HTTP to HTTPS. The app now follows the redirect if the target is another Sony server, resolves the new host with its own resolver, and still checks the TLS certificate against Sony's root. If PatchDL doesn't follow a redirect, it names the host it was sent to — a non-Sony host usually means a DNS filter or block list on the network.",
+      "Send patchdl_0.3.16.elf to your PS5 with your ELF loader and open the address from the notification. PatchDL downloads official, unmodified game updates for titles already installed on the console. Not affiliated with Sony Interactive Entertainment."
+    ],
+    "sources": [
+      {
+        "name": "PatchDL v0.3.16 release",
+        "url": "https://github.com/knutwurst/ps5-patchdl/releases/tag/v0.3.16"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13131-v13132-workshop-trophy-work-folder",
     "date": "2026-12-12",
     "tag": "Tool",
