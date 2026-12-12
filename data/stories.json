@@ -1,5 +1,213 @@
 [
   {
+    "id": "ps5upload-v13131-v13132-workshop-trophy-work-folder",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.31–v13.1.32: Workshop trophy fix, work folder and language trimming",
+    "summary": "PS5 Upload v13.1.31 fixes PS4 trophy corruption in Workshop builds, adds an optional fast work folder for builds, and can leave out unneeded language files to save space. v13.1.32 follows with a quick maintenance patch.",
+    "body": [
+      "PS5 Upload v13.1.31 tackles a Workshop issue where merging a PS4 update with an encrypted trophy file could make the console refuse to start the game. The Workshop now keeps the game's own trophy file when the update's copy is unreadable and warns before building. A new optional Work folder under Options lets builds happen on a fast internal drive, moving only the finished result to the output folder — useful when the output is on a slow USB disk or network share. The language-trimming feature under Options finds every voice and text file a game tags by language, shows their sizes, and can leave them out of the build. v13.1.32 is a quick follow-up maintenance patch.",
+      "PS5 Upload is available for Windows, Mac, Linux, Android, iOS and as a PS5/PS4 package. Requires a jailbroken PS5 with elfldr or a compatible payload loader."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.31 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.31"
+      },
+      {
+        "name": "PS5 Upload v13.1.32 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.32"
+      }
+    ]
+  },
+  {
+    "id": "ghost-play-v120-redesign-torrent-fix",
+    "date": "2026-12-12",
+    "tag": "Media",
+    "title": "Ghost Play v1.2.0: new rose-to-violet look and torrent crash fix",
+    "summary": "Ghost Play v1.2.0 redesigns the UI with Ghost Stream's glass-panel aesthetic and fixes a crash when starting torrents on the console.",
+    "body": [
+      "Ghost Play v1.2.0 brings a visual overhaul matching Ghost Stream's rose-to-violet theme, with glass panels over a lit backdrop and a new icon that keeps the play button. The bigger fix is that torrents no longer crash the app on startup — threads on the console now get a stack large enough for the torrent session. Blu-ray key lookup also recognises keydb.cfg (lowercase) alongside the uppercase KEYDB.cfg.",
+      "Install by unzipping Ghost-Play-PPSA99461.zip and copying the PPSA99461 folder to /data/homebrew/ over FTP, replacing the old one. Keep your ELF loader on port 9021. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Ghost Play v1.2.0 release",
+        "url": "https://github.com/theghostonline1/Ghost-Play/releases/tag/v1.2.0"
+      }
+    ]
+  },
+  {
+    "id": "re7-psvr2-v107-tv-audio-option",
+    "date": "2026-12-12",
+    "tag": "Media",
+    "title": "RE7-PSVR2 v1.0.7: optional TV audio output for Resident Evil 7 VR",
+    "summary": "RE7-PSVR2 v1.0.7 adds an option to play Resident Evil 7's audio on the TV alongside the VR headset, instead of headset-only.",
+    "body": [
+      "RE7-PSVR2 v1.0.7 addresses audio routing. By default, sound plays only through earphones plugged into the PS VR2 headset, with a DualSense fallback when nothing is plugged in. The new release adds an env line you can place in the config file to also send audio to the TV the way it played before v1.0.4. All features from v1.0.6 remain, including RE7 VR Reloaded support and adaptive triggers.",
+      "To enable TV audio, add 'env = PW_VR_AUDIO=tv' under [debug] in /data/homebrew/PPSA99197/pcvr/re7.profile. Note that copying a new release folder resets this file, so the line needs to be added again after updating. Requires a jailbroken PS5 on firmware 13.60 with elfldr, ShadowMountPlus, PS VR2 and your own PC copy of RE7."
+    ],
+    "sources": [
+      {
+        "name": "RE7-PSVR2 v1.0.7 release",
+        "url": "https://github.com/theghostonline1/RE7-PSVR2/releases/tag/v1.0.7"
+      }
+    ]
+  },
+  {
+    "id": "gt7-ps5-v021-companion-app-storage-warning",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "GT7 PS5 v0.2.0–v0.2.1: native companion app and storage warning",
+    "summary": "GT7 PS5 gets a native companion app in the Media tab that starts the server and shows connection status. v0.2.1 adds a storage-full warning and cleans up a log message.",
+    "body": [
+      "GT7 PS5 v0.2.0 introduces a native companion app for the Gran Turismo 7 online server. The app sits in the PS5's Media tab and can start the server, show what the server sees, and overlay the game without closing it. A built-in 'Report not working' button sends server logs, the crash record and game details directly to the developer, with a report number to track at theghostonline.dev/srv. If your game version is not supported yet, the app tells you immediately. It also checks the eboot against the retail 1.710 version to detect modified dumps.",
+      "v0.2.1 adds a warning when the console's storage is full — saves could fail silently before — and suppresses a harmless page-protection line from the log. Update by installing the app, uploading the new .elf in Payload Manager and pressing Start the server. Career progress is preserved across updates. Requires a jailbroken PS5 with etaHEN."
+    ],
+    "sources": [
+      {
+        "name": "GT7 PS5 v0.2.1 release",
+        "url": "https://github.com/theghostonline1/GT7-PS5/releases/tag/v0.2.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5-game-updater-v112-mouse-scroll-space-warning",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "PS5 Game Updater v1.1.2: mouse-friendly game shelf and low-space warning",
+    "summary": "PS5 Game Updater v1.1.2 makes the web interface's game shelf scrollable with a mouse wheel and warns when console storage is too low to install an update.",
+    "body": [
+      "PS5 Game Updater v1.1.2 is a small release focused on usability. The web page's game shelf now has a scrollbar and responds to the mouse wheel for sideways scrolling, so the full library is reachable from a PC without a trackpad. A new low-space warning tells you how much storage is free before an install starts — previously, installs could stall silently when the console ran out of room because the update is written out again during installation.",
+      "Only the ELF changed in this release, so you just replace it in Payload Manager — the PPSA99440 app folder stays the same. The web interface runs at http://<PS5 IP>:7920. Requires a jailbroken PS5 with a payload loader."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Game Updater v1.1.2 release",
+        "url": "https://github.com/theghostonline1/PS5-Game-Updater/releases/tag/v1.1.2"
+      }
+    ]
+  },
+  {
+    "id": "astrobotvr2-v1111-dualsense-controller-model",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "AstroBotVR2 v1.1.11: optional DualSense controller model in Astro Bot VR",
+    "summary": "AstroBotVR2 v1.1.11 adds an optional DualSense controller model that replaces the DualShock 4 in Astro Bot Rescue Mission's VR view across intros, levels and menus.",
+    "body": [
+      "AstroBotVR2 v1.1.11 introduces an optional DualSense controller that appears in-game exactly like the DualShock 4 — in the intro, the hub, every level, the calibration screen and tutorial videos. Download AstroBotVR2-DualSense.zip and unzip it into /data/astrobotvr2/mods/dualsense/. To switch back to the DualShock 4, set 0 in /data/astrobotvr2/dualsense.txt or delete the mod folder. The DualSense model is credited to AHarmlessPotato and johnwilliam on Sketchfab (CC BY 4.0). The same DualSense model is also available in Ghost VR 1.0.6.",
+      "The touchpad is fixed in this release. Requires firmware 5.50, 7.40, 7.61, 8.40, 9.00, 9.60, 10.01, 10.20, 10.60, 11.40, 11.60, 12.00, 12.02, 12.20, 12.40, 12.60, 12.70, 13.00, 13.20, 13.40, 13.42 or 13.60, kstuff, and CUSA12392 (Astro Bot Rescue Mission) version 1.00. Send the new ELF to your payload loader or replace it in your autoload list."
+    ],
+    "sources": [
+      {
+        "name": "AstroBotVR2 v1.1.11 release",
+        "url": "https://github.com/theghostonline1/AstroBotVR2/releases/tag/v1.1.11"
+      }
+    ]
+  },
+  {
+    "id": "007-first-light-v041-companion-app-fixes",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "007 First Light v0.4.0–v0.4.1: native companion app and bug fixes",
+    "summary": "007 First Light PS5 Online gets a companion app in the Media tab for starting the server and reporting issues, plus fixes for false warnings and storage-full detection.",
+    "body": [
+      "007 First Light PS5 Online v0.4.0 adds a native companion app that runs in the PS5's Media tab. It starts the server, shows the connection status and overlays the game without closing it. A 'Report not working' button packages the server logs, crash record and game details for the developer, with a tracking number at theghostonline.dev/srv. The app also shows your game version and how many newer missions are hidden because your version doesn't have them. The server log now manages its own size instead of growing to 88 MB over a few days.",
+      "v0.4.1 silences false warnings at game start by retrying a PSN hook quietly, displays 'Online' once the game is actually connected (instead of immediately) and warns when the console's storage is full. Update by installing the app, uploading the new .elf in Payload Manager and pressing Start the server. Progress is preserved. Requires a jailbroken PS5 with etaHEN."
+    ],
+    "sources": [
+      {
+        "name": "007 First Light v0.4.1 release",
+        "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/tag/v0.4.1"
+      }
+    ]
+  },
+  {
+    "id": "hitman-ps5-v052-companion-app-packed-games",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "Hitman-PS5 v0.5.0–v0.5.2: companion app and packed-game support",
+    "summary": "HITMAN PS5 Online adds a native companion app for server management and bug reporting, now supports games packed with ps5-dump-forge, and hides challenges for missing content.",
+    "body": [
+      "HITMAN PS5 Online v0.5.0 introduces a native companion app in the Media tab. Start the server, see what it sees and overlay it on the game — all without closing HITMAN. The built-in reporting tool sends server logs, crash data and game details to the developer with a tracking number. v0.5.1 shows 'Online' only once the game is actually connected (instead of immediately), and warns when the console's storage is full.",
+      "v0.5.2 adds support for games packed with ps5-dump-forge (zstd or LZ4 packs). Previously, packing moved the game's runtime files into the packs and the server couldn't find them, resulting in a 'resource package hasn't been loaded' error. The server now reads directly from the packs. Challenges for content your game doesn't have (like Isle of Sgail community challenges) are hidden instead of showing placeholder text. Update by installing the new app zip and both new .elf files. Progress is preserved. Requires a jailbroken PS5 with etaHEN."
+    ],
+    "sources": [
+      {
+        "name": "Hitman-PS5 v0.5.2 release",
+        "url": "https://github.com/theghostonline1/Hitman-PS5/releases/tag/v0.5.2"
+      }
+    ]
+  },
+  {
+    "id": "lz4-compression-v164-flexible-filenames",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "LZ4 Compression v1.6.4: .exfat and .ffpfsc files no longer need title IDs in their name",
+    "summary": "LZ4 Compression v1.6.4 reads the title ID from a game's own param.json inside .exfat images and .ffpfsc files, so downloads named by game title instead of ID just work.",
+    "body": [
+      "LZ4 Compression v1.6.4 fixes a filename annoyance. Previously, .exfat images and .ffpfsc files needed the PS5 title ID in their name or they would be missing from the list or fail with 'game is unavailable'. The app now reads the title ID directly from the game's param.json embedded in the file, so downloads named by game title (like 'Onimusha Way of the Sword.exfat') are recognised without renaming.",
+      "The app self-updates from v1.6.0 or newer when you open it. Coming from v1.5.0 or older: upload lz4-compression.elf in Payload Manager and copy the new PPSA99420 folder to /data/homebrew/PPSA99420 over FTP. Requires a jailbroken PS5 with kstuff-lite and ShadowMountPlus. Tested on firmware 13.60."
+    ],
+    "sources": [
+      {
+        "name": "LZ4 Compression v1.6.4 release",
+        "url": "https://github.com/theghostonline1/PS5-LZ4-Compression/releases/tag/v1.6.4"
+      }
+    ]
+  },
+  {
+    "id": "ps5vr-v1342-new-look-skyboxes-spatial-audio",
+    "date": "2026-12-12",
+    "tag": "Media",
+    "title": "PS5VR v1.3.42: massive overhaul with skyboxes, Bluetooth audio, Dolby Atmos and passthrough AR",
+    "summary": "PS5VR v1.3.42 merges months of work from JohninNL with a redesigned 120 Hz VR library, six 8K skybox environments, Bluetooth headphone support with LDAC/aptX, Dolby Atmos spatial audio, passthrough AR and HDR10/HLG colour fixes.",
+    "body": [
+      "PS5VR v1.3.42 is a major release, almost entirely from JohninNL's fork (versions 1.3.5 through 1.3.42 merged in one go). The VR library and settings are redesigned to run at 120 Hz with a floating keyboard and side panels controllable from the headset and your phone. Six 8K skybox environments are available to sit in while browsing. Grab the screen with the grip to drag, push or pull it. Passthrough AR lets you see your room around the picture. Bluetooth headphones work over a USB adapter with LDAC, LHDC, aptX and AAC. Spatial audio is reworked with Dolby Atmos height channels and a head-shape test. Network sources are easier to add with guided setup and phone pairing, and network videos start and skip much faster. HDR10 and HLG rendering is fixed — colours were previously washed out. 3D and fisheye detection now reads file metadata instead of just the filename. FFmpeg is updated from 7.0 to 9.1.",
+      "PS5VR has a new title ID (PPSA97350) because the old one clashed with Orbit Store. Unzip PPSA97350.zip and copy the folder to /data/homebrew/. Wuplay is included with its own dashboard for 3D SBS films. Nuvio integration shares the new look. Requires a jailbroken PS5 with PS VR2 connected."
+    ],
+    "sources": [
+      {
+        "name": "PS5VR v1.3.42 release",
+        "url": "https://github.com/theghostonline1/PS5VR/releases/tag/v1.3.42"
+      }
+    ]
+  },
+  {
+    "id": "nuvio-ps5-v191-about-page-credit",
+    "date": "2026-12-12",
+    "tag": "Media",
+    "title": "Nuvio PS5 v1.9.1: About page credits the PS5 port",
+    "summary": "Nuvio PS5 v1.9.1 adds a credit for the PS5 version on the About page with a link to theghostonline.dev.",
+    "body": [
+      "Nuvio PS5 v1.9.1 is a small update that adds a credit for who made the PS5 version on the About page, with a link back to theghostonline.dev. Nuvio TV's own credit remains underneath. This is primarily a metadata change with no functional differences from v1.9.0.",
+      "If you are on v1.9.0, install from Settings > PlayStation 5 > Nuvio PS5. Coming from v1.8, send the new nuvio-ps5.elf once. Requires a jailbroken PS5 with Relapse, kstuff-lite, ShadowMountPlus and etaHEN. Tested on firmware 13.60."
+    ],
+    "sources": [
+      {
+        "name": "Nuvio PS5 v1.9.1 release",
+        "url": "https://github.com/theghostonline1/Nuvio-PS5/releases/tag/v1.9.1"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v023-save-loading-fix",
+    "date": "2026-12-12",
+    "tag": "Media",
+    "title": "FruityFish v0.2.3: save loading fix via FruitBasket update",
+    "summary": "FruityFish v0.2.3 works with FruitBasket 0.2.3 which fixes saves failing to load. Station icons also require the updated FruitBasket.",
+    "body": [
+      "FruityFish v0.2.3 is a companion update to FruitBasket 0.2.3, which fixes saves that were failing to load. The station icons in FruityFish also depend on the updated FruitBasket, so both need to be updated together.",
+      "FruityFish streams your Jellyfin music library through GTA VI's in-game car radio. Update both FruityFish and FruitBasket to v0.2.3 for the fix to take effect."
+    ],
+    "sources": [
+      {
+        "name": "FruityFish v0.2.3 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.2.3"
+      }
+    ]
+  },
+  {
     "id": "re7-psvr2-resident-evil-vr",
     "date": "2026-12-12",
     "tag": "Media",

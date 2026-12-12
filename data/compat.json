@@ -1310,6 +1310,9 @@
         "13.40",
         "13.42",
         "13.60"
+      ],
+      "needs": [
+        "kstuff"
       ]
     },
     "theghostonline1/RE7-PSVR2": {
