@@ -1311,6 +1311,28 @@
         "13.42",
         "13.60"
       ]
+    },
+    "theghostonline1/RE7-PSVR2": {
+      "only": [
+        "13.60"
+      ],
+      "tested": [
+        "13.60"
+      ],
+      "needs": [
+        "elfldr",
+        "ShadowMountPlus"
+      ],
+      "note": "Runs the PC game through prospero-win with REFramework VR. Only tested on 13.60."
+    },
+    "theghostonline1/Ghost-Play": {
+      "tested": [
+        "13.60"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Tested on 13.60 with Relapse, kstuff, ShadowMountPlus and etaHEN. Other firmware not tested yet."
     }
   },
   "unstated": [

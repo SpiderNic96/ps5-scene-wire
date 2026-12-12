@@ -1,5 +1,56 @@
 [
   {
+    "id": "re7-psvr2-resident-evil-vr",
+    "date": "2026-12-12",
+    "tag": "Media",
+    "title": "RE7-PSVR2: Resident Evil 7 in PlayStation VR2 on a jailbroken PS5",
+    "summary": "RE7-PSVR2 by theghostonline runs the PC version of Resident Evil 7 biohazard inside PS VR2 on a jailbroken PS5 — no PC, no streaming — using prospero-win (Wine, DXVK and VKD3D-Proton on the console's GPU) with REFramework's VR mod and RE7 VR Reloaded.",
+    "body": [
+      "RE7-PSVR2 by theghostonline runs the PC DirectX 12 build of Resident Evil 7 biohazard inside PlayStation VR2 on a jailbroken PS5. The game runs through prospero-win (Wine, DXVK and VKD3D-Proton on the PS5's own GPU), and REFramework's OpenXR VR mod sends its output straight to the headset through the console's VR system libraries. It runs at 35–60 fps at the full PS VR2 panel resolution (2000×2040 per eye) with the headset at 120 Hz filling in between frames. RE7 VR Reloaded by Andyalpa is built in and on by default for real VR interactions. PS VR2 Sense controllers work with tracked buttons, sticks and triggers, and DualSense is supported too. Hold OPTIONS to reset the view.",
+      "You need a jailbroken PS5 on firmware 13.60 with an ELF loader on port 9021 (elfldr or Payload Manager), ShadowMountPlus, and PS VR2 connected and set up. Copy your own PC game folder (the one with re7.exe) to /data/pcvr/RE7 on the console, then copy the PPSA99197 folder from the release to /data/homebrew/. The first start sets up the Windows prefix (about 360 MB) and places REFramework beside the game. About 25 GB free is needed for the game plus 1 GB for the tile. No game content is included — you need your own copy. Licensed as homebrew."
+    ],
+    "sources": [
+      {
+        "name": "RE7-PSVR2 on GitHub",
+        "url": "https://github.com/theghostonline1/RE7-PSVR2"
+      }
+    ]
+  },
+  {
+    "id": "ghost-play-media-player",
+    "date": "2026-12-12",
+    "tag": "Media",
+    "title": "Ghost Play: full-featured media player for jailbroken PS5 with 4K HDR, IPTV and disc backups",
+    "summary": "Ghost Play by theghostonline is a media player for jailbroken PS5 that plays local files, network shares, Jellyfin/Emby/Plex, IPTV and torrents with 4K HDR on the console's own video hardware, plus experimental Blu-ray disc backup.",
+    "body": [
+      "Ghost Play by theghostonline is a native PS5 media player that decodes 4K HDR10 video (HEVC, H.264) on the console's own hardware. It supports AC-3, E-AC-3 and DTS passthrough, playback from 0.25× to 4×, a 10-band EQ, FSR and Anime4K upscaling, and two simultaneous subtitle tracks with full restyling. Sources include USB drives, internal storage, SMB, NFS, SFTP, FTP, WebDAV, DLNA, plus Jellyfin, Emby and Plex with resume and watched status synced. IPTV comes from M3U, Xtream and Stalker with a TV guide and catch-up. A built-in torrent engine plays magnets while they download, and Stremio addons, Real-Debrid, AllDebrid, Premiumize and TorBox are supported. Experimental disc backup copies PS5 game discs and Blu-ray ISOs to storage, and can decrypt main features with your own KEYDB.cfg.",
+      "Install by copying the PPSA99461 folder from the release to /data/homebrew/ on the console — ShadowMountPlus adds a Ghost Play tile. An ELF loader on port 9021 is required for Ghost Play's helper process. A phone or PC remote is available by scanning a QR code, and a Chrome/Edge extension lets you send links to the PS5. Tested on firmware 13.60 with Relapse, kstuff, ShadowMountPlus and etaHEN. The app is built on PS5 React against the PS5 Payload SDK."
+    ],
+    "sources": [
+      {
+        "name": "Ghost Play on GitHub",
+        "url": "https://github.com/theghostonline1/Ghost-Play"
+      }
+    ]
+  },
+  {
+    "id": "eow-ps5-recomp-v012-windows-wsl2-builder",
+    "date": "2026-12-12",
+    "tag": "Port",
+    "title": "Echoes of Wisdom PS5 Recomp v0.1.2: Windows builder routes through WSL2",
+    "summary": "Echoes of Wisdom PS5 Recomp v0.1.2 fixes the Windows builder by routing all build, artwork and packaging through an isolated WSL2 Ubuntu 24.04 distribution with bundled toolchain — no manual Linux package installation needed.",
+    "body": [
+      "Echoes of Wisdom PS5 Recomp v0.1.2 by Cloudiny fixes the Windows builder (PS5EowBuilder) which failed with a missing ninja build tool in PATH. The builder now routes Windows build, artwork, readiness check and fPKG packing through an isolated, private WSL2 Ubuntu 24.04 distribution (PS5EowBuilder-v2) instead of running Linux toolchain scripts natively on Windows. The release ZIP bundles the verified offline WSL2 rootfs with ninja, clang, lld, .NET 10, unicorn, capstone, glslang, spirv-tools and Vulkan-Headers v1.4.321, plus the verified ps5-kit-v1 PS5 SDK — no manual Linux package installation is required.",
+      "To use the Windows builder, ensure WSL2 is enabled (wsl --install --no-distribution in an elevated PowerShell, reboot if prompted), extract the full ZIP and run PS5EowBuilder.exe. The Linux AppImage builder has also been rebuilt with --bundle-sdk for v0.1.2. This is a builder-only update — the game itself is unchanged from v0.1.1."
+    ],
+    "sources": [
+      {
+        "name": "Echoes of Wisdom PS5 Recomp v0.1.2 release",
+        "url": "https://github.com/Cloudiny/eow-ps5-recomp/releases/tag/v0.1.2"
+      }
+    ]
+  },
+  {
     "id": "fruityfish-v022-game-audio-fix",
     "date": "2026-12-12",
     "tag": "Media",

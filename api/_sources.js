@@ -229,6 +229,8 @@ export const SOURCES = [
   { cat: M, repo: 'shad0w77-code/eclipse-ps5', name: 'Eclipse PS5', about: 'Stream PC games to PS5 via Sunshine/Apollo' },
   { cat: M, repo: 'hadobedo/FruityFish', name: 'FruityFish', about: 'Jellyfin music on GTA VI car radio' },
   { cat: M, repo: 'manchildtechnologies-ui/PlayPod', name: 'PlayPod', about: 'SMB music player with phone remote and synced lyrics' },
+  { cat: M, repo: 'theghostonline1/RE7-PSVR2', name: 'RE7-PSVR2', about: 'Resident Evil 7 in PS VR2 via prospero-win' },
+  { cat: M, repo: 'theghostonline1/Ghost-Play', name: 'Ghost Play', about: 'Media player with 4K HDR, IPTV, torrents and disc backups' },
 
   // Recomps and ports
   { cat: R, repo: 'cicalooo/gtasa-ps5-recomp', name: 'GTA San Andreas (Xbox Recomp)', about: 'Xbox recomp, 60 fps, bring your own disc' },
