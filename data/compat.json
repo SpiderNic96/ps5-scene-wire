@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1249,6 +1249,68 @@
         "ShadowMountPlus"
       ],
       "note": "Motocross Madness 2 engine. Needs game files or free demo."
+    },
+    "theghostonline1/Nuvio-PS5": {
+      "tested": [
+        "13.60"
+      ],
+      "needs": [
+        "Relapse",
+        "kstuff-lite",
+        "ShadowMountPlus",
+        "etaHEN"
+      ]
+    },
+    "theghostonline1/PS5-LZ4-Compression": {
+      "tested": [
+        "13.60"
+      ],
+      "needs": [
+        "kstuff-lite",
+        "ShadowMountPlus"
+      ]
+    },
+    "theghostonline1/GT7-PS5": {
+      "tested": [
+        "12.40",
+        "13.60"
+      ]
+    },
+    "theghostonline1/AstroBotVR2": {
+      "tested": [
+        "5.50",
+        "7.61",
+        "9.00",
+        "11.40",
+        "11.60",
+        "12.40",
+        "13.20",
+        "13.60"
+      ],
+      "only": [
+        "5.50",
+        "7.40",
+        "7.61",
+        "8.40",
+        "9.00",
+        "9.60",
+        "10.01",
+        "10.20",
+        "10.60",
+        "11.40",
+        "11.60",
+        "12.00",
+        "12.02",
+        "12.20",
+        "12.40",
+        "12.60",
+        "12.70",
+        "13.00",
+        "13.20",
+        "13.40",
+        "13.42",
+        "13.60"
+      ]
     }
   },
   "unstated": [
@@ -1389,9 +1451,11 @@
     "slashbot28/Kinect-driver-for-PS5",
     "slashbot28/PS5-Xbox360-Wireless-Receiver",
     "stupiditytries/StremiBrew",
-    "theghostonline/007-First-Light-PS5",
-    "theghostonline/Hitman-PS5",
-    "theghostonline/PS5VR",
+    "theghostonline1/007-First-Light-PS5",
+    "theghostonline1/Ghost-Launcher",
+    "theghostonline1/Hitman-PS5",
+    "theghostonline1/PS5-Game-Updater",
+    "theghostonline1/PS5VR",
     "thesmokesession-bit/perfect-eye",
     "tibelchior/GLES-PS5-GPU",
     "tibelchior/Glide-PS5-GPU",

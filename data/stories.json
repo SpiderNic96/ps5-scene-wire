@@ -1,5 +1,124 @@
 [
   {
+    "id": "fruityfish-v022-game-audio-fix",
+    "date": "2026-12-12",
+    "tag": "Media",
+    "title": "FruityFish v0.2.2: game audio no longer muffled during custom radio",
+    "summary": "FruityFish v0.2.2 fixes game sounds getting muffled while the custom radio plays on foot, and squashes DualSense audio crackling after long sessions.",
+    "body": [
+      "FruityFish v0.2.2 by hadobedo fixes dialogue, gunshots and other game sounds getting muffled while the custom Jellyfin radio station plays on foot — if you want the headphones effect back, toggle \"Headphones muffle the game\" in Settings. DJ talk and song-start cues that were meant for the DualSense no longer accidentally play through the TV, and the DualSense audio no longer crackles or drifts out of sync after a long time listening.",
+      "Opening Settings on a game station no longer switches to the previous station. After a live radio update, your music resumes from the same spot instead of coming back paused. Your music on foot and on the DualSense now dips when the game turns its radio down for a moment, matching how the game's own stations behave. FruityFish streams your Jellyfin music library as a custom GTA VI radio station on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "FruityFish v0.2.2 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.2.2"
+      }
+    ]
+  },
+  {
+    "id": "nuvio-ps5-streaming-app",
+    "date": "2026-12-12",
+    "tag": "Media",
+    "title": "Nuvio PS5: native 4K HDR streaming with hardware decoding on the console",
+    "summary": "Nuvio PS5 by theghostonline runs the full Nuvio interface as a PS5 app with a native video player built for the console's hardware — 4K HDR, lossless audio, all subtitle formats and 120 Mbit/s streaming.",
+    "body": [
+      "Nuvio PS5 by theghostonline brings the Nuvio streaming interface to the PS5 as a native app with its own hardware-accelerated video player. It supports HEVC and H.264 up to 4K, HDR10, TrueHD/Atmos, DTS-HD MA, E-AC-3 and PCM 7.1 audio, and every subtitle format including ASS/SSA with full styling and PGS. The player reads ahead 30 seconds and pulls big files on six connections at once — the developer measured 118–120 Mbit/s on a 15.7 GB remux. Dolby Vision profile 8 plays its HDR10 base layer; profile 5 is flagged on screen. Source switching, next episode, skip intro and resume from Continue Watching all work.",
+      "Install by sending nuvio-ps5.elf to your ELF loader once — the app installs itself and opens from the home screen like a game. The app carries its own service and starts it through your jailbreak's ELF loader after a reboot. Alternatively, copy the PPSA99176 folder to /data/homebrew/ over FTP for ShadowMountPlus. Tested on firmware 13.60 with Relapse, kstuff-lite, ShadowMountPlus and etaHEN. Any firmware with a working ELF loader should work. It comes with no addons or content — you add your own sources through your Nuvio account. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "Nuvio PS5 on GitHub",
+        "url": "https://github.com/theghostonline1/Nuvio-PS5"
+      }
+    ]
+  },
+  {
+    "id": "ps5-game-updater-on-console",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "PS5 Game Updater: update installed games on the console with firmware backporting",
+    "summary": "PS5 Game Updater by theghostonline finds, downloads and installs official game updates entirely on the PS5. When an update needs a newer firmware, it applies a backport bundle so it installs anyway.",
+    "body": [
+      "PS5 Game Updater by theghostonline turns game updates into a few taps on the console itself — no PC or manual downloads needed. Open the app, pick a game, and it reads Sony's version manifest, downloads the newest official update over six connections with SHA-256 verification, and hands it to the PS5's installer. When an update targets a firmware higher than yours, Game Updater fetches a small verified backport bundle (the fakelib and eboot shims, never the game itself) and lays it over the game through ShadowMountPlus. The backport database ships with the engine and grows as users confirm working bundles.",
+      "The app installs as a home screen tile via ShadowMountPlus (copy PPSA99440 to /data/homebrew/) and starts its engine through Payload Manager. A web page at the PS5's IP on port 7920 gives the same features from a PC or phone. Every version PROSPEROPatches knows is listed on each game's Versions page with the firmware each requires. Requires a jailbroken PS5. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Game Updater on GitHub",
+        "url": "https://github.com/theghostonline1/PS5-Game-Updater"
+      }
+    ]
+  },
+  {
+    "id": "ps5-lz4-compression-tool",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "PS5 LZ4 Compression: shrink and manage games on the console itself",
+    "summary": "LZ4 Compression by theghostonline packs PS5 games into LZ4 asset packs on-console, with .ffpfsc compression, validation, repair, game copying and a full native app UI.",
+    "body": [
+      "LZ4 Compression by theghostonline shrinks your PS5 games right on the console. Pick a game from the native app, choose Compress with LZ4, and it packs the game data into LZ4 asset packs that APR-EMU reads while the game runs. Every block is verified against the original before anything is deleted. The app also handles .ffpfsc compression with exFAT or PFS images, validation and repair, APR-EMU version picking, copying and moving games between internal storage and USB drives, and keeps a history of every job. LZ4 levels 1–12 match Lazy_AMPR's scale, and community profiles for popular games are bundled.",
+      "Install by adding lz4-compression.elf to Payload Manager and copying the PPSA99420 folder to /data/homebrew/ over FTP. The app checks for updates on its own. A web page at the PS5's IP on port 5920 offers the same features from a PC or phone. Built on PS5 Game Compressor by Juma Sayeh with 13.60 and ShadowMountPlus 1.7 support, and uses drakmor's ampr_emu for packed game playback. Tested on firmware 13.60 with kstuff-lite 1.11 and ShadowMountPlus 1.7. Requires ShadowMountPlus and kstuff-lite. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "LZ4 Compression on GitHub",
+        "url": "https://github.com/theghostonline1/PS5-LZ4-Compression"
+      }
+    ]
+  },
+  {
+    "id": "gt7-ps5-online-server",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "GT7 PS5: Gran Turismo 7 online features on a jailbroken PS5",
+    "summary": "GT7 PS5 by theghostonline patches Gran Turismo 7 to connect to a local backend on the console, restoring the online career, sign-in, dealerships and news without a PC.",
+    "body": [
+      "GT7 PS5 by theghostonline (the developer of Hitman-PS5, 007 First Light Online and PS5VR) patches Gran Turismo 7 in memory to connect to a backend server running on the console itself instead of Polyphony's servers. Since jailbroken consoles on firmware 13.60 and below can't sign in to PSN, the game's online career, sign-in, used car and legend car dealerships, news and Lobby menu are normally inaccessible. The payload redirects those requests to localhost and handles them on the PS5. Career progress saves to the console and persists across restarts. Nothing on disk is changed.",
+      "Multiplayer is not working yet — the Lobby opens but creating rooms, Sport mode and racing other players are still in progress. Weekly challenges, leaderboards and friends are empty since you're the only player on your server. Tested on firmware 13.60 with game version 1.710 (EU and US on PS5 Pro) and on firmware 12.40 with version 1.670 (EU). Install by copying the PPSA99495 folder to /data/homebrew/ and loading gt7-server.elf. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "GT7 PS5 on GitHub",
+        "url": "https://github.com/theghostonline1/GT7-PS5"
+      }
+    ]
+  },
+  {
+    "id": "astrobotvr2-psvr-on-psvr2",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "AstroBotVR2: play Astro Bot Rescue Mission on PlayStation VR2",
+    "summary": "AstroBotVR2 by theghostonline hooks the PS4 Astro Bot Rescue Mission to run on PS VR2 with full head and hand tracking, 90 fps native rendering and a sharper picture at 2000×2136 per eye.",
+    "body": [
+      "AstroBotVR2 by theghostonline lets you play Astro Bot Rescue Mission (the PS4 PS VR title) on PlayStation VR2 on a jailbroken PS5. A payload hooks the running PS4 game, intercepts its PS VR calls and sends the rendered frames to PS VR2 through the PS5's own VR system libraries. The game runs at 90 fps with PS VR2 at 90 Hz (one frame per refresh), or at 60 fps reprojected to 120 Hz matching the original PS VR mode. Each eye draws at 2000×2136 instead of the game's native 1440×1536, and head tracking including position and rotation comes from the PS VR2's own cameras. Hand tracking lets the in-game DualShock 4 follow your DualSense orientation.",
+      "Currently supports CUSA12392 version 1.00 (EU release). Tested on firmware 13.60, 13.20, 12.40, 11.60, 11.40, 9.00, 7.61 and 5.50, with additional untested firmware offsets for 13.42, 13.40, 13.00, 12.70, 12.60, 12.20, 12.02, 12.00, 10.60, 10.20, 10.01, 9.60, 8.40 and 7.40. No PS VR, PS Camera or setup dialog needed — the game sees a connected PS VR. Requires a jailbroken PS5 with a PS VR2 headset and your own copy of the game. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "AstroBotVR2 on GitHub",
+        "url": "https://github.com/theghostonline1/AstroBotVR2"
+      }
+    ]
+  },
+  {
+    "id": "ghost-launcher-theghostonline",
+    "date": "2026-12-12",
+    "tag": "Tool",
+    "title": "Ghost Launcher: install and update all theghostonline PS5 apps from one place",
+    "summary": "Ghost Launcher by theghostonline is a native PS5 app that installs, updates and manages every theghostonline project — Nuvio PS5, PS5VR, LZ4 Compression, GT7, Hitman, 007 and Game Updater — from a single deck interface.",
+    "body": [
+      "Ghost Launcher by theghostonline puts every theghostonline PS5 project in one native app. Browse the deck, press Install, and each app downloads, verifies its SHA-256 against a signed catalog and installs itself. Updates show up on their own, and Library has an Update All button. The launcher handles payloads through Payload Manager and can open an installed app directly — it closes itself and the app opens as soon as ShadowMountPlus mounts its tile. Available apps include Nuvio PS5, PS5VR, LZ4 Compression, the HITMAN 3, 007 First Light and Gran Turismo 7 online servers, and Game Updater.",
+      "Install by copying the PPSA99490 folder to /data/homebrew/ over FTP. ShadowMountPlus adds the tile to your home screen. Navigate with D-pad or stick, L1/R1 to switch between Discover, Apps, PS VR2, Online, Library and Settings. Apps installed by hand are detected automatically. Requires ShadowMountPlus and Payload Manager. Tested on firmware 13.60. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "Ghost Launcher on GitHub",
+        "url": "https://github.com/theghostonline1/Ghost-Launcher"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13130-nas-library-install-space",
     "date": "2026-12-12",
     "tag": "Tool",
