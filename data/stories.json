@@ -1,5 +1,47 @@
 [
   {
+    "id": "onionhen-v100-beta7-file-browser-paste-ps4-fps",
+    "date": "2026-12-14",
+    "tag": "Loader",
+    "title": "OnionHEN v1.0.0-beta7: copy-paste in File Browser and PS4 FPS fix",
+    "summary": "The PS5 homebrew enabler adds copy, cut and paste to its File Browser, speeds up large file operations, and restores the FPS counter in PS4 games including those launched from external drives.",
+    "body": [
+      "OnionHEN v1.0.0-beta7 brings copy, cut and paste to the built-in File Browser. Files and folders can be copied or cut from the OPTIONS menu, then pasted in another location; pasting into the same folder creates a _copy variant and overwriting an existing item asks for confirmation. Large-folder operations are faster and show real-time progress with file counts and destination details, and Mac junk files (.DS_Store, ._* files, __MACOSX folders) are automatically stripped during cross-drive transfers.",
+      "The FPS counter now works in PS4 games again, including titles launched directly from an external drive via ps4mount such as God of War III. Readings are more accurate for 20/24/30 FPS targets and less erratic overall, and the counter works across a wider range of firmware versions from 4.03 to 13.60. OnionHEN requires kstuff to be loaded first and plugins must be updated to v0.0.3. Send OnionHEN.elf to a jailbroken PS5 via elfldr on port 9021."
+    ],
+    "sources": [
+      { "name": "OnionHEN v1.0.0-beta7 release", "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta7" }
+    ]
+  },
+  {
+    "id": "kraken-mount-v050-ps4-game-support",
+    "date": "2026-12-14",
+    "tag": "Tool",
+    "title": "Kraken Mount v0.5.0: full PS4 game support",
+    "summary": "The PS5 game mounter now finds, mounts and installs PS4 games alongside PS5 ones, with a PS4 filter in the Library and console-native uninstall support.",
+    "body": [
+      "Kraken Mount v0.5.0 adds full PS4 game support. PS4 game folders and disc images are discovered and registered just like PS5 games, with a dedicated PS4 filter in the Library. PS4 PKG files — base games, patches and DLC — can be mounted and installed through the console's own installer, and uninstalling a console-installed game via the game sheet now shows which other copies (folders, images, PKGs) would take its place on the home screen, with a Delete option for each.",
+      "The release also fixes a PlayGo stub issue where freshly installed FPKGs built their cache before the console mounted the game, causing titles like Metro Exodus to close about five seconds after launch. Other improvements include installed PS4 games showing their title instead of just the CUSA ID, finished file jobs auto-clearing, and unpacked files being made executable so games launch correctly. Bundles ampr-emu-ng v0.5.3. Update from the web UI or send kraken-mount.elf to elfldr on port 9021."
+    ],
+    "sources": [
+      { "name": "Kraken Mount v0.5.0 release", "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.5.0" }
+    ]
+  },
+  {
+    "id": "longshot-oberon-v320-bugfix-black-screen",
+    "date": "2026-12-14",
+    "tag": "Port",
+    "title": "Longshot Oberon v3.2.0-bugfix: black screen on startup fixed",
+    "summary": "A hotfix for the PS5 Ocarina of Time port resolves a black screen that could appear on first launch after building the shader cache.",
+    "body": [
+      "Longshot Oberon v3.2.0-bugfix patches a black title screen that some users hit on startup. The first launch or two after a full shader preparation could produce a blank screen; this release addresses that so the game loads cleanly. All other changes from v3.2.0 — the restored ending sequence, Epona's Lon Lon Ranch cutscene, sharper textures up to 1536 texels, and the community macOS builder — carry forward unchanged.",
+      "To update, build from a fresh unzip of the release archive but keep your existing cache/ folder. The shader stamp is pinned, so only the roughly 2,300 grass shaders retranslate on first encounter, causing brief one-time stalls in grassy areas like Kokiri Forest and Hyrule Field. Replace longshot_env.txt with the shipped version (or add HOS_PS5_CPU=0 to your own). The macOS builder is a community contribution tested on Apple Silicon."
+    ],
+    "sources": [
+      { "name": "Longshot Oberon v3.2.0-bugfix release", "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.2.0-bugfix" }
+    ]
+  },
+  {
     "id": "ps5upload-v13135-play-from-another-device-car-page",
     "date": "2026-12-13",
     "tag": "Tool",
