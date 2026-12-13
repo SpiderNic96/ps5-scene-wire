@@ -1,5 +1,107 @@
 [
   {
+    "id": "longshot-oberon-v330-cjk-touchpad-textures",
+    "date": "2026-12-13",
+    "tag": "Port",
+    "title": "Longshot Oberon v3.3.0: CJK languages, PS5 touchpad prompts and full-size textures",
+    "summary": "Longshot Oberon v3.3.0 adds Chinese, Japanese and Korean to the settings menu, PS5 touchpad button prompts, and ships full-size 1536-texel textures by default with fewer hitches during gameplay.",
+    "body": [
+      "Longshot Oberon v3.3.0 upgrades the Ocarina of Time PS5 port with Chinese, Japanese and Korean language support in the settings menu via a new fonts/ folder, and replaces the generic button prompts with PS5 touchpad icons on the Basic Controls page. Full-size 1536-texel textures are now built in by default instead of requiring an env-file override, reducing hitches during gameplay. The title screen animation is smoother, rain stays visible during storms, and frame-generation flicker has been fixed.",
+      "The release also adds opt-in separate save files per user and an opt-in minimal start-up screen. Build from a fresh unzip of longshot-oberon-3.3.0.zip using the included HOW_TO_BUILD.md for Linux/WSL, Windows or macOS. The shader cache from v3.2.0 carries over — the shader stamp (2ad58d0865030a27) is unchanged. Replace your longshot_env.txt with the shipped 3.3.0 version and copy the new fonts/ and prompts/ folders to /data/homebrew/PPSA93339 on the console."
+    ],
+    "sources": [
+      {
+        "name": "Longshot Oberon v3.3.0 release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.3.0"
+      }
+    ]
+  },
+  {
+    "id": "ghost-launcher-v201-discover-navigation-fix",
+    "date": "2026-12-13",
+    "tag": "Tool",
+    "title": "Ghost Launcher v2.0.1: Discover tab navigation fix",
+    "summary": "Ghost Launcher v2.0.1 fixes a navigation issue in the Discover tab where users had to press Cross before the stick would scroll through cards.",
+    "body": [
+      "Ghost Launcher v2.0.1 is a quick hotfix for the Discover tab introduced in v2.0.0's open community store. Previously, returning to Discover required pressing Cross before the analog stick could scroll through the app cards. The fix drops users straight into the cards just like every other tab, so the stick turns the deck immediately.",
+      "Ghost Launcher offers the update automatically when you open it. Alternatively, copy the new PPSA99490 folder over the old one in /data/homebrew/ on the console. Ghost Launcher v2.0.0 opened the store to community-submitted homebrew apps via theghostonline.dev/launcher/submit."
+    ],
+    "sources": [
+      {
+        "name": "Ghost Launcher v2.0.1 release",
+        "url": "https://github.com/theghostonline1/Ghost-Launcher/releases/tag/v2.0.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5-cleanup-v18-stuck-leftovers-system-update",
+    "date": "2026-12-13",
+    "tag": "Tool",
+    "title": "PS5 Cleanup v1.8: stuck leftover cleanup, system update detection and crash fix",
+    "summary": "PS5 Cleanup v1.8 clears old game leftovers that previously got stuck, closes running games before deleting, detects downloaded system updates, and fixes a hard crash when exiting the ELF a second time.",
+    "body": [
+      "PS5 Cleanup v1.8 addresses leftovers from old game installations that previous versions could not remove. Running games are now closed automatically before deletion, backported games are grouped with their parent title, downloaded system updates are detected, and nameless folders are identified more reliably. The TV and browser interfaces now display identical information.",
+      "A hard crash that could switch off the PS5 when leaving the ELF a second time — present in all versions since v1.1 — has been fixed. PS5 Cleanup is available as a standalone ELF (ps5cleanup_v1.8.elf), a zip with multilingual guides (English, German, Spanish, Portuguese, French, Italian), or an optional app with its own tile under Media. Updating from v1.7 or v1.6 is automatic when you open the app. PS5 Cleanup never touches system software, drive pairing, user accounts, activation or real licenses."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Cleanup v1.8 release",
+        "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/tag/v1.8"
+      }
+    ]
+  },
+  {
+    "id": "regaliant-v020-native-renderer-frame-generation",
+    "date": "2026-12-13",
+    "tag": "PC & Linux",
+    "title": "Regaliant v0.2.0: native PC renderer with DLSS and FSR frame generation for Demon's Souls",
+    "summary": "Regaliant v0.2.0 replaces the translation renderer with a native PC renderer that prepares shaders from the game's own files, adds DLSS and FSR frame generation, and fixes fog and particle flickering.",
+    "body": [
+      "Regaliant v0.2.0 is a major update to the unofficial PC port of Demon's Souls (PS5). The new native renderer draws the game using PC graphics cards directly instead of translating PS5 GPU commands one by one. Shader preparation now reads from the game's own shader files rather than requiring a full playthrough — about 20 minutes on a fast PC, once per driver update. DLSS, FSR and XeSS upscaling have been rebuilt and verified frame by frame at 1440p in every mode including Ultra Performance. Frame generation is available via DLSS on RTX 40/50 cards (with 3x/4x on RTX 50) and FSR Frame Generation on other GPUs.",
+      "Fog, smoke and particle flickering with upscalers has been fixed (issue #54), and bright embers or sunlit windows no longer flash into large coloured glows. The game now names missing files on exit (issues #56, #57) and reports out-of-memory errors clearly. A new Texture Detail setting in Graphics & Display automatically picks smaller textures on 6 GB cards. Requires a decrypted copy of Demon's Souls (PPSA01341 or US release PPSA01342, v01.007.000)."
+    ],
+    "sources": [
+      {
+        "name": "Regaliant v0.2.0 release",
+        "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.2.0"
+      }
+    ]
+  },
+  {
+    "id": "winbrew-11-v1190-portable-vapor-playden-013",
+    "date": "2026-12-13",
+    "tag": "PC & Linux",
+    "title": "WinBrew 11 v1.19.0: portable Vapor with Playden 0.13.0",
+    "summary": "WinBrew 11 v1.19.0 bundles the desktop, Vapor with Playden 0.13.0, and runtime kit 0.28 in one portable folder. This build has not been tested on a PS5 and custom CS2 and Blender overrides are absent.",
+    "body": [
+      "WinBrew 11 v1.19.0 consolidates the desktop, Vapor with Playden 0.13.0, and WinBrew runtime kit 0.28 into a single portable PPSA77382 folder designed so settings and games move with it. The runtime kit retains its 0.11.0 upstream metadata. Compatibility with the new backend remains unverified.",
+      "Important caveats: this build has not been tested on a PS5, still displays 1.18.0 internally, and the custom CS2 and Blender runtime overrides are absent — preparation or launch of those apps may fail. Users who rely on CS2 or Blender should stay on v1.18.0. Identify the release by checking for Playden 0.13.0 in Vapor. Back up your existing installation including saves before updating."
+    ],
+    "sources": [
+      {
+        "name": "WinBrew 11 v1.19.0 release",
+        "url": "https://github.com/KPKev/WinBrew-11/releases/tag/v1.19.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5switch-web-title-switcher",
+    "date": "2026-12-13",
+    "tag": "Tool",
+    "title": "PS5 Switch: web-based title switcher for homebrew apps",
+    "summary": "PS5 Switch is a lightweight payload that serves a web page on port 8080, letting users launch and switch between installed PS5 titles from any phone or PC on the network — built for apps that cannot share GPU memory.",
+    "body": [
+      "PS5 Switch by m7md301 is a single-payload title switcher that solves a common problem for heavy homebrew apps: apps like PS5LM and PS5SD each need the console's full ~11.4 GB GPU memory pool, so only one can run at a time. The payload keeps a tiny HTTP server alive on port 8080 (payloads survive title switches) and uses sceLncUtilLaunchApp to launch titles, so switching between apps is one tap from any browser on the same network.",
+      "The web page shows which app is currently running by probing its port. Configuration is optional via /data/ps5switch/apps.conf with up to 8 apps. Install by sending ps5switch.elf (~110 KB) to a jailbroken PS5 via elfldr on port 9021 or through Payload Manager's upload dialog. It can also be added to an autoload configuration. Tested on firmware 13.60 with Relapse and elfldr."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Switch GitHub",
+        "url": "https://github.com/m7md301/ps5switch"
+      }
+    ]
+  },
+  {
     "id": "onionhen-v100-beta7-file-browser-paste-ps4-fps",
     "date": "2026-12-14",
     "tag": "Loader",
@@ -10,7 +112,10 @@
       "The FPS counter now works in PS4 games again, including titles launched directly from an external drive via ps4mount such as God of War III. Readings are more accurate for 20/24/30 FPS targets and less erratic overall, and the counter works across a wider range of firmware versions from 4.03 to 13.60. OnionHEN requires kstuff to be loaded first and plugins must be updated to v0.0.3. Send OnionHEN.elf to a jailbroken PS5 via elfldr on port 9021."
     ],
     "sources": [
-      { "name": "OnionHEN v1.0.0-beta7 release", "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta7" }
+      {
+        "name": "OnionHEN v1.0.0-beta7 release",
+        "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta7"
+      }
     ]
   },
   {
@@ -24,7 +129,10 @@
       "The release also fixes a PlayGo stub issue where freshly installed FPKGs built their cache before the console mounted the game, causing titles like Metro Exodus to close about five seconds after launch. Other improvements include installed PS4 games showing their title instead of just the CUSA ID, finished file jobs auto-clearing, and unpacked files being made executable so games launch correctly. Bundles ampr-emu-ng v0.5.3. Update from the web UI or send kraken-mount.elf to elfldr on port 9021."
     ],
     "sources": [
-      { "name": "Kraken Mount v0.5.0 release", "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.5.0" }
+      {
+        "name": "Kraken Mount v0.5.0 release",
+        "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.5.0"
+      }
     ]
   },
   {
@@ -38,7 +146,10 @@
       "To update, build from a fresh unzip of the release archive but keep your existing cache/ folder. The shader stamp is pinned, so only the roughly 2,300 grass shaders retranslate on first encounter, causing brief one-time stalls in grassy areas like Kokiri Forest and Hyrule Field. Replace longshot_env.txt with the shipped version (or add HOS_PS5_CPU=0 to your own). The macOS builder is a community contribution tested on Apple Silicon."
     ],
     "sources": [
-      { "name": "Longshot Oberon v3.2.0-bugfix release", "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.2.0-bugfix" }
+      {
+        "name": "Longshot Oberon v3.2.0-bugfix release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v3.2.0-bugfix"
+      }
     ]
   },
   {

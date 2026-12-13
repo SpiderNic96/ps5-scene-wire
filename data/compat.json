@@ -1351,6 +1351,15 @@
       "tested": [
         "13.60"
       ]
+    },
+    "m7md301/ps5switch": {
+      "tested": [
+        "13.60"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Tested on FW 13.60 with Relapse and elfldr."
     }
   },
   "unstated": [

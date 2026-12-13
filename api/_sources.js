@@ -163,6 +163,7 @@ export const SOURCES = [
   { cat: T, repo: 'Diner0l/GTA6-Water-Sun-Fix', name: 'GTA VI Water Sun Fix', about: 'Fixes water sun-path rendering under clouds in GTA VI' },
   { cat: T, repo: 'botopy-dev/psxnet', name: 'psxnet', about: 'Private multiplayer and social networking for nexHEN' },
   { cat: T, repo: 'bartektenDev/PS5Controller', name: 'PS5Controller', about: 'All-in-one iPhone app for jailbroken PS5 management' },
+  { cat: T, repo: 'm7md301/ps5switch', name: 'PS5 Switch', about: 'Web-based title switcher for homebrew apps' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },
