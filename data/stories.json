@@ -1,5 +1,124 @@
 [
   {
+    "id": "ghost-launcher-v200-open-community-store",
+    "date": "2026-12-13",
+    "tag": "Store",
+    "title": "Ghost Launcher v2.0.0: open community store for all PS5 homebrew",
+    "summary": "Ghost Launcher v2.0.0 opens its store to every PS5 homebrew developer with a new Browse page, search, auto-updates, and downloads straight from each developer's GitHub releases.",
+    "body": [
+      "Ghost Launcher v2.0.0 by theghostonline transforms the launcher from a single-developer tool into an open community store. Any PS5 homebrew developer can submit their app at theghostonline.dev/launcher/submit, and once listed, every new GitHub release reaches consoles automatically. The old Apps, PS VR2 and Online tabs are replaced by a unified Browse page with sections for Emulators, Games and ports, Media, Tools, Payloads, PS VR2, Online and Developer. Sort by newest update, downloads or name, and search from anywhere with Options.",
+      "Community apps download directly from the developer's GitHub releases, with each file verified against its SHA-256 from a signed list. Apps that need kernel access are labeled, and Settings can hide them. Auto-update checking runs every 15 minutes while the launcher is open, and apps incompatible with your firmware are greyed out with the reason. Remove now takes the home-screen tile away too (requires ShadowMountPlus 1.7 or newer). A new app needs about 2.1 GB free on internal storage the first time it launches."
+    ],
+    "sources": [
+      {
+        "name": "Ghost Launcher v2.0.0 release",
+        "url": "https://github.com/theghostonline1/Ghost-Launcher/releases/tag/v2.0.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13134-play-as-me-tesla-docker",
+    "date": "2026-12-13",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.34: Play as me link, Tesla join page and Docker Desktop notice",
+    "summary": "PS5 Upload v13.1.34 adds a Play as me private link that lets your other devices play your PS5 as Player 1, a full-screen join page for Tesla browsers, and a heads-up when Play Rooms run from Docker Desktop.",
+    "body": [
+      "PS5 Upload v13.1.34 by phantomptr introduces Play as me, a private link you generate inside your Play Room that lets any of your own devices — such as a car's browser — play your PS5 as Player 1 with no confirmation prompt. The link works on the first device that opens it, and End stops it at any time without interrupting your game. Your controller at home keeps working alongside the remote player.",
+      "The join page now has a Full screen button that hides the Tesla browser's address bar, with a tip for pairing a controller in the car. When PS5Upload runs in Docker Desktop on Mac or Windows, it warns that friends on mobile data may not get into Play Rooms because Docker Desktop cannot open a port on the router, and suggests hosting from the app or a Linux server instead. Available for Windows, Mac, Linux, Android, iOS and as a native PS5 or PS4 package."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.34 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.34"
+      }
+    ]
+  },
+  {
+    "id": "gta6-phone-mod-menu-v02-physique-muscle-vehicles",
+    "date": "2026-12-13",
+    "tag": "Tool",
+    "title": "GTA VI Phone Mod Menu v0.2: muscle and stamina, 251 vehicles and Physique integration",
+    "summary": "GTA VI Phone Mod Menu v0.2 adds Max Muscle and Stamina, a rebuilt 251-vehicle spawner across 14 categories including watercraft and aircraft, and full Physique body-slider integration.",
+    "body": [
+      "GTA VI Phone Mod Menu v0.2 by gabeparra expands the in-game phone mod menu with Max Muscle and Stamina at the top of Player and Wanted — press Cross to review, then confirm within five seconds or cancel. It maxes muscle, strength, cardio, stamina and melee stamina for both Jason and Lucia while setting weight to Low, leaving Health and Focus untouched. The vehicle spawner is rebuilt from the developer's own PS5 model registry and checked against update 01.002.001, now listing 251 vehicles in 14 categories including 29 watercraft, 10 helicopters and 11 planes.",
+      "When gta6-physique is running, an Add-Ons Physique menu appears with seven fat presets, five muscle presets, and 36 fine-tune sliders across six body areas, plus Jason's Buff Tag toggle and a full reset. Vehicle lists now scroll five rows at a time with improved navigation. For GTA VI (PPSA38500) offline story mode on PS5 and PS5 Pro — send gta6-phone-menu.elf via any payload loader."
+    ],
+    "sources": [
+      {
+        "name": "GTA VI Phone Mod Menu v0.2 release",
+        "url": "https://github.com/gabeparra/gta6-phone-menu/releases/tag/v0.2"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v024-fruitbasket-audio-page",
+    "date": "2026-12-13",
+    "tag": "Media",
+    "title": "FruityFish v0.2.4: audio settings move to FruitBasket and music plays alongside other apps",
+    "summary": "FruityFish v0.2.4 moves TV volume, controller volume and controller delay settings to FruitBasket's App audio page and lets music keep playing when other apps like Gully Bird produce sound.",
+    "body": [
+      "FruityFish v0.2.4 by hadobedo consolidates audio controls into FruitBasket's new App audio page. TV and controller volume sliders along with the controller audio delay setting have moved out of FruityFish into one central place that works for FruityMusic and every other app with sound output. This update requires FruitBasket 0.2.8 or newer.",
+      "The other notable change is that your music stream now keeps playing when other homebrew apps such as Gully Bird produce their own sound effects, so you no longer lose your Jellyfin radio station when switching between apps. FruityFish streams your Jellyfin music library through GTA VI's in-game car radio on jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "FruityFish v0.2.4 release",
+        "url": "https://github.com/hadobedo/FruityFish/releases/tag/v0.2.4"
+      }
+    ]
+  },
+  {
+    "id": "eow-ps5-recomp-v014-sdk18-v110-boot-fix",
+    "date": "2026-12-13",
+    "tag": "Port",
+    "title": "Echoes of Wisdom PS5 Recomp v0.1.4: SDK 18+ boot fix adds game update v1.1.0 support",
+    "summary": "Echoes of Wisdom PS5 Recomp v0.1.4 fixes the infinite boot loop on game update v1.1.0 (SDK 18+) with direct HLE overrides, adds audren REV11 audio stride detection, and resolves FW 13.60 cutscene SIGSYS crashes.",
+    "body": [
+      "Echoes of Wisdom PS5 Recomp v0.1.4 by Cloudiny, including PR #3 by Aykoth verified on real PS5 hardware running firmware 13.60, adds support for the Echoes of Wisdom v1.1.0 game update while remaining 100% backwards-compatible with v1.0.0. Direct HLE overrides for nn::oe::GetOperationMode, GetPerformanceMode and GetCurrentFocusState fix an infinite InterProcessEvent spin loop that prevented v1.1.0 from booting. The audio renderer now dynamically detects VoiceInfoIn stride differences between v1.0.0 and v1.1.0, with guest pointer alignment checks to prevent SIGBUS faults.",
+      "On PS5 firmware 13.60, SIGSYS signals during post-dungeon cutscene playback are now caught cleanly so unsupported syscall wrappers return ENOSYS instead of terminating the process. The optional shaderc bridge uses a 15 ms non-blocking connect timeout, and SDL audio streams auto-unpause on the first PCM push. Updated builders are available for both Windows (self-contained offline WSL2) and Linux."
+    ],
+    "sources": [
+      {
+        "name": "Echoes of Wisdom PS5 Recomp v0.1.4 release",
+        "url": "https://github.com/Cloudiny/eow-ps5-recomp/releases/tag/v0.1.4"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v0111-dualsense-vibration-fix",
+    "date": "2026-12-13",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.11: DualSense vibration fix",
+    "summary": "TOTK PS5 Recomp v0.1.11 fixes DualSense controller vibration by switching the pad to Compatible mode so rumble motors respond instead of being silently ignored in Advanced Haptics mode.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.11 by Cloudiny fixes PS5 DualSense controller vibration that was previously non-functional. The update enables scePadSetVibrationMode with SCE_PAD_VIBRATION_MODE_COMPATIBLE when opening or reconnecting the DualSense controller, so scePadSetVibration drives the rumble motors instead of being ignored in the default Advanced Haptics mode.",
+      "Thread-safe rumble expiration has been added to SDL_RumbleGamepad and SDL_UpdateGamepads, so timed vibration bursts automatically stop cleanly when their set duration elapses. This means in-game events like combat impacts and environmental effects now produce the expected rumble feedback through the DualSense controller."
+    ],
+    "sources": [
+      {
+        "name": "TOTK PS5 Recomp v0.1.11 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.11"
+      }
+    ]
+  },
+  {
+    "id": "ps5-al-quran-native-mushaf",
+    "date": "2026-12-13",
+    "tag": "Media",
+    "title": "Al-Quran: native PS5 Quran reader with Uthmani text, translation and recitation",
+    "summary": "Al-Quran by jet2230 is a native PS5 homebrew Mushaf with all 604 Madina pages in glyph-perfect Uthmani script at 4K, Sahih International English translation, bookmarks, and streamed Yasser Ad-Dussary recitation.",
+    "body": [
+      "Al-Quran is a native PlayStation 5 homebrew application that presents the complete Noble Quran as a digital Mushaf. It renders all 114 surahs and 6,236 ayahs using the Tanzil Project Uthmani text v1.1, shaped glyph-perfect with HarfBuzz and rasterised into a runtime SDF atlas at 4K resolution. Sahih International English translation appears under every ayah, aligned verse by verse. Navigation covers all 114 surahs, 30 juz, real Madina pages, ayah jump, search, bookmarks, reading history, and a persisted last position that survives reboots.",
+      "Recitation streams Yasser Ad-Dussary audio from everyayah.com with continuous playback, auto-advance across surahs and an intelligent local cache. The entire interface is built for the DualSense controller with X to select, Circle to go back, L2/R2 for ayah navigation, Triangle to play or pause recitation, and Square to bookmark. Install as title PPSA99040 via ShadowMountPlus. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "Al-Quran PS5 on GitHub",
+        "url": "https://github.com/jet2230/ps5-al-quran"
+      }
+    ]
+  },
+  {
     "id": "mhgurecomp-ps5-mhgu-native-recomp",
     "date": "2026-12-13",
     "tag": "Port",

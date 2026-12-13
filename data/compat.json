@@ -1346,6 +1346,11 @@
       "tested": [
         "13.60"
       ]
+    },
+    "Cloudiny/eow-ps5-recomp": {
+      "tested": [
+        "13.60"
+      ]
     }
   },
   "unstated": [
@@ -1361,7 +1366,6 @@
     "ChaDea1/Bedlam2-PS5",
     "ChaosTheory1075/mp3-ps5",
     "Cloudiny/bayo2-ps5-recomp",
-    "Cloudiny/eow-ps5-recomp",
     "Cloudiny/hwai-ps5-recomp",
     "EchoStretch/kstuff",
     "EchoStretch/kstuff-lite",
@@ -1412,12 +1416,14 @@
     "ant-m13/ps5-save-backup",
     "astkxfour/magpie",
     "astkxfour/pkgSnag",
+    "bartektenDev/PS5Controller",
     "bemfavivaEC807E52/gtavi-ps5-qol-payloads",
     "bizkut/ps5-pokemmo",
     "bizkut/ps5-runescape",
     "blackbearreloaded/ProsperoTube",
     "bornaradusin/Emby5",
     "bornaradusin/ProsperoRadio",
+    "botopy-dev/psxnet",
     "bystritskiy/reUndr2-ps5",
     "chonzytron/Dead-Space-2-PS5",
     "cicalooo/gtasa-ps5-recomp",
@@ -1460,6 +1466,7 @@
     "hitagila/MarathonRecomp-PS5",
     "hollamhide/hollamhide.github.io",
     "itsPLK/ps5-payload-manager",
+    "jet2230/ps5-al-quran",
     "jpemendonca/BlueBird",
     "juma-sayeh/PS5-Game-Compressor",
     "kaizerfcm/iwbtg-remastered-tribute-edition",
@@ -1500,8 +1507,6 @@
     "tmghd272/ProsperoCraft",
     "tsuramatsu1/psp5",
     "waite1209rec/botw-recomp-ps5",
-    "yeistark/Longshot_ps5",
-    "botopy-dev/psxnet",
-    "bartektenDev/PS5Controller"
+    "yeistark/Longshot_ps5"
   ]
 }
