@@ -328,6 +328,7 @@ export const SOURCES = [
   { cat: R, repo: 'Stormy-Dev/openmcm2-ps5', name: 'OpenMCM2 for PS5', about: 'Motocross Madness 2 engine, native 4K 120Hz' },
   { cat: R, repo: 'hitagila/MarathonRecomp-PS5', name: 'MarathonRecomp PS5', about: 'Sonic 06 recomp, 1440p 60fps, bring your own copy' },
   { cat: R, repo: 'OdobGames/roblox-ps5', name: 'Roblox PS5', about: 'Android client via Hydroid loader, bring your own APK' },
+  { cat: R, repo: 'Fiqiri-Arifi/MHGURecomp-PS5', name: 'Monster Hunter Generations Ultimate', about: 'Switch recomp, 4K 120Hz, online multiplayer, bring your own dump' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },
