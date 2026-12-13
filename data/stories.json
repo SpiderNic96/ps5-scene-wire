@@ -1,5 +1,22 @@
 [
   {
+    "id": "ps5upload-v13135-play-from-another-device-car-page",
+    "date": "2026-12-13",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.35: Play from another device with one-time codes and a dedicated car page",
+    "summary": "PS5 Upload v13.1.35 renames Play as me to Play from another device with a short code you type on any screen, adds a dedicated car-browser page with big buttons, and fixes the Play Room panel layout.",
+    "body": [
+      "PS5 Upload v13.1.35 by phantomptr renames the Play as me feature to Play from another device and gives it a proper flow. Under Play, the option now shows a short address (ps5upload.phantomptr.com/me) and a one-time code you type on your other device — your car's browser, a tablet, or a phone — to play your PS5 as yourself. The code works once and expires after 10 minutes. Choose Remember to skip the code next time, and forget a device from home at any time.",
+      "A new dedicated car page at ps5upload.phantomptr.com/car has two big buttons — Play my PS5 and Join a room (with a friend's room code) — plus a Full screen toggle and a tip for pairing a controller. The release also fixes the Play Room panel where the Invite, Asks and On the TV steps were squashed by the Play as me box in v13.1.34. Available for Windows, Mac, Linux, Android, iOS and as a native PS5 or PS4 package."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.35 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.35"
+      }
+    ]
+  },
+  {
     "id": "ghost-launcher-v200-open-community-store",
     "date": "2026-12-13",
     "tag": "Store",
