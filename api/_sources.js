@@ -57,6 +57,7 @@ export const SOURCES = [
   { cat: T, repo: 'geodox/ps5-dev-dumper', name: 'ps5-dev-dumper', about: 'Interactive on-console file dumper for homebrew development' },
   { cat: T, repo: 'ps5-payload-dev/websrv', name: 'websrv', about: 'Web server on port 8080' },
   { cat: T, repo: 'ps5-payload-dev/sdk', name: 'PS5 Payload SDK', about: 'Toolchain for payloads' },
+  { cat: T, repo: 'Cloudiny/ps5-kit', name: 'ps5-kit', about: 'Shared open-source PS5 Homebrew SDK for static recompilation ports' },
   { cat: T, repo: 'notmaj0r/ProsperoMgr', name: 'ProsperoMgr', about: 'Web-based all-in-one manager, port 7070' },
   { cat: T, repo: 'SvenGDK/Prospero-Explorer', name: 'Prospero Explorer', about: 'File explorer on SharpProspero' },
   { cat: T, repo: 'r00tastic/dosyahan', name: 'Dosyahan', about: 'Browser-based file manager with NTFS, archives and PKG install' },

@@ -1,5 +1,94 @@
 [
   {
+    "id": "maxhen-v10142-gdrive-save-backup-http-fixes",
+    "date": "2026-12-14",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.142: Google Drive save backups and HTTP route fixes",
+    "summary": "MaxHEN v1.0.142 adds Google Drive resumable upload for streaming save backups, exposes SFO and PKG metadata in internal HTTP routes, and fixes app launching via the HTTP API.",
+    "body": [
+      "MaxHEN v1.0.142 by EzioRamesha rolls up four rapid-fire releases (v1.0.139–142). Save backups can now stream directly to Google Drive via resumable upload instead of buffering the entire file first, which is especially useful for large saves on consoles with limited free space. The internal HTTP route layer now exposes SFO fields and PKG metadata, letting WebUI Studio and other clients read game and package details programmatically.",
+      "A fix in v1.0.142 corrects app launching through the HTTP API by properly null-terminating the argv array passed to sceSystemServiceLaunchApp, which could cause launch failures with certain apps. MaxHEN is a unified PS5 and PS4 homebrew enabler with a built-in WebUI Studio. Send MaxHEN.elf to a jailbroken PS5 via elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.142 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.142"
+      },
+      {
+        "name": "MaxHEN v1.0.141 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.141"
+      }
+    ]
+  },
+  {
+    "id": "onionhen-v100-beta8-pkg-install-fw12-fix",
+    "date": "2026-12-14",
+    "tag": "Loader",
+    "title": "OnionHEN v1.0.0-beta8: PKG installation fix for firmware 12.00 and 12.60",
+    "summary": "OnionHEN v1.0.0-beta8 fixes PKG installation that was broken on firmware 12.00 and 12.60, restoring homebrew package installs on those system versions.",
+    "body": [
+      "OnionHEN v1.0.0-beta8 by aydencharles is a focused bug-fix release that resolves issue #187: PKG installation now works on firmware 12.00 and 12.60. Users on those firmwares were unable to install homebrew packages in previous beta builds. OnionHEN supports PS5 firmware 4.03 through 13.60 and continues to offer cheats, XML game patches, an in-game overlay, payload management and plugin support through its Settings Toolbox and home-screen shortcut.",
+      "OnionHEN does not bundle kstuff — load your own kstuff first, then send OnionHEN.elf via elfldr on port 9021. Plugins must be updated to v0.0.3 (the communication protocol changed in v1.0.0). Available plugins include onionHEN-ftpsrv-plugin and onionHEN-ntp-plugin, both at v0.0.3."
+    ],
+    "sources": [
+      {
+        "name": "OnionHEN v1.0.0-beta8 release",
+        "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta8"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13138-upload-hang-install-link-copy-speed",
+    "date": "2026-12-14",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.38: upload hang fix, install-from-link fix and faster PS5 copies",
+    "summary": "PS5 Upload v13.1.38 fixes uploads hanging after a dropped Wi-Fi connection, lets game updates install from links again, and speeds up large file copies on the PS5 with double-buffered reads.",
+    "body": [
+      "PS5 Upload v13.1.38 by phantomptr fixes a 10-minute upload hang that occurred when the connection to the PS5 dropped and reconnected quickly (common on weak Wi-Fi). The PS5 would lose the file list the computer had just resent, stalling the transfer until timeout. Uploads now carry on after a reconnection. The \"Install from link\" feature also works again for game updates that only contain changed parts — these were rejected with \"This link is a file, not a package\" since the link check did not recognize partial-update packages.",
+      "Large file copies on the PS5 are now faster thanks to double-buffered I/O: the console reads the next chunk while still writing the previous one. In testing, copying 16 GB from USB to internal storage dropped from 120 seconds to 94 seconds. Update the PS5 helper to get this improvement. Available for Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (x64 and ARM AppImage, .deb, .rpm), Android, iOS and as native PS5 and PS4 packages."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.38 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.38"
+      }
+    ]
+  },
+  {
+    "id": "earthritu-01200032-performance-stability",
+    "date": "2026-12-14",
+    "tag": "Tool",
+    "title": "EarthRitu 01.200.032: performance and stability improvements",
+    "summary": "EarthRitu 01.200.032 brings minor performance and stability fixes to the native PS5 weather app, alongside its existing satellite zoom, NOAA weather layers and screensaver.",
+    "body": [
+      "EarthRitu 01.200.032 by MasterShivnath007 is a maintenance release for the native PS5 weather app with minor performance and stability fixes. EarthRitu lets you read the weather on a living globe from orbit down to 1 km on streamed satellite imagery, with NOAA GFS temperature, rain, pressure and wind layers at 0.25° resolution, mean sea-level isobars with inline hPa labels and H/L centres, and geostationary satellite rain fields.",
+      "The app includes a frosted-glass screensaver panel showing city name, local time, animated condition icon, temperature, feels-like, wind, six-hour forecast and three-day outlook. EarthRitu is free software under GPL-3.0-or-later (native title PPSA99060). Install by extracting to /data/homebrew/PPSA99060/ on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "EarthRitu 01.200.032 release",
+        "url": "https://github.com/MasterShivnath007/earthritu-ps5/releases/tag/01.200.032"
+      }
+    ]
+  },
+  {
+    "id": "ps5-kit-open-source-homebrew-sdk",
+    "date": "2026-12-14",
+    "tag": "Tool",
+    "title": "ps5-kit: open-source PS5 Homebrew SDK for static recompilation ports",
+    "summary": "Cloudiny publishes ps5-kit, a shared open-source PS5 cross-compilation toolchain built entirely from public SDK sources. It powers all Cloudiny static recompilation ports including TOTK, Bayonetta 3 and Echoes of Wisdom.",
+    "body": [
+      "Cloudiny has published ps5-kit as a standalone repository and release — a shared open-source PS5 Homebrew SDK (AArch64 → x86_64-sie-ps5) with Mesa RADV Vulkan 1.4 for the NAVI21 GPU. The toolchain is built exclusively from public sources: ps5-payload-dev/sdk, pacbrew-repo, PS5_PayloadSDK, PS5_Vulkan, PS5_Mesa (RADV) and upstream LLVM/Clang. It contains zero proprietary Sony SDK files. All Cloudiny Desktop Builders (Linux AppImage and Windows WSL2) auto-detect ~/ps5-kit and share it across every port.",
+      "Install once on Linux by extracting ps5-kit-v1.tar.zst to ~/ps5-kit (SHA-256 verified). The archive contains kit/ (the PS5 platform library and SDK), tools/ (clang, lld, llvm-nm, ps5-native-tool) and ref/ directories. This is the same SDK already used by TOTK PS5 Recomp, Bayonetta 3 PS5 Recomp, Echoes of Wisdom PS5 Recomp, Hyrule Warriors PS5 Recomp and other Cloudiny ports. Making it a standalone release lets future ports and third-party PS5 homebrew developers reuse a single verified toolchain."
+    ],
+    "sources": [
+      {
+        "name": "ps5-kit repository",
+        "url": "https://github.com/Cloudiny/ps5-kit"
+      }
+    ]
+  },
+  {
     "id": "bayo3-ps5-recomp-v012-wsl2-python-7z-fix",
     "date": "2026-12-14",
     "tag": "Port",
