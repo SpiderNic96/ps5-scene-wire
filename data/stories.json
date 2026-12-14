@@ -1,5 +1,90 @@
 [
   {
+    "id": "ps5-discord-rpc-v042-rest-mode-recovery",
+    "date": "2026-12-14",
+    "tag": "Tool",
+    "title": "ps5-discord-rpc v0.4.2: control panel and Discord link recover after Rest Mode",
+    "summary": "ps5-discord-rpc v0.4.2 fixes the control panel and Discord connection so they come back automatically after the PS5 wakes from Rest Mode or recovers from a network drop.",
+    "body": [
+      "ps5-discord-rpc v0.4.2 by percdotdev fixes a bug where the control panel and the Discord link were lost when the PS5 came back from Rest Mode or the network dropped out. Both now recover automatically, so the Discord Rich Presence payload keeps showing your game status without needing to restart the payload.",
+      "ps5-discord-rpc is a standalone Discord Rich Presence payload that runs directly on a jailbroken PS5 — no PC bridge or companion app required. Send the .elf via elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "ps5-discord-rpc v0.4.2 release",
+        "url": "https://github.com/percdotdev/ps5-discord-rpc/releases/tag/v0.4.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5-al-quran-01000005-unicode-language-packs",
+    "date": "2026-12-14",
+    "tag": "Media",
+    "title": "Al-Quran PS5 01.000.005: full Unicode rendering for 15+ translation language packs",
+    "summary": "Al-Quran PS5 01.000.005 makes every translation language pack render real text — Bengali, Hindi, Tamil, CJK, Urdu, Persian and more — instead of question marks, with proper word wrapping for Chinese, Japanese and Korean.",
+    "body": [
+      "Noble Quran PS5 01.000.005 by jet2230 fixes Unicode rendering across all translation language packs. Bengali, Hindi, Tamil, Malayalam, Thai, Amharic, Dhivehi, Chinese, Japanese, Korean, Urdu, Persian, Pashto, Sindhi and Uyghur packs now show real text on screen instead of question marks. Chinese, Japanese and Korean translations wrap correctly to fit the screen, and Urdu, Pashto, Sindhi and Uyghur packs no longer lose the words for Allah and the Prophet.",
+      "The release also fixes the Quit menu row, which showed an arrow that promised something it did not open. Manual installs can use the included compressed image (PPSA99040.ffpfsc) with SHA256SUMS; store users and the in-app updater use the zip as before."
+    ],
+    "sources": [
+      {
+        "name": "Al-Quran PS5 01.000.005 release",
+        "url": "https://github.com/jet2230/ps5-al-quran/releases/tag/01.000.005"
+      }
+    ]
+  },
+  {
+    "id": "regaliant-v021-high-refresh-amd-dlss-fixes",
+    "date": "2026-12-14",
+    "tag": "PC & Linux",
+    "title": "Regaliant v0.2.1: 60 FPS cap on 320 Hz screens, AMD RX 6000 and DLSS fixes for Demon's Souls",
+    "summary": "Regaliant v0.2.1 fixes the 60 FPS cap on high-refresh monitors, stops AMD RX 6000 cards from crashing in the first minute, and resolves DLSS Frame Generation issues on startup.",
+    "body": [
+      "Regaliant v0.2.1 by SulphurS16 is a stability update for the unofficial PC port of Demon's Souls (PS5). The 60 FPS limit now holds on fast fixed-refresh screens such as 320 Hz. On AMD RX 6000 cards the game no longer closes in the first minute — the driver fails on a few shaders and the game now plays on without them. DLSS Frame Generation works again when the game starts with it on, and the game no longer crashes at startup when the GPU refuses DLSS Frame Generation setup (it falls back gracefully).",
+      "On GTX 10 series cards the game may no longer stop at startup — it now builds shaders the older way. A new DLSS Model setting lets you pick NVIDIA's model letter. Texture swapping on 8 GB cards and low-memory PCs is smoother for long sessions, DLSS gets cleaner motion data, and a possible cause of the fog turning black or white is fixed. Unzip Regaliant-0.2.1.zip and start regaliant-launcher.exe."
+    ],
+    "sources": [
+      {
+        "name": "Regaliant v0.2.1 release",
+        "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.2.1"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v0113-wsl2-sdk-prefetch",
+    "date": "2026-12-14",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.13: Windows SDK pre-fetch and ps5-kit alignment",
+    "summary": "TOTK PS5 Recomp v0.1.13 pre-fetches the ps5-kit SDK on the Windows host before entering WSL2, eliminating DNS and NAT download failures on Windows 10 — or you can drop it next to the builder for a fully offline build.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.13 by Cloudiny fixes a pain point for Windows builders: the ps5-kit SDK archive is now downloaded and SHA-256-verified on the Windows host before entering WSL2, eliminating the DNS and virtual NAT download failures that plagued Windows 10 WSL2 builds. You can also drop a manually downloaded ps5-kit-v1.tar.zst next to PS5TotkBuilder.exe for a fully offline SDK extraction.",
+      "The release aligns the bundled SDK handling with the standalone Cloudiny/ps5-kit v1 release and adds a fail-fast SDK verification (under 0.1 seconds) before packing RomFS or lifting ExeFS. The WSL2 entry now exports PYTHONPATH so child Python subprocesses always resolve the builder package. Requires a legal Tears of the Kingdom dump (v1.0.0–v1.4.3)."
+    ],
+    "sources": [
+      {
+        "name": "TOTK PS5 Recomp v0.1.13 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.13"
+      }
+    ]
+  },
+  {
+    "id": "kraken-mount-v051-ps4-m2-fast-start",
+    "date": "2026-12-14",
+    "tag": "Tool",
+    "title": "Kraken Mount v0.5.1: PS4 PKG M.2 launch fix, fast start and homebrew drive permissions",
+    "summary": "Kraken Mount v0.5.1 fixes PS4 PKG games mounted on M.2 failing to launch, prevents database corruption below firmware 6.00, adds fast startup from a cached library, and restores USB/M.2 write access for homebrew.",
+    "body": [
+      "Kraken Mount v0.5.1 by quer3q fixes several PS4-related issues introduced in v0.5.0. Mounted PS4 .pkg files on the M.2 drive (/mnt/ext1) now launch correctly instead of failing with error 0x80b2150f. Below firmware 6.00, mounted PS4 PKG no longer calls InstallAll, which previously flagged the app database as corrupted on firmware 4.50 and 5.50. PS4 games installed on extended storage now show their title and icon by reading from their own app.pkg when the console has no metadata for them.",
+      "Fast start is a new feature: Kraken Mount saves the library from the last full scan, so the Library view loads immediately on startup instead of waiting for a fresh scan. The web UI now has a page icon for browser tabs and Android home-screen shortcuts. Homebrew with a PPSA or CUSA title ID (like PS5SX3) can write to USB and M.2 drives again. Update from the web UI or send kraken-mount.elf to elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Kraken Mount v0.5.1 release",
+        "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.5.1"
+      }
+    ]
+  },
+  {
     "id": "maxhen-v10142-gdrive-save-backup-http-fixes",
     "date": "2026-12-14",
     "tag": "Loader",
