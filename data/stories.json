@@ -1,5 +1,73 @@
 [
   {
+    "id": "ps5upload-v13137-ps-button-mac-unified-ps5-picker",
+    "date": "2026-12-14",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.37: PS button fix on Mac and unified PS5 picker",
+    "summary": "PS5 Upload v13.1.37 fixes the PS button on Mac DualSense controllers, unifies the PS5 picker across the app, moves chat and mic buttons out of the way on phones, and adds a game-only or homebrew-only filter to the library.",
+    "body": [
+      "PS5 Upload v13.1.37 by phantomptr fixes a macOS issue where the DualSense PS button stopped responding because the system dropped the event until the controller was reconnected. The app now reads the PS button directly from the controller like it already does for the touchpad, so a short press opens the control center and a long press the home screen. The Play and Settings screens now share the same PS5 picker from the top tabs instead of keeping separate lists that could point to different consoles.",
+      "Play Rooms on phones no longer cover the R1 and circle buttons with chat and mic controls — they now sit in a free spot under the touchpad strip in landscape or above the controller in portrait. The games library gains a filter to show only games or only apps and homebrew, and USB installs can now be given a custom name from the package menu. Homebrew installs with FAKE package IDs no longer wait four minutes for verification. Available for Windows, Mac, Linux, Android, iOS and as native PS5 and PS4 packages."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.37 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.37"
+      }
+    ]
+  },
+  {
+    "id": "ps5-playtime-tracker-v160-retroactive-hours-settings",
+    "date": "2026-12-14",
+    "tag": "Tool",
+    "title": "PS5 Playtime Tracker v1.6.0: retroactive hours and autoload support",
+    "summary": "PS5 Playtime Tracker v1.6.0 backfills hours played before the tracker was installed, adds names for deleted-game sessions, tracks PS4 trophies earned while offline, and supports autoloading under Payload Manager.",
+    "body": [
+      "PS5 Playtime Tracker v1.6.0 by gowithme-club fills in play hours for games that were already installed before the tracker, so the full history appears without starting from zero. Sessions from games that have since been deleted now show the game name, and PS4 trophies earned while the tracker was not running are picked up retroactively. The release also adds autoload support under Payload Manager so the tracker can start without a manual payload send each boot.",
+      "The tracker tile on the PS5 home screen gains a Settings page with notification and autoload toggles, a Help page with QR codes to the Telegram, Discord and GitHub communities, and a Send a Report button that sends the tracker logs to support with a code to quote. The first load of play history is now significantly faster and the tile icon has been refreshed to match the Switch and PS3 versions. To update, load the new ELF file — the console stays linked."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Playtime Tracker v1.6.0 release",
+        "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/tag/v1.6.0"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v025-mod-compatibility-fruitbasket-029",
+    "date": "2026-12-14",
+    "tag": "Media",
+    "title": "FruityFish v0.2.5: improved mod compatibility",
+    "summary": "FruityFish v0.2.5 improves compatibility with other GTA VI mods that modify the same game area as the radio, and pairs best with FruitBasket 0.2.9.",
+    "body": [
+      "FruityFish v0.2.5 by hadobedo improves compatibility with other GTA VI mods that change the same part of the game as the in-game car radio. Mods that previously conflicted with the custom radio station injection should now coexist more reliably.",
+      "This release works best with FruitBasket 0.2.9, which serves as the shared framework for FruityFish and other homebrew that hooks into GTA VI on jailbroken PS5. FruityFish lets you stream your Jellyfin music library through the in-game car radio."
+    ],
+    "sources": [
+      {
+        "name": "FruityFish v0.2.5 release",
+        "url": "https://github.com/hadobedo/FruityFish/releases/tag/v0.2.5"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v0112-exefs-validation-obj-cache",
+    "date": "2026-12-14",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.12: instant ExeFS validation and object cache",
+    "summary": "TOTK PS5 Recomp v0.1.12 validates the game dump SHA-256 up front instead of failing after 40 minutes, adds a content-keyed object cache for faster rebuilds, and fixes Python 3.14 compression compatibility.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.12 by Cloudiny adds fail-fast ExeFS validation that checks the SHA-256 hash of the game executable against the five supported clean Tears of the Kingdom versions (v1.0.0 through v1.4.3) before packing 17+ GB of RomFS data. Previously an unsupported dump would default to v1.4.3 and hit a patch error after roughly 40 minutes; the new check fails in under a second with a clear message.",
+      "A new content-keyed lifted-object cache (--obj-cache-dir or TOTK_OBJ_CACHE_DIR) lets runtime-only rebuilds reuse unchanged compiled chunks, cutting repeat build times. The release also adds a PEP 784 compression shim for full Python versions older than 3.14 in the Linux AppImage, and the Windows builder now verifies the offline rootfs marker and persists ExeFS and RomFS paths in prefs.json between sessions."
+    ],
+    "sources": [
+      {
+        "name": "TOTK PS5 Recomp v0.1.12 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.12"
+      }
+    ]
+  },
+  {
     "id": "playden-v0140-beta3-social-club-steam-input",
     "date": "2026-12-14",
     "tag": "PC & Linux",
