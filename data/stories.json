@@ -1,5 +1,22 @@
 [
   {
+    "id": "bayo3-ps5-recomp-v012-wsl2-python-7z-fix",
+    "date": "2026-12-14",
+    "tag": "Port",
+    "title": "Bayonetta 3 PS5 Recomp v0.1.2: WSL2 Python path fix and Windows .7z extraction",
+    "summary": "Bayonetta 3 PS5 Recomp v0.1.2 fixes a Python ModuleNotFoundError that broke WSL2 builds and adds Windows built-in tar.exe fallback for .7z mod extraction without installing 7-Zip.",
+    "body": [
+      "Bayonetta 3 PS5 Recomp v0.1.2 by Cloudiny fixes a ModuleNotFoundError ('No module named scripts') that occurred on Windows WSL2 builds because the PROJECT_ROOT was not on the Python path. The fix adds PROJECT_ROOT to sys.path in the build script and exports PYTHONPATH in the WSL2 entry and CLI runners so child build scripts always resolve the scripts package. The full end-to-end Windows 11 + WSL2 build (eboot.bin, offline SPIR-V shaders, and PPSA99204.ffpkg) has been verified.",
+      "The release also adds a Windows built-in tar.exe (bsdtar) fallback in the GameBanana mod downloader so optional .7z mods such as PlayStation button prompts unpack cleanly on Windows 10/11 without installing 7-Zip separately. Available as a Linux x64 AppImage and a self-contained Windows x64 ZIP with the offline WSL2 + ps5-kit-v1 SDK. You need your own legally obtained, decrypted Bayonetta 3 game files."
+    ],
+    "sources": [
+      {
+        "name": "Bayonetta 3 PS5 Recomp v0.1.2 release",
+        "url": "https://github.com/Cloudiny/bayo3-ps5-recomp/releases/tag/v0.1.2"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13137-ps-button-mac-unified-ps5-picker",
     "date": "2026-12-14",
     "tag": "Tool",
