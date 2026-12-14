@@ -1,5 +1,90 @@
 [
   {
+    "id": "playden-v0140-beta3-social-club-steam-input",
+    "date": "2026-12-14",
+    "tag": "PC & Linux",
+    "title": "Playden v0.14.0-beta.3: Social Club 2.4.0 fix and Steam Input PlayStation buttons",
+    "summary": "Playden v0.14.0-beta.3 fixes GTA V Enhanced and other Rockstar games after Steam’s Social Club 2.4.0.319 migration, shows PlayStation buttons for Steam Input games, and ships runtime kit 0.45 so Unity titles like Horizon Chase Turbo start.",
+    "body": [
+      "Playden v0.14.0-beta.3 by leolobato fixes the Social Club error 17 that broke Grand Theft Auto V Enhanced and other Rockstar games after Steam moved them to Social Club 2.4.0.319. Games that use Steam Input now show PlayStation buttons instead of generic prompts, and store games get a background image on the PS5 Home screen. New runtime kit 0.45 stops Unity games from waiting indefinitely at their first screen for a crash handler, so Horizon Chase Turbo (Epic) now starts.",
+      "This is a beta of alpha software — back up saves before updating. Playden signs in to your real Steam account and reads and writes your Steam Cloud saves. From 0.7.0 or newer, enable Settings › System › Beta updates and press Check now. The update pulls the app and runtime kit 0.45 (about 520 MB). Games set up with an older runtime kit show \"Runtime kit update available\" and can be updated individually or all at once. Denuvo games still need kstuff-ng loaded in place of kstuff with Steam features set to Online."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.14.0-beta.3 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.3"
+      }
+    ]
+  },
+  {
+    "id": "portworld-v10-on-console-compiler",
+    "date": "2026-12-14",
+    "tag": "Port",
+    "title": "PortWorld v1.0: on-console compiler builds Mario Kart World from your own dump",
+    "summary": "PortWorld 1.0 replaces the PC builder with a PS5 app that compiles Mario Kart World directly on the console from a single .nup file in 21–27 minutes.",
+    "body": [
+      "PortWorld v1.0 by elmonomalvad0 moves the entire build process onto the PS5 itself. Install PortWorld-Compiler-1.0.pkg, open it, provide your legally obtained Mario Kart World v1.9.0 game dump as a single .nup file, press Build and wait about 21–27 minutes. Once built, press Install. The compiler runs from the controller or from a web browser on your computer or phone. The result is 1:1 with the original — full-resolution textures in their native format with nothing scaled down.",
+      "This release replaces the previous PC-side desktop builders (Linux AppImage and Windows WSL2). No game files are included; you must own the game. Read the README for the legal notice and full instructions. Only for jailbroken PS5 consoles with an appropriate loader."
+    ],
+    "sources": [
+      {
+        "name": "PortWorld v1.0 release",
+        "url": "https://github.com/elmonomalvad0/PortWorld-PS5/releases/tag/v1.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13136-remote-play-start-web-play",
+    "date": "2026-12-14",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.36: start Play remotely and new web play page",
+    "summary": "PS5 Upload v13.1.36 lets another device wake the PS5 and start Play by itself with a one-time code, and adds ps5upload.phantomptr.com/play for browser-based remote play and room joining.",
+    "body": [
+      "PS5 Upload v13.1.36 by phantomptr adds remote start: another device — a laptop, phone, TV or car browser — can wake the PS5 and begin streaming without anyone at home. Enter a one-time code from the home console once, optionally choose Remember to skip it next time, and press Play. At home the app shows who is playing with End and Watch here controls, and the computer stays awake during the session. Play now has three tabs: Play here, Another device and Rooms.",
+      "A new public page at ps5upload.phantomptr.com/play lets you play your own PS5, join a friend’s room or find an open one from any browser. The release also adds per-device naming and artwork under Another device, and the option to play a PS5 at another location using its code. Available for Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (x64 and ARM AppImage, .deb, .rpm), Android, iOS and as native PS5 and PS4 packages."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.36 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.36"
+      }
+    ]
+  },
+  {
+    "id": "ps5-al-quran-01000004-in-app-updates",
+    "date": "2026-12-14",
+    "tag": "Media",
+    "title": "Al-Quran PS5 01.000.004: in-app updates and memory fixes",
+    "summary": "Noble Quran PS5 01.000.004 adds self-updating — the app checks for newer releases, downloads, verifies and applies them itself — and fixes memory issues during large installs.",
+    "body": [
+      "Noble Quran PS5 01.000.004 by jet2230 adds an in-app update system. The app can now check for a newer release on GitHub, download it, verify its SHA-256 hash, unpack it and apply the update in stages, then ask you to restart. The update process no longer crashes part-way through on large installs because files are now copied through a bounded memory buffer, and unpacking streams entries straight to disk to lower peak memory use.",
+      "The app has been renamed to \"Noble Quran PS5\". This release includes various other fixes and build improvements. It remains a complete Arabic Mushaf reader for jailbroken PS5 consoles with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "Al-Quran PS5 01.000.004 release",
+        "url": "https://github.com/jet2230/ps5-al-quran/releases/tag/01.000.004"
+      }
+    ]
+  },
+  {
+    "id": "bayo3-ps5-recomp-v011-vulkan-header-fix",
+    "date": "2026-12-14",
+    "tag": "Port",
+    "title": "Bayonetta 3 PS5 Recomp v0.1.1: Vulkan header build fix for WSL2 and Ubuntu",
+    "summary": "Bayonetta 3 PS5 Recomp v0.1.1 fixes a Vulkan header mismatch that broke builds on Windows WSL2 and Ubuntu by vendoring Khronos Vulkan-Headers v1.4.363.",
+    "body": [
+      "Bayonetta 3 PS5 Recomp v0.1.1 by Cloudiny fixes a vk_gen.h Vulkan header mismatch that caused PS5 C++20 compilation to fail on Windows WSL2 and Ubuntu hosts with older libvulkan-dev versions (Ubuntu 24.04 ships 1.3.275, WSL2 rootfs has 1.4.321). The fix vendors Khronos C Vulkan-Headers v1.4.363 (Apache-2.0 licensed) under third_party/vulkan-headers/include/ and prioritizes them in stage_ps5_headers() so the build succeeds regardless of host headers.",
+      "The prepare_private_wsl_image.py script has also been updated to pin Vulkan-Headers v1.4.363. All v0.1.0 features are included: native 1440p–4K 60 FPS without frame generation, 64+64 MiB FMEM cache cap, GameBanana RomFS mod support with optional PlayStation button prompts, and the capstone fix for AppImage builds. Desktop builders are available for Linux (AppImage) and Windows (x64 WSL2 ZIP)."
+    ],
+    "sources": [
+      {
+        "name": "Bayonetta 3 PS5 Recomp v0.1.1 release",
+        "url": "https://github.com/Cloudiny/bayo3-ps5-recomp/releases/tag/v0.1.1"
+      }
+    ]
+  },
+  {
     "id": "longshot-oberon-v330-cjk-touchpad-textures",
     "date": "2026-12-13",
     "tag": "Port",
