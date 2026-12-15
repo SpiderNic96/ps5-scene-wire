@@ -1,5 +1,73 @@
 [
   {
+    "id": "eow-ps5-recomp-v015-gnu-hash-relr-v110",
+    "date": "2026-12-15",
+    "tag": "Port",
+    "title": "Echoes of Wisdom PS5 Recomp v0.1.5: DT_GNU_HASH and packed relocations fix v1.1.0 symbol loading",
+    "summary": "Echoes of Wisdom PS5 Recomp v0.1.5 adds DT_GNU_HASH and DT_RELR packed relocation support, fixing the FATAL nn::init::Start crash on game update v1.1.0 (Build ID 9f221e1a).",
+    "body": [
+      "Echoes of Wisdom PS5 Recomp v0.1.5 by Cloudiny fixes the FATAL: nn::init::Start not found crash when running game update v1.1.0 (Build ID 9f221e1a). The runtime loader now parses DT_GNU_HASH (0x6ffffef5) symbol tables with a strtab−symtab / 24 fallback for symbol count, and handles DT_RELR / DT_RELRSZ packed relative relocations. The static lifter (gen.py via nso.py) gains matching support so all v1.1.0 symbols and relocations resolve cleanly during the build stage. The fix is 100% backwards-compatible with v1.0.0, which uses DT_HASH and DT_RELA.",
+      "Both desktop builders are updated: PS5EowBuilder-v0.1.5-windows-x64.zip (self-contained offline WSL2 PS5EowBuilder-v3 with ps5-kit-v1) and PS5EowBuilder-v0.1.5-linux-x64.AppImage (with --bundle-sdk). You need your own legally obtained, decrypted Echoes of Wisdom game files. The port requires a jailbroken PS5 with elfldr and ShadowMountPlus for installation."
+    ],
+    "sources": [
+      {
+        "name": "Echoes of Wisdom PS5 Recomp v0.1.5 release",
+        "url": "https://github.com/Cloudiny/eow-ps5-recomp/releases/tag/v0.1.5"
+      }
+    ]
+  },
+  {
+    "id": "twitch-ng-v763-fades-rnnoise-limiter-bug-reports",
+    "date": "2026-12-15",
+    "tag": "Media",
+    "title": "twitch-ng v7.6.3: scene fades, RNNoise mic cleanup and in-app bug reports",
+    "summary": "twitch-ng v7.6.3 adds smooth fades between game and scenes, RNNoise background noise removal for the mic, an always-on mic limiter, and a built-in bug report generator.",
+    "body": [
+      "twitch-ng v7.6.3 by Tenno6 brings several audio and usability improvements to PS5 streaming. Scene transitions now fade to black and back instead of hard-cutting, enabled by default from Setup → Scenes. A new RNNoise noise removal option (Setup → Microphone, off by default) strips out fan noise, hum, key clicks and TV bleed — in testing with the DualSense's built-in mic, background noise dropped from −66 dB to −97 dB and game ducking triggered 43% of the time instead of 59%. An always-on mic limiter smoothly turns down loud words or hot mics instead of distorting (distorted samples dropped from 2.65% to 0.09% at +8 dB). RNNoise uses about 2.5% of one CPU core.",
+      "A new Help & bug reports section under Setup provides detailed logging (auto-disables after 3 days) and a one-tap bug report builder that captures PS5 model, firmware version and detected jailbreak tools while omitting stream keys, Twitch username, IP addresses and console serial number. The Twitch login error for invalid Client ID is now clearer. Tested on PS5 Pro at firmware 13.60 with GTA VI. Send twitch-ng-nopreview.elf (or twitch-ng.elf for a Twitch preview card) with your ELF loader. Settings, stream keys, Twitch login, mic settings and scenes carry over from earlier versions."
+    ],
+    "sources": [
+      {
+        "name": "twitch-ng v7.6.3 release",
+        "url": "https://github.com/Tenno6/ps5-twitch-ng/releases/tag/v7.6.3"
+      }
+    ]
+  },
+  {
+    "id": "ps5-al-quran-01000006-word-by-word-highlight",
+    "date": "2026-12-15",
+    "tag": "Media",
+    "title": "Al-Quran PS5 01.000.006: word-by-word recitation highlighting with force-aligned timings",
+    "summary": "Noble Quran PS5 01.000.006 adds word-by-word gold highlighting that follows the reciter in real time, using force-aligned timings for all 6,236 ayahs of the Yasser Ad-Dussary recitation.",
+    "body": [
+      "Noble Quran PS5 01.000.006 by jet2230 adds word-by-word recitation highlighting — the verse being recited lights up gold one word at a time, shaped and wrapped like the rest of the Mushaf. The timings are measured, not guessed: all 6,236 ayahs of the Yasser Ad-Dussary recitation were force-aligned offline and ship as a per-reciter sync pack with a per-ayah drift guard. Reciters without a timing pack fall back to character-weighted estimates. The last word stays lit until the reciter's final syllable, and the page turns only when the audio has truly finished.",
+      "The reading column now uses the full width of the screen. Fixes include right-to-left word overlap on the playing verse, the highlight stopping on auto-advance, and a verse looping forever with repeat off. The release includes PPSA99040.ffpfsc (compressed image) with SHA256SUMS for manual installation; store and in-app updater installs use the zip. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Al-Quran PS5 01.000.006 release",
+        "url": "https://github.com/jet2230/ps5-al-quran/releases/tag/01.000.006"
+      }
+    ]
+  },
+  {
+    "id": "psbox-cloud-gaming-v195-ps4-stability-android-tv",
+    "date": "2026-12-15",
+    "tag": "Media",
+    "title": "PSBox Cloud Gaming v1.9.5: PS4 stability fixes, Android TV improvements and better crash diagnostics",
+    "summary": "PSBox Cloud Gaming v1.9.5 fixes stream statistics stalls and Loft deadlocks on PS4/PS5, reduces PS4 Home memory peaks, adds Hisense TV decoder warmup and automatic sign-in code renewal on Android.",
+    "body": [
+      "PSBox Cloud Gaming v1.9.5 by RafaelNGP focuses on console and mobile stability. Stream statistics checks (RTT, frame queue, text input) are now non-blocking, eliminating freezes during the main stream loop. A Loft callback deadlock that caused EDEADLK crashes while browsing the Loft during a game queue is fixed. On PS4, peak flexible-memory usage during catalog sync, JSON parsing, HTTP dechunking, price caching and cover art loading is reduced to prevent std::bad_alloc crashes on large (~3,300-title) libraries. PS4 audio now recovers automatically after pressing the PS button with exponential-backoff port recovery.",
+      "On Android, Hisense TV 1080p60 streams start smoothly with a decoder warmup stamp fix, and the TV remote no longer occupies a gamepad slot on Android TV. Microsoft sign-in now auto-renews the device code on AADSTS70000 timeout errors instead of aborting. Windows crash diagnostics resolve the faulting DLL module name and capture a Win64 SEH stack backtrace. Xbox error messages now distinguish region restrictions from missing profiles and clarify when errors originate server-side. Available for PS5, PS4, Linux, Windows and Android."
+    ],
+    "sources": [
+      {
+        "name": "PSBox Cloud Gaming v1.9.5 release",
+        "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.5"
+      }
+    ]
+  },
+  {
     "id": "ps5-discord-rpc-v042-rest-mode-recovery",
     "date": "2026-12-14",
     "tag": "Tool",
