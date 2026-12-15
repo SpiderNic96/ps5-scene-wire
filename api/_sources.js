@@ -81,6 +81,7 @@ export const SOURCES = [
   { cat: T, repo: 'StonedModder/Prospero-Menu', name: 'ProsperoMenu', about: 'Community overlay menu, L3+R3 in any app' },
   { cat: T, repo: 'eladharels/ps5-60FPS', name: 'fps60', about: '60 FPS unlock for PS4 and PS5 games' },
   { cat: T, repo: 'ShaneBreazeale/ps5-homebrew-tools', name: 'PS5 Homebrew Tools', about: 'Diagnostic payloads for PS5 development' },
+  { cat: T, repo: 'InertiaUX/velocity-engine', name: 'Velocity Engine', about: 'PS5 save manager with decrypt, resign and reregion' },
   { cat: T, repo: 'ghost1372/WelcomeHubActivator', name: 'WelcomeHubActivator', about: 'Enables the Welcome Hub on FW 10.00–13.60' },
   { cat: T, repo: 'Marice/ps5-homeassistant', name: 'PS5 Home Assistant', about: 'MQTT bridge to Home Assistant' },
   { cat: T, repo: 'corgan2222/ps-export-bridge', name: 'PS Export Bridge', about: 'Live telemetry, trophies and control for Home Assistant' },

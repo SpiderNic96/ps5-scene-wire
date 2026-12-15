@@ -1,5 +1,77 @@
 [
   {
+    "id": "velocity-engine-v041-open-source-save-manager",
+    "date": "2026-12-15",
+    "tag": "Tool",
+    "title": "Velocity Engine: open-source PS5 save manager with decrypt, resign and reregion",
+    "summary": "Velocity Engine by InertiaUX is a new open-source PS5 payload that manages PlayStation saves from a web dashboard — inspect, validate, decrypt, encrypt, resign and reregion saves without leaving the console.",
+    "body": [
+      "Velocity Engine is a PS5 payload that turns the console into a save management station. After sending velocity-engine.elf to a jailbroken PS5 via elfldr, a web dashboard opens at port 8888 on the local network. From any browser you can browse saves on the console or USB, drop a save image, and run jobs: Inspect reads hashes and SFO details, Validate checks integrity, Decrypt produces a decrypted copy, Encrypt rebuilds an encrypted image, Resign rewrites the account identity, and Reregion updates region fields. All jobs run on copies so the original save is never modified.",
+      "The first public release (v0.4.0) and a follow-up build (v0.4.1) landed on December 15, alongside the full source code at InertiaUX/velocity-engine-src. The engine requires elfldr already running on the PS5. Velocity has no accounts and saves stay on the console, USB, or a folder you control. An optional idle API can connect to api.vty.dev, but local-only is the default."
+    ],
+    "sources": [
+      {
+        "name": "Velocity Engine v0.4.1 release",
+        "url": "https://github.com/InertiaUX/velocity-engine/releases/tag/v0.4.1"
+      },
+      {
+        "name": "Velocity Engine source code",
+        "url": "https://github.com/InertiaUX/velocity-engine-src"
+      }
+    ]
+  },
+  {
+    "id": "ps5-fsr-framegen-v140-soliz-lite-upscaling",
+    "date": "2026-12-15",
+    "tag": "Tool",
+    "title": "ps5-fsr-framegen v1.4.0: SOLIZ Lite upscaling joins FSR 3 frame generation",
+    "summary": "ps5-fsr-framegen v1.4.0 by Darkatek7 adds SOLIZ Lite upscaling (1080p to 1440p) alongside FSR 3 frame generation in one ELF, plus adaptive sharpening, HUD protection, anti-ghosting and new render options.",
+    "body": [
+      "ps5-fsr-framegen v1.4.0 by Darkatek7 combines SOLIZ Lite upscaling with FSR 3 frame generation in a single payload. At 50% render resolution the 1080p-to-1440p SOLIZ model upscales the image before the game handles the final 4K output. At 55% and 60% the game uses its own TAA instead. The release also adds adaptive sharpening, HUD protection, anti-ghosting, edge stability and night lighting controls for generated frames, along with a new 55% render option, Ultra and Ultra+ GPU load settings, profiles, benchmarks and frame pacing diagnostics.",
+      "A dark-speckle and right-edge stripe fix improves sky scenes by limiting the colour written to SOLIZ history using the current 3×3 neighbourhood. The release was tested on a PS5 Slim running firmware 13.00 at 60 Hz with HDR. PS5 Pro is unsupported. Load the payload with the game closed, then start the game. The supplied config defaults to 50% render resolution with HDR, frame generation and the compact FPS counter. Built on LPZ-Framegen with windystrife's SOLIZ Lite model from ViceFX F7c and AMD FidelityFX SDK shaders."
+    ],
+    "sources": [
+      {
+        "name": "ps5-fsr-framegen v1.4.0 release",
+        "url": "https://github.com/Darkatek7/ps5-fsr-framegen/releases/tag/v1.4.0"
+      }
+    ]
+  },
+  {
+    "id": "pstube-v211-seeking-oom-fix-new-titleid",
+    "date": "2026-12-15",
+    "tag": "Media",
+    "title": "PStube v2.1.1: seeking improvements, OOM fix and new title ID",
+    "summary": "PStube v2.1.1 by leetlamer fixes a video-stopping bug, an out-of-memory audio error and improves seeking, while renaming the app folder to PStube with a new title ID.",
+    "body": [
+      "PStube v2.1.1 by leetlamer fixes an issue that could stop a video and incorrectly suggest lowering the resolution, and an out-of-memory error that could prevent audio from starting or interrupt playback. Seeking is improved with a three-second window after the last adjustment to choose a time — press Cross to jump immediately or Circle to cancel. The app folder is renamed from PPSA99922 to PStube with a new title ID (PTUB50001), since the old ID was shared with Snes9x PS5.",
+      "Before upgrading, check that the PPSA99922 folder belongs to PStube and not Snes9x — leave any Snes9x folder untouched. The developer recommends a clean install: wipe old installs, reinstall and sign back in. A replacement PKG (PStube-2.1.1-PS5.pkg) is available if you saw error CE-100096-6 with the original package. Use only one install method at a time since both use the same title ID. PStube requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PStube v2.1.1 release",
+        "url": "https://github.com/leetlamer/PStube/releases/tag/v2.1.1"
+      }
+    ]
+  },
+  {
+    "id": "mhgurecomp-ps5-v012-hdr10-output",
+    "date": "2026-12-15",
+    "tag": "Port",
+    "title": "MHGURecomp-PS5 v0.1.2: native HDR10 output with automatic display detection",
+    "summary": "MHGURecomp-PS5 v0.1.2 by Fiqiri-Arifi adds native PS5 HDR10 (BT.2020 PQ) output with automatic display detection, toggled in-game under Settings with automatic SDR fallback.",
+    "body": [
+      "Monster Hunter Generations Ultimate on PS5 gains native HDR10 output in v0.1.2. The update adds PS5 VideoOut HDR10 support using BT.2020 PQ with automatic display detection via SUPPORT_HDR in param.json and RADV WSI. Players can toggle HDR in-game under Settings, and it automatically falls back to SDR when PS5 HDR is turned off in system settings.",
+      "MHGURecomp-PS5 is a native PS5 static recompilation that requires you to supply your own legal game dump. Install the PS5 app via ProsperoStore or download the ZIP, and use the Windows or Linux PC Helper to build the game data locally. No game files, firmware or keys are included."
+    ],
+    "sources": [
+      {
+        "name": "MHGURecomp-PS5 v0.1.2 release",
+        "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5/releases/tag/v0.1.2"
+      }
+    ]
+  },
+  {
     "id": "roblox-ps5-01003001-native-x86-dualsense",
     "date": "2026-12-15",
     "tag": "Port",
