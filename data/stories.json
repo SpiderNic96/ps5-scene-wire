@@ -1,5 +1,98 @@
 [
   {
+    "id": "roblox-ps5-01003001-native-x86-dualsense",
+    "date": "2026-12-15",
+    "tag": "Port",
+    "title": "Roblox PS5 v01.003.001: native x86-64 execution with 4x faster load times and DualSense haptics",
+    "summary": "Roblox PS5 01.003 by OdobGames switches from ARM64 translation to native x86-64 execution, cutting first-frame time from 15 seconds to under 4 seconds and adding DualSense vibration, automatic updates and PS5 language support.",
+    "body": [
+      "Roblox PS5 01.003.000 by OdobGames is a major update that runs the x86-64 Roblox library natively instead of translating the ARM64 version. The native library (about 55 MB) is downloaded once and verified against Roblox's signing certificate. Performance improves dramatically: first frame drops from about 15 seconds to 3.6–3.7 seconds, and heavy experiences open in 2.5 seconds instead of up to 4 minutes. The asset database now lives in memory and is saved as an atomic snapshot, so closing the app abruptly no longer damages it. If native mode fails, the app automatically falls back to ARM64 for 5 starts before retrying. DualSense vibration works in experiences that use Roblox haptics, and the app respects the PS5 language setting. Version 01.003.001 fixes a stability bug where native threads shared one signal stack, which could close Roblox without warning — each thread now has its own.",
+      "Roblox PS5 runs on a jailbroken PS5 via the Hydroid Android loader and requires you to supply your own ARM64 APK or XAPK. Install through Prospero Store or extract and install the ELF manually via PS5Upload or elfldr. The game is not included. Credit to Donas4Ceos for the native execution work, in-memory asset database, DualSense haptics, signature-checked updater, PS5 language support, split APK handling and many I/O fixes."
+    ],
+    "sources": [
+      {
+        "name": "Roblox PS5 01.003.001 release",
+        "url": "https://github.com/OdobGames/roblox-ps5/releases/tag/01.003.001"
+      },
+      {
+        "name": "Roblox PS5 01.003.000 release",
+        "url": "https://github.com/OdobGames/roblox-ps5/releases/tag/01.003.000"
+      }
+    ]
+  },
+  {
+    "id": "ps5recomphub-v021-self-updater-p7zip",
+    "date": "2026-12-15",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.2.1: built-in self-updater, 60 FPS carousel and automatic p7zip setup",
+    "summary": "PS5RecompHub v0.2.0 adds a 1-click self-updater, 60 FPS 3D carousel with live GitHub stars, and automatic ps5-kit setup on Linux. Version 0.2.1 adds automatic p7zip-full provisioning inside WSL2.",
+    "body": [
+      "PS5RecompHub v0.2.0 by Cloudiny adds a built-in 1-click self-updater: the header version pill checks GitHub Releases on startup and turns into a glowing update button when a new release is available. On Windows it downloads only a ~190 KB core update instead of the full 717 MB ZIP. On Linux, the new AppImage is SHA-256-verified and atomically replaces the running one. The 3D Collector Carousel now renders at smooth 60 FPS with ±12° perspective tilt, 1.02x hover pop, 2-layer HiDPI caching and 300ms OutCubic slide animations. Live GitHub star counts appear on each card, and clickable PS5 hardware capture YouTube previews are displayed below the carousel. Linux users now get automatic shared ps5-kit-v1 installation on first launch.",
+      "Version 0.2.1 adds automatic p7zip-full provisioning inside the WSL2 distro on Windows 10/11: if 7z is missing when the hub launches, it installs p7zip-full in the background so .7z GameBanana mods, PlayStation button prompt packs and compressed dumps unpack cleanly across all Cloudiny PS5 ports. Existing v0.2.0 users can update with one click from the in-app updater. First-time Windows users should download the full v0.2.0 offline bundle and then click the update button."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.2.1 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.2.1"
+      },
+      {
+        "name": "PS5RecompHub v0.2.0 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.2.0"
+      }
+    ]
+  },
+  {
+    "id": "pstube-v210-login-fix-cache-move",
+    "date": "2026-12-15",
+    "tag": "Media",
+    "title": "PStube v2.1.0: fixes repeated login prompts and moves cache inside app folder",
+    "summary": "PStube v2.1.0 fixes a bug that caused the app to repeatedly ask for login verification and relocates cache and metadata into the PStube app folder for cleaner storage.",
+    "body": [
+      "PStube v2.1.0 by leetlamer fixes an issue that caused PStube to repeatedly prompt users to verify their login, making the YouTube viewing experience much smoother. The update also moves cache and metadata storage inside the PStube app folder, simplifying the file layout on the PS5.",
+      "If you have trouble deleting the old pstube-react-native-icons and pstube-react-metadata folders from your homebrew setup after updating, the developer recommends launching PS5Upload.elf from Payload Manager to run PS5Upload Minion, setting permissions on those two old folders to 777, and then deleting them. PStube requires a jailbroken PS5 and can be installed via your preferred homebrew store or sideloaded directly."
+    ],
+    "sources": [
+      {
+        "name": "PStube v2.1.0 release",
+        "url": "https://github.com/leetlamer/PStube/releases/tag/v2.1.0"
+      }
+    ]
+  },
+  {
+    "id": "bayo2-ps5-recomp-v011-button-prompts-fix",
+    "date": "2026-12-15",
+    "tag": "Port",
+    "title": "Bayonetta 2 PS5 Recomp v0.1.1: fixes PlayStation button prompt extraction on Windows",
+    "summary": "Bayonetta 2 PS5 Recomp v0.1.1 fixes .7z PlayStation button prompt extraction warnings on Windows by falling back to built-in tar.exe when 7z is not installed.",
+    "body": [
+      "Bayonetta 2 PS5 Recomp v0.1.1 by Cloudiny fixes the PlayStation button prompt .7z extraction warning that appeared on Windows 10/11 when using PS5RecompHub. The builder now falls back to Windows built-in tar.exe (bsdtar) when 7z is not installed, and stages the DualShock 4 button prompt pack once on the Windows host before launching WSL2 so both loose title builds and .ffpkg bundles include it cleanly with zero warnings.",
+      "To update, open PS5RecompHub and select Bayonetta 2 — the green version badge shows your cached version and clicking Launch automatically downloads and verifies v0.1.1. Linux users can also download the AppImage directly from the release page. Requires a legally obtained Nintendo Switch Bayonetta 2 dump (v1.2 / v131072) and a jailbroken PS5 to run the built output."
+    ],
+    "sources": [
+      {
+        "name": "Bayonetta 2 v0.1.1 release",
+        "url": "https://github.com/Cloudiny/bayo2-ps5-recomp/releases/tag/v0.1.1"
+      }
+    ]
+  },
+  {
+    "id": "bayo3-ps5-recomp-v013-button-prompts-wsl2-fix",
+    "date": "2026-12-15",
+    "tag": "Port",
+    "title": "Bayonetta 3 PS5 Recomp v0.1.3: fixes button prompt extraction and adds p7zip to WSL2",
+    "summary": "Bayonetta 3 PS5 Recomp v0.1.3 fixes .7z PlayStation button prompt extraction on Windows WSL2 and adds p7zip-full to future WSL2 rootfs images.",
+    "body": [
+      "Bayonetta 3 PS5 Recomp v0.1.3 by Cloudiny fixes PlayStation button prompt .7z extraction warnings on Windows WSL2 when using PS5RecompHub. The WSL2 entry script now defaults include_prompts to false inside WSL2, so optional .7z PlayStation button prompts are downloaded and unpacked once on the Windows 10/11 host via built-in tar.exe (bsdtar). This avoids duplicate downloads and missing 7z warnings inside WSL2. The update also adds p7zip-full to the WSL2 rootfs image preparation script for future builds.",
+      "To update, open PS5RecompHub and select Bayonetta 3 — clicking Launch automatically downloads and SHA-256-verifies v0.1.3. Linux users can download the AppImage directly. Requires a legally obtained Nintendo Switch Bayonetta 3 dump and a jailbroken PS5 to run the built output."
+    ],
+    "sources": [
+      {
+        "name": "Bayonetta 3 v0.1.3 release",
+        "url": "https://github.com/Cloudiny/bayo3-ps5-recomp/releases/tag/v0.1.3"
+      }
+    ]
+  },
+  {
     "id": "ps5recomphub-v010-universal-launcher",
     "date": "2026-12-15",
     "tag": "PC & Linux",
