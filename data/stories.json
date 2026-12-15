@@ -1,5 +1,22 @@
 [
   {
+    "id": "regaliant-v022-amd-rx6000-memory-rtx-fixes",
+    "date": "2026-12-16",
+    "tag": "PC & Linux",
+    "title": "Regaliant v0.2.2: AMD RX 6000 white-screen fix, 16 GB memory stutter cure and RTX 20/30 flicker fix for Demon’s Souls",
+    "summary": "Regaliant v0.2.2 fixes a white-screen crash on AMD RX 6000 cards, eliminates stutters on PCs with 16 GB of RAM, fixes flickering on RTX 20/30 GPUs, and starts the game in your Windows language.",
+    "body": [
+      "Regaliant v0.2.2 by SulphurS16 is a broad stability and compatibility update for the unofficial PC port of Demon’s Souls (PS5). The AMD RX 6000 white-screen crash is gone — newer AMD drivers rejected how the game’s lighting shaders were compiled, and they are now built differently. After a graphics driver update the shader cache also rebuilds automatically instead of causing mid-game freezes. On PCs with 16 GB of RAM the game no longer squeezes its own memory when other programs need some, which previously caused heavy stutters. On RTX 20 and 30 series cards, a flickering tower edge, stepped edges and shimmer on walls are fixed. Reflex no longer conflicts with the game’s own frame presentation, and shaders that read past their data now safely return zeros on all GPU vendors.",
+      "A new game now starts in your Windows language (subtitles included), matching how a PS5 starts in its own system language — subtitle language can still be changed separately in settings. The two-second freeze at the studio logo on a first start is also gone. The launcher’s shader preparation runs once more after updating. Unzip Regaliant-0.2.2.zip and start regaliant-launcher.exe."
+    ],
+    "sources": [
+      {
+        "name": "Regaliant v0.2.2 release",
+        "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.2.2"
+      }
+    ]
+  },
+  {
     "id": "velocity-engine-v041-open-source-save-manager",
     "date": "2026-12-15",
     "tag": "Tool",
