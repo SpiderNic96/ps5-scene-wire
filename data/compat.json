@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1209,6 +1209,7 @@
     },
     "Tenno6/ps5-twitch-ng": {
       "tested": [
+        "4.03",
         "13.60"
       ]
     },
@@ -1360,6 +1361,12 @@
         "elfldr"
       ],
       "note": "Tested on FW 13.60 with Relapse and elfldr."
+    },
+    "ilukinov/ps5-linux-llm": {
+      "tested": [
+        "5.00"
+      ],
+      "note": "Runs under Linux, not native PS5 homebrew"
     }
   },
   "unstated": [
@@ -1517,6 +1524,8 @@
     "tmghd272/ProsperoCraft",
     "tsuramatsu1/psp5",
     "waite1209rec/botw-recomp-ps5",
-    "yeistark/Longshot_ps5"
+    "yeistark/Longshot_ps5",
+    "OdobGames/amongus-ps5",
+    "Cloudiny/ps5-recomp-windows"
   ]
 }

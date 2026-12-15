@@ -212,6 +212,8 @@ export const SOURCES = [
   { cat: P, repo: 'gmorb/nor-studio', name: 'NOR Studio', about: 'Browser-based PS5 NOR editor, CH341A programmer and UART diagnostics' },
   { cat: P, repo: 'SulphurS16/Regaliant', name: 'Regaliant', about: 'Unofficial Demon\'s Souls (PS5) PC port on Vulkan' },
   { cat: P, repo: 'abrocoma/PS5-Linux-Flasher', name: 'Linux Flasher', about: 'Flash Linux to USB from the PS5 itself' },
+  { cat: P, repo: 'ilukinov/ps5-linux-llm', name: 'ps5-linux-llm', about: 'Qwen4-35B on PS5 under Linux via Citron, ~100 tok/s' },
+  { cat: P, repo: 'Cloudiny/ps5-recomp-windows', name: 'PS5RecompHub', about: 'Universal launcher for all Cloudiny PS5 recomps on Windows and Linux' },
 
   // Media and streaming
   { cat: M, repo: 'RafaelNGP/psbox-cloud-gaming', name: 'PSBox Cloud Gaming', about: 'Xbox Cloud Gaming client' },
@@ -332,6 +334,7 @@ export const SOURCES = [
   { cat: R, repo: 'hitagila/MarathonRecomp-PS5', name: 'MarathonRecomp PS5', about: 'Sonic 06 recomp, 1440p 60fps, bring your own copy' },
   { cat: R, repo: 'OdobGames/roblox-ps5', name: 'Roblox PS5', about: 'Android client via Hydroid loader, bring your own APK' },
   { cat: R, repo: 'Fiqiri-Arifi/MHGURecomp-PS5', name: 'Monster Hunter Generations Ultimate', about: 'Switch recomp, 4K 120Hz, online multiplayer, bring your own dump' },
+  { cat: R, repo: 'OdobGames/amongus-ps5', name: 'Among Us PS5', about: 'Android client via Hydroid loader, bring your own APK' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },

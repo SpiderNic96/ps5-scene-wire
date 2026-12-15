@@ -1,5 +1,107 @@
 [
   {
+    "id": "ps5recomphub-v010-universal-launcher",
+    "date": "2026-12-15",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.1.0: universal launcher for all Cloudiny PS5 recompilations",
+    "summary": "PS5RecompHub by Cloudiny replaces per-game 750 MB builder ZIPs with one shared desktop launcher for Windows 10/11 and Linux, downloading only a lightweight 15–26 MB AppImage per game.",
+    "body": [
+      "PS5RecompHub v0.1.0 by Cloudiny is a universal desktop launcher for every Cloudiny PS5 static recompilation — TOTK, Echoes of Wisdom, Bayonetta 2, Bayonetta 3, Hyrule Warriors and more. On Windows 10/11 it bundles one isolated WSL2 runtime (PS5RecompHub-v2), one shared ps5-kit-v1 SDK and embedded Python 3.14 / PyQt6 in a single ~717 MB offline ZIP. Each game then downloads only its lightweight ~15–26 MB Linux AppImage instead of a separate ~750 MB builder. On Linux the hub itself is a ~1.1 MB native AppImage with zero WSL overhead and automatic one-click ps5-kit installation.",
+      "The hub features a 3D Collector Carousel and Grid View with 16° perspective tilt, 2-layer parallax and specular glare. You can browse all official ports by Title ID (PPSAxxxxx) or game name, attach custom cover art per card, and test local or work-in-progress builds via the + Local .AppImage option. The Windows installer never touches personal WSL distributions — it runs strictly inside its own PS5RecompHub-v2 distro. Built PS5 output bundles are saved to an out/ folder by default or any folder you choose."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.1.0 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.1.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-linux-llm-qwen4-100toks",
+    "date": "2026-12-15",
+    "tag": "PC & Linux",
+    "title": "ps5-linux-llm: Qwen4-35B running locally on a PS5 under Linux at ~100 tok/s",
+    "summary": "ps5-linux-llm by ilukinov runs the 35B mixture-of-experts Qwen4 model on a jailbroken PS5 under Ubuntu via a Citron port to RDNA2, reaching ~100 tokens per second with 128k context.",
+    "body": [
+      "ps5-linux-llm by ilukinov demonstrates a 35-billion-parameter mixture-of-experts language model (Qwen4-35B-A3B) running locally on a single jailbroken PlayStation 5 under Linux. The setup uses Ubuntu 26.04 booted via ps5-linux-loader v2.5 from a Samsung T7 USB SSD, with Citron (a Ruby + Vulkan inference engine) patched to target the PS5 GPU (RDNA2 / gfx1013). It reaches ~97–100 tokens per second for new text generation and 150–200 tok/s for copy-heavy output with n-gram speculation, with 128k token context in a ~12.1–12.4 GiB GPU arena.",
+      "Key patches include non-matrix fallbacks for six WMMA shaders (the PS5 GPU lacks the RX 7900 XTX matrix cores Citron was designed for), a larger 14 GiB GTT memory window via kernel command line, and an OpenAI-compatible API server with shared prompt cache. For comparison, the native PS5 homebrew app PS5LM reaches ~30 tok/s on the same console, and stock llama.cpp on PS5 Linux gets 53–68 tok/s. Requires firmware 5.00, a USB 3.2 SSD (10 Gbps cable recommended — USB 2.0 takes 11 minutes to load the 23 GB model vs ~35 seconds), and a jailbroken console booted into Linux."
+    ],
+    "sources": [
+      {
+        "name": "ps5-linux-llm on GitHub",
+        "url": "https://github.com/ilukinov/ps5-linux-llm"
+      }
+    ]
+  },
+  {
+    "id": "amongus-ps5-hydroid-first-release",
+    "date": "2026-12-15",
+    "tag": "Port",
+    "title": "Among Us PS5: Innersloth's party game on PS5 via Hydroid loader",
+    "summary": "OdobGames brings Among Us to jailbroken PS5 by wrapping the Android ARM64 client in the Hydroid loader, with Epic Online Services sign-in patched in.",
+    "body": [
+      "Among Us for PS5 (PPSA75866) by OdobGames runs the Android ARM64 version of Innersloth's social deduction game on a jailbroken PlayStation 5 using the Hydroid Android-to-PS5 loader by AZiZ. The app does not include the game — you bring your own arm64 APK or XAPK and place it in the app's game/ folder. Two small patches enable Epic Online Services sign-in (the Java EOS bootstrap and enum field constants) so online play works. Tested with Among Us 2026.11.3.",
+      "Install from Prospero Store or extract PPSA75866.zip to /data/homebrew/ and register with ShadowMountPlus. Copy your Among Us APK/XAPK into /data/homebrew/PPSA75866/game/ via FTP or PS5 Upload. The first launch takes longer as ARM code is translated for the PS5 CPU. Note that app updates via Prospero Store replace the app folder, so you will need to re-copy the game file. Game data (session and settings) is stored inside the app folder. Not affiliated with Innersloth — using a modified client may violate their terms of service."
+    ],
+    "sources": [
+      {
+        "name": "Among Us PS5 on GitHub",
+        "url": "https://github.com/OdobGames/amongus-ps5"
+      }
+    ]
+  },
+  {
+    "id": "twitch-ng-v7715-1440p-fw4xx-120hz",
+    "date": "2026-12-15",
+    "tag": "Media",
+    "title": "twitch-ng v7.7.15: 1440p streaming, firmware 4.xx support and 1440p at 120 Hz",
+    "summary": "twitch-ng v7.7.15 adds native 1440p streaming at up to 20 Mbps, firmware 4.00–4.51 support and 1440p capture while the PS5 Pro outputs 4K 120 Hz.",
+    "body": [
+      "twitch-ng v7.7.15 by Tenno6 is a major update to PS5 streaming. 1440p streaming (Setup → Quality) sends 2560×1440 at 59.94 fps at 10, 15 (default) or 20 Mbps — 1080p remains the default. It requires the PS5 video output set to 1440p or 4K at 60 Hz. Your mic, ducking, noise removal, the limiter, scenes and fades all work at 1440p, and the PS5 keeps its own background recording. Firmware 4.00–4.51 is now supported: the payload opens the capture as Remote Play with the 4.xx-specific request layout, fixing the \"capture blocked\" error that previously made 4.xx unusable. It remains one file for every firmware.",
+      "On a PS5 Pro, 1440p streams work while the console outputs 4K 120 Hz (for example a 40 fps patch with forced 120 Hz), and the game's actual frame rate comes through. If the output drops to 1080p 120 Hz (an older HDMI cable can cause this), 1440p capture is unavailable — use the Ultra High Speed cable that came with the PS5. A new safety fallback caps bitrate at 8 Mbps when the PS5 refuses 1440p capture and falls back to 1080p, preventing upload floods. Restart the PS5 fully (not rest mode), jailbreak and load the new ELF. Settings, stream keys, Twitch login, mic and scenes carry over."
+    ],
+    "sources": [
+      {
+        "name": "twitch-ng v7.7.15 release",
+        "url": "https://github.com/Tenno6/ps5-twitch-ng/releases/tag/v7.7.15"
+      }
+    ]
+  },
+  {
+    "id": "roblox-ps5-01002000-auto-download-gpu",
+    "date": "2026-12-15",
+    "tag": "Port",
+    "title": "Roblox PS5 01.002.000: auto-download, PS5 GPU recognition and smoother play",
+    "summary": "Roblox PS5 01.002.000 auto-downloads the tested ARM64 APK on first launch, recognizes the PS5 GPU for high-quality rendering, and cuts menu return time from ~21 seconds to 1–7 seconds.",
+    "body": [
+      "Roblox PS5 01.002.000 by OdobGames brings several usability and performance improvements. The app now auto-downloads the tested arm64 2.748.1527 XAPK from APKPure on first launch (SHA-256 verified) and keeps it in /data/hydroid/games/ — no more manually sourcing and copying the APK. The PS5 GPU and 16 GB of memory are now properly recognized instead of being treated as a phone, enabling Roblox's high memory and texture tiers. More asset downloads run in parallel, the texture budget is bigger, and models and terrain stream from farther away.",
+      "Leaving an experience no longer leaves the controller unresponsive, and the menu return time dropped from about 21 seconds to 1–7 seconds. Cache files are kept in memory (up to 1 GiB when at least 4 GiB are free) and cache writes no longer block reads — the worst group of 256 file opens in the first minute went from 6.6 seconds to 0.15 seconds. Log and start-up block list writes are batched to reduce disk I/O. Install from Prospero Store or extract PPSA26384.zip to /data/homebrew/. Add NoRbxPerfFlags to data/tools.txt to disable the PS5-specific Roblox FastFlags."
+    ],
+    "sources": [
+      {
+        "name": "Roblox PS5 01.002.000 release",
+        "url": "https://github.com/OdobGames/roblox-ps5/releases/tag/01.002.000"
+      }
+    ]
+  },
+  {
+    "id": "psbox-cloud-gaming-v196-genshin-android-keyboard",
+    "date": "2026-12-15",
+    "tag": "Media",
+    "title": "PSBox Cloud Gaming v1.9.6: Genshin Impact cutscene fix, Android native keyboard and Vulkan recovery",
+    "summary": "PSBox Cloud Gaming v1.9.6 fixes Genshin Impact's infinite opening cutscene loop, adds native Android keyboard input, and recovers from Vulkan surface loss on Android.",
+    "body": [
+      "PSBox Cloud Gaming v1.9.6 by RafaelNGP fixes the infinite opening cutscene loop in Genshin Impact — the fix keeps touchInputEnabled disabled when the title loses focus (e.g. opening the Xbox virtual keyboard or Guide) and defaults maxTouchPoints to 0, preventing cross-platform games with touch-mode support from restarting their character-naming cutscene. The release also stops tearing down an active game stream when Xbox Cloud Gaming independently closes the optional chat WebRTC data channel.",
+      "On Android, a native system keyboard (ShowVirtualKeyboard) lets players type directly with their phone's keyboard instead of navigating the Xbox on-screen keyboard. Vulkan surface-loss recovery now properly marks needSurface with a 100 ms retry backoff on VK_ERROR_SURFACE_LOST_KHR instead of spinning and triggering a watchdog crash when backgrounding or switching apps. macOS update checking now matches the current PSBoxCloudGaming .macOS release asset filenames. Diagnostic logging now redacts only sensitive tokens inline instead of dropping entire log lines, and automatic bug reports have per-stage cooldowns and per-session caps for expected errors."
+    ],
+    "sources": [
+      {
+        "name": "PSBox Cloud Gaming v1.9.6 release",
+        "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.6"
+      }
+    ]
+  },
+  {
     "id": "eow-ps5-recomp-v015-gnu-hash-relr-v110",
     "date": "2026-12-15",
     "tag": "Port",
