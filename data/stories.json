@@ -1,5 +1,98 @@
 [
   {
+    "id": "roblox-ps5-01004000-voice-chat-keyboard-mouse",
+    "date": "2026-12-16",
+    "tag": "Port",
+    "title": "Roblox PS5 01.004.000: voice chat and USB/Bluetooth keyboard-and-mouse support",
+    "summary": "Roblox for PS5 01.004.000 by OdobGames adds working voice chat via the DualSense mic or a headset, plus full USB and Bluetooth keyboard-and-mouse support with hot-plug detection.",
+    "body": [
+      "Roblox for PS5 01.004.000 wires up PS5 microphone capture through libSceAudioIn so voice chat now works with the DualSense built-in mic or any connected headset. Input feeds into AAudio, OpenSL ES and WebRTC with automatic microphone-access permission handling. The update also adds USB and Bluetooth keyboard-and-mouse support: mouse cursor movement, left/right/middle click, scroll wheel, and full HID keyboard mapping for WASD, chat input and function keys, all working alongside the DualSense controller.",
+      "Under the hood, native stability improves with atomic WAL-only RamDb snapshots that prevent asset-cache corruption on abrupt exits, clean PS5 Quick Menu exit handling, automatic data directory creation, and a log rate-limiter for quieter gameplay sessions. Tested on real PS5 hardware at 60 FPS sustained. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "Roblox PS5 01.004.000 release",
+        "url": "https://github.com/OdobGames/roblox-ps5/releases/tag/01.004.000"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10152-side-drawer-hardening",
+    "date": "2026-12-16",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.152: Quick-Access Side Drawer UI, hardening and standby fix",
+    "summary": "MaxHEN v1.0.152 by EzioRamesha rolls up ten releases since v1.0.142, adding a Phase 2 Quick-Access Side Drawer in the shell UI, closing all P0–P2 kernel-panic and crash bugs, and fixing game-profile cleanup on standby resume.",
+    "body": [
+      "MaxHEN v1.0.152 rolls up releases v1.0.143 through v1.0.152. The headline feature is a Phase 2 UI2 Quick-Access Side Drawer in the shell UI for faster navigation. Under the hood, v1.0.146 closes all P0, P1 and P2 severity kernel-panic, crash and data-corruption issues, and v1.0.149 fixes game-profile cleanup on standby resume by calling on_game_exited properly. Additional fixes cover daemon memory scanning, FreeBSD ETIMEDOUT fallback for the payload SDK, and other stability improvements.",
+      "MaxHEN is a unified PS5 and PS4 homebrew enabler with a built-in WebUI Studio. Send MaxHEN.elf to a jailbroken PS5 via elfldr on port 9021. The PS4 ELF and BIN payloads are also included in each release."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.152 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.152"
+      },
+      {
+        "name": "MaxHEN v1.0.146 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.146"
+      }
+    ]
+  },
+  {
+    "id": "bayo2-ps5-recomp-v013-shader-fallback-preflight",
+    "date": "2026-12-16",
+    "tag": "Port",
+    "title": "Bayonetta 2 PS5 Recomp v0.1.3: automatic shader-compiler fallback and build preflight",
+    "summary": "Bayonetta 2 PS5 Recomp v0.1.3 by Cloudiny adds automatic glslang-to-shaderc-to-glslangValidator shader-compiler fallback and upfront host-tool preflight, fixing builds on Ubuntu 24.04, Debian and WSL2.",
+    "body": [
+      "Bayonetta 2 PS5 Recomp v0.1.3 fixes the shader-compilation pipeline so the build script automatically cascades from glslang to shaderc to glslangValidator when the preferred backend fails to link, resolving build failures on Ubuntu 24.04, Debian and WSL2 hosts. A new upfront preflight step in both the build and CLI scripts now verifies all host dependencies — including bayo2_shader_prewarm and dotnet when fPKG is enabled — before starting the 443-file C compile, failing fast in under a second with clear install instructions.",
+      "This release also carries forward the v0.1.2 fixes: vendored Khronos Vulkan-Headers v1.4.363, a bundled DejaVuSans.ttf inside the AppImage, first-boot data-root directory creation, and a native 512×512 BC7 sce_sys/icon0.dds. Launch via PS5RecompHub on Windows or the standalone AppImage on Linux. You must supply your own legally obtained, decrypted Bayonetta 2 v1.2 dump."
+    ],
+    "sources": [
+      {
+        "name": "Bayonetta 2 PS5 Recomp v0.1.3 release",
+        "url": "https://github.com/Cloudiny/bayo2-ps5-recomp/releases/tag/v0.1.3"
+      }
+    ]
+  },
+  {
+    "id": "psbox-cloud-gaming-v197-tcg-guard-rush-ios",
+    "date": "2026-12-16",
+    "tag": "Media",
+    "title": "PSBox Cloud Gaming v1.9.7: TCG Guard and Rush keywords, Legendary buffs and experimental iOS build",
+    "summary": "PSBox Cloud Gaming v1.9.7 by RafaelNGP adds Guard and Rush combat keywords to the TCG, buffs all five Legendaries, rebalances the starter deck, and ships a first experimental iOS .ipa build.",
+    "body": [
+      "PSBox Cloud Gaming v1.9.7 focuses on the built-in trading card game. Two new keywords arrive: Guard forces enemy attacks through a defender, and Rush lets newly summoned creatures attack on the same turn. All five Legendary creatures received significant buffs, the Dawn's Flame starter deck was rebalanced with more early creatures for smoother opening hands, and empty phases now auto-advance. AI training matches offer a one-time opening-hand redraw, and zero-cost cards now display a clear 0 badge.",
+      "Beyond the TCG, v1.9.7 ships a first experimental unsigned iOS .ipa build for iPhone and iPad (iOS 15+) with hardware video decoding and MFi controller support. Stability improvements reduce freezes on PS4 during streaming and shutdown, and dual-screen Loft lobby flow is smoother for TCG and Kart modes. PSBox is a cloud gaming client for PS5, PS4, Android and now iOS."
+    ],
+    "sources": [
+      {
+        "name": "PSBox Cloud Gaming v1.9.7 release",
+        "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.7"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v027-album-art-station-pictures",
+    "date": "2026-12-16",
+    "tag": "Media",
+    "title": "FruityFish v0.2.7: album art and station pictures restored in Now Playing",
+    "summary": "FruityFish v0.2.6–v0.2.7 by hadobedo restores proper album art and station pictures in Now Playing and the home screen card, fixing an issue where The Vault's picture showed for all songs.",
+    "body": [
+      "FruityFish v0.2.6 fixes album art display in Now Playing and the home screen card, which previously showed The Vault's picture regardless of what was playing. Songs now show their actual album art, with a plain radio picture fallback for songs without artwork. The follow-up v0.2.7 extends the same fix to game stations, showing each station's correct picture even with the radio wheel open and when switching between stations.",
+      "FruityFish is a GTA VI radio mod for PS5 that adds custom radio functionality. It pairs with FruityMusic for music playback with album art support. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "FruityFish v0.2.7 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.2.7"
+      },
+      {
+        "name": "FruityFish v0.2.6 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.2.6"
+      }
+    ]
+  },
+  {
     "id": "velocity-engine-v042-port-8890",
     "date": "2026-12-16",
     "tag": "Tool",
