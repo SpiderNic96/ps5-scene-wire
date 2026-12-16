@@ -1,5 +1,60 @@
 [
   {
+    "id": "regaliant-v023-stutter-amd-rx5000-fog-fix",
+    "date": "2026-12-16",
+    "tag": "PC & Linux",
+    "title": "Regaliant v0.2.3: major stutter fix, AMD RX 5000/6000 support and 9% more frames for Demon's Souls PC",
+    "summary": "Regaliant v0.2.3 by SulphurS16 fixes a recurring per-second stutter on memory-constrained PCs, adds AMD RX 5000 and 6000 compatibility, partially fixes the fog fault, and gains up to 9 percent more frames in the busiest areas.",
+    "body": [
+      "Regaliant v0.2.3 targets the biggest stability and performance complaints from the Demon's Souls PC port community. The headline fix cures a stutter that returned roughly every second on PCs with less than 4 GB of free memory — even on 32 GB systems or 8 GB GPUs — which held frame rates down for many players. Random crashes caused by the graphics driver reclaiming game memory are also fixed. A partial fix addresses the fog fault (screen turning black, white, green or blue), though it can still occur; restarting the game clears it. On AMD RX 5000 and 6000 cards the crash or white screen at launch is fixed (tested with AMD's driver, awaiting real-card confirmation), and many shaders on AMD and Intel GPUs that ran incorrectly — likely causing black sky sections and very low frame rates — are now built properly. Performance is up to 9 percent better in the busiest scenes, and the DLSS Frame Generation overlay on RTX 50 cards now reports correct 1% and 0.1% lows.",
+      "Regaliant is an unofficial PC port of Demon's Souls (PS5, PPSA01341/PPSA01342 at game version 01.007.000). It runs the game's own program from your legally obtained game files — nothing from the game is included. First launch prepares shaders for about 20 minutes. Download and unzip Regaliant-0.2.3.zip, then run regaliant-launcher.exe."
+    ],
+    "sources": [
+      {
+        "name": "Regaliant v0.2.3 release",
+        "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.2.3"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10162-auto-update-spectrum-visualizer",
+    "date": "2026-12-16",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.162: 1-click auto-update and 60 fps spectrum visualizer",
+    "summary": "MaxHEN v1.0.162 by EzioRamesha rolls up ten releases since v1.0.152, adding a 1-click GitHub auto-updater and a 60 fps 20-band FFT spectrum visualizer with a live progress bar to the music player.",
+    "body": [
+      "MaxHEN v1.0.153 through v1.0.162 brings two headline features on top of continued stability work. Version 1.0.156 introduces a 1-click GitHub auto-update system that pulls, downloads and ELF-verifies new releases directly from the console. Version 1.0.161 adds a 60 fps, 20-band FFT spectrum visualizer with a live progress bar to the built-in music player. The remaining releases in this batch are stability and build iterations with updated SHA-256 hashes.",
+      "MaxHEN is a unified PS5 and PS4 homebrew enabler with a built-in WebUI Studio. Send MaxHEN.elf to a jailbroken PS5 via elfldr on port 9021. PS4 ELF and BIN payloads are also included in each release."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.162 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.162"
+      },
+      {
+        "name": "MaxHEN v1.0.156 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.156"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v028-radio-song-artist-widget-fix",
+    "date": "2026-12-16",
+    "tag": "Media",
+    "title": "FruityFish v0.2.8: Radio tab shows song and artist, widget artwork fix",
+    "summary": "FruityFish v0.2.8 by hadobedo adds song and artist display under radio stations and fixes the home screen widget showing paused music instead of the active in-game radio.",
+    "body": [
+      "FruityFish v0.2.8 enhances the Radio tab to display the current song title and artist name beneath each station while listening. It also fixes an issue where Now Playing and the home screen widget showed your paused FruityMusic track instead of the in-game radio station when switching stations. For the widget artwork fix, FruitBasket must be updated to version 0.3.1.",
+      "FruityFish is a GTA VI radio mod for PS5 that adds custom radio functionality. It pairs with FruityMusic for music playback with album art support. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "FruityFish v0.2.8 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.2.8"
+      }
+    ]
+  },
+  {
     "id": "roblox-ps5-01004000-voice-chat-keyboard-mouse",
     "date": "2026-12-16",
     "tag": "Port",
