@@ -1,5 +1,73 @@
 [
   {
+    "id": "bayo2-ps5-recomp-v014-boot-crash-fix",
+    "date": "2026-12-17",
+    "tag": "Port",
+    "title": "Bayonetta 2 PS5 Recomp v0.1.4: boot crash fix and faster FTP deployment",
+    "summary": "Bayonetta 2 PS5 Recomp v0.1.4 by Cloudiny fixes a runtime boot crash caused by missing Nintendo shared fonts, vendors Vulkan headers for Ubuntu 24.04, and skips 26,000 redundant shader files during FTP deployment.",
+    "body": [
+      "Bayonetta 2 PS5 Recomp v0.1.4 has been validated end-to-end on Windows 11 via PS5RecompHub and Ubuntu 24.04 WSL2, as well as on real PS5 hardware. The headline fix cures a SIGSYS boot crash in nn::pl::RequestSharedFontLoad by staging all 7 Nintendo shared font filenames from a bundled open-source DejaVuSans.ttf, so builds from minimal Linux and WSL2 environments no longer crash on font lookup. It also ensures the data root directory is created on fresh consoles. A Vulkan header build error on Ubuntu 24.04 and Debian is fixed by vendoring Khronos C Vulkan-Headers v1.4.363 inside the AppImage. Loose-file FTP deployment now skips uploading 26,000+ redundant shader .spv files when the shader-cache pack is already present, and the PS5 Control Center gets a native 512x512 BC7 icon.",
+      "Download the Linux AppImage or use PS5RecompHub on Windows, which downloads and runs the builder inside WSL2 automatically. Supply your own legal Switch Bayonetta 2 v1.2 dump — no game files or firmware are included. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Bayonetta 2 PS5 Recomp v0.1.4 release",
+        "url": "https://github.com/Cloudiny/bayo2-ps5-recomp/releases/tag/v0.1.4"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v030-own-radio-wheel-slot",
+    "date": "2026-12-17",
+    "tag": "Media",
+    "title": "FruityFish v0.3.0: own radio wheel slot and music persistence",
+    "summary": "FruityFish v0.3.0 by hadobedo gives FruityMusic its own dedicated spot on the GTA VI radio wheel instead of taking over The Vault, adds music persistence across updates and restarts, and fixes MP3 duration display.",
+    "body": [
+      "FruityMusic now gets its own station on the GTA VI radio wheel rather than hijacking The Vault's slot. After starting GTA VI, open the in-game phone once and give it about a minute to register. Other stations keep their song titles and artists when switching away from FruityMusic. Music playback resumes where you left off after an app update or game restart, and MP3 files without a length tag now display their correct duration.",
+      "FruityFish is a GTA VI radio mod for PS5 that lets you stream your own music library through the in-game car radio. It pairs with FruityMusic for playback and album art support. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "FruityFish v0.3.0 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.3.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-al-quran-01000008-fallback-highlighting",
+    "date": "2026-12-17",
+    "tag": "Media",
+    "title": "Al-Quran PS5 01.000.008: fallback highlighting, pause-resume and language picker",
+    "summary": "Noble Quran PS5 01.000.008 by jet2230 adds character-weighted fallback highlighting for reciters without a sync pack, in-verse pause-resume, a drill-down language picker and L2/R2 fast-scroll.",
+    "body": [
+      "Noble Quran PS5 01.000.008 builds on the 14-reciter sync packs from 01.000.007 by adding automatic character-weighted fallback highlighting for any reciter that lacks a timing pack. Pausing recitation now keeps the unheard tail of a verse, and resuming picks up from where you stopped instead of replaying the whole verse. The AbdulKareem sync pack has been re-aligned to cover the full Quran (6,231 verses), though seven verses still skip due to corrupt upstream audio.",
+      "The language picker is now a two-step drill-down: choose a language, then choose its translation. The language list is bundled and cached on-device so it opens instantly even offline, with a progress bar during pack downloads. L2 and R2 fast-scroll the chapter list, long menu labels scroll smoothly instead of being truncated, and Arabic-Indic numerals appear alongside larger Arabic chapter names. Settings have been reorganized with About moved to the end. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Al-Quran PS5 01.000.008 release",
+        "url": "https://github.com/jet2230/ps5-al-quran/releases/tag/01.000.008"
+      }
+    ]
+  },
+  {
+    "id": "mhgurecomp-ps5-v015-pc-helper-nsp-extraction",
+    "date": "2026-12-17",
+    "tag": "Port",
+    "title": "MHGURecomp-PS5 v0.1.5: native .nsp extraction and prod.keys sanitizer in PC Helper",
+    "summary": "MHGURecomp-PS5 v0.1.3–v0.1.5 by Fiqiri-Arifi overhaul the PC Helper with bundled hactool for native .nsp/.xci extraction on Windows and Linux, automatic prod.keys sanitization, and a Steam Deck–friendly .tar.gz archive.",
+    "body": [
+      "Three rapid PC Helper updates land for the Monster Hunter Generations Ultimate PS5 recomp. Version 0.1.3 bundles a standalone hactool in both Windows and Linux helpers so .nsp and .xci files can be extracted directly without WSL2 or manual tools, with automatic base-plus-update pairing and DLC filtering. Version 0.1.4 adds a prod.keys auto-sanitizer that strips UTF-8 BOM, comments and malformed key lines, and validates that required MHGU decryption keys are present. Version 0.1.5 ships the Linux helper as a .tar.gz archive so Dolphin and Ark on Steam Deck preserve symlinks, and auto-selects the bundled Python and LLVM even when launched from the system python3.",
+      "The PS5 app remains at v0.1.2 with native HDR10, 4K/120 Hz auto-detect, PS5 system keyboard, online LDN relay and mod support. Download the PC Helper for your platform, point it at your own legal Switch MHGU v1.4.0 dump, and transfer the output to your PS5 over FTP or USB. No game files, firmware or keys are included."
+    ],
+    "sources": [
+      {
+        "name": "MHGURecomp-PS5 v0.1.5 release",
+        "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5/releases/tag/v0.1.5"
+      }
+    ]
+  },
+  {
     "id": "ps5-al-quran-01000007-14-reciters",
     "date": "2026-12-17",
     "tag": "Media",
