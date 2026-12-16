@@ -1,5 +1,39 @@
 [
   {
+    "id": "velocity-engine-v042-port-8890",
+    "date": "2026-12-16",
+    "tag": "Tool",
+    "title": "Velocity Engine v0.4.2: web dashboard moves to port 8890",
+    "summary": "Velocity Engine v0.4.2 by InertiaUX changes the web dashboard listening port from the default to 8890, reducing conflicts with other PS5 payloads that also run a web server.",
+    "body": [
+      "Velocity Engine v0.4.2 moves the save manager's web dashboard from its previous port to port 8890. If you had bookmarked the old address or scripted against it, update the port in your URL. The rest of the payload is unchanged: send velocity-engine.elf to the PS5 with a payload loader already running and open the dashboard in a browser on the same network.",
+      "Velocity Engine is an open-source PS5 save manager that lets you inspect, validate, decrypt, encrypt, resign and reregion saves from a browser. It requires elfldr running on a jailbroken PS5. Source code is available at InertiaUX/velocity-engine-src."
+    ],
+    "sources": [
+      {
+        "name": "Velocity Engine v0.4.2 release",
+        "url": "https://github.com/InertiaUX/velocity-engine/releases/tag/v0.4.2"
+      }
+    ]
+  },
+  {
+    "id": "patchdl-v0317-payload-manager-catalog-errors",
+    "date": "2026-12-16",
+    "tag": "Tool",
+    "title": "PatchDL v0.3.17: Payload Manager metadata and clearer catalog errors",
+    "summary": "PatchDL v0.3.17 by knutwurst ships a payloads.json with each release for Payload Manager integration and shows a reason when the game version catalog fails to load.",
+    "body": [
+      "PatchDL v0.3.17 now attaches a payloads.json file to every GitHub release, letting PS5 payload managers like etaHEN's Payload Manager discover and load PatchDL automatically. The version catalog — the list of known game update versions — also gained better error reporting: when it fails to load, the web UI now explains why instead of silently showing no updates.",
+      "Send patchdl_0.3.17.elf to your PS5 with your ELF loader and open the address from the notification. PatchDL downloads official, unmodified game updates for titles already installed on the console. It is not affiliated with Sony Interactive Entertainment."
+    ],
+    "sources": [
+      {
+        "name": "PatchDL v0.3.17 release",
+        "url": "https://github.com/knutwurst/ps5-patchdl/releases/tag/v0.3.17"
+      }
+    ]
+  },
+  {
     "id": "regaliant-v022-amd-rx6000-memory-rtx-fixes",
     "date": "2026-12-16",
     "tag": "PC & Linux",
