@@ -1,5 +1,22 @@
 [
   {
+    "id": "ps5-al-quran-01000007-14-reciters",
+    "date": "2026-12-17",
+    "tag": "Media",
+    "title": "Al-Quran PS5 01.000.007: word-by-word highlighting for 14 reciters",
+    "summary": "Noble Quran PS5 01.000.007 by jet2230 extends the word-by-word recitation highlight to 14 reciters — up from one — with force-aligned timing packs measured offline for each.",
+    "body": [
+      "Noble Quran PS5 01.000.007 is a data-only update that expands the word-by-word gold highlighting introduced in 01.000.006 from one reciter to fourteen. The full list now covers Yasser Ad-Dussary, Abdul Basit (Murattal), Mishary Alafasy, Abdurrahmaan As-Sudais, Mahmoud Al-Husary, El-Minshawi (Murattal), Maher Al-Muaiqly, Muhammad Ayyoub, Hani Ar-Rifai, Saood Ash-Shuraym, Abu Bakr Ash-Shaatree, Nasser Alqatami, Muhsin Al-Qasim and Sahl Yassin. Muhammad AbdulKareem ships with a partial pack covering the first 62 verses, with the rest using estimated highlighting until the pack is complete.",
+      "The app itself is the same tested build as 01.000.006 — only the sync-pack data has changed. Seven verses from the Sahl Yassin recitation are corrupt in the upstream audio source (everyayah.com) and are skipped during playback; the pack will cover them if the source is fixed. Verses with weak alignment automatically fall back to estimated highlighting. Requires a jailbroken PS5 with a homebrew enabler. The release also includes PPSA99040.ffpfsc for manual installs alongside SHA-256 checksums."
+    ],
+    "sources": [
+      {
+        "name": "Al-Quran PS5 01.000.007 release",
+        "url": "https://github.com/jet2230/ps5-al-quran/releases/tag/01.000.007"
+      }
+    ]
+  },
+  {
     "id": "regaliant-v023-stutter-amd-rx5000-fog-fix",
     "date": "2026-12-16",
     "tag": "PC & Linux",
