@@ -1,5 +1,26 @@
 [
   {
+    "id": "floridaperf-v100-fsr-frame-gen-gta-vi",
+    "date": "2026-12-17",
+    "tag": "Tool",
+    "title": "FloridaPerf: FSR frame generation and upscaling payload for GTA VI on base PS5",
+    "summary": "FloridaPerf v1.0.0 is a resident PS5 payload that brings AMD FSR 3.1 frame generation and FSR 4.1 LITE upscaling to GTA VI on the base PS5, targeting 120 Hz 1440p HDR output.",
+    "body": [
+      "FloridaPerf by cicalooo is a single-ELF resident payload that hooks into GTA VI on the base PS5 and applies AMD FSR 3.1 frame generation with FSR 4.1.2 LITE upscaling from 1080p to 1440p. The default 60FPS+ mode runs an unlocked base frame rate with 2x frame generation, while a locked 60FPS mode does strict 30-to-60 pacing. Both output at 120 Hz HDR. A Performance graphics mode lowers shadows and effects for more frame headroom, and the map and pause menus also run uncapped at 120 Hz. An in-game menu (L1 + R1 + Touchpad) lets you switch modes, toggle an on-screen stats overlay showing base and output FPS, frame time graph, CPU/GPU/SoC temperatures, fan speed and power draw, and adjust a 70°C fan target.",
+      "The payload comes in two variants: floridaperf.elf for autoboot payload loaders that re-arms across game restarts, and a one-shot manual version. A settings.txt file is auto-generated on first run at /data/ps5-fg/ and can be edited over FTP. Additional patches include skip-intro, motion blur off, a Story mode weather fix, and a close-game fix. Direct-flip handoff ensures Share captures and the Home switcher get a clean native frame instead of a stale generated one. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "FloridaPerf on GitHub",
+        "url": "https://github.com/cicalooo/FloridaPerf"
+      },
+      {
+        "name": "FloridaPerf v1.0.0 release",
+        "url": "https://github.com/cicalooo/FloridaPerf/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  {
     "id": "ps5recomphub-v030-unified-workspace-wsl2",
     "date": "2026-12-17",
     "tag": "PC & Linux",

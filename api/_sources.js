@@ -162,6 +162,7 @@ export const SOURCES = [
   { cat: T, repo: 'katze6628/claudepsftpconnect', name: 'claudepsftpconnect', about: 'FTP toolkit with auto-discovery and agent scripting' },
   { cat: T, repo: 'ahmed-alghazali/ps5-web-file-manager-plus', name: 'PS5 Web File Manager Plus', about: 'Enhanced web file manager with search, grid view and parallel transfers' },
   { cat: T, repo: 'haki6661/gta6-blinker', name: 'gta6-blinker', about: 'Automatic turn signals that follow GTA VI navigation' },
+  { cat: T, repo: 'cicalooo/FloridaPerf', name: 'FloridaPerf', about: 'FSR frame generation and upscaling payload for GTA VI on base PS5' },
   { cat: T, repo: 'Diner0l/GTA6-Water-Sun-Fix', name: 'GTA VI Water Sun Fix', about: 'Fixes water sun-path rendering under clouds in GTA VI' },
   { cat: T, repo: 'botopy-dev/psxnet', name: 'psxnet', about: 'Private multiplayer and social networking for nexHEN' },
   { cat: T, repo: 'bartektenDev/PS5Controller', name: 'PS5Controller', about: 'All-in-one iPhone app for jailbroken PS5 management' },
