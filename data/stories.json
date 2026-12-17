@@ -1,5 +1,56 @@
 [
   {
+    "id": "ps5recomphub-v030-unified-workspace-wsl2",
+    "date": "2026-12-17",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.3.0: unified per-game workspace, WSL2 acceleration and FTP deploy",
+    "summary": "PS5RecompHub v0.3.0 replaces per-port GUIs with one unified workspace per game, adds native WSL2 ext4 build acceleration on Windows, and ships a full FTP deployment pipeline with fast eboot.bin updates and save-safe uninstall.",
+    "body": [
+      "PS5RecompHub v0.3.0 is a major overhaul of the PS5 recomp launcher. Each game now opens in a unified workspace with Build & Deploy, Mods, Saves & Logs, and Artwork tabs. Build options include resolution up to 4K, target frame rates (30/60/120 Hz), and optional FSR 3 frame generation on supported ports. A pre-build disk space guard prevents wasted builds, and a six-stage progress bar with live ETA tracks the full build pipeline. On Windows, dumps stream into WSL2 ext4 storage for significantly faster compilation, with a relocatable build engine that can be moved to any SSD from the app menu.",
+      "FTP deployment to the PS5 is built in: configure IP and port once, then deploy directly or use Send eboot.bin for fifteen-second fast updates. Save-safe uninstall cleans game files while preserving save data. A Mods Manager pulls GameBanana mods with previews and handles local archives. Existing v0.2.x users can update automatically from the in-app self-updater (~401 KB patch). PS5RecompHub is available for Windows 10/11 and Linux x86_64."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.3.0 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.3.0"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v040-hd-haptics-dualsense",
+    "date": "2026-12-17",
+    "tag": "Media",
+    "title": "FruityFish v0.4.0: HD Haptics for DualSense and playback polish",
+    "summary": "FruityFish v0.4.0 adds HD Haptics that make the DualSense rumble with the bass and kicks of your music and GTA VI radio stations, along with a batch of playback stability fixes.",
+    "body": [
+      "FruityFish v0.4.0 introduces HD Haptics, replacing the basic bass rumble from v0.3.0 with a more refined DualSense rumble effect that responds to bass and kicks across your own music, GTA VI radio stations, and the in-game radio. It is off by default and adjustable from 20% to 100% in Settings. A new Haptics only from vehicles option makes haptics fade as you walk away from a parked car, and with On foot set to Off, your music now keeps playing from the parked car with distance-based fading.",
+      "This release also fixes several playback issues: music no longer stutters or cuts out briefly on the car radio, songs no longer switch to a different track on their own, re-added songs play without needing a manual refresh, and your music now dips under dialogue at the same level as game stations. With FruitBasket 0.3.2, FruityMusic should join the radio wheel automatically without opening the phone. FruityFish requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "FruityFish v0.4.0 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.4.0"
+      }
+    ]
+  },
+  {
+    "id": "eow-ps5-recomp-v016-font-bundling-hub-fix",
+    "date": "2026-12-17",
+    "tag": "Port",
+    "title": "Echoes of Wisdom PS5 Recomp v0.1.6: PS5RecompHub crash fix and internal SSD fallback",
+    "summary": "Echoes of Wisdom PS5 Recomp v0.1.6 fixes a crash-on-startup when built through PS5RecompHub by bundling the DejaVuSans font, corrects the Hub loose-files layout, and adds automatic internal SSD fallback.",
+    "body": [
+      "Echoes of Wisdom PS5 Recomp v0.1.6 is a full-build release that fixes a crash on startup when launched via PS5RecompHub. The root cause was a missing DejaVuSans.ttf font needed by the PS5 shared-font HLE layer, now bundled directly inside the AppImage. The build script also corrects the loose-files staging layout to match PS5RecompHub's PORT_CONTRACT.md, and offline shader pre-warming (13,824 SPIR-V shaders) now works correctly inside PS5RecompHub-v2. A new fast-update mode rebuilds and signs eboot.bin in seconds without re-packing romfs or shaders.",
+      "On the PS5 side, the port now validates that external storage (/mnt/ext1 or /mnt/ext0) is actually mounted before using it, automatically falling back to /data/eow-ps5 on internal-SSD-only consoles. Crash diagnostics always log to /data/eow-ps5/logs/crash.log regardless of verbose mode. This is a full-build release — existing installs need a full re-deploy, though future code-only releases will support the Send eboot.bin fast update path. Requires a jailbroken PS5 with ShadowMountPlus and your own legally dumped copy of The Legend of Zelda: Echoes of Wisdom."
+    ],
+    "sources": [
+      {
+        "name": "Echoes of Wisdom v0.1.6 release",
+        "url": "https://github.com/Cloudiny/eow-ps5-recomp/releases/tag/v0.1.6"
+      }
+    ]
+  },
+  {
     "id": "onionhen-v100-beta9-fps-counter-overlay",
     "date": "2026-12-17",
     "tag": "Loader",
