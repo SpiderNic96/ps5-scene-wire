@@ -1,5 +1,39 @@
 [
   {
+    "id": "onionhen-v100-beta9-fps-counter-overlay",
+    "date": "2026-12-17",
+    "tag": "Loader",
+    "title": "OnionHEN v1.0.0-beta9: accurate FPS counter and overlay fix",
+    "summary": "OnionHEN beta9 fixes the FPS counter to match what is actually displayed on screen and keeps the overlay visible on TVs that crop the picture edges.",
+    "body": [
+      "OnionHEN v1.0.0-beta9 follows up on beta8 with two targeted fixes. The FPS counter now reflects the actual frame rate being shown on screen, and the overlay bar stays visible on TVs that crop the picture edges. Long rows in the overlay now wrap instead of running off-screen. Issue #174 (monitor bar not visible at 720p and 1080i) and issue #188 (inconsistent FPS below 60 and 30 FPS) are both resolved.",
+      "OnionHEN requires a jailbroken PS5 on firmware 4.03–13.60 with an external elfldr listening on port 9021. kstuff must be loaded before sending OnionHEN.elf via a payload sender. Plugins must be updated to v0.0.3; older v0.0.1/v0.0.2 plugins will not start. OnionHEN should not run alongside other hotkey-injecting tools such as stock etaHEN, CheatRunner, or PHU Tools."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta9"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13139-save-data-video-mp4-touchpad",
+    "date": "2026-12-17",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.39: save data overhaul, MP4 clips and touchpad keys",
+    "summary": "PS5 Upload v13.1.39 brings a searchable save-data manager with backup browsing, automatic MP4 conversion for video clips, customizable touchpad keys, and a Games-and-Files-as-on-PS5 mode on Android.",
+    "body": [
+      "PS5 Upload v13.1.39 is a feature-packed update. Save Data now shows one searchable, sortable list across all games and users, with sync status per save. Backups are browsable with the PS5 off, showing every version and when it was made. Video clips can be auto-converted from .webm to .MP4 on download (requires ffmpeg on desktop; works out of the box on Android). The touchpad gains customizable on-screen keys including ready-made layouts, custom key combinations, and portrait/landscape support.",
+      "On Android, a new \"Games and Files as on the PS5\" option opens the console's own Games and Files pages directly, with scans and installs running on the PS5 itself. Clean Up now finds orphaned game entries and duplicates across drives. PS5 Upload is available for Windows, Mac, Linux, Android, and iOS. The PS5 companion app (fPKG) can be installed from ProsperoStore or directly from the GitHub release."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.39"
+      }
+    ]
+  },
+  {
     "id": "playden-v0140-beta4-ubisoft-connect-usb",
     "date": "2026-12-17",
     "tag": "PC & Linux",
