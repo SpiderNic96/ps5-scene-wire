@@ -1,5 +1,149 @@
 [
   {
+    "id": "longshot-oberon-v400-lossless-scaling-frame-gen",
+    "date": "2026-12-17",
+    "tag": "Port",
+    "title": "Longshot Oberon v4.0.0: Lossless Scaling frame generation and major performance overhaul",
+    "summary": "Longshot Oberon v4.0.0 adds Lossless Scaling frame generation as the preferred way to play Ocarina of Time on PS5, fixes the debug menu, the Ice Cavern flicker and the frozen Zora's Domain performance, and plugs a memory leak that caused crashes after long sessions.",
+    "body": [
+      "Longshot Oberon v4.0.0 by rimidalv333 is a major release for the Ocarina of Time PS5 recomp. The headline feature is Lossless Scaling frame generation, which replaces FSR 3.1 as the recommended mode and was heavily reworked for this game to remove ghosting and judder. Players can switch between Lossless Scaling and FSR 3.1 from the in-game Graphics menu while playing. The debug menu now works on PS5, giving access to the inventory editor, teleport, child/adult switch and other debug tools. The frozen Zora's Domain jumps from about 16 fps to 30, and the Ice Cavern's flickering icicles are fixed.",
+      "A memory leak that kept memory marked as in use for the entire session has been resolved, which should end the crashes people experienced after four to six hours of play. GPU work is now handed over on its own thread, gaining 3–10 ms per frame in busy areas. Pipeline stutter is reduced by keeping pipelines when you leave an area, and Hyrule Field ground textures now load in 4–10 ms instead of 25–28. Frame generation is smoother too: 1.6 late frames per 1,000 versus 30 in v3.0.0. kstuff and ShadowMount are mandatory. The shader stamp is unchanged so existing shader caches carry over without re-preparation."
+    ],
+    "sources": [
+      {
+        "name": "Longshot Oberon v4.0.0 release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v4.0.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5recomphub-v033-v035-4k-backgrounds-offline-safety",
+    "date": "2026-12-17",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.3.3–v0.3.5: 4K home screen backgrounds, offline build hardening and legacy builder fixes",
+    "summary": "Three rapid-fire PS5RecompHub updates add automatic 4K DDS encoding for PS5 home screen hero backgrounds, fully offline build safety with guarded FTP actions, and fixes for legacy TOTK and older supervisor builders.",
+    "body": [
+      "PS5RecompHub v0.3.3 through v0.3.5 by Cloudiny ship several targeted fixes. v0.3.5 adds automatic 4K DDS encoding for PS5 home screen hero backgrounds: SceShellUI requires 3840×2160 BC7_UNORM DDS files rather than PNGs, so the Deploy Artwork to PS5 feature now generates pic0.dds and pic1.dds automatically and cleans up stale PNGs. A Linux fix resolves a \"No module named backports\" error by falling back to Python 3.14's stdlib zstd or the zstd CLI when the backports.zstd wheel is missing. 204 unit tests now pass.",
+      "v0.3.4 fixes two Classic Builder compatibility issues: the legacy supervisor path now inspects the supervise function signature before passing the action keyword argument, and the TOTK emit callback is forwarded correctly so TOTK Classic Builder launches again. v0.3.3 makes builds fully offline-safe — Build PS5 works with no PS5 IP configured, and FTP actions fail fast with a clear message instead of stalling. A named busy banner with an instant cancel button means users can never get stuck without a cancel control. Existing v0.2.x and v0.3.x users can click the version badge inside PS5RecompHub to auto-update."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.3.5 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.3.5"
+      },
+      {
+        "name": "PS5RecompHub v0.3.4 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.3.4"
+      },
+      {
+        "name": "PS5RecompHub v0.3.3 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.3.3"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v041-crash-fix-radio-save",
+    "date": "2026-12-17",
+    "tag": "Media",
+    "title": "FruityFish v0.4.1: crash fix when loading a save with FruityMusic on the radio wheel",
+    "summary": "FruityFish v0.4.1 fixes a game crash that occurred when loading a save file while FruityMusic's station was on the radio wheel.",
+    "body": [
+      "FruityFish v0.4.1 by hadobedo is a hotfix for a crash that happened when loading a save with FruityMusic's radio station on the wheel. Both FruityMusic and FruityMusic Radio need to be updated, then restart the game. The fix comes from FruitBasket issue #14, reported by rigid94.",
+      "This release is built on FruitBasket 0.3.3, which also fixes the phone's home screen icons sometimes getting stuck. FruityFish is a GTA VI radio mod for PS5 that adds your own music library to the in-game car radio. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "FruityFish v0.4.1 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.4.1"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v0114-universal-hub-compat",
+    "date": "2026-12-17",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.14: universal PS5RecompHub compatibility and headless AppImage",
+    "summary": "TOTK PS5 Recomp v0.1.14 fixes universal PS5RecompHub compatibility by dynamically resolving WSL marker paths and shipping a headless 193 MB AppImage without PyQt6.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.14 by Cloudiny fixes compatibility with PS5RecompHub v0.3.0 and later. The builder now reads WSL marker paths dynamically inside dispatch(), passes through already-Linux paths without calling wslpath, and delegates directly to the AppImage's bundled CPython 3.13 to prevent zstandard C-extension ABI mismatches inside PS5RecompHub-v2. A new --eboot-only flag in the CLI and pipeline allows PS5RecompHub's Send eboot.bin fast update to skip RomFS packing and shader pre-translation.",
+      "The headless Linux AppImage drops PyQt6 and the legacy GUI, shrinking the download by about 90 MB to 193 MB. It follows the PS5RecompHub v0.3.0 Port Contract with headless and frame generation flags, and GameBanana mod support (game ID 7617). The recommended way to build and deploy is through PS5RecompHub v0.3.4 or later, which handles WSL2 runtime, SDK installation and one-click FTP deployment to PS5. Requires a jailbroken PS5 with ShadowMountPlus and your own legally dumped copy."
+    ],
+    "sources": [
+      {
+        "name": "TOTK PS5 Recomp v0.1.14 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.14"
+      }
+    ]
+  },
+  {
+    "id": "ghost-of-yotei-pc-port-kyty-hle",
+    "date": "2026-12-17",
+    "tag": "PC & Linux",
+    "title": "Ghost of Yotei: early PS5-to-PC port boots to menu with 3D rendering",
+    "summary": "An early PS5-to-PC port of Ghost of Yotei reaches the experience-select menu with the 3D world rendering behind it at 18–30 fps, using native x86-64 execution and the Kyty PS5 GPU emulator.",
+    "body": [
+      "A new project by rwwo8 is attempting to port Ghost of Yotei (PPSA26344) from PS5 to PC. Because the PS5 and PC share the same x86-64 CPU architecture, the game code runs natively — only the PS5 system libraries are replaced with PC versions, and PS5 GPU shaders are recompiled to Vulkan SPIR-V and cached ahead of time via the Kyty runtime. The port currently boots through the Sony logo and intro video, clears the entitlement loading gate, reaches the gift and experience-select screens, and renders the 3D game world behind the menu at roughly 18–30 fps on an RTX 4070 Ti.",
+      "The port is not yet playable: the world load after choosing a graphics mode stalls while the NVIDIA driver compiles shaders for the first time, and controller input through SDL is not connected yet. Keyboard input works via AnyPS5 key bindings. The repository contains only patches and notes — no game files are included and the developer states none ever will be. A legally dumped copy of the PS5 game is required. This is an early-stage proof of concept and progress may be intermittent."
+    ],
+    "sources": [
+      {
+        "name": "yotei-port on GitHub",
+        "url": "https://github.com/rwwo8/yotei-port"
+      }
+    ]
+  },
+  {
+    "id": "ps5-file-explorer-settings-payload",
+    "date": "2026-12-17",
+    "tag": "Tool",
+    "title": "PS5FileExplorer: full filesystem browser injected into PS5 Settings",
+    "summary": "PS5FileExplorer by seregonwar is a PS5 payload that injects a File Explorer entry into the Settings app, providing full filesystem access to system partitions, internal storage and USB drives.",
+    "body": [
+      "PS5FileExplorer by seregonwar is a PS5 payload that adds a top-level File Explorer entry to the React Native Settings app (NPXS40008). It patches the in-memory Hermes bytecode to inject the entry, then opens an explorer starting at / with shortcuts for /data, /mnt and /system_ex. File actions include copy, cut, paste, delete with confirmation, and recursive directory operations. External USB drives mounted by the system are browsable under /mnt.",
+      "The explorer uses a privileged filesystem service running in the payload process outside the ShellUI sandbox, communicating with the ShellUI module over a token-authenticated loopback TCP channel. A startup toast confirms loading and a log is written to /user/data/PS5FileExplorer.log. The project is at version 0.1.0 and the developer notes that on-console verification of the top-level Settings entry is still pending. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5FileExplorer on GitHub",
+        "url": "https://github.com/seregonwar/PS5FileExplorer"
+      }
+    ]
+  },
+  {
+    "id": "ps5-hid-service-dualsense-battery-json",
+    "date": "2026-12-17",
+    "tag": "Tool",
+    "title": "PS5 HID Service: DualSense battery level and HID device info over HTTP",
+    "summary": "PS5 HID Service by BlackBearRevived is a PS5 payload that serves DualSense battery level, charge state and every HID device the kernel knows as plain JSON on port 9330.",
+    "body": [
+      "PS5 HID Service by BlackBearRevived is a small PS5 payload that exposes controller battery level and all HID device information as a JSON API on port 9330. Homebrew apps normally cannot read the DualSense battery because sceHidControlGetBatteryState and /dev/hid both fail with EPERM from app processes — a payload started by the ELF loader has the required privileges. The service reports battery level and charge state for every controller, plus power source, cable state, USB IDs, controller firmware build, capability flags, touchpad geometry and stick dead zones.",
+      "The API is plain HTTP/JSON accessible from curl, a browser, or any HTTP client. Errors carry stable codes and matching HTTP status. The service starts on demand and exits cleanly if another copy detects the port is taken. It has been tested on a PS5 with a DualSense and a USB receiver attached, covering listing, battery while charging and discharging, cable plug and unplug, and error responses. Requires a jailbroken PS5 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "PS5 HID Service on GitHub",
+        "url": "https://github.com/BlackBearRevived/ps5-hid-service"
+      }
+    ]
+  },
+  {
+    "id": "gta6-smart-guard-bodyguard-ai-payload",
+    "date": "2026-12-17",
+    "tag": "Tool",
+    "title": "SmartGuard: standalone GTA VI payload that upgrades bodyguard AI on PS5",
+    "summary": "SmartGuard v1.1 by Gantz11-1 is a standalone PS5 companion payload for GTA VI that upgrades the Leonida menu's bodyguard squad with combat AI, cover behavior, low-health self-preservation and instant vehicle boarding.",
+    "body": [
+      "SmartGuard v1.1 is a standalone PS5 payload for GTA VI (PPSA38500, v01.002.001 and v01.002.002) that enhances the bodyguard squad spawned from the Leonida menu. It writes fifteen combat attributes including automatic cover-seeking, blind-fire from cover, never-flee, automatic best-weapon selection, unlimited magazines, and vehicle shooting. When a bodyguard drops below 40% health, it switches to a defensive cover mode and gradually heals back to 65% with armor regeneration when out of combat.",
+      "The squad focuses fire on the player's target when firing (with friendly-fire prevention), and automatically retaliates against attackers who hit the player. Bodyguards board vehicles within 200ms with seatbelt and anti-carjack flags, and auto-switch to SMG or pistol for drive-by shooting. A wing formation with camera-blind-zone teleport recall keeps bodyguards nearby without blocking the camera. Toggle on and off with L1 + R1 + D-pad Down. Send SmartGuard.elf before LeonidaLoader. Configuration and diagnostics log at /data/smart-guard/. Offline story mode only. Requires kstuff and ps5debug-NG."
+    ],
+    "sources": [
+      {
+        "name": "SmartGuard on GitHub",
+        "url": "https://github.com/Gantz11-1/gta6-smart-guard"
+      }
+    ]
+  },
+  {
     "id": "floridaperf-v100-fsr-frame-gen-gta-vi",
     "date": "2026-12-17",
     "tag": "Tool",

@@ -167,6 +167,9 @@ export const SOURCES = [
   { cat: T, repo: 'botopy-dev/psxnet', name: 'psxnet', about: 'Private multiplayer and social networking for nexHEN' },
   { cat: T, repo: 'bartektenDev/PS5Controller', name: 'PS5Controller', about: 'All-in-one iPhone app for jailbroken PS5 management' },
   { cat: T, repo: 'm7md301/ps5switch', name: 'PS5 Switch', about: 'Web-based title switcher for homebrew apps' },
+  { cat: T, repo: 'seregonwar/PS5FileExplorer', name: 'PS5FileExplorer', about: 'Full filesystem browser injected into PS5 Settings' },
+  { cat: T, repo: 'BlackBearRevived/ps5-hid-service', name: 'PS5 HID Service', about: 'DualSense battery level and HID device info over HTTP' },
+  { cat: T, repo: 'Gantz11-1/gta6-smart-guard', name: 'SmartGuard', about: 'GTA VI companion payload that upgrades bodyguard squad AI' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },
@@ -216,6 +219,7 @@ export const SOURCES = [
   { cat: P, repo: 'abrocoma/PS5-Linux-Flasher', name: 'Linux Flasher', about: 'Flash Linux to USB from the PS5 itself' },
   { cat: P, repo: 'ilukinov/ps5-linux-llm', name: 'ps5-linux-llm', about: 'Qwen4-35B on PS5 under Linux via Citron, ~100 tok/s' },
   { cat: P, repo: 'Cloudiny/ps5-recomp-windows', name: 'PS5RecompHub', about: 'Universal launcher for all Cloudiny PS5 recomps on Windows and Linux' },
+  { cat: P, repo: 'rwwo8/yotei-port', name: 'Ghost of Yotei Port', about: 'PS5-to-PC port via HLE runtime and Kyty GPU emulator, early stage' },
 
   // Media and streaming
   { cat: M, repo: 'RafaelNGP/psbox-cloud-gaming', name: 'PSBox Cloud Gaming', about: 'Xbox Cloud Gaming client' },
