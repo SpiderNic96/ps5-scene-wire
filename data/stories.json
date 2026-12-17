@@ -1,5 +1,39 @@
 [
   {
+    "id": "playden-v0140-beta4-ubisoft-connect-usb",
+    "date": "2026-12-17",
+    "tag": "PC & Linux",
+    "title": "Playden v0.14.0-beta.4: Ubisoft Connect sign-in and USB controllers",
+    "summary": "Playden v0.14.0-beta.4 adds Ubisoft Connect sign-in so games like Assassin's Creed Valhalla can activate online, passes USB joysticks and flight sticks to games, and fixes Team Fortress 2 and Left 4 Dead 2 crashing with Steam features set to Online.",
+    "body": [
+      "Playden v0.14.0-beta.4 by leolobato introduces experimental Ubisoft Connect support. Players can sign in to their Ubisoft account from their phone via a QR code in Settings, enabling games that require online activation with Ubisoft — such as Assassin's Creed Valhalla — to start (Valhalla also needs kstuff-ng and Steam features set to Online since it uses Denuvo). USB game controllers including joysticks, flight sticks, wheels and RC radios can now be passed through to games that read DirectInput or raw HID by turning on Game Settings > Controller > USB controllers. A companion USB Studio desktop tool for Windows, macOS and Linux helps diagnose controller issues. Runtime kit 0.46 is included.",
+      "The update also fixes Team Fortress 2 and Left 4 Dead 2, which crashed or refused to start with Steam features set to Online because Source engine games tried connecting before Steam was ready. Playden now waits until Steam accepts connections. Update from v0.7.0+ via Settings > System > Beta updates > Check now. Requires a jailbroken PS5 with kstuff-lite, elfldr and ShadowMountPlus. Console storage needs at least 8 GB free for the runtime kit update."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.14.0-beta.4 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.4"
+      }
+    ]
+  },
+  {
+    "id": "ftpsrv-v023-self-decryption-14-23",
+    "date": "2026-12-17",
+    "tag": "Tool",
+    "title": "ftpsrv v0.23: SELF decryption on firmware 14.23 and active-mode fixes",
+    "summary": "ftpsrv v0.23 adds SELF decryption support on firmware 14.23, fixes file transfers in active mode (PORT), and prevents FTP bounce attacks by validating PORT addresses.",
+    "body": [
+      "ftpsrv v0.23 by ps5-payload-dev extends SELF decryption to firmware 14.23, letting users decrypt PS5 executable files over FTP on the latest jailbreakable firmware. Active mode (PORT) transfers and directory listings are fixed, and a hang when switching from active to passive mode in the same session is resolved. The server now validates PORT addresses against the connected client to prevent FTP bounce attacks.",
+      "Several reliability fixes round out the release: the APPEND command can now create new files, corrupted uploads after a resumed download with REST are fixed, interrupted writes no longer leave downloads broken, partially uploaded files are truncated correctly so transfers can resume, and actual error messages (like disk-full warnings) are now reported instead of generic failures. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ftpsrv v0.23 release",
+        "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/tag/v0.23"
+      }
+    ]
+  },
+  {
     "id": "bayo2-ps5-recomp-v014-boot-crash-fix",
     "date": "2026-12-17",
     "tag": "Port",
