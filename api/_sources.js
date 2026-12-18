@@ -344,6 +344,11 @@ export const SOURCES = [
   { cat: R, repo: 'OdobGames/roblox-ps5', name: 'Roblox PS5', about: 'Android client via Hydroid loader, bring your own APK' },
   { cat: R, repo: 'Fiqiri-Arifi/MHGURecomp-PS5', name: 'Monster Hunter Generations Ultimate', about: 'Switch recomp, 4K 120Hz, online multiplayer, bring your own dump' },
   { cat: R, repo: 'OdobGames/amongus-ps5', name: 'Among Us PS5', about: 'Android client via Hydroid loader, bring your own APK' },
+  { cat: R, repo: 'thesmokesession-bit/smw-ps5', name: 'Super Mario World PS5', about: 'Native SMW port, 4K/60, 16:9 widescreen, bring your own ROM' },
+  { cat: R, repo: 'savageforengland-hue/Chrono-Cross-PS5', name: 'Chrono Cross PS5', about: 'OpenCross engine, bring your own disc images' },
+
+  // Utilities
+  { cat: T, repo: 'MJAsadi72/ps5-wled-ambient', name: 'PS5 WLED Ambient', about: 'Console-only ambilight, streams to WLED over DDP' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },

@@ -1378,6 +1378,22 @@
         "ShadowMountPlus",
         "elfldr"
       ]
+    },
+    "thesmokesession-bit/smw-ps5": {
+      "tested": [
+        "13.60"
+      ],
+      "needs": [
+        "kstuff",
+        "ShadowMountPlus"
+      ],
+      "note": "Native port, no emulator. Bring your own US ROM."
+    },
+    "MJAsadi72/ps5-wled-ambient": {
+      "tested": [
+        "12.70"
+      ],
+      "note": "Requires Glint gate loaded once first. Glint tested on 13.60, community on 12.40."
     }
   },
   "unstated": [
@@ -1545,6 +1561,7 @@
     "yeistark/Longshot_ps5",
     "ZiZc3/VLC",
     "ZiZc3/XPS360",
-    "ZiZc3/XPSemu"
+    "ZiZc3/XPSemu",
+    "savageforengland-hue/Chrono-Cross-PS5"
   ]
 }

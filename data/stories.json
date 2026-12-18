@@ -1,5 +1,107 @@
 [
   {
+    "id": "smw-ps5-native-port-4k60",
+    "date": "2026-12-18",
+    "tag": "Port",
+    "title": "Super Mario World PS5: native no-emulator port at 4K/60 with widescreen and DualSense rumble",
+    "summary": "smw-ps5 by thesmokesession-bit is a native PS5 port of Super Mario World built from snesrev/smw — no emulator, 4K output at 60 fps, 16:9 widescreen, DualSense rumble and save states. Bring your own US ROM.",
+    "body": [
+      "smw-ps5 by thesmokesession-bit is a native, no-emulator port of Super Mario World for jailbroken PS5. The game code is the snesrev/smw C reimplementation compiled for the PS5's x86-64 CPU — the SNES CPU and PPU are not emulated at runtime. Video goes through a purpose-built Vulkan presenter using RADV and VK_KHR_display, outputting at 3840×2160 (4K) at 59.94 Hz. The port adds 16:9 widescreen from wide-snes-NX (based on Vitor Vilela's implementation), DualSense rumble, save states and low-latency audio through PacBrew SDL2. An L1+R1 toggle switches between 16:9 and the original 4:3 aspect ratio.",
+      "No game data is included. Put your own US Super Mario World ROM in the title's rom/ folder and the PS5 builds the assets on first launch — no PC extraction step needed. The title accepts an unheadered .sfc (524,288 bytes) or a headered .smc. Tested on firmware 13.60 with kstuff and ShadowMountPlus. Available as a homebrew title folder (not a .pkg) copied to /data/homebrew on the console."
+    ],
+    "sources": [
+      {
+        "name": "smw-ps5 repository",
+        "url": "https://github.com/thesmokesession-bit/smw-ps5"
+      }
+    ]
+  },
+  {
+    "id": "crate-v040-v050-community-submissions-custom-lists",
+    "date": "2026-12-18",
+    "tag": "Store",
+    "title": "Crate v0.4.0–v0.5.0: community payload submissions and custom payload lists",
+    "summary": "Crate v0.4.0 through v0.5.0 by Dang3rZone lets developers submit their payloads to the store, adds sharing previews, and introduces custom personal payload lists with a single Payload Manager URL.",
+    "body": [
+      "Crate v0.4.0 through v0.5.0 by Dang3rZone adds three features across three releases. Version 0.4.0 opens the store to community submissions: fill in a form with your GitHub repo and details, or submit a pull request following the guide in the community folder. Dang3rZone reviews each payload before it goes live, and the repo must be at least 30 days old. Once listed, Crate reads the version, download URL and checksum from the latest release daily. Version 0.4.1 adds Open Graph metadata so links shared in chats and posts show the Crate logo with a short description.",
+      "Version 0.5.0 introduces personal payload lists. Press Add to my list on any payload in the store, then add the single URL from the My list tab to Payload Manager. The list stays current — change it whenever you like and the PS5 picks up changes within a few hours, or immediately after Clear Cache. A private edit link lets you manage the list from another device. No accounts needed; payloads always come from the Crate catalog."
+    ],
+    "sources": [
+      {
+        "name": "Crate v0.5.0 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v0.5.0"
+      }
+    ]
+  },
+  {
+    "id": "gtavi-qol-v120-body-sculptor-web-ui",
+    "date": "2026-12-18",
+    "tag": "Tool",
+    "title": "GTA VI QoL Payloads v1.2.0: 39-channel body sculptor with real-time web UI",
+    "summary": "GTA VI QoL Payloads mandy-face-only v1.2.0 by bemfavivaEC807E52 adds a 39-channel real-time body sculptor with a web panel on port 47999, covering body size, body fat, muscle and 36 fine-tuning channels.",
+    "body": [
+      "GTA VI QoL Payloads mandy-face-only v1.2.0 by bemfavivaEC807E52 adds a 39-channel real-time body sculptor alongside the existing Lucia-to-Mandy face swap. A built-in web panel on port 47999 lets you adjust body size (100–200%), body fat (-100–120%), muscle (-40–120%) and 36 additional fine-tuning channels by dragging sliders — changes appear in-game instantly. Per-character instance baselines prevent values from stacking when switching between Lucia and Jason or after cutscenes. A master toggle, save and reset are on the web panel; saved parameters load automatically on the next launch.",
+      "The face swap remains save-safe and zero-RPF: only Lucia's head and eye models are swapped to Mandy's while keeping 100% of her wardrobe, hairstyles and animations. Configuration lives in /data/mandy-face/config.txt with toggles for the face swap (enabled), body adjustment (body_enabled), LAN panel (body_lan) and a custom port. For GTA VI PPSA38500 v01.002.001 on a jailbroken PS5. Load via elfldr on port 9021 or through Payload Manager."
+    ],
+    "sources": [
+      {
+        "name": "mandy-face-only v1.2.0 release",
+        "url": "https://github.com/bemfavivaEC807E52/gtavi-ps5-qol-payloads/releases/tag/mandy-face-only-v1.2.0"
+      }
+    ]
+  },
+  {
+    "id": "chrono-cross-ps5-opencross-engine",
+    "date": "2026-12-18",
+    "tag": "Port",
+    "title": "Chrono Cross PS5: Chrono Cross running on the OpenCross engine",
+    "summary": "Chrono-Cross-PS5 by savageforengland-hue packages Chrono Cross for jailbroken PS5 using the OpenCross v101 engine, with faster boot and movie playback. Bring your own disc images.",
+    "body": [
+      "Chrono-Cross-PS5 by savageforengland-hue is a PS5 homebrew package that runs Chrono Cross through the OpenCross engine. Version 1.1 uses the console-tested OpenCross v101 eboot.bin, which fixes slow boot and movie playback by removing per-read log writes, moving the room and battle scan to the main-menu open, and fixing a shared read-buffer race. The package includes no game files — you need your own Chrono Cross disc images (USA, Disc 1 and Disc 2).",
+      "Installation requires a jailbroken PS5 with kstuff, OnionHEN and ShadowMount+ (or a compatible mounter) loaded in that order. Copy the PPSA64109 folder to your mounter scan folder (usually /data/homebrew/PPSA64109), place your disc images in /data/cc with paths matching discs.txt, rescan with ShadowMount+ and launch. Licensed under GPL-3.0. The new title tile was not tested on a PS5 console; the eboot.bin is the same console-tested file from OpenCross v101."
+    ],
+    "sources": [
+      {
+        "name": "Chrono Cross PS5 repository",
+        "url": "https://github.com/savageforengland-hue/Chrono-Cross-PS5"
+      }
+    ]
+  },
+  {
+    "id": "ps5-wled-ambient-console-ambilight",
+    "date": "2026-12-18",
+    "tag": "Tool",
+    "title": "PS5 WLED Ambient: console-only ambilight for jailbroken PS5 with no PC in the loop",
+    "summary": "ps5-wled-ambient by MJAsadi72 captures the PS5's screen on-console and streams edge colours to WLED LED strips over DDP — no PC required. Includes a web UI layout editor and supports up to 512 LEDs.",
+    "body": [
+      "ps5-wled-ambient by MJAsadi72 is a PS5 payload that turns a jailbroken PS5 into an ambilight source with no PC in the loop. It captures the picture the console's encoder produces, samples the edges for your LED layout and streams the colours to WLED over DDP on port 4048. The built-in web UI at port 8240 provides a visual layout editor, colour tuning and start/stop controls. It supports any LED layout up to 512 LEDs, starting from any corner, clockwise or counterclockwise.",
+      "The payload uses the same capture path as Glint and ps5-hue-ambient. Tested on firmware 12.70 — the Glint gate must be loaded first (once) to enable capture on the console. WLED must be running on the same LAN. Install via Payload Manager using the custom source URL from the README, or manually with the ELF loader on port 9021. It can be added to Payload Manager's autoload to start with the manager."
+    ],
+    "sources": [
+      {
+        "name": "ps5-wled-ambient repository",
+        "url": "https://github.com/MJAsadi72/ps5-wled-ambient"
+      }
+    ]
+  },
+  {
+    "id": "ps5-backport-gui-v036-test3-test4-wwise-pssr",
+    "date": "2026-12-18",
+    "tag": "Tool",
+    "title": "PS5 Backport GUI 0.3.6-test3/test4: Wwise case fix and PS5 Pro PSSR check",
+    "summary": "PS5 Backport GUI 0.3.6-test3 and test4 by kerrdec97 fix the Console Logs hang capture, correct file names with wrong letter case for Wwise sound plugins (controller vibration), and add a PS5 Pro PSSR check.",
+    "body": [
+      "PS5 Backport GUI 0.3.6-test3 by kerrdec97 fixes the Console Logs hang capture that could stall the build process. The backport engine itself is the same as 0.3.6-test2, so every game builds exactly the same files. Version 0.3.6-test4 adds a fix for file names in the wrong letter case — specifically Wwise sound plugins that drive controller vibration — and a PS5 Pro PSSR check. Most games produce identical builds; games whose dump spells a Wwise plugin in the wrong case now get the file under the correct name.",
+      "These are testing builds, not stable releases. The developer asks users to report results with their game, firmware, console model, Target SDK and computer platform. Available for Windows (.exe), Linux (AppImage) and macOS (.dmg). If something that worked in an earlier test build breaks, the developer recommends going back to that build and opening an issue."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Backport GUI 0.3.6-test4",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test4"
+      }
+    ]
+  },
+  {
     "id": "ps5lm-v0120-usb-keyboard-mouse-cec-remote",
     "date": "2026-12-19",
     "tag": "Tool",
