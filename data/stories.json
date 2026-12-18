@@ -1,5 +1,39 @@
 [
   {
+    "id": "floridaperf-v101-flip-rate-fix-taa-default",
+    "date": "2026-12-18",
+    "tag": "Tool",
+    "title": "FloridaPerf v1.0.1: flip-rate fix stops dropped and repeated generated frames",
+    "summary": "FloridaPerf v1.0.1 fixes 60 FPS+ mode dropping or repeating generated frames by writing the display flip rate on every frame, switches the default upscaler to the game's own TAA, and removes the old 3×/4× multiplier switches.",
+    "body": [
+      "FloridaPerf v1.0.1 by cicalooo fixes the main issue from the initial release: in 60 FPS+ mode the display's flip rate was not being written on every frame, so the game's own setting could stick and cause generated frames to drop or repeat. This also caused smearing in moving shadows and behind cars when using FSR 3 frame generation, as well as tyre shadows being drawn onto the car body. A separate bug where the game could run up to 1.33× too fast with frame generation off and the 30 FPS step has also been fixed.",
+      "The default upscaler is now the game's own TAA (1080p → 1440p) instead of FSR 4.1 LITE, though both FSR 4.1 LITE and FULL remain available in the in-game menu. The old 3×/4× frame-generation multiplier switches from an earlier build have been removed — every mode now generates one frame for each real one. A console that already has its own settings.txt keeps them. Both the resident autoboot payload (floridaperf.elf) and the one-shot manual payload are included. Restart the game after updating. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "FloridaPerf v1.0.1 release",
+        "url": "https://github.com/cicalooo/FloridaPerf/releases/tag/v1.0.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5recomphub-v036-auto-port-engine-updates",
+    "date": "2026-12-18",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.3.6: automatic port engine updates on build",
+    "summary": "PS5RecompHub v0.3.6 automatically downloads newer port releases before building, so you never build against a stale cached engine again.",
+    "body": [
+      "PS5RecompHub v0.3.6 by Cloudiny adds automatic port engine updates during the Build PS5 process. The EngineBuildWorker now checks each port's latest GitHub release before starting a build and automatically downloads and extracts newer .AppImage releases — for example, totk-ps5-recomp v0.1.14 — instead of reusing a stale cached version. If you are offline or hit a GitHub API rate limit, it cleanly falls back to your cached .AppImage so builds still succeed.",
+      "The release also brings the test count to 205 unit tests passing. New Windows users can download the full package and run PS5RecompHub.exe; existing v0.2.x or v0.3.x users can click the version badge inside PS5RecompHub to auto-update with the small 410 KiB core-update zip. Linux and Steam Deck users can grab the .AppImage directly."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.3.6 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.3.6"
+      }
+    ]
+  },
+  {
     "id": "ps5-upload-v13140-dump-to-pc-startup-list-protection",
     "date": "2026-12-18",
     "tag": "Tool",
