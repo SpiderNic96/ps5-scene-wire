@@ -1,5 +1,149 @@
 [
   {
+    "id": "super-odyssey-ps5-recomp",
+    "date": "2026-12-18",
+    "tag": "Port",
+    "title": "Super Odyssey PS5: Super Mario Odyssey running natively at 60 fps via recompilation",
+    "summary": "Super Odyssey PS5 by MooBooMaboo brings Super Mario Odyssey to a jailbroken PS5 as a native recompilation port, running at 60 fps in 1440p with DualSense controls and motion support.",
+    "body": [
+      "Super Odyssey PS5 by MooBooMaboo is a native PS5 port of Super Mario Odyssey built on the Super Odyssey PC Recomp project by Simon3Sarkis. The game runs as recompiled x86-64 code on the PS5's own CPU with RADV Vulkan graphics, reaching 60 fps in Cap, Cascade and Tower kingdoms at 1440p rendered resolution output in 4K. DualSense buttons, sticks and motion controls are supported, with PlayStation button icons in-game. The recomp's settings menu is accessible via the touchpad.",
+      "No game files are included — you need your own legally dumped copy of Super Mario Odyssey (base game plus the 1.4.1 update) and your own prod.keys. On the first start the PS5 builds the game code from your own copy in about five minutes, then caches it for later launches. Tested on firmware 12.20 with kstuff, etaHEN, ShadowMountPlus and elfldr. Save file round-tripping and later kingdoms are not yet verified. The developer notes the project was written with AI assistance (Claude Code), directed and tested on a real PS5."
+    ],
+    "sources": [
+      {
+        "name": "Super Odyssey PS5 on GitHub",
+        "url": "https://github.com/MooBooMaboo/super-odyssey-ps5"
+      }
+    ]
+  },
+  {
+    "id": "playden-v0140-beta5-graphics-automatic-fix",
+    "date": "2026-12-18",
+    "tag": "PC & Linux",
+    "title": "Playden v0.14.0-beta.5: fixes Graphics = Automatic blocking OpenGL and DXVK games",
+    "summary": "Playden v0.14.0-beta.5 fixes games set to Graphics = Automatic that stopped at start — such as CHRONO TRIGGER and Half-Life — and resolves Slay the Spire 2 registering every button press twice.",
+    "body": [
+      "Playden v0.14.0-beta.5 by leolobato fixes a regression where games with their Graphics setting on Automatic failed to start because the setting told the game to use no graphics library at all. This broke OpenGL and DXVK titles such as CHRONO TRIGGER (which errored with \"WGL: The driver does not appear to support OpenGL\") and Half-Life. Automatic now means whichever graphics API the game's recipe or Playden's check selected, and the picker shows which one (for example, \"Uses OpenGL, the game's choice.\"). Games already saved with Automatic get the fix on their next launch without touching settings.",
+      "The update also fixes Slay the Spire 2 registering every button press twice since beta 1, and Drunken Goddess Reflux now starts. Same runtime kit as beta 4 (0.46). Update from v0.7.0 or newer via Settings › System › Beta updates › Check now. Requires a jailbroken PS5 with kstuff-lite, elfldr and ShadowMountPlus. This is beta software — back up saves before updating."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.14.0-beta.5 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.5"
+      }
+    ]
+  },
+  {
+    "id": "eow-ps5-recomp-v019-shader-hid-dualsense-glyphs",
+    "date": "2026-12-18",
+    "tag": "Port",
+    "title": "Echoes of Wisdom PS5 Recomp v0.1.7–v0.1.9: shader stutter fix, hid crash fix and crisp DualSense glyphs",
+    "summary": "Echoes of Wisdom PS5 Recomp v0.1.7 through v0.1.9 fix severe shader compilation stalls, a svcBreak crash on game version 1.1.0, and add crisp high-resolution DualSense button glyphs.",
+    "body": [
+      "Echoes of Wisdom PS5 Recomp v0.1.7 through v0.1.9 by Cloudiny ship three targeted fixes. Version 0.1.7 fixes severe stuttering and 0 FPS stalls on PS5RecompHub deploys: the runtime now defaults to SHADER_SMART with four background RADV pipeline workers and PlayStation button prompts on PS5, instead of inheriting the PC SHADER_SYNC default. Version 0.1.8 fixes svcBreak result 0x58cca (hid module 202, description 710) on game version 1.1.0 by populating the hid shared-memory NpadCondition block and adding the nn::oe::GetOperationMode IPC handler for SDK 18+.",
+      "Version 0.1.9 is a full-build release that bundles DejaVuSans-Bold.ttf directly inside the .AppImage and updates the prompt rendering script so L1, R1, L2 and R2 DualSense button glyphs are always crisp in menus and prompts. If you only need the runtime fixes from v0.1.7 and v0.1.8, a fast eboot.bin update is enough. Build via PS5RecompHub or manually. Requires a jailbroken PS5 with ShadowMountPlus and your own legally dumped copy."
+    ],
+    "sources": [
+      {
+        "name": "Echoes of Wisdom v0.1.9 release",
+        "url": "https://github.com/Cloudiny/eow-ps5-recomp/releases/tag/v0.1.9"
+      },
+      {
+        "name": "Echoes of Wisdom v0.1.8 release",
+        "url": "https://github.com/Cloudiny/eow-ps5-recomp/releases/tag/v0.1.8"
+      },
+      {
+        "name": "Echoes of Wisdom v0.1.7 release",
+        "url": "https://github.com/Cloudiny/eow-ps5-recomp/releases/tag/v0.1.7"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13141-opencode2-save-backup-default-console",
+    "date": "2026-12-18",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.41: OpenCode 2 fix, scheduled save backup fix and default console routing",
+    "summary": "PS5 Upload v13.1.41 fixes the OpenCode 2 integration card, makes scheduled save backups catch games that rewrite saves in place (like GTA VI), and routes unnamed requests to your saved console.",
+    "body": [
+      "PS5 Upload v13.1.41 by phantomptr fixes three issues. The OpenCode card in MCP & API now reads OpenCode 2's settings correctly — previously it showed \"Not added\" even when PS5Upload was configured, and the Add button only saved for one folder. The fix also makes \"Add to OpenCode\" save for your whole user account as it always did on OpenCode 1. Scheduled save backups now detect games that rewrite their save files without changing file sizes or folder dates: GTA VI is one such game, where only the manual \"Back up now\" button worked before. Each save's date is now based on its newest file.",
+      "MCP and API requests that don't name a specific console now route to your saved console instead of a built-in address that usually has no console behind it. The startup hold that waits for a PS5 to load its own payloads now also covers reboots where the app never saw the payload loader come up. Joining a password-protected Play Room now shows where the password comes from. Available on Windows, Mac, Linux, Android, iOS and as a PS5/PS4 package."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.41 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.41"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10174-stability-iterations",
+    "date": "2026-12-18",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.174: continued stability iterations",
+    "summary": "MaxHEN v1.0.163 through v1.0.174 by EzioRamesha are twelve build and stability iterations, each shipping updated SHA-256 verified PS5 and PS4 payloads.",
+    "body": [
+      "MaxHEN v1.0.163 through v1.0.174 by EzioRamesha are twelve consecutive build and stability releases. Each version ships updated SHA-256 hashes for the PS5 ELF, PS4 ELF and PS4 BIN payloads, with no user-facing changelog beyond the commit identifiers. These releases continue the rapid iteration pattern seen across the MaxHEN project.",
+      "MaxHEN is a unified PS5 and PS4 homebrew enabler with a built-in WebUI Studio. Send MaxHEN.elf to a jailbroken PS5 via elfldr on port 9021. The PS4 ELF and BIN payloads are also included in each release. The latest version is v1.0.174."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.174 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.174"
+      }
+    ]
+  },
+  {
+    "id": "psbox-cloud-gaming-v198-loft-multiplayer",
+    "date": "2026-12-18",
+    "tag": "Media",
+    "title": "PSBox Cloud Gaming v1.9.8: Loft Multiplayer rooms, Interactive TV and SmartGlass improvements",
+    "summary": "PSBox Cloud Gaming v1.9.8 by RafaelNGP adds Loft Multiplayer with six-digit room codes, an Interactive TV for in-Loft cloud gaming, SmartGlass session stats and achievements, and TCG card inspection improvements.",
+    "body": [
+      "PSBox Cloud Gaming v1.9.8 by RafaelNGP introduces PSBox Loft Multiplayer. Players can host a room with a six-digit code and optional PIN, and Xbox friends using PSBox Loft appear with their avatar, gamertag and online status. Guests can visit a friend's room, see avatars move and watch the host's Xbox Cloud Gaming stream over a direct connection. In supported games, the guest joins as P2 while the host keeps P1. A new Interactive TV in the Loft lets players sit on the sofa, focus on the TV and go fullscreen for Cloud Gaming or Video Game content. New Lofts include an Xbox Series S model for the TV stand and a PSBox Kart cartridge.",
+      "SmartGlass adds session shortcuts, FPS history, video and network stats, and an achievements panel with progress, filters, icons and guide links. On dual-screen Android handhelds, SmartGlass uses the second screen during streaming. The PSBox TCG improves card inspection with press-and-hold touch zoom, full six-language card localization and improved HP/energy readability. Library matching for owned games, alternate editions and artwork is improved. Updated Android video decoding, PS4 display handling and PS5 audio handling round out the release. Available for PS5, PS4, Android, macOS and experimentally on iOS."
+    ],
+    "sources": [
+      {
+        "name": "PSBox Cloud Gaming v1.9.8 release",
+        "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.8"
+      }
+    ]
+  },
+  {
+    "id": "trophieshq-ps5-trophy-tracking",
+    "date": "2026-12-18",
+    "tag": "Tool",
+    "title": "TrophiesHQ PS5: background trophy watcher and native app for verified trophy tracking",
+    "summary": "TrophiesHQ PS5 by TrophiesHQ is a background watcher and native PS5 app that detects the game you're playing, sends your trophies to trophieshq.org for verification, and shows them from a home-screen icon.",
+    "body": [
+      "TrophiesHQ PS5 by TrophiesHQ is a trophy tracking solution for jailbroken PS5 consoles running etaHEN. It consists of a background watcher payload that detects the game you have open and sends your trophies to the TrophiesHQ website for verification, plus a native PS5 app with its own home-screen icon for viewing your trophies and connecting your account. Install by sending the installer ELF to the PS5's ELF loader on port 9021; the app then appears on the home screen.",
+      "Both the watcher and the app update themselves automatically, accepting only versions signed with the TrophiesHQ Ed25519 key. Builds are reproducible: building a release tag produces files identical to the official release. The project is open source under GPL-3.0 and derives in part from websrv and Trophy Manager. Code comments are in Portuguese. Requires a jailbroken PS5 with etaHEN."
+    ],
+    "sources": [
+      {
+        "name": "TrophiesHQ PS5 on GitHub",
+        "url": "https://github.com/TrophiesHQ/trophieshq-ps5"
+      }
+    ]
+  },
+  {
+    "id": "crate-payload-store",
+    "date": "2026-12-18",
+    "tag": "Store",
+    "title": "Crate: automated, trust-scored payload store for Payload Manager",
+    "summary": "Crate by Dang3rZone is an automated PS5 payload store that aggregates community payload lists, deduplicates them and ranks by GitHub stars, feeding curated JSON directly into Payload Manager.",
+    "body": [
+      "Crate by Dang3rZone is a payload store that aggregates the community's existing payload lists — including the Payloads Atlas, Payload Manager's official mirror, PS5LinkCentralizer and TheWizWiki's PS5 Payloads Repo — into one deduplicated feed for Payload Manager. Add the JSON URL in Payload Manager's Settings > Manage Sources and it stays up to date automatically. The main Crate list includes payloads whose GitHub repo has 50 or more stars; a separate \"Crate: needs love\" list includes smaller projects under 50 stars that had a commit in the last 90 days.",
+      "Every rebuild applies the same public rules: entries from untrusted sources only count when their download is a release of the same GitHub repo the stars are counted on, which prevents a list from pointing a popular repo's name at a different file. Sources that host their own copies of payloads are excluded because their files cannot be verified against the author's release. Each run publishes a report.json with every payload that was left out and the reason. Payloads without a GitHub repo, dead repos and duplicates are excluded."
+    ],
+    "sources": [
+      {
+        "name": "Crate on GitHub",
+        "url": "https://github.com/Dang3rZone/Crate"
+      }
+    ]
+  },
+  {
     "id": "floridaperf-v101-flip-rate-fix-taa-default",
     "date": "2026-12-18",
     "tag": "Tool",

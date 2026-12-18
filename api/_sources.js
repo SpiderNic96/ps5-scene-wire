@@ -170,11 +170,13 @@ export const SOURCES = [
   { cat: T, repo: 'seregonwar/PS5FileExplorer', name: 'PS5FileExplorer', about: 'Full filesystem browser injected into PS5 Settings' },
   { cat: T, repo: 'BlackBearRevived/ps5-hid-service', name: 'PS5 HID Service', about: 'DualSense battery level and HID device info over HTTP' },
   { cat: T, repo: 'Gantz11-1/gta6-smart-guard', name: 'SmartGuard', about: 'GTA VI companion payload that upgrades bodyguard squad AI' },
+  { cat: T, repo: 'TrophiesHQ/trophieshq-ps5', name: 'TrophiesHQ', about: 'Background trophy watcher and native app for verified trophy tracking' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },
   { cat: S, repo: 'elripalda/RecompStore', name: 'RecompStore', about: 'Installs recompiled ports from your discs' },
   { cat: S, repo: 'JVK3R/JobeesLair', name: 'Jobee’sLair', about: 'Feed-based homebrew download manager' },
+  { cat: S, repo: 'Dang3rZone/Crate', name: 'Crate', about: 'Automated trust-scored payload store for Payload Manager' },
 
   // Emulators
   { cat: E, repo: 'Swordpdf/PS5SX2', name: 'PS5SX2', about: 'PS2, based on PCSX2' },
@@ -247,6 +249,7 @@ export const SOURCES = [
   { cat: M, repo: 'jet2230/ps5-al-quran', name: 'Al-Quran', about: 'Native PS5 Quran reader with Uthmani text, translation and recitation' },
 
   // Recomps and ports
+  { cat: R, repo: 'MooBooMaboo/super-odyssey-ps5', name: 'Super Odyssey PS5', about: 'Super Mario Odyssey native recomp, 60 fps, bring your own copy' },
   { cat: R, repo: 'cicalooo/gtasa-ps5-recomp', name: 'GTA San Andreas (Xbox Recomp)', about: 'Xbox recomp, 60 fps, bring your own disc' },
   { cat: R, repo: 'Nazky/UnleashedRecomp-Prospero', name: 'Sonic Unleashed Recompiled', about: 'Xbox 360 recomp, bring your own copy' },
   { cat: R, repo: 'LoZazaMastro/TheSimpsonsGame-PS5-Builder', name: 'The Simpsons Game', about: 'Xbox 360 recomp builder, bring your own copy' },
