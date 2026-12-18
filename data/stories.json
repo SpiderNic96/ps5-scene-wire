@@ -1,5 +1,39 @@
 [
   {
+    "id": "ps5-upload-v13140-dump-to-pc-startup-list-protection",
+    "date": "2026-12-18",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.40: dump games straight to your PC and startup list protection",
+    "summary": "PS5 Upload v13.1.40 lets you dump a PS5 game directly to your computer without needing free space on the console, protects payload startup lists from being interrupted, and makes the helper send smaller and more reliable.",
+    "body": [
+      "PS5 Upload v13.1.40 by phantomptr adds a Dump this game option that streams a game's files straight to a folder on your computer instead of dumping to a PS5 drive first — no game-sized free space needed on the console. The result is the same folder layout as a local dump. You can also now rename copies of a game on your computer or a saved server from the game's page, with split packages renamed together and no overwrites. Tested on a PS5 Pro at FW 13.60 without decryption.",
+      "Payload startup-list protection is the other headline fix: the app now leaves the PS5's payload loader alone for about two and a half minutes after it comes up, so it won't accidentally interrupt a console that loads its own payloads at boot. The companion helper file is 17% smaller (12 MB vs 14.5 MB), updating the payload loader no longer fails right after a health check, and a failed send records how far it got. PS5 Upload is available for Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.40 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.40"
+      }
+    ]
+  },
+  {
+    "id": "ps5-medic-v064-false-reports-privacy-fix",
+    "date": "2026-12-18",
+    "tag": "Tool",
+    "title": "PS5 Medic v0.6.4: false reports removed, support-package privacy fix and faster drawing",
+    "summary": "PS5 Medic v0.6.4 is a full-app review that removes false reports and wrong advice, closes a privacy gap in support packages where game names could leak, and cuts screen drawing time by more than half.",
+    "body": [
+      "PS5 Medic v0.6.4 by strongt1me is the result of a thorough review of the entire app. Support packages now replace game names everywhere — save data titles, parent folders, log lines and scan paths — closing a gap where names could remain in a package you share. Buttons pressed while the app was busy are now discarded so they can't accidentally confirm something you never saw. Several false reports are fixed: a fan controller that only observes and the Kraken Mount copy started by PS5 Cooling Center no longer trigger a second-fan-controller warning, old etaHEN crashes and stale Game Compressor results are ignored, and backup files like libc.prx.esbak no longer count as unsigned programs.",
+      "The wrong advice on a read-only /system_ex that told users to start ShadowMount+ before Kraken Mount (which then just waits) has been replaced with advice to load a newer Kraken Mount. Screens now draw in less than half the time, with a still screen refreshing twice per second. The release ships 159 diagnostic rules and was tested on a PS5 Pro and a standard PS5, both on FW 12.00. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Medic v0.6.4 release",
+        "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/tag/v0.6.4"
+      }
+    ]
+  },
+  {
     "id": "longshot-oberon-v400-lossless-scaling-frame-gen",
     "date": "2026-12-17",
     "tag": "Port",
