@@ -1,5 +1,73 @@
 [
   {
+    "id": "ps5lm-v0120-usb-keyboard-mouse-cec-remote",
+    "date": "2026-12-19",
+    "tag": "Tool",
+    "title": "PS5LM v0.12.0: USB keyboard, mouse and HDMI-CEC remote input on the console",
+    "summary": "PS5LM v0.12.0 by cobanov adds USB keyboard, mouse and HDMI-CEC remote input on the dashboard, requests a larger memory budget on PS5 Pro, and improves Fleet support and prompt caching.",
+    "body": [
+      "PS5LM v0.12.0 by cobanov adds USB input support: a USB keyboard, mouse or a supported TV remote (via HDMI-CEC) can now control the dashboard directly on the PS5. On PS5 Pro the title requests a larger memory budget from the system. The model planner now accounts for split files and model-specific memory, allows asymmetric q8_0/q4_0 KV cache types and recalculates Market plans. The server can reuse matching system and tool prompts after a restart, reducing repeat work.",
+      "Experimental Fleet mode now supports more single-file models, manual splits and worker controls. The bundled FTP server groups writes into 4 MiB blocks for faster transfers. Fixes address File tools startup, projector selection, download verification and Qwen prompt reuse. The title ID remains PPSA99575. Installation is the same: extract the ZIP and copy the PPSA99575 folder into /data/homebrew on a jailbroken PS5. Requires firmware 7.00 to 13.60 with kstuff-lite, etaHEN and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "PS5LM v0.12.0 release",
+        "url": "https://github.com/cobanov/PS5LM/releases/tag/v0.12.0"
+      }
+    ]
+  },
+  {
+    "id": "super-odyssey-ps5-v030-fsr31-frame-gen-120fps",
+    "date": "2026-12-19",
+    "tag": "Port",
+    "title": "Super Odyssey PS5 v0.3.0: AMD FSR 3.1 upscaling and frame generation hit 120 fps",
+    "summary": "Super Odyssey PS5 v0.3.0 by MooBooMaboo adds AMD FSR 3.1 upscaling from 1440p to 4K at 60 fps and AMD FSR frame generation that reaches 119.7 fps on a PS5, plus a progress bar for the first-time setup.",
+    "body": [
+      "Super Odyssey PS5 v0.3.0 by MooBooMaboo adds two major graphics features. AMD FSR 3.1 upscales from a 1440p render to a 4K picture at a locked 60 fps. AMD FSR frame generation inserts a generated frame between each pair of real frames, reaching 119.7 fps measured during play on a PS5 — it requires a 120 Hz TV with 120 Hz output enabled in the PS5 settings. Both are off by default and can be turned on in the touchpad settings menu. FSR 2 shader files that were missing in v0.2.0 are also included.",
+      "Version 0.2.0, released earlier the same day, replaced the black screen of the first-time setup with a visual progress bar showing percentage, current step and elapsed time, and an on-screen error message if setup fails. Updating is straightforward: copy the new PPSA90310 folder over the old one, and saves and settings in /data/odyssey/ carry over. Requires a jailbroken PS5 (tested on firmware 12.20 with kstuff, etaHEN and ShadowMountPlus) and your own Super Mario Odyssey files."
+    ],
+    "sources": [
+      {
+        "name": "Super Odyssey PS5 v0.3.0 release",
+        "url": "https://github.com/MooBooMaboo/super-odyssey-ps5/releases/tag/v0.3.0"
+      }
+    ]
+  },
+  {
+    "id": "crate-v031-store-whats-new-essentials-guide",
+    "date": "2026-12-19",
+    "tag": "Store",
+    "title": "Crate v0.2.0–v0.3.1: browsable store, What's New feed and curated Essentials list",
+    "summary": "Crate v0.2.0 through v0.3.1 by Dang3rZone adds a searchable web store for browsing all listed payloads, a What's New feed for recent updates, a curated Essentials starter list, and an improved setup guide with logo.",
+    "body": [
+      "Crate v0.2.0 through v0.3.1 by Dang3rZone adds three user-facing features across four rapid releases. Version 0.2.0 launched the web store: browse every payload Crate lists, search and filter by category or stars, sort by stars, last update or name, and open any payload's detail page with a button to star it on GitHub. Version 0.3.0 added a What's New page showing every payload added or updated in the last 30 days (available as an RSS/Atom feed too), per-payload changelogs, and a curated Essentials list hand-picked by Dang3rZone with a reason for each entry — available as its own Payload Manager source.",
+      "Version 0.3.0 also retires payloads that a newer project replaced, keeping the list focused. Version 0.3.1 polishes the experience with a new Crate logo, an improved guide that walks through scanning the QR code and pasting a list into Payload Manager, and a clearer store description. Tabs now have icons. Add the JSON URL in Payload Manager's Settings > Manage Sources to stay up to date automatically."
+    ],
+    "sources": [
+      {
+        "name": "Crate v0.3.1 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v0.3.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13142-landscape-keyboard-key-overlap",
+    "date": "2026-12-19",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.42: landscape keyboard keys no longer overlap",
+    "summary": "PS5 Upload v13.1.42 by phantomptr fixes touchpad keyboard keys overlapping when the phone is held sideways, so the full keyboard and game keys render at their intended sizes.",
+    "body": [
+      "PS5 Upload v13.1.42 by phantomptr fixes a layout issue with the on-screen keyboard used for touchpad input. When the phone was held sideways (landscape), the full keyboard's rows and game keys on small phones ran into each other because every key was forced to be at least as tall as a normal button. Each key now keeps the size its layout assigns, so rows no longer overlap.",
+      "The fix was checked on phone-sized screens in a browser but has not yet been tested on a physical phone. Available for Windows, Mac, Linux, Android, iOS and as a PS5/PS4 package. The PS5 app is also installable from ProsperoStore or directly from PS5Upload."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.42 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.42"
+      }
+    ]
+  },
+  {
     "id": "super-odyssey-ps5-recomp",
     "date": "2026-12-18",
     "tag": "Port",
