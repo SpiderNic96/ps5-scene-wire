@@ -1,5 +1,124 @@
 [
   {
+    "id": "ps5recomphub-v037-wsl2-sync-ftp-deploy",
+    "date": "2026-12-19",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.3.7: WSL2 Sync Speedup and FTP Deploy Fixes",
+    "summary": "PS5RecompHub v0.3.7 dramatically speeds up WSL2→Windows output syncing by excluding intermediate build directories, and improves FTP deployment to PS5 with automatic shader cache fallback.",
+    "body": [
+      "PS5RecompHub v0.3.7 addresses a pain point that could waste hours on larger ports: the WSL2→Windows 9P output sync now explicitly excludes .work, .work-*, _work and _work-* scratch directories, so temporary compile artifacts are never copied to the Windows side. The PS5 FTP deploy module also skips _work* scratch trees from uploads and adds automatic sibling shader_cache/shader-cache/ deployment fallback for older port releases that place precompiled shader packs beside the title directory.",
+      "The release includes 208 passing unit tests and adds GPLv3 Section 7(b) attribution documentation to the README. Existing Windows v0.2.x/v0.3.x users can click the version badge inside PS5RecompHub to auto-update via a 411 KiB core update package (Runtime ABI v2 unchanged). New users download the full PS5RecompHub-v0.3.7-windows-x64.zip or the Linux AppImage from the GitHub release."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.3.7"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v0115-low-ram-hub-adaptation",
+    "date": "2026-12-19",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.15: Low-RAM Build Optimization and Hub Adaptation",
+    "summary": "Tears of the Kingdom PS5 recomp v0.1.15 adds dynamic memory-aware build scaling for 8–16 GB RAM systems and ships as a lean 192.7 MB headless AppImage for PS5RecompHub.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.15 introduces a low-RAM build optimization that dynamically caps parallel clang jobs based on live MemAvailable readings, using a 768 MB budget per worker plus 1 GB headroom. This prevents swap thrashing and OOM kills on WSL2 or 8–16 GB RAM systems. The build system also schedules hot chunks in Longest Processing Time first order with -O3 chunks weighted 2× to eliminate single-core compilation tails. Users already running v0.1.14 only need a fast eboot.bin update.",
+      "The release fully adapts the port for PS5RecompHub headless operation with a 192.7 MB Linux x64 AppImage (no PyQt6, has_gui: false). It stages a complete self-contained loose-files layout with all intermediate scratch kept under .work/ (excluded by PS5RecompHub v0.3.7 from sync and FTP deploy). First-time installs should use PS5RecompHub to build; the hub automatically downloads and SHA-256-verifies the AppImage."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.15"
+      }
+    ]
+  },
+  {
+    "id": "bayo3-ps5-recomp-v014-headless-hub-engine",
+    "date": "2026-12-19",
+    "tag": "Port",
+    "title": "Bayonetta 3 PS5 Recomp v0.1.4: Headless Hub Engine and Fast Update",
+    "summary": "Bayonetta 3 v0.1.4 adapts the PS5 recomp for headless operation inside PS5RecompHub with fast eboot-only updates and low-RAM build scaling.",
+    "body": [
+      "Bayonetta 3 PS5 Recomp v0.1.4 is a builder and PS5RecompHub headless engine adaptation release. If you already have v0.1.3 installed and playing on PS5, no rebuild is required. The release declares full capability flags in port_config.json including FPS HUD support, HUD position control, and GameBanana mod support (game ID 17404). A new fast update mode skips shaders, RomFS staging, prompts, and .ffpkg packaging when only refreshing eboot.bin.",
+      "Under the hood, the build system now dynamically sizes parallel clang workers from live MemAvailable (768 MB budget per worker plus 1 GB reserve) and schedules generated C++20 translation units largest-first to eliminate single-core tail latency. Full loose-files builds stage a complete sibling data_bayo3_ps5/ tree while keeping all intermediate scratch under .work/. Recommended installation is through PS5RecompHub, which automatically downloads and SHA-256-verifies the AppImage."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/Cloudiny/bayo3-ps5-recomp/releases/tag/v0.1.4"
+      }
+    ]
+  },
+  {
+    "id": "bayo2-ps5-recomp-v015-headless-hub-engine",
+    "date": "2026-12-19",
+    "tag": "Port",
+    "title": "Bayonetta 2 PS5 Recomp v0.1.5: Headless Hub Engine and Font Staging",
+    "summary": "Bayonetta 2 v0.1.5 adds PS5RecompHub headless support with fast eboot-only updates and mandatory font staging for upgrades from v0.1.3 or earlier.",
+    "body": [
+      "Bayonetta 2 PS5 Engine v0.1.5 ships as a headless AppImage for PS5RecompHub with full port_config.json capability metadata including FPS HUD support and GameBanana mod support (game ID 6745). Users running v0.1.4 can fast-update by sending just eboot.bin. Those upgrading from v0.1.3 or earlier need a full rebuild so all 7 Nintendo shared fonts and offline shaders are staged correctly.",
+      "The build system gains the same low-RAM optimization seen across the Cloudiny ports: dynamic clang worker scaling from live MemAvailable (768 MB per worker plus 1 GB reserve) and LPT scheduling of generated .c translation units to cut single-core tail latency. Full loose-files builds now stage game/exefs and game/romfs into the title directory while keeping intermediate SPV files inside .work/shader-cache-stage/. The release passes 119 pytest tests confirming zero missing hub dependencies."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/Cloudiny/bayo2-ps5-recomp/releases/tag/v0.1.5"
+      }
+    ]
+  },
+  {
+    "id": "hwai-ps5-recomp-v032-headless-hub-adaptation",
+    "date": "2026-12-19",
+    "tag": "Port",
+    "title": "Hyrule Warriors: Age of Imprisonment v0.3.2: PS5RecompHub Headless Adaptation",
+    "summary": "Hyrule Warriors: Age of Imprisonment v0.3.2 adapts the port for headless operation inside PS5RecompHub with fast eboot-only updates and low-RAM build optimization.",
+    "body": [
+      "Hyrule Warriors: Age of Imprisonment v0.3.2 is a PS5RecompHub adaptation release that adds headless port contract support with has_gui: false, frame generation support flagged in port_config.json, and FPS HUD with top-left default positioning. A new fast update mode (--eboot-only) rebuilds only eboot.bin, sce_sys/ and the config INI while skipping RomFS packing, shader prep, prompt patching, and .ffpkg creation.",
+      "The build system now scales parallel clang jobs using live MemAvailable (available minus 1024 MB, divided by 768 MB per worker) and orders chunks in descending size for LPT scheduling. The release has been validated against PS5RecompHub dependencies including the llvm-ar to ar fallback, with all 44 pytest tests passing. Install through PS5RecompHub on Windows 10/11 or download the standalone Linux x64 AppImage."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/Cloudiny/hwai-ps5-recomp/releases/tag/v0.3.2"
+      }
+    ]
+  },
+  {
+    "id": "velocity-engine-v045-build-update",
+    "date": "2026-12-19",
+    "tag": "Tool",
+    "title": "Velocity Engine v0.4.5: New Build",
+    "summary": "Velocity Engine v0.4.5 is the latest build of the PS5 save manager payload. No changelog was published for this release.",
+    "body": [
+      "Velocity Engine v0.4.5 is a new build of the open-source PS5 save manager that lets you decrypt, encrypt, resign, reregion and validate saves from a browser-based dashboard. The release ships as velocity-engine.elf — send it to the PS5 with a payload loader (such as elfldr) already running. No specific changelog was published for versions 0.4.3 through 0.4.5.",
+      "Velocity Engine requires elfldr on a jailbroken PS5 and serves its web dashboard on port 8890 on the local network. The full source code is available at InertiaUX/velocity-engine-src. All save operations run on copies so originals are never modified."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/InertiaUX/velocity-engine/releases/tag/v0.4.5"
+      }
+    ]
+  },
+  {
+    "id": "ps5-al-quran-01000009-showcase-mode-themes",
+    "date": "2026-12-19",
+    "tag": "Media",
+    "title": "Al-Quran PS5 01.000.009: Showcase Mode, Theme Presets and Bulk Audio Downloads",
+    "summary": "Noble Quran PS5 01.000.009 adds a new Showcase mode with cinematic video backdrops, Mushaf theme presets with live preview, and a bulk audio download queue.",
+    "body": [
+      "Noble Quran PS5 01.000.009 is a feature and polish release that adds a new Showcase mode: a main-menu entry streams a cinematic video backdrop under the recited verse, with the recited word stamped in pink-gold Amiri calligraphy. The clip catalog has been pruned of retired sources, eliminating the long wavy-gradient probe window, and video publishing is paced to the clip frame rate so recitation stays smooth. The home screen title is now the app logo art with gold-text fallback, and the Quran reader gains theme presets with a live preview sheet over the Mushaf.",
+      "The language picker is now an A-Z list showing per-language counts, download indicators and a selected-row tint. Western and Arabic-Indic numerals display side by side in the reader, and the Noto fallback atlas is bundled for correct rendering of accented language titles. A bulk audio download queue with cancel, per-reciter delete and crash resume rounds out the release. Requires a jailbroken PS5 with a homebrew loader."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/jet2230/ps5-al-quran/releases/tag/01.000.009"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13143-v13144-dualsense-android-console-switching",
     "date": "2026-12-19",
     "tag": "Tool",
