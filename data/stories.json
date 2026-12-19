@@ -1,5 +1,111 @@
 [
   {
+    "id": "ps5recomphub-v040-frameless-ux-save-manager",
+    "date": "2026-12-19",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.4.0: Frameless 5-Card UX, Switch Save Import and PS5 Save Manager",
+    "summary": "PS5RecompHub v0.4.0 launches in frameless fullscreen with a 5-card cover-flow carousel at 1440p 144Hz, adds a unified PS5 save game manager with automatic Switch emulator save import, and introduces contract-driven build defaults.",
+    "body": [
+      "PS5RecompHub v0.4.0 is a major interface and feature overhaul. The hub now launches in frameless fullscreen by default (F11 to toggle) with a 5-card 3D cover-flow carousel that supports instant click-through, smooth 1440p@144Hz tilt, and a responsive 5-column grid view (G key). Each card shows 2-pill version badges comparing the installed PS5 version against the latest release, backed by a 15-minute cache with zero-rate-limit releases.atom fallback. A new contract-driven workspace automatically applies each port’s optimal graphics and HUD defaults from port_config.json and classifies new releases as Fast Update (eboot.bin only) or Full Rebuild, pulsing the appropriate action button.",
+      "The release also introduces a unified PS5 save game manager with real PS5 username resolution from username.dat, automatic scanning of local Switch emulator saves (Eden, Ryujinx, Ryubing, Kenji-NX, Citron, Sudachi, Suyu, Torzu, Yuzu), exact per-port save routing with overwrite protection and timestamped backup zips. Other additions include pre-flight disk space bars, an environment doctor dialog, build log history, EN/ES language toggle, and live progress for WSL2 build engine relocation. Existing v0.2.x/v0.3.x users can click the update badge for a ~449 KB core update."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.4.0 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.4.0"
+      }
+    ]
+  },
+  {
+    "id": "crate-v100-v110-spanish-accessibility-starring",
+    "date": "2026-12-19",
+    "tag": "Store",
+    "title": "Crate v1.0.0–v1.1.0: Spanish Localization, Accessibility and Payload Starring",
+    "summary": "Crate v1.0.0 by Dang3rZone adds Spanish localization and full keyboard and screen reader accessibility. Version 1.1.0 lets users star their favourite payloads and sort by community popularity.",
+    "body": [
+      "Crate v1.0.0 marks the payload store’s first stable release. The store now displays in Spanish when the browser’s primary language is set to Spanish. Full keyboard navigation lets users move between tabs with arrow keys and Tab stays inside an open payload until it’s closed. Screen readers announce star counts properly, and all text passes WCAG AA contrast requirements.",
+      "Version 1.1.0 adds payload starring: press the star on any payload to favourite it on Crate and press again to remove it. A new “Most starred on Crate” sort option surfaces community favourites. No sign-in or cookies are required — stars are remembered in the browser’s local storage and Crate only keeps an anonymous count per payload."
+    ],
+    "sources": [
+      {
+        "name": "Crate v1.1.0 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v1.1.0"
+      },
+      {
+        "name": "Crate v1.0.0 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13145-touchpad-swipes-vibration-console-switch",
+    "date": "2026-12-19",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.45: DualShock 4 Touchpad Swipes, Smoother Vibration and Fewer Remote Play Freezes",
+    "summary": "PS5 Upload v13.1.45 by phantomptr brings DualShock 4 and DualSense touchpad swipe support over Bluetooth on Mac and Linux, smoother haptic vibration, one-click console switching, and reduced Remote Play picture freezes.",
+    "body": [
+      "PS5 Upload v13.1.45 fixes touchpad swipe support for DualShock 4 and DualSense controllers over Bluetooth on Mac, Linux, and in Chrome/Edge. Previously the Mac only sent touchpad presses without finger position data, so in-game swipe gestures (like GTA’s guiding wind swipe) did nothing. The app now requests the controller’s full report to get finger tracking. DualSense haptic vibration is smoother too: the ready buffer has been increased from 20 ms to 40 ms, eliminating the buzzy stop-start feel, and standard rumble now lasts as long as the game requests.",
+      "Console switching is now a single click — previously clicks with slight movement were misinterpreted as drag attempts. Remote Play picture freezes that occurred about ten times an hour on Mac (lasting over a second each) have been reduced: the app now catches up through brief window stalls instead of waiting for the next full frame. The phone’s screen can also serve as the controller’s touchpad. Available for Windows, Mac, Linux, Android, iOS and as a PS5/PS4 package."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.45 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.45"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v050-internet-radio",
+    "date": "2026-12-19",
+    "tag": "Media",
+    "title": "FruityFish v0.5.0: Internet Radio Comes to the GTA VI Radio Wheel",
+    "summary": "FruityFish v0.5.0 adds Internet radio to the GTA VI radio wheel via Radio Browser, letting you browse stations by genre, country, or popularity and keep favourites — plus fixes a crash when switching to FruityMusic’s station in a car.",
+    "body": [
+      "FruityFish v0.5.0 brings live Internet radio to FruityMusic’s spot on the GTA VI radio wheel. The new Library > Internet Radio section streams real stations from Radio Browser with browsing by Popular, Genres, and Countries. Keyboard search is supported and favourite stations can be saved, with Previous and Next stepping through your favourites list. Station metadata including the current song title and station logo display on the radio wheel and in Now Playing.",
+      "This release also fixes a game crash that occurred when turning a car’s radio to FruityMusic’s station or getting into a car already playing it, as well as choppy music playback in cars. An About section has been added to the top-left corner crediting contributors. Built on FruitBasket 0.3.4. Requires a jailbroken PS5 with a GTA VI installation."
+    ],
+    "sources": [
+      {
+        "name": "FruityMusic v0.5.0 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.5.0"
+      }
+    ]
+  },
+  {
+    "id": "eow-ps5-recomp-v020-fd-leak-stability",
+    "date": "2026-12-19",
+    "tag": "Port",
+    "title": "Echoes of Wisdom PS5 Recomp v0.2.0: Extended-Session Crash Fix and Memory Hygiene",
+    "summary": "Echoes of Wisdom PS5 Recomp v0.2.0 fixes the CE-108255-1 crash caused by a file descriptor leak in the filesystem service, verified stable for 56+ minutes at 60 FPS on real PS5 hardware.",
+    "body": [
+      "Echoes of Wisdom PS5 Recomp v0.2.0 resolves the CE-108255-1 / svcBreak 0x1f4002 crash that occurred after approximately 25–48 minutes of gameplay due to autosaving and save-directory reads. The fix wires Service.on_close for IFile, IDirectory, and IFileSystem in the runtime filesystem service, preventing the host file descriptor leak that led to EMFILE errors. The release has been verified at 56.3+ minutes and 201,366+ frames at 60 FPS on real PS5 hardware with zero errors.",
+      "Additional PS5 memory hygiene improvements include disabling the duplicate in-RAM VkPipelineCache (Mesa RADV already persists shaders on disk), enabling VK_EXT_extended_dynamic_state, lowering VMA large-heap block size to 64 MiB, capping the upload ring to 4×32 MiB, reducing RADV compiler workers to 2, and freeing translated GLSL strings after SPIR-V compilation. Ships as a headless AppImage for PS5RecompHub with fast eboot-only update support."
+    ],
+    "sources": [
+      {
+        "name": "Echoes of Wisdom v0.2.0 release",
+        "url": "https://github.com/Cloudiny/eow-ps5-recomp/releases/tag/v0.2.0"
+      }
+    ]
+  },
+  {
+    "id": "hwai-ps5-recomp-v033-vulkan-1275-compat",
+    "date": "2026-12-19",
+    "tag": "Port",
+    "title": "Hyrule Warriors: Age of Imprisonment v0.3.3: Vulkan 1.3.275 Compatibility Fix",
+    "summary": "Hyrule Warriors: Age of Imprisonment v0.3.3 fixes a build failure when compiling the PS5 runtime against libvulkan-dev 1.3.275 on Ubuntu 24.04 or PS5RecompHub WSL2.",
+    "body": [
+      "Hyrule Warriors: Age of Imprisonment v0.3.3 addresses a build failure (ps5-recomp-windows#7) that occurred when compiling the PS5 runtime inside Ubuntu 24.04 or PS5RecompHub’s WSL2 environment with libvulkan-dev 1.3.275. The fix adds a minimal fallback definition for VkPhysicalDeviceDynamicRenderingLocalReadFeaturesKHR so the runtime compiles cleanly against both 1.3.275 and 1.4.x Vulkan headers while preserving VK_FEEDBACK_LAYOUT support on PS5.",
+      "The release includes all v0.3.2 headless hub contract flags, eboot-only fast update support, and low-RAM dynamic job scaling with LPT chunk ordering. All 44 pytest tests pass and the full PS5 runtime (106/106 translation units) compiles successfully. Install through PS5RecompHub on Windows 10/11, which automatically downloads and verifies the AppImage."
+    ],
+    "sources": [
+      {
+        "name": "HWAI v0.3.3 release",
+        "url": "https://github.com/Cloudiny/hwai-ps5-recomp/releases/tag/v0.3.3"
+      }
+    ]
+  },
+  {
     "id": "ps5recomphub-v037-wsl2-sync-ftp-deploy",
     "date": "2026-12-19",
     "tag": "PC & Linux",
