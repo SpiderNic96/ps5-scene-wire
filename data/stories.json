@@ -1,5 +1,64 @@
 [
   {
+    "id": "ps5upload-v13143-v13144-dualsense-android-console-switching",
+    "date": "2026-12-19",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.43–v13.1.44: DualSense on Android fixed, cleaner console switching",
+    "summary": "PS5 Upload v13.1.43 stops the phone keyboard from popping up at every touchpad tap, and v13.1.44 fixes DualSense buttons on some Android phones, cleans up stale data when switching consoles, and prevents dump and installer mishaps.",
+    "body": [
+      "PS5 Upload v13.1.43 by phantomptr fixes a touchpad keyboard annoyance: after dismissing the phone's keyboard with Back or a swipe, tapping the on-screen keys or the touchpad brought it straight back. Now it stays away until you tap the keyboard button. Version 13.1.44 adds DualSense support for Android phones whose system reads the controller the old way (seen on Android 13) — buttons came out in the wrong place, the right stick and L2/R2 were swapped, and Circle and R1 never reached the app. PS5Upload now reads such a controller button by button.",
+      "v13.1.44 also cleans up after console switching: unfinished uploads, the Saves page and Restore to another user no longer show the console you just left. A second browser tab now says when the queue is running elsewhere instead of silently clearing your picks. Dump to computer keeps a DLC it could not move instead of deleting it, and a busy console installer no longer deletes the copied package. Available for Windows, Mac, Linux, Android, iOS and as a PS5/PS4 package."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.44 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.44"
+      },
+      {
+        "name": "PS5 Upload v13.1.43 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.43"
+      }
+    ]
+  },
+  {
+    "id": "smw-ps5-v120-signed-auto-updates",
+    "date": "2026-12-19",
+    "tag": "Port",
+    "title": "Super Mario World PS5 v1.2.0: signed auto-updates and touchpad Select default",
+    "summary": "Super Mario World PS5 v1.2.0 by thesmokesession-bit adds signed GitHub auto-updates — the title checks for new releases at every launch and installs them in the background. v1.1.1 makes DualSense touchpad click the default Select button.",
+    "body": [
+      "Super Mario World PS5 v1.2.0 by thesmokesession-bit adds signed auto-updates as the headline feature. At each start the title checks GitHub for a newer release, downloads the ZIP and its Ed25519 signature, verifies the signature against a public key baked into the build, and installs the update for the next launch. The running game is never interrupted — close and reopen it to run the new version. A stolen GitHub login cannot push an update the verifier accepts, since the private signing key is kept outside GitHub. The check can be turned off with DisableUpdateCheck in smw.ini.",
+      "Version 1.1.1 (included in 1.2.0) makes the DualSense touchpad click the default Select button instead of the Create button. Create still works for anyone who prefers it. If upgrading from 1.1.0 and keeping your old smw.ini, change the fifth Controls entry from Back to Touchpad. Version 1.2.0 must be installed manually once from 1.1.1 or earlier; from then on, newer releases update automatically. Tested on firmware 13.60 with kstuff and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "Super Mario World PS5 v1.2.0 release",
+        "url": "https://github.com/thesmokesession-bit/smw-ps5/releases/tag/v1.2.0"
+      },
+      {
+        "name": "Super Mario World PS5 v1.1.1 release",
+        "url": "https://github.com/thesmokesession-bit/smw-ps5/releases/tag/v1.1.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5-medic-v065-restart-from-tool-not-error",
+    "date": "2026-12-19",
+    "tag": "Tool",
+    "title": "PS5 Medic v0.6.5: restarts from a PC tool no longer reported as errors",
+    "summary": "PS5 Medic v0.6.5 by strongt1me stops reporting a console restart triggered by a PC tool as an unclean boot error, and no longer counts the crash report the console writes afterward as a recurring error.",
+    "body": [
+      "PS5 Medic v0.6.5 by strongt1me fixes a false alarm around tool-triggered restarts. When the console comes back up after a restart without a logged shutdown and the start cause is MAIN_SOC (what a restart from a PC tool looks like), the sys.unclean_boot warning no longer fires. Such restarts now appear only in the sys.unclean_boot_history note. The warning still triggers when the console had to be switched on by hand afterwards.",
+      "Error history entries up to two minutes after such a restart — such as CE-108262-9, the crash report the console writes after it — no longer count as a recurring error of a system app or a game. The release ships 159 rules (revision 2026.11.75). Tested with 10,191 automated checks on PC, including a new test case that recreates four tool-triggered restarts from a PS5 on firmware 12.00. This build has not been tried on a console yet. Install by copying the PS5MEDIC and FAKE42007 folders to /data/homebrew over FTP, or send ps5medic-launcher.elf to the ELF loader. ShadowMount+ is required."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Medic v0.6.5 release",
+        "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/tag/v0.6.5"
+      }
+    ]
+  },
+  {
     "id": "smw-ps5-native-port-4k60",
     "date": "2026-12-18",
     "tag": "Port",
