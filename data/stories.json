@@ -1,5 +1,77 @@
 [
   {
+    "id": "fruityfish-v051-haptic-music-sync",
+    "date": "2026-12-20",
+    "tag": "Media",
+    "title": "FruityFish v0.5.1: DualSense Haptics Sync to Music",
+    "summary": "FruityFish v0.5.1 by hadobedo adds DualSense haptic feedback that pulses in time with the music playing through the GTA VI radio wheel, plus a Haptics timing setting.",
+    "body": [
+      "FruityFish v0.5.1 introduces DualSense haptic feedback synchronized to the music. The controller now vibrates in time with whatever is playing through FruityMusic's spot on the GTA VI radio wheel, adding a tactile layer to the listening experience. A new Haptics timing setting lets you adjust the synchronization to match your preference.",
+      "This builds on v0.5.0's Internet radio feature and in-car playback fixes. Requires a jailbroken PS5 with GTA VI installed. Download from the GitHub release page."
+    ],
+    "sources": [
+      {
+        "name": "FruityMusic v0.5.1 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.5.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5-al-quran-01000012-backdrop-playback-gpu",
+    "date": "2026-12-20",
+    "tag": "Media",
+    "title": "Al-Quran PS5 01.000.012: Backdrop Playback Fix and GPU Video Upload",
+    "summary": "Al-Quran PS5 01.000.012 by jet2230 fixes the periodic backdrop video hitch on the main menu and moves video frame uploads to the GPU, eliminating an 8 MB per-frame CPU copy.",
+    "body": [
+      "Al-Quran PS5 01.000.012 fixes the backdrop playback stutter that occurred roughly every 6.5 seconds on the main menu. The root cause was the HTTP reader stalling on a fresh range request when a sample straddled a prefetch window boundary. The main menu now loops the Siamese Fighting Fish clip smoothly behind the UI without hitching.",
+      "Video rendering gets a significant performance improvement: backdrop frames are now uploaded as NV12 planes and converted on the GPU, replacing the previous 8 MB per-frame CPU upload and conversion path. A new unbuffered diagnostic trail at dev/vid_diag.txt provides evidence when backdrop freezes do occur. Update over 01.000.011."
+    ],
+    "sources": [
+      {
+        "name": "Al-Quran 01.000.012 release",
+        "url": "https://github.com/jet2230/ps5-al-quran/releases/tag/01.000.012"
+      }
+    ]
+  },
+  {
+    "id": "pstube-v220-stability-cache-clear",
+    "date": "2026-12-20",
+    "tag": "Media",
+    "title": "PStube v2.2.0: Stability Fixes and Cache Management",
+    "summary": "PStube v2.2.0 by leetlamer improves video playback stability, seeking and transitions, and adds Clear Cache and Clear Metadata options under Settings.",
+    "body": [
+      "PStube v2.2.0 focuses on stability and performance improvements for video playback. Seeking, video transitions and general playback reliability have all been improved, addressing issues that could cause stuttering or freezing when navigating between videos.",
+      "A new storage management section under Settings → Storage lets you clear the cache or metadata independently without losing your accounts, favourites, history or settings. Available as both ZIP and PKG formats using title ID PTUB50001. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PStube v2.2.0 release",
+        "url": "https://github.com/leetlamer/PStube/releases/tag/v2.2.0"
+      }
+    ]
+  },
+  {
+    "id": "smw-ps5-v130-v140-settings-menu-crt-120hz-fix",
+    "date": "2026-12-20",
+    "tag": "Port",
+    "title": "Super Mario World PS5 v1.3.0–v1.4.0: In-Game Settings, CRT Filter and 120 Hz Fix",
+    "summary": "Super Mario World PS5 v1.3.0 by thesmokesession-bit fixes broken save states in 16:9 mode and double-speed gameplay on 120 Hz displays, adds CRT scanline filters and ROM-hack support. Version 1.4.0 adds a full in-game settings menu.",
+    "body": [
+      "Version 1.3.0 fixes two significant issues from the initial release. Save states in 16:9 widescreen mode no longer produce a broken picture when loaded — the state snapshot was writing the emulation PPU instead of the live widescreen PPU. The game also no longer runs at double speed on 120 Hz displays: the Vulkan presenter now requests 59.94 Hz instead of the highest available refresh rate. An accidental load-state shortcut has been remapped from L2+R2 to L3+L2 with a half-second hold requirement. New options include CRT-style scanline and soft-blend filters, and experimental ROM-hack support for 512 KiB US-base hacks that keep the vanilla asset layout.",
+      "Version 1.4.0 adds a full in-game settings menu accessible by holding L3 and pressing the touchpad (or M on a keyboard). The menu covers CRT filter mode, scanline strength (0–100), rumble toggle, and aspect ratio (16:9 or 4:3, applied on next launch). Changes are saved to smw.ini when the menu closes. Auto-updates remain paused since v1.2.0 due to a signed-asset download issue that could reset the console; install manually by replacing the title files while keeping smw.ini, rom/ and saves/."
+    ],
+    "sources": [
+      {
+        "name": "Super Mario World PS5 v1.4.0 release",
+        "url": "https://github.com/thesmokesession-bit/smw-ps5/releases/tag/v1.4.0"
+      },
+      {
+        "name": "Super Mario World PS5 v1.3.0 release",
+        "url": "https://github.com/thesmokesession-bit/smw-ps5/releases/tag/v1.3.0"
+      }
+    ]
+  },
+  {
     "id": "kraken-mount-v060-network-storage-ntfs-usb",
     "date": "2026-12-20",
     "tag": "Tool",
