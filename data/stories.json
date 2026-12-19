@@ -1,5 +1,39 @@
 [
   {
+    "id": "kraken-mount-v060-network-storage-ntfs-usb",
+    "date": "2026-12-20",
+    "tag": "Tool",
+    "title": "Kraken Mount v0.6.0: Network Storage, NTFS USB Drives and PS4 PKG Improvements",
+    "summary": "Kraken Mount v0.6.0 by quer3q adds network storage support for SMB, FTP and NFS shares, NTFS-formatted USB drives, and streaming PKG installs — plus better PS4 fake-install handling and sandbox cleanup after games exit.",
+    "body": [
+      "Kraken Mount v0.6.0 introduces network storage as a first-class feature. The Storage screen now has Console, USB and Network tabs, and you can save SMB, FTP and NFS shares or a Dump Forge on a PC or another console. Files can be transferred between locations, deleted and installed as .pkg through streaming without copying to local storage first. NTFS-formatted USB drives are also supported, using the PS5 port of NTFS-3G. The Files folder list groups drives the same way as the new Storage tabs.",
+      "PS4 support gets several improvements: fast start now mounts PS4 fake installs too, the Install tab warns when an official (retail) update is detected (the console will only install it over the retail game even if the title ID matches), and a new docs/ps4.md guide explains how to set up a PS4 game that comes as a base package, an update and DLC. Installed fPKG games that don't run through ampr-emu-ng now get /data, drive aliases, fonts and writable /app0 at launch, so they can reach /data when started from Home. After a game with an overlay exits, Kraken Mount removes the sandbox that ShellCore leaves behind, preventing SMP and other tools from reading it as a running game. Update from the web UI or send kraken-mount.elf to elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Kraken Mount v0.6.0 release",
+        "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.6.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-al-quran-01000011-showcase-video-fix-slim-bundle",
+    "date": "2026-12-20",
+    "tag": "Media",
+    "title": "Al-Quran PS5 01.000.011: Smoother Showcase Video and Slimmer Downloads",
+    "summary": "Noble Quran PS5 01.000.011 fixes seamless between-clips transitions and an end-of-verse playback stutter in Showcase mode, and trims 2.2 MB from every download by removing unused source art.",
+    "body": [
+      "Noble Quran PS5 01.000.011 is a polish update over 01.000.009 that targets the Showcase mode introduced in the previous release. Between-clips transitions are now seamless and the end-of-verse playback stutter has been fixed — the recitation park no longer blocks the frame thread, so the video backdrop and calligraphy highlight stay smooth throughout.",
+      "The download bundle has been slimmed by removing the dead logo source art (the app now reads the packed RGBA copy instead), saving 2.2 MB per download. All features from 01.000.009 carry over: streamed video backdrop Showcase mode, gold Amiri calligraphy with word-level recitation highlight, theme presets with live preview, 111 translations in 44 languages, and the bulk audio download queue. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Al-Quran 01.000.011 release",
+        "url": "https://github.com/jet2230/ps5-al-quran/releases/tag/01.000.011"
+      }
+    ]
+  },
+  {
     "id": "ps5recomphub-v040-frameless-ux-save-manager",
     "date": "2026-12-19",
     "tag": "PC & Linux",
