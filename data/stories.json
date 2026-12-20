@@ -1,5 +1,111 @@
 [
   {
+    "id": "trophieshq-watcher8-9-fair-play-update-fix",
+    "date": "2026-12-20",
+    "tag": "Tool",
+    "title": "TrophiesHQ Watcher 8–9 / App 9: Fair Play Mode and Self-Update Fix",
+    "summary": "TrophiesHQ Watcher 8 adds a RetroAchievements-style fair play rule — trophies don't count when etaHEN cheats or gameplay patches are active. Watcher 9 fixes the self-update leaving a black screen.",
+    "body": [
+      "TrophiesHQ Watcher 8 introduces fair play enforcement inspired by RetroAchievements' hardcore mode. If etaHEN cheats are on (and cheats exist for the game you have open) or a game patch that isn't purely graphical or performance-related is active, the trophies you earn don't count and the TrophiesHQ site tells you why. Patches such as 60 FPS or resolution remain allowed. A PS5 notification appears when you open a game with restricted cheats or patches enabled.",
+      "Watcher 9 follows immediately with a bug fix: after an update started from the app's menu, the new watcher could exit straight away because port 9030 was still busy, leaving a black screen. The watcher now waits for the port. Installed watchers update themselves automatically from the site. For a new install, send instalar-conquistas.elf to the ELF loader on port 9021. Requires a jailbroken PS5 with etaHEN."
+    ],
+    "sources": [
+      {
+        "name": "TrophiesHQ Watcher 9 / App 9 release",
+        "url": "https://github.com/TrophiesHQ/trophieshq-ps5/releases/tag/vigia-9-app-9"
+      },
+      {
+        "name": "TrophiesHQ Watcher 8 / App 9 release",
+        "url": "https://github.com/TrophiesHQ/trophieshq-ps5/releases/tag/vigia-8-app-9"
+      }
+    ]
+  },
+  {
+    "id": "smw-ps5-v150-signed-auto-updates-restored",
+    "date": "2026-12-20",
+    "tag": "Port",
+    "title": "Super Mario World PS5 v1.5.0: Signed Auto-Updates Restored",
+    "summary": "Super Mario World PS5 v1.5.0 by thesmokesession-bit restores the signed automatic updater that was paused in v1.3.0–v1.4.0 and adds an Auto-updates toggle to the in-game settings menu.",
+    "body": [
+      "Version 1.5.0 restores the signed automatic update system. At each launch the title checks the latest GitHub release, downloads the ZIP and its .zip.ed25519 signature, verifies the Ed25519 signature and installs the new files for the next start. Settings, ROM, saves and assets are preserved. The updater now follows a safe curl-handle lifetime used by other PS5 ports, avoiding a cleanup call that could hang indefinitely on the console.",
+      "An Auto-updates toggle has been added to the in-game settings menu (hold L3 + press touchpad). Auto-updates are on by default for new installs; existing users can enable them in settings or via smw.ini. Versions 1.3.0 and 1.4.0 had updates paused, so install 1.5.0 manually from those versions — later releases will update automatically. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Super Mario World PS5 v1.5.0 release",
+        "url": "https://github.com/thesmokesession-bit/smw-ps5/releases/tag/v1.5.0"
+      }
+    ]
+  },
+  {
+    "id": "playden-v0140-beta6-movies-source-games",
+    "date": "2026-12-20",
+    "tag": "PC & Linux",
+    "title": "Playden v0.14.0-beta.6: Movie Fixes, Source Engine Games and Steep via Ubisoft",
+    "summary": "Playden v0.14.0-beta.6 brings runtime kit 0.47 with fixes for stalling movies (Destroy All Humans!, Queen's Domain), broken display-mode switches, garbage rendering in DirectDraw games, and adds Source engine keyboard/mouse controls.",
+    "body": [
+      "Playden v0.14.0-beta.6 by leolobato ships with runtime kit 0.47. Movies that stalled or hung in Destroy All Humans! and Queen's Domain now play correctly. Games that stopped drawing after a display mode change with a controller (Geometry Wars: Retro Evolved) are fixed, and DirectDraw games that rendered with garbage (Fallout 2) now display properly. Source engine games such as Counter-Strike: Source launch on their 64-bit program, and Counter-Strike and other Half-Life engine titles support keyboard and mouse controls.",
+      "Steep now works with a Ubisoft Connect sign-in and A Way Out through EA. Beta software — may have new bugs. Playden signs in to your real Steam account and reads and writes Steam Cloud saves, so read the documentation before first use. Download includes the Playden app, console tools and optional USB Studio diagnostics. Requires a jailbroken PS5 with kstuff."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.14.0-beta.6 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.6"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v052-haptics-timing-live-adjust",
+    "date": "2026-12-20",
+    "tag": "Media",
+    "title": "FruityFish v0.5.2: Live Haptics Timing Adjustments",
+    "summary": "FruityFish v0.5.2 by hadobedo makes haptics timing, haptics sync and controller speaker delay apply mid-song without restarting, and fixes the timing slider working backwards.",
+    "body": [
+      "FruityFish v0.5.2 makes all haptics and controller speaker settings take effect immediately while a song is playing — no restart needed. The haptics timing slider has been fixed: higher numbers now correctly make haptics come earlier, and the controller speaker stays in sync with the TV. Users who adjusted the slider in v0.5.1 should recheck their setting since the direction was reversed.",
+      "Tab navigation now keeps working with Left and Right after you pick a tab until you press up or down. FruityMusic Radio should also be updated to v0.4.2 alongside this release. Built on FruitBasket 0.3.6. Requires a jailbroken PS5 with GTA VI installed."
+    ],
+    "sources": [
+      {
+        "name": "FruityMusic v0.5.2 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.5.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5recomphub-v041-wsl2-extracted-dumps-sync-fix",
+    "date": "2026-12-20",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.4.1: WSL2 Output Sync Fix for Extracted Dumps",
+    "summary": "PS5RecompHub v0.4.1 by Cloudiny excludes extracted-dumps folders from WSL2-to-Windows sync, cutting Step 5 from hours of copying hundreds of thousands of tiny files to seconds.",
+    "body": [
+      "PS5RecompHub v0.4.1 fixes a major performance bottleneck in the WSL2 build pipeline. Ports such as fefw-ps5-recomp, eow-ps5-recomp and hwai-ps5-recomp unpack decrypted dumps into an extracted-dumps folder next to the Vulkan staging directory. Previously, the sync step copied hundreds of thousands of tiny unpacked RomFS files (e.g. 252,694 files / ~27 GiB for one title) back to Windows over 9P, stalling Step 5 for hours even when the packed file was already built.",
+      "The fix adds extracted-dumps to SYNC_EXCLUDES in hub/wsl_accel.py, so only the actual built PS5 files are synced while .work compile caches remain in WSL2's ext4 filesystem. Existing users can update from v0.2.x through v0.4.0 via the in-app 1-click self-update badge. Also available as a Linux AppImage. PR #8 by VMCpp."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.4.1 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.4.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13146-payload-auto-load-race-fix",
+    "date": "2026-12-20",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.46: Payload Auto-Load Race Condition Fix",
+    "summary": "PS5 Upload v13.1.46 by phantomptr fixes a race condition where the helper payload never started when the PS5 loaded its own payloads at startup while PS5Upload was open.",
+    "body": [
+      "PS5 Upload v13.1.46 fixes a timing issue affecting consoles that auto-load payloads at boot. When PS5Upload was open while the PS5 started, the app's check of the payload loader could land just as the PS5 loaded the helper, preventing the helper from starting. The app would then keep waiting and never send it. Now the app leaves the loader alone during startup and sends the helper only once the boot sequence is finished.",
+      "Available for Windows (x64 and ARM), macOS (Apple Silicon and Intel), Linux (x64 and ARM AppImage, deb, rpm), Android, iOS (via AltStore/Sideloadly) and as an on-console PS5/PS4 PKG. Download from the GitHub release page."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.46 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.46"
+      }
+    ]
+  },
+  {
     "id": "fruityfish-v051-haptic-music-sync",
     "date": "2026-12-20",
     "tag": "Media",
