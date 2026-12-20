@@ -1,5 +1,73 @@
 [
   {
+    "id": "maxpack-v160-stable-save-resign",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "MaxPack v1.6.0: stable save management with re-signing",
+    "summary": "MaxPack v1.6.0 by DeLFuS77 is the stable release of save management — backup, restore and re-signing of PS5 and PS4 saves directly on the console.",
+    "body": [
+      "MaxPack v1.6.0 by DeLFuS77 promotes the save management feature from beta to stable. It backs up saves for every user, restores them with undo, transfers saves between regions and consoles, and now also re-signs PS5 and PS4 saves on the console itself. This was previously only possible through MaxPack for the PC.",
+      "Update by loading the new MaxPack .elf through your payload loader. The save features are accessible from the TV page or the browser interface. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "MaxPack v1.6.0 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.6.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-oled-protector-v102-zhithemes-crash-fix",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "PS5 OLED Protector v1.0.2: fixes crash when autoloaded with ZhiThemes",
+    "summary": "PS5 OLED Protector v1.0.2 by CamdenDk fixes a home screen crash that happened when the payload autoloaded right after ZhiThemes, causing a \"Something went wrong\" error.",
+    "body": [
+      "PS5 OLED Protector v1.0.2 by CamdenDk fixes a crash that could show \"Something went wrong with the system software\" when the payload was autoloaded right after ZhiThemes. The home screen (ShellUI) would crash because OLED Protector loaded in while ZhiThemes was still starting. If it happened twice, ZhiThemes entered safe mode and the theme was lost until a restart. The payload now waits 45 seconds for ZhiThemes to settle before loading, chains after its hook and never patches over another tool's hook.",
+      "Update by replacing the .elf in your payload loader. Keep PS5 OLED Protector after ZhiThemes in the autoload order. The standby screen and power-off work exactly as in v1.0.1 but start up to a minute later after boot. Tested on firmware 13.60 with ZhiThemes v0.1.1-alpha, Home Hider 2.1 and kstuff-ng 1.05."
+    ],
+    "sources": [
+      {
+        "name": "PS5 OLED Protector v1.0.2 release",
+        "url": "https://github.com/CamdenDk/ps5-oled-protector/releases/tag/v1.0.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5-vrr-unlock-v136-lfc-range-process-record",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock v1.3.6: LFC range reading and process record check",
+    "summary": "ps5-vrr-unlock v1.3.6 by hadobedo improves LFC hands-off mode to read only the VRR range and adds a process record size check for stability.",
+    "body": [
+      "ps5-vrr-unlock v1.3.6 by hadobedo refines LFC (low framerate compensation) in hands-off mode so it reads only the VRR range instead of the full state, reducing unnecessary work. A process record size check has been added to guard against reading invalid data. The CI release title now includes \"FreeSync VRR\" and an optional summary appears above the generated notes.",
+      "Update by loading the new .elf through your payload loader. All existing settings and LFC mode choices (window or even) carry over. Requires a jailbroken PS5 with a VRR-capable display and elfldr."
+    ],
+    "sources": [
+      {
+        "name": "ps5-vrr-unlock v1.3.6 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.3.6"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10175-unified-release",
+    "date": "2026-12-21",
+    "tag": "Exploit",
+    "title": "MaxHEN v1.0.175: unified PS5 and PS4 build",
+    "summary": "MaxHEN v1.0.175 by EzioRamesha is a new unified build for PS5 and PS4 with updated binaries.",
+    "body": [
+      "MaxHEN v1.0.175 (build 7104617) by EzioRamesha is the latest unified PS5 and PS4 release. It ships updated MaxHEN.elf for PS5 and both .elf and .bin formats for PS4. The release continues the steady cadence of stability and compatibility iterations.",
+      "Download MaxHEN.elf for PS5 or MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4 from the release page. The Payload Manager JSON is updated automatically. Requires a jailbroken console."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.175 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.175"
+      }
+    ]
+  },
+  {
     "id": "lobbyjack-v0934-reconnect-cleanup-fan-networks",
     "date": "2026-12-21",
     "tag": "Tool",
