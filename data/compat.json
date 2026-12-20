@@ -1394,6 +1394,11 @@
         "12.70"
       ],
       "note": "Requires Glint gate loaded once first. Glint tested on 13.60, community on 12.40."
+    },
+    "CamdenDk/ps5-oled-protector": {
+      "tested": [
+        "13.60"
+      ]
     }
   },
   "unstated": [
@@ -1490,6 +1495,7 @@
     "diyforfun/Sono-PS5",
     "diyforfun/ps5-cn-home",
     "drakmor/kstuff-lite",
+    "el3y/Lobbyjack",
     "eladharels/ps5-60FPS",
     "elmonomalvad0/PortWorld-PS5",
     "elripalda/RecompStore",

@@ -171,6 +171,8 @@ export const SOURCES = [
   { cat: T, repo: 'BlackBearRevived/ps5-hid-service', name: 'PS5 HID Service', about: 'DualSense battery level and HID device info over HTTP' },
   { cat: T, repo: 'Gantz11-1/gta6-smart-guard', name: 'SmartGuard', about: 'GTA VI companion payload that upgrades bodyguard squad AI' },
   { cat: T, repo: 'TrophiesHQ/trophieshq-ps5', name: 'TrophiesHQ', about: 'Background trophy watcher and native app for verified trophy tracking' },
+  { cat: T, repo: 'CamdenDk/ps5-oled-protector', name: 'PS5 OLED Protector', about: 'OLED burn-in protection with smart standby and auto power-off' },
+  { cat: T, repo: 'el3y/Lobbyjack', name: 'Lobbyjack', about: 'Online and LAN play without PSN via encrypted relay' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },

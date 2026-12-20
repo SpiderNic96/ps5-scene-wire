@@ -1,5 +1,98 @@
 [
   {
+    "id": "lobbyjack-lan-online-play-no-psn",
+    "date": "2026-12-20",
+    "tag": "Tool",
+    "title": "Lobbyjack: online and LAN play for jailbroken PS5 without PSN",
+    "summary": "Lobbyjack by el3y lets jailbroken PS5 and PS4 consoles play LAN games over the internet through an encrypted relay — no PSN account, no PC, and no one sees your address.",
+    "body": [
+      "Lobbyjack by el3y is a new tool for playing LAN-capable games online on a jailbroken PS5 or PS4 without PSN or a PC. Built on ItsJokerZz's BetterLAN, it routes all traffic through an encrypted relay so consoles never connect directly or learn each other's addresses. It adds public and private rooms with passwords, kick and ban, and a browser-based menu page. The relay is told only your nickname, the game name and your ping — no PSN name, MAC address, firmware or LAN address.",
+      "Lobbyjack is in early testing (v0.9.19). It is not compatible with BetterLAN — do not run both at once. Install by sending the payload to your jailbroken PS5. The relay operator can see player addresses and could read game traffic, though nothing is logged. Source code is available under GPL-3.0. Requires a jailbroken PS5 or PS4."
+    ],
+    "sources": [
+      {
+        "name": "Lobbyjack on GitHub",
+        "url": "https://github.com/el3y/Lobbyjack"
+      }
+    ]
+  },
+  {
+    "id": "ps5-oled-protector-burn-in-standby",
+    "date": "2026-12-20",
+    "tag": "Tool",
+    "title": "PS5 OLED Protector: burn-in protection with smart standby and auto power-off",
+    "summary": "PS5 OLED Protector by CamdenDk is a single payload that protects OLED screens on jailbroken PS5s — it shows a moving clock standby screen after inactivity, auto powers off when no game is running, and catches rest mode before it can break the jailbreak.",
+    "body": [
+      "PS5 OLED Protector by CamdenDk is a standalone payload that guards OLED TVs from burn-in on jailbroken PS5 consoles. After one minute with no input it fades the screen to a black standby display with a slowly moving clock — any button brings you right back. It knows when a video is playing in official apps or popular homebrew players and holds off, never covers a game cutscene (it waits three minutes in games instead), and never turns the console off while a game is open. After five minutes on the standby screen with no game running, a 30-second countdown starts and the PS5 powers off cleanly.",
+      "The payload also replaces rest mode with a full power-off whenever rest is triggered — from the power menu, a timer, or the TV switching off via HDMI-CEC — since rest mode ends the jailbreak and all running payloads. All timings are configurable. Tested on firmware 13.60. Install by sending the ELF to port 9021 on a jailbroken PS5. Works alongside home screen mods like ZhiThemes."
+    ],
+    "sources": [
+      {
+        "name": "PS5 OLED Protector on GitHub",
+        "url": "https://github.com/CamdenDk/ps5-oled-protector"
+      }
+    ]
+  },
+  {
+    "id": "ps5-vrr-unlock-v134-lfc-window-default",
+    "date": "2026-12-20",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock v1.3.4: LFC window mode by default, improved 13.60 handling",
+    "summary": "ps5-vrr-unlock v1.3.4 makes LFC window mode the default for smoother low-fps playback, fixes LFC on firmware 13.60 where the driver rewrites the VRR range every frame, and adds folder-based handshakes with FGNG.",
+    "body": [
+      "ps5-vrr-unlock v1.3.4 by hadobedo changes LFC (low framerate compensation) to use window mode by default, which only lowers MAX for the smoothest, lowest-delay experience. Users whose panels flicker in dark scenes can switch to the even lock via /data/ps5-vrr-unlock/lfc-even — the old lfc-window file no longer does anything. On firmware 13.60, LFC now properly stays out of the way when the system driver rewrites the VRR range on nearly every frame (as GTA VI does), with one log line instead of flooding the log at 1 MB every three minutes. The hands-off status now reports every five seconds with change frequency and MIN/MAX values seen.",
+      "Frame time calculation under LFC switches from median-plus-hitch-filter to a five-interval rolling mean, fixing a bug where 40 fps read as 1455 lines instead of 1350, causing LFC to toggle off by mistake. The release also adds a folder-based handshake with FGNG frame generation, detecting its measuring and generating states via /data/ps5-fg-ng/state/. The old ps5-mvfg detection is removed since FGNG is the only frame generation payload now. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ps5-vrr-unlock v1.3.4 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.3.4"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13148-v13149-sdk050-touchpad-swipe",
+    "date": "2026-12-20",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.48–v13.1.49: Payload SDK v0.50 and touchpad swipe fix",
+    "summary": "PS5 Upload v13.1.48 rebuilds the helper with PS5 Payload SDK v0.50, which adds support for firmware 14.20 and 14.22. v13.1.49 fixes on-screen touchpad swiping and enlarges the touchpad and shoulder buttons.",
+    "body": [
+      "PS5 Upload v13.1.48 by phantomptr rebuilds the console-side helper with the newer PS5 Payload SDK v0.50, which adds definitions for firmware 14.20 and 14.22 (not yet tested on those firmwares). Nothing changes for firmware versions that were already supported. v13.1.49 follows with a fix for the on-screen touchpad: previously any touch was immediately registered as a press, so games read every swipe as a tap. Now a sliding finger is recognised as a swipe, a quick tap registers on lift, and a finger held still for half a second sends a long press for button combos. The same applies to Screen-as-touchpad mode.",
+      "The release also increases the size of the on-screen touchpad and shoulder buttons for easier reach. Available for Windows, Mac, Linux, Android, iPhone and directly on PS5 and PS4. Install or update through your preferred method."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.49 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.49"
+      },
+      {
+        "name": "PS5 Upload v13.1.48 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.48"
+      }
+    ]
+  },
+  {
+    "id": "crate-v120-v121-suggest-payload-star",
+    "date": "2026-12-20",
+    "tag": "Store",
+    "title": "Crate v1.2.0–v1.2.1: suggest missing payloads and star the project",
+    "summary": "Crate v1.2.0 by Dang3rZone adds a Suggest a Payload button that lets users request missing payloads via a GitHub form. v1.2.1 adds a star prompt under the logo to help the project grow.",
+    "body": [
+      "Crate v1.2.0 by Dang3rZone adds a \"Suggest a payload\" feature to the payload store. Users can press the button at the top of the store, find it when a search comes up empty, or scroll to the bottom of the page. It opens a short form on GitHub where you describe what's missing. This makes it easier for the community to flag payloads that Crate hasn't picked up yet from its automated sources.",
+      "v1.2.1 follows with a small addition: a line under the Crate logo that opens the GitHub repository, where a single press of the Star button helps Crate reach more people. Both updates are live immediately through the web store and Payload Manager sources — no manual update needed."
+    ],
+    "sources": [
+      {
+        "name": "Crate v1.2.1 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v1.2.1"
+      },
+      {
+        "name": "Crate v1.2.0 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v1.2.0"
+      }
+    ]
+  },
+  {
     "id": "mariachii-alpha-1-independent-nx2-emulator",
     "date": "2026-12-20",
     "tag": "Emulator",
