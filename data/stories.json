@@ -1,5 +1,107 @@
 [
   {
+    "id": "mariachii-alpha-1-independent-nx2-emulator",
+    "date": "2026-12-20",
+    "tag": "Emulator",
+    "title": "Mariachii: independent Switch 2 emulator for PS5 built from scratch",
+    "summary": "Mariachii by Mihawk-99 is a new open-source NX2 emulator for PS5 and PS5 Pro — built from the ground up with its own CPU translator, kernel and parallel Vulkan renderer, not a fork of Lichii or Yuzu.",
+    "body": [
+      "Mariachii by Mihawk-99 is an independent Switch 2 (NX2) emulator for PS5 and PS5 Pro, released under GPL v3. Unlike EglantinePS5 and other emulators derived from Yuzu, Mariachii has its own CPU translator, kernel, memory manager and parallel Vulkan 1.3 renderer that batches drawing commands across four workers. It uses high-level emulation (HLE) for system services, so no guest firmware dump, BIOS or decryption keys are needed. The emulator runs unencrypted .nup packages and .nro homebrew applications with DualSense controls, audio and per-game saves.",
+      "Install by extracting the PPSA99021 folder to /data/homebrew/ on a jailbroken PS5. Place unencrypted software in /data/mariachii/roms/ on the console or in mariachii/roms/ on a USB drive. Mariachii is experimental — some games are playable while others have rendering errors or freezes. Performance varies by game, scene and console model. Source code is included alongside each release for rebuilding. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Mariachii on GitHub",
+        "url": "https://github.com/mihawk-99/PS5_Mariachii"
+      }
+    ]
+  },
+  {
+    "id": "fruityfish-v053-emoji-cover-art",
+    "date": "2026-12-20",
+    "tag": "Media",
+    "title": "FruityFish v0.5.3: emoji display fix and fallback cover art",
+    "summary": "FruityFish v0.5.3 fixes emoji rendering in song and station names on the phone and car radio, and uses the emoji as cover art when no artwork is available.",
+    "body": [
+      "FruityFish v0.5.3 by hadobedo fixes emoji display in song and station names — characters that previously showed as blank boxes now render correctly on both the phone companion and the car radio. When a song or station has no cover art, its emoji is used as the album cover instead of a blank placeholder.",
+      "The release also updates the bundled FruityMusic radio component to v0.4.3 and is built on FruitBasket 0.3.7. Install by updating through your preferred method on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "FruityFish v0.5.3 release",
+        "url": "https://github.com/hadobedo/FruityMusic/releases/tag/v0.5.3"
+      }
+    ]
+  },
+  {
+    "id": "ps5-vrr-unlock-v133-fgng-compat",
+    "date": "2026-12-20",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock v1.3.3: works alongside FGNG, smoother LFC",
+    "summary": "ps5-vrr-unlock v1.3.3 adds compatibility with FGNG frame generation, fixes LFC stalls on game close and display mode changes, and prevents a console crash when used with GTA VI Unlock FPS at 60 Hz.",
+    "body": [
+      "ps5-vrr-unlock v1.3.3 by hadobedo now works alongside FGNG frame generation. LFC (low framerate compensation) waits while FGNG starts with the game, then hands the screen over to it. The release also prevents a console crash when used with GTA VI Unlock FPS set to refreshhz=60 — vrr-on will refuse to enable VRR in that configuration, and if Unlock FPS starts after vrr-on a warning appears instead. Users should set refreshhz=auto in /data/gtavi-unlockfps/fps.txt to use both together safely.",
+      "LFC itself is smoother at low frame rates: it no longer locks the refresh rate, only lowers the top of the range, so a late frame does not wait a whole extra refresh. LFC no longer stalls the screen when a game closes or changes display mode, and stopping vrr-on restores the display's original refresh range. The LFC log at /data/vrr-lfcd.txt now shows the real refresh rate while things are calm, and the log from before a crash is kept in /data/vrr-lfcd-prev.txt. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ps5-vrr-unlock v1.3.3 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.3.3"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13147-android-flash-fix",
+    "date": "2026-12-20",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.47: Android white flash fix and controller diagnostics",
+    "summary": "PS5 Upload v13.1.47 removes the white flash on Android app launch and adds better logging for controllers with mismatched buttons.",
+    "body": [
+      "PS5 Upload v13.1.47 by phantomptr fixes the white flash that appeared when opening the Android app. The app window now starts in the colour of your last-used theme, and the page applies your saved theme before the first draw, so a light theme no longer flashes dark either. The fix has not been tested on a phone yet.",
+      "The release also improves controller diagnostics on Android. When a PlayStation controller's buttons arrive in the wrong order, a Bug Report now shows what the phone sends for each button, making it easier to fix remaining mismatches. Available for Windows, Mac, Linux, Android, iOS, and as a PS5 or PS4 homebrew package."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.47 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.47"
+      }
+    ]
+  },
+  {
+    "id": "linux-flasher-v200-cachyos-738-rest-mode",
+    "date": "2026-12-20",
+    "tag": "PC & Linux",
+    "title": "Linux Flasher v2.0.0: CachyOS 7.3.8 with experimental rest mode",
+    "summary": "Linux Flasher v2.0.0 ships a new PS5-CachyOS 7.3.8 preset with experimental rest mode support and all packages updated.",
+    "body": [
+      "Linux Flasher v2.0.0 by abrocoma updates the bundled PS5-CachyOS preset to version 7.3.8, built from the 2026-12-20 image. The headline addition is experimental rest mode support, letting the console suspend and resume Linux instead of requiring a full reboot. All system packages have also been updated to their latest versions.",
+      "Linux Flasher lets you download and flash a Linux image to a USB drive entirely from the PS5 browser — no PC required. The image is verified against its SHA-256 checksum and every byte is read back after flashing. Place Linux_Flasher.elf on your payload USB drive and load it on a jailbroken PS5. Source code is on GitHub under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "Linux Flasher v2.0.0 release",
+        "url": "https://github.com/abrocoma/PS5-Linux-Flasher/releases/tag/v2.0.0"
+      }
+    ]
+  },
+  {
+    "id": "ghost-launcher-v202-update-version-fix",
+    "date": "2026-12-20",
+    "tag": "Tool",
+    "title": "Ghost Launcher v2.0.2: version reporting and update space fix",
+    "summary": "Ghost Launcher v2.0.2 fixes the launcher reporting the wrong version (causing endless update prompts) and no longer demands 2.4 GB of free space for small updates.",
+    "body": [
+      "Ghost Launcher v2.0.2 by theghostonline fixes two update-related bugs. Version 2.0.1 reported itself as 2.0.0, so the launcher kept offering the same update no matter how often you installed it — it now knows its own version. Updating an app you copied over manually (including Ghost Launcher itself) previously demanded about 2.4 GB of free space as though it were a new install; updates now ask only for the space they actually need.",
+      "The release also fixes Nuvio 1.8.0 and 1.9.0 showing as up to date when copied over by hand — they now receive updates correctly. Ghost Launcher offers the update automatically when you open it. If it reports not enough space, copy the new PPSA99490 folder over the old one in /data/homebrew/ on the console. Future updates will work from the launcher after that."
+    ],
+    "sources": [
+      {
+        "name": "Ghost Launcher v2.0.2 release",
+        "url": "https://github.com/theghostonline1/Ghost-Launcher/releases/tag/v2.0.2"
+      }
+    ]
+  },
+  {
     "id": "trophieshq-watcher8-9-fair-play-update-fix",
     "date": "2026-12-20",
     "tag": "Tool",
