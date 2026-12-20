@@ -1,5 +1,39 @@
 [
   {
+    "id": "lobbyjack-v0934-reconnect-cleanup-fan-networks",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "Lobbyjack v0.9.34: reconnects after a game, one-click fan networks",
+    "summary": "Lobbyjack v0.9.34 by el3y reconnects without a reboot after a game closes, adds per-game cleanup, one-click fan networks (XeMoNet, PSXNet) and a native home-screen app with themes.",
+    "body": [
+      "Lobbyjack v0.9.34 by el3y fixes the main pain point of earlier versions: a payload stuck by a game launch used to hold the menu port and block every reopen, requiring a console restart. The menu now moves to a free port and the app follows it, so a stuck copy is ignored and you can get back in after a game without rebooting. Per-game cleanup also runs automatically on open — it switches off a lingering network plugin and clears a leftover Quake server so it stops rejoining the same match. App-and-payload version mismatches no longer lock you out.",
+      "The release also highlights one-click fan networks: XeMoNet (70+ PS4 games) and PSXNet (GTA VI), plus emulator rooms and a live server browser for PC-server games like CoD Ghosts, Advanced Warfare and Quake III. The native home-screen app supports themes, icons and wallpaper. Install by copying PPSA98510 to /data/homebrew/ and mounting with ShadowMountPlus, or use the ELF payload at /data/nexHEN/payloads. Some games (GTA V, Riptide, Ghost Recon Wildlands) may crash with an execute-only memory fault. Source code is available under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "Lobbyjack v0.9.34 release",
+        "url": "https://github.com/el3y/Lobbyjack/releases/tag/v0.9.34"
+      }
+    ]
+  },
+  {
+    "id": "ps5-vrr-unlock-v135-frametime-fix",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock v1.3.5: frame-time fix while LFC is active",
+    "summary": "ps5-vrr-unlock v1.3.5 by hadobedo fixes a frame-time calculation issue that could cause stutter while LFC was running and updates the FGNG folder handshake.",
+    "body": [
+      "ps5-vrr-unlock v1.3.5 by hadobedo fixes a frame-time bug while LFC (low framerate compensation) is active, reducing stutter when the console dips below the monitor's VRR floor. The FGNG folder handshake is also updated to match FGNG PR #267. A new CI release workflow from ziernaht adds a Run Workflow button that creates the tag and builds the release with its files automatically.",
+      "LFC window mode remains the default for the smoothest low-delay experience; flicker-prone panels can switch to lfc-even via /data/ps5-vrr-unlock/lfc-even. LFC continues to step aside on firmware 13.60 when the system driver rewrites the VRR range every frame. Requires a jailbroken PS5 with VRR-capable display."
+    ],
+    "sources": [
+      {
+        "name": "ps5-vrr-unlock v1.3.5 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.3.5"
+      }
+    ]
+  },
+  {
     "id": "lobbyjack-lan-online-play-no-psn",
     "date": "2026-12-20",
     "tag": "Tool",
