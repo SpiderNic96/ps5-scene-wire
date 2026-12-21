@@ -1,5 +1,94 @@
 [
   {
+    "id": "mariachii-01000003-adaptive-frame-gen-language",
+    "date": "2026-12-22",
+    "tag": "Emulator",
+    "title": "Mariachii 01.000.003: Adaptive Frame Generation with MihawkGen and per-profile language",
+    "summary": "Mariachii 01.000.003 by mihawk-99 adds Adaptive Frame Generation with the built-in MihawkGen neural frame generator or optional LSFG 4, per-profile system and game language selection, and fixes for shadow artifacts and exposure flickering.",
+    "body": [
+      "Mariachii 01.000.003 by mihawk-99 is a prerelease for PS5 and PS5 Pro that introduces Adaptive Frame Generation. MihawkGen is the built-in default: trained neural optical-flow and interpolation compute shaders targeting 60, 75, 90, 120 or 144 FPS dynamically on 60 Hz and 120 Hz displays. Alternatively, you can supply your own PC Steam Lossless.dll (Lossless Scaling 3.3+) for LSFG 4 support via the settings menu. Per-profile language selection lets each of up to eight profiles pick from 18 in-game languages independently of the 20 interface languages.",
+      "Graphics accuracy is improved: compute-baked multi-layer 2D-Array textures now promote and route per-slice cleanly, eliminating projected square shadow artifacts. GPU-to-CPU feedback synchronization stops full-resolution auto-exposure brightness flickering. Locked 60 FPS pacing is restored with Stage-1/Stage-2 parallel overlap on demanding multi-pass workloads, a fast GPU linear-blit path for title scenes, and tighter Direct Memory reclamation. Mariachii Sans gets original vector controller glyphs. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Mariachii 01.000.003 release",
+        "url": "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.003"
+      }
+    ]
+  },
+  {
+    "id": "crate-v150-v152-shareable-links-faster-loading",
+    "date": "2026-12-22",
+    "tag": "Store",
+    "title": "Crate v1.5.0–v1.5.2: shareable payload links and faster store loading",
+    "summary": "Crate v1.5.0 through v1.5.2 by Dang3rZone adds shareable payload links with Open Graph previews, skeleton loading cards, lazy icon loading and adds ps5-webkit-autoloader to Essentials.",
+    "body": [
+      "Crate v1.5.0 by Dang3rZone lets you share a payload with a link that previews its name and description on Reddit, Discord and elsewhere. Each shared link opens the payload's own page in English or Spanish with installation steps. The ps5-webkit-autoloader is now listed in the Essentials section. Version 1.5.1 adds skeleton loading cards that hold the layout while payloads load, so the page no longer jumps, and fixes the feed link in the Spanish store's What's New tab.",
+      "Version 1.5.2 speeds up the store further: payloads show as soon as the list arrives, and each icon loads lazily as its card scrolls into view instead of downloading all icons in one batch. The logo is now a small 4 KB image and the text font starts loading with the page. All three versions are live through the web store and Payload Manager sources."
+    ],
+    "sources": [
+      {
+        "name": "Crate v1.5.0 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v1.5.0"
+      },
+      {
+        "name": "Crate v1.5.2 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v1.5.2"
+      }
+    ]
+  },
+  {
+    "id": "lobbyjack-v0938-los-santos-online-tab",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "Lobbyjack v0.9.38: Los Santos Online gets its own tab",
+    "summary": "Lobbyjack v0.9.38 by el3y moves Los Santos Online into its own dedicated tab in the Games section with a custom view and setup steps, and adds GTA Online firmware 1.57 support.",
+    "body": [
+      "Lobbyjack v0.9.38 by el3y promotes Los Santos Online from the \"More online\" section into its own tab in Games, right after Advanced Warfare, with a dedicated view and setup steps. GTA Online firmware 1.57 is added alongside the existing 1.52 and 1.53 support, and the version matcher now handles any list of firmwares cleanly.",
+      "The setup text and how-to are rewritten to reflect the method that works: use the Los Santos Online PS4 install app for the plugin and console link code, with the plugin file in /data and the code in /data/bluesphere/bluesphere.txt. Lobbyjack provides encrypted relay-based online and LAN play for PS5 without PSN. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Lobbyjack v0.9.38 release",
+        "url": "https://github.com/el3y/Lobbyjack/releases/tag/v0.9.38"
+      }
+    ]
+  },
+  {
+    "id": "ps5-oled-protector-v105-10min-poweroff",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "PS5 OLED Protector v1.0.5: idle power-off raised to 10 minutes",
+    "summary": "PS5 OLED Protector v1.0.5 by CamdenDk raises the default idle power-off timeout from 5 to 10 minutes, with a 30-second countdown warning before shutdown.",
+    "body": [
+      "PS5 OLED Protector v1.0.5 by CamdenDk changes the default idle power-off timer from 300 seconds (5 minutes) to 600 seconds (10 minutes). The standby screen still appears after 1 minute without input, but if no game is open and 10 minutes pass with no input, a 30-second countdown shows before the PS5 turns off. Any button press cancels the countdown. All fixes from v1.0.4 are included: the ShellUI crash fix, shorter elevated access and the crash guard.",
+      "To update, load the new ps5-oled-protector.elf with your payload loader. If it is in your autoload list, upload it over the same slot. Users with an existing /data/standby/config.ini keep their settings — change power_off=300 to power_off=600 manually or delete the file to get the new defaults. Keep PS5 OLED Protector after ZhiThemes in the autoload order. Tested on firmware 13.60."
+    ],
+    "sources": [
+      {
+        "name": "PS5 OLED Protector v1.0.5 release",
+        "url": "https://github.com/CamdenDk/ps5-oled-protector/releases/tag/v1.0.5"
+      }
+    ]
+  },
+  {
+    "id": "ps5-mcp-v110-textbase-processinfo",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "ps5-mcp v1.1.0: text_base added to process info",
+    "summary": "ps5-mcp v1.1.0 by Gl0ttis adds the text_base field to the process_info tool output, exposing each process's base address for debugging and analysis.",
+    "body": [
+      "ps5-mcp v1.1.0 by Gl0ttis adds a text_base field to the process_info output. This exposes the base address of a process's main executable mapping, which is useful for calculating offsets during debugging, reverse engineering and runtime analysis of PS5 processes.",
+      "ps5-mcp turns a jailbroken PS5 into an MCP server that any MCP client on the same network can drive directly. Tools include virtual DualSense input, native 4K screenshot capture, process inspection, kernel-log filtering and the ability to launch or close titles and ELF payloads. Requires elfldr on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ps5-mcp v1.1.0 release",
+        "url": "https://github.com/Gl0ttis/ps5-mcp/releases/tag/v1.1.0"
+      }
+    ]
+  },
+  {
     "id": "pstube-v230-playback-403-recovery",
     "date": "2026-12-22",
     "tag": "Media",
