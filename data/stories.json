@@ -1,5 +1,153 @@
 [
   {
+    "id": "pstube-v230-playback-403-recovery",
+    "date": "2026-12-22",
+    "tag": "Media",
+    "title": "PStube v2.3.0: improved playback and 403 recovery",
+    "summary": "PStube v2.3.0 by leetlamer improves playback performance and stability, adds better recovery when YouTube returns a 403 error, and refines seeking with a hold-to-accelerate preview.",
+    "body": [
+      "PStube v2.3.0 by leetlamer is a stability and quality-of-life update for the ad-free PS5 YouTube client. Playback performance is improved across the board, and the app now recovers more reliably when YouTube returns a 403 error during playback or after a long seek. Chapter text and formatting in the playback controls are corrected.",
+      "Seeking is refined so holding a direction gradually speeds up the preview. The interface adds a loading spinner and a confirmation prompt when pressing Back twice. A Sponsor button with a QR code for GitHub Sponsors appears in the left menu. PStube requires a jailbroken PS5 and the /data/homebrew folder must exist for sign-in and metadata. Use either the ZIP or the PKG (title ID PTUB50001), not both."
+    ],
+    "sources": [
+      {
+        "name": "PStube v2.3.0 release",
+        "url": "https://github.com/leetlamer/PStube/releases/tag/v2.3.0"
+      }
+    ]
+  },
+  {
+    "id": "crate-v130-v140-payload-pages-spanish-url",
+    "date": "2026-12-22",
+    "tag": "Store",
+    "title": "Crate v1.3.0–v1.4.0: individual payload pages, FAQ and a dedicated Spanish URL",
+    "summary": "Crate v1.3.0 through v1.4.0 by Dang3rZone gives every payload its own Google-searchable page, adds an FAQ section under the store, and launches a dedicated Spanish URL at dang3rzone.github.io/Crate/es/.",
+    "body": [
+      "Crate v1.3.0 by Dang3rZone gives every payload its own page that search engines can index. Search for a payload by name and its Crate page can appear in results with the payload name and description. Sharing a payload link on Reddit or Discord shows an Open Graph preview with the payload details. Each page links back to the store and to more payloads of the same kind. Version 1.3.1 follows with an FAQ section right under the store: what Crate is, which payloads get in, how to add it to Payload Manager, and how often it updates, in English and Spanish.",
+      "Version 1.4.0 gives the Spanish store its own address at dang3rzone.github.io/Crate/es/ with every payload page translated. A Spanish browser still opens Crate in Spanish automatically, and a toggle at the bottom switches between English and Español, remembering the choice. Stars, custom lists and Payload Manager sources stay the same in both languages. All three versions are live through the web store and Payload Manager sources."
+    ],
+    "sources": [
+      {
+        "name": "Crate v1.4.0 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v1.4.0"
+      },
+      {
+        "name": "Crate v1.3.0 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v1.3.0"
+      }
+    ]
+  },
+  {
+    "id": "onionhen-v100-beta10-cheat-autoload-120hz-allowlist",
+    "date": "2026-12-22",
+    "tag": "Loader",
+    "title": "OnionHEN v1.0.0-beta10: per-game cheat auto-load and 120Hz allowlist",
+    "summary": "OnionHEN beta10 by aydencharles remembers your cheats per game and auto-loads them on launch, lets you choose which titles use forced 120Hz output with an allowlist of up to 128 apps, and improves Rest Mode recovery.",
+    "body": [
+      "OnionHEN v1.0.0-beta10 adds auto-loading cheats per game. Enable Auto-load under Game Tools → Cheats and select the cheats you want; they are saved and restored about five seconds after the next launch, with a notification showing how many were applied. The 120Hz force now uses an allowlist: pick up to 128 installed games and apps under Game Tools → 120Hz & HFR/VRR → 120Hz Allowlist. An empty list leaves every title at its native output, even if the master switch was on in beta9. This means video apps like YouTube won't get a forced refresh-rate change unless you add them.",
+      "Rest Mode recovery is improved with separate sleep/wake cycle tracking and cleaner diagnostics. Background services no longer hold up power-state checks. XML patch notes now preserve line breaks and long settings subtitles scroll. Payload launch notifications show one clear result with the filename. OnionHEN requires a jailbroken PS5 on firmware 4.03–13.60 with an external elfldr on port 9021 and kstuff loaded before sending OnionHEN.elf."
+    ],
+    "sources": [
+      {
+        "name": "OnionHEN v1.0.0-beta10 release",
+        "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta10"
+      }
+    ]
+  },
+  {
+    "id": "ps5-oled-protector-v104-shellui-crash-fix",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "PS5 OLED Protector v1.0.4: fixes home screen crash loop",
+    "summary": "PS5 OLED Protector v1.0.4 by CamdenDk fixes a boot-time ShellUI crash that could repeat endlessly and sometimes took down Home Hider and ZhiThemes.",
+    "body": [
+      "PS5 OLED Protector v1.0.4 by CamdenDk is a critical bugfix. On some boots the payload asked the PS5 for access to a larger code area than it needed, and when that request failed silently the next read crashed the home screen (ShellUI), sometimes in a loop. Each crash also closed Home Hider and could drop ZhiThemes. The fix unlocks only the exact pages needed with a kernel fallback, and if that still fails it leaves the code alone instead of crashing.",
+      "Elevated permissions are now dropped right after setup instead of being held while waiting for ZhiThemes. A new crash guard detects if the home screen restarts within 3 minutes of the payload loading and stops loading itself again until the PS5 is restarted, preventing crash loops. Users on v1.0.2 or v1.0.3 should update. Load ps5-oled-protector.elf with your payload loader and keep it after ZhiThemes in the autoload list."
+    ],
+    "sources": [
+      {
+        "name": "PS5 OLED Protector v1.0.4 release",
+        "url": "https://github.com/CamdenDk/ps5-oled-protector/releases/tag/v1.0.4"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10183-v10184-unified-builds",
+    "date": "2026-12-22",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.183–v1.0.184: continued unified build iterations",
+    "summary": "MaxHEN v1.0.183 and v1.0.184 by EzioRamesha are two more unified PS5 and PS4 builds with updated binaries, continuing the rapid iteration cycle.",
+    "body": [
+      "MaxHEN v1.0.183 and v1.0.184 by EzioRamesha continue the project's fast-paced development cycle with two new unified PS5 and PS4 builds. Each version ships updated SHA-256 hashes for the PS5 ELF, PS4 ELF and PS4 BIN payloads. No user-facing changelog is provided beyond the commit identifiers (843df0b for v1.0.183, c4f5eb6 for v1.0.184).",
+      "MaxHEN is a homebrew enabler with archive support (RAR, 7Z, ZIP, TAR), a 1-click auto-updater and a WebUI Studio. It is available as a unified PS5 and PS4 release from the GitHub repository."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.184 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.184"
+      },
+      {
+        "name": "MaxHEN v1.0.183 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.183"
+      }
+    ]
+  },
+  {
+    "id": "floridaperf-v103-fsr3-shadow-relight",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "FloridaPerf v1.0.3: FSR3 car shadow re-lit per colour channel",
+    "summary": "FloridaPerf v1.0.3 by cicalooo improves the car shadow fix in FSR3 generated frames so the shadow is re-lit per colour channel and as deep as a real sun shadow, with an upstream flow field fix from ps5-fgng 1.0.0.",
+    "body": [
+      "FloridaPerf v1.0.3 by cicalooo targets GTA VI on the base PS5 at 120 Hz, 1440p with HDR. The main improvement is to the car shadow in FSR3 generated frames: the shadow that the generated frame carries into the bottom of the screen is now re-lit per colour channel and made as deep as a real sun shadow. FSR3 also reads its flow field at the correct height and holds the phone panel edges, pulled from upstream ps5-fgng 1.0.0.",
+      "A known issue remains: a dark box under the car at speed in FSR3 generated frames is not fully fixed yet, so the developer recommends using MOTION mode for now. The copy-of-the-car artefact when tilting the camera up is now hard to reproduce. Restart the game after updating. FloridaPerf ships as a resident autoboot payload (floridaperf.elf) and a manual single-session payload (floridaperf-oneshot.elf)."
+    ],
+    "sources": [
+      {
+        "name": "FloridaPerf v1.0.3 release",
+        "url": "https://github.com/cicalooo/FloridaPerf/releases/tag/v1.0.3"
+      }
+    ]
+  },
+  {
+    "id": "longshot-oberon-v402-frame-gen-jelly-input-delay",
+    "date": "2026-12-22",
+    "tag": "Port",
+    "title": "Longshot Oberon v4.0.2: no more jelly up close and 30 ms less input delay",
+    "summary": "Longshot Oberon v4.0.2 by rimidalv333 fixes the jelly effect near Link's head and in crawl holes with Lossless Scaling, and cuts about 30 ms of input delay by syncing the frame caps to the screen refresh.",
+    "body": [
+      "Longshot Oberon v4.0.2 by rimidalv333 is a frame generation quality update for the Ocarina of Time PS5 recomp. With Lossless Scaling, close-up camera positions near Link's head and crawl-hole transitions caused the frame generation guide to break walls into wobbling shards. The fix checks the game's motion data against the actual pictures first and leaves anything that doesn't match to Lossless Scaling, while normal gameplay keeps the guide exactly as before. RX_VK_LOSSLESS_TRUST=0 turns it off.",
+      "Input delay with frame generation is reduced by about 30 ms. The 30 and 60 fps caps now follow the PS5's 59.94 Hz refresh, and generated frames no longer queue up for the screen. RX_VK_ANTILAG_QUEUE=1 allows one frame of slack. kstuff and ShadowMount are required. Download longshot-oberon-4.0.2.zip and unzip it over your previous folder. The first start after updating may show a black title screen — press a button or restart the title."
+    ],
+    "sources": [
+      {
+        "name": "Longshot Oberon v4.0.2 release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v4.0.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5-backport-gui-v036-test5-test6-pro-mode-cod-fix",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "PS5 Backport GUI 0.3.6-test5/test6: PS5 Pro mode in every file and Call of Duty fix",
+    "summary": "PS5 Backport GUI 0.3.6-test5 by kerrdec97 adds PS5 Pro mode to every game file, an automatic 12-channel audio fix and .pkg as a build source; test6 fixes a build failure with the Call of Duty 01.113.000 package.",
+    "body": [
+      "PS5 Backport GUI 0.3.6-test5 by kerrdec97 is a testing build with a new engine (3e08eda5-ca088241b8). PS5 Pro mode is now enabled in every game file, and games with a 12-channel main audio port (which previously had missing or very quiet sound) are fixed automatically. Game packages (.pkg files) can now be used directly as a build source. Proven packages for GTA VI 01.003.001 and Call of Duty 01.113.000 are confirmed working. Because the engine changed, builds may differ from test4 — if something breaks, the developer asks users to report it and fall back to test4.",
+      "Version 0.3.6-test6 follows with one fix: the Call of Duty 01.113.000 package that most people have can be built again (issue #49). Everything else is identical to test5. These are testing builds, not stable releases — the developer asks for feedback with your game, firmware, console model (base or Pro), Target SDK and computer platform. Available for Windows, Linux (AppImage), macOS (Apple Silicon and Intel)."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Backport GUI 0.3.6-test6",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test6"
+      },
+      {
+        "name": "PS5 Backport GUI 0.3.6-test5",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test5"
+      }
+    ]
+  },
+  {
     "id": "fbneo-ps5-v26-borders-list-view",
     "date": "2026-12-21",
     "tag": "Emulator",
