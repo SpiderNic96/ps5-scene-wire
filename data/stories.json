@@ -1,5 +1,149 @@
 [
   {
+    "id": "fbneo-ps5-v26-borders-list-view",
+    "date": "2026-12-21",
+    "tag": "Emulator",
+    "title": "FinalBurn Neo v2.6: arcade bezels and a list view for the library",
+    "summary": "FinalBurn Neo PS5 v2.6 by MisterTemaki adds configurable borders around the game picture — auto-downloaded arcade bezels from The Bezel Project or custom PNGs — plus a 14-row text list view alongside the 3D shelf.",
+    "body": [
+      "FinalBurn Neo PS5 v2.6 by MisterTemaki adds borders around the game picture, as requested by Retroid84 in issue #8. The new setting under Settings > VIDEO > Border offers three modes: Off (the default, black bars as before), Auto (shows the game's own border from /data/fbneo/borders/FBNeo/, else the parent game's, else an arcade bezel auto-downloaded from The Bezel Project), and Default frame (shows borders/FBNeo/default.png for every game). Vertical games get their upright bezels and the border follows the picture's shape. It works with both CPU and GPU output and every shader. Settings > LIBRARY > Download all borders fetches the entire bezel set (11,205 arcade bezels) in the background. Set border_download=0 in fbneo-ps5.ini to disable automatic downloads.",
+      "Also new is a list view for the game library, requested by chanksworld in issue #9. Press the touchpad on the shelf to toggle between the 3D shelf and a 14-row text list showing title, year, clone indentation and favorite stars, with the selected game's cover and details on the right. L2/R2 jump a page, Left/Right skip to the next letter. Update from v2.5 through Settings > SYSTEM > Updates or by sending FBNeoPS5-v2.6.elf to a payload loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "FBNeo PS5 v2.6 release",
+        "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/tag/v2.6"
+      }
+    ]
+  },
+  {
+    "id": "patchdl-v0318-ps4-firmware-filter",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "PatchDL v0.3.18: holds back PS4 updates that need newer firmware",
+    "summary": "PatchDL v0.3.18 by knutwurst now filters PS4 game updates the same way it already filtered PS5 ones — updates that require a higher firmware than your console has are held back, and an older compatible patch from Orbis Patches is offered instead.",
+    "body": [
+      "PatchDL v0.3.18 by knutwurst extends firmware filtering to PS4 games. Some PS4 updates (such as No Man's Sky 07.16 and Fallout 4 1.46) list firmware 14.00 or newer as a requirement, causing CE-100096-6 launch errors on firmware 13.60. PatchDL now shows this requirement on the game card and offers the newest older patch from Orbis Patches instead — for example No Man's Sky 07.04 on firmware 13.60. The same information appears in the 'Other versions' view. PS4 updates now display their required system software on the card, and the texts name the patch source (Orbis Patches for PS4, Prospero Patches for PS5).",
+      "The developer notes that the firmware comparison logic has been verified against the Orbis Patches version lists for 16 PS4 titles but has not yet been tested on a live console. Send patchdl_0.3.18.elf to your PS5 with your ELF loader and open the address from the notification. PatchDL downloads official, unmodified game updates for titles already installed on the console."
+    ],
+    "sources": [
+      {
+        "name": "PatchDL v0.3.18 release",
+        "url": "https://github.com/knutwurst/ps5-patchdl/releases/tag/v0.3.18"
+      }
+    ]
+  },
+  {
+    "id": "ps5-al-quran-01000013-014-showcase-pause-self-update",
+    "date": "2026-12-21",
+    "tag": "Media",
+    "title": "Al-Quran PS5 01.000.013–014: Showcase pause/resume and in-app self-updates",
+    "summary": "Al-Quran PS5 01.000.013 by jet2230 adds Showcase pause/resume, home-clip caching for instant warm starts, and an in-app self-update system. Version 01.000.014 fixes a crash in the new updater caused by a stack-allocated buffer overflow.",
+    "body": [
+      "Al-Quran PS5 01.000.013 by jet2230 is a feature release over 01.000.012. Showcase now pauses instead of tearing down when you leave mid-play, and resumes from the exact spot when you return. The home fish backdrop clip caches to console storage on first launch and the first Showcase clip is pre-warmed at startup, so entering Showcase starts warm instead of waiting under the loading gate. A new in-app update system follows the same pattern as ProsperoStore: the app offers the update, shows a download bar, counts down five seconds, exits cleanly, and a bundled helper (self-updater.elf) applies the new files while the PS5 shows a system notification when it finishes.",
+      "Version 01.000.014 is a hotfix for the in-app updater. The first hardware test of the update flow crashed the app seconds after picking 'Update now' because the update kit's helper-launch code declared a 64 KB stream buffer on the stack of a small worker thread, overflowing the guard page. The buffer now lives on the heap. If you are on 01.000.013, update through ProsperoStore rather than the in-app updater — from 014 onward, in-app updates work correctly."
+    ],
+    "sources": [
+      {
+        "name": "Al-Quran 01.000.014 release",
+        "url": "https://github.com/jet2230/ps5-al-quran/releases/tag/01.000.014"
+      },
+      {
+        "name": "Al-Quran 01.000.013 release",
+        "url": "https://github.com/jet2230/ps5-al-quran/releases/tag/01.000.013"
+      }
+    ]
+  },
+  {
+    "id": "sono-ps5-v017-boot-connection-fix",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "Sono v0.1.7: fixes boot-time Bluetooth reconnection",
+    "summary": "Sono v0.1.7 by diyforfun fixes intermittent failures and repeated reconnection attempts when connecting Bluetooth headphones at boot, and improves USB adapter reliability after suspend/resume.",
+    "body": [
+      "Sono v0.1.7 by diyforfun addresses a boot-time Bluetooth issue: after powering on, the PS5 sometimes failed to reconnect to the last-used Bluetooth headphones, or repeatedly tried and failed to connect. The fix ensures stable automatic reconnection to the previous device at startup. External USB Bluetooth adapters (such as the UGREEN BT6) are also more reliable after suspend/resume, reducing the 'unplug and replug to make it work' problem.",
+      "Internal cleanup removes unused legacy code for a cleaner runtime. The developer recommends updating even if v0.1.6 was working fine — the changes only improve connection stability with no interface or feature changes. Send sono.elf to a jailbroken PS5 via an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "Sono v0.1.7 release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v0.1.7"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13152-adaptive-play-quality",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.52: Play adapts picture quality to connection speed",
+    "summary": "PS5 Upload v13.1.52 by phantomptr makes Play lower picture quality automatically when a player's connection can't keep up, then climbs back when it can, instead of skipping frames.",
+    "body": [
+      "PS5 Upload v13.1.52 by phantomptr improves the Play remote-play feature with adaptive quality. When a player's connection can't sustain full quality, the PS5 is now told about it and sends a lighter picture automatically — no restart needed. Once the connection recovers, quality climbs back over a few minutes. Previously, the PS5 kept sending full quality and the player's picture skipped frames to catch up. Tested on a PS5 Pro (FW 13.60) with a throttled test player: bitrate dropped from 9.7 to about 7 Mbit/s within seconds and recovered after the player left.",
+      "Also fixed: a Play picture that freezes on iPhone in Chrome now restarts by itself. The first try could show a frozen game picture until the page was reopened, because the page didn't detect when the stream stalled while data kept arriving. Available for Windows, Mac, Linux, Android, iPhone and as a PS5/PS4 on-console app."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.52 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.52"
+      }
+    ]
+  },
+  {
+    "id": "ps5-vrr-unlock-v137-lfc-uneven-frametime",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock v1.3.7: LFC handles uneven frame times better",
+    "summary": "ps5-vrr-unlock v1.3.7 by hadobedo makes LFC leave more room for late frames so fewer wait an extra refresh, helping most at 48–56 fps on a 48–120 Hz range.",
+    "body": [
+      "ps5-vrr-unlock v1.3.7 by hadobedo refines LFC (low framerate compensation) for games with uneven frame delivery. When a game's frame time wobbles, LFC now leaves more room for frames that arrive a little late, so fewer of them wait an extra refresh cycle. This helps most just below the VRR floor (about 48–56 fps on a 48–120 Hz range) and when the frame rate keeps changing, with the same delay as before. At 60 Hz output (a 48–60 Hz range), LFC keeps the screen's own range at 25–26 fps instead of locking to 60 Hz. A rare case where LFC stayed off for the next game after a display mode change is also fixed.",
+      "The improvement is based on a simulation documented in tools/lfc-calc.md and has not yet been tested on a console. If your screen flickers, lfc-even still gives every refresh the same length. Requires a jailbroken PS5 with a VRR-capable display."
+    ],
+    "sources": [
+      {
+        "name": "ps5-vrr-unlock v1.3.7 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.3.7"
+      }
+    ]
+  },
+  {
+    "id": "hwai-ps5-recomp-v034-splitscreen-wsl2-fix",
+    "date": "2026-12-21",
+    "tag": "Port",
+    "title": "Hyrule Warriors: Age of Imprisonment v0.3.4: split-screen crash fix and WSL2 prompt patching",
+    "summary": "Hyrule Warriors: Age of Imprisonment v0.3.4 by Cloudiny fixes a 2-player split-screen depth-stencil copy crash and resolves PlayStation prompt patching on PS5RecompHub WSL2 with Pillow 10.2.0.",
+    "body": [
+      "Hyrule Warriors: Age of Imprisonment v0.3.4 by Cloudiny fixes two issues. The 2-player split-screen crash (issue #5) was caused by disjoint 2D/mip/layer sub-region depth-stencil copies (1920×540 top-to-bottom half-frame copies). A new depth_sub_disjoint() helper in copy_depth_stencil() routes these through vkCmdCopyImage instead of aborting. PlayStation prompt patching on PS5RecompHub WSL2 (issue #6) broke because Pillow 10.2.0 on Ubuntu 24.04 couldn't decode the DX10 DDS header — the script now writes a standard 128-byte legacy DXT5 DDS header that works across Pillow versions.",
+      "The release also adds PS5RecompHub v0.4.0+ default build metadata in port_config.json (1080p default, 60 fps cap, FSR3 frame generation, FPS HUD enabled). All 44 pytest tests pass. Available as a Windows build via PS5RecompHub or as a standalone Linux AppImage."
+    ],
+    "sources": [
+      {
+        "name": "HWAI v0.3.4 release",
+        "url": "https://github.com/Cloudiny/hwai-ps5-recomp/releases/tag/v0.3.4"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10180-182-archive-unified",
+    "date": "2026-12-21",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.180–v1.0.182: multi-format archive support",
+    "summary": "MaxHEN v1.0.180 by EzioRamesha adds multi-format, multi-part and password-protected archive support for RAR, 7Z, ZIP and TAR files, with v1.0.182 as the latest unified PS5 and PS4 build.",
+    "body": [
+      "MaxHEN v1.0.180 by EzioRamesha introduces archive handling: the homebrew enabler now supports multi-format, multi-part and password-protected RAR, 7Z, ZIP and TAR archives. This lets MaxHEN extract and work with compressed files directly on the console. Versions v1.0.181 and v1.0.182 follow as unified PS5 and PS4 builds with updated binaries.",
+      "Download MaxHEN.elf for PS5 or MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4 from the release page. The Payload Manager JSON is updated automatically at the latest release URL. Requires a jailbroken console."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.182 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.182"
+      },
+      {
+        "name": "MaxHEN v1.0.180 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.180"
+      }
+    ]
+  },
+  {
     "id": "ps5-usb-vol-max-v100-headset-volume-fix",
     "date": "2026-12-21",
     "tag": "Tool",
