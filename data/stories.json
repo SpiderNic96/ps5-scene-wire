@@ -1,5 +1,115 @@
 [
   {
+    "id": "ps5-usb-vol-max-v100-headset-volume-fix",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "ps5-usb-vol-max: fixes quiet USB headsets by raising hardware volume to 100%",
+    "summary": "ps5-usb-vol-max v1.0.0 by Fiqiri-Arifi is a firmware-agnostic PS5 payload that fixes abnormally quiet USB headsets and DACs by raising FreeBSD mixer playback channels from 75% to 100% (0 dB).",
+    "body": [
+      "ps5-usb-vol-max v1.0.0 by Fiqiri-Arifi solves a long-standing PS5 quirk: USB Audio Class (UAC1) headsets and DACs are noticeably quieter on PS5 than on PC. The PS5's FreeBSD snd_uaudio driver initializes hardware playback channels (vol and pcm) at 75%, which locks the DAC at roughly −16 dB before audio leaves the chip. The Control Center headphone slider only scales audio digitally on top of that hardware cut, so full PS5 volume still falls well short of what Windows delivers at 100%. The payload scans /dev/mixer0 through /dev/mixer7, sets supported playback channels to 100:100 using standard OSS ioctls and shows a system notification confirming the change.",
+      "The payload uses no kernel patches and no firmware-specific offsets, so it should work on any jailbreakable firmware. Tested on firmware 13.60 with a Kingston HyperX 2.4 GHz USB wireless dongle. Because FreeBSD resets mixer levels after a reboot or USB replug, run the payload again each time or add it to your autoloader. Upload usb_vol_max.elf via Payload Manager or send it to elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "ps5-usb-vol-max on GitHub",
+        "url": "https://github.com/Fiqiri-Arifi/ps5-usb-vol-max"
+      },
+      {
+        "name": "ps5-usb-vol-max v1.0.0 release",
+        "url": "https://github.com/Fiqiri-Arifi/ps5-usb-vol-max/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "zakuro-alola-ps5-v040-pokemon-ultra-sun",
+    "date": "2026-12-21",
+    "tag": "Port",
+    "title": "Zakuro Alola: Pokémon Ultra Sun homebrew runner for PS5",
+    "summary": "Zakuro Alola v0.4.0 by nzrbits is a source-only PS5 homebrew runner for Pokémon Ultra Sun, built on 3dsrecomp and the Zakuro emulator core with DualSense touchpad controls and R1 fast-forward.",
+    "body": [
+      "Zakuro Alola v0.4.0 by nzrbits brings Pokémon Ultra Sun to the PS5 as a native x86-64 application. The project uses 3dsrecomp to translate the 3DS ARM code on a PC, Zakuro for 3DS hardware and system services, and PS5_Vulkan for the graphics layer. The main screen fills the TV while the 3DS lower screen is controlled via the DualSense touchpad. Holding R1 enables fast-forward for familiar stretches. The default profile uses 3× internal resolution and CPU vertex processing. Game timing is unchanged at normal speed.",
+      "This is a source-only experimental release — there is no prebuilt PKG. Building requires Python 3.10+ and a local Linux Docker engine. You need your own decrypted Pokémon Ultra Sun dump (title ID 00040000001B5000) and a PS5 already set up to run native homebrew. No game files, firmware or keys are included."
+    ],
+    "sources": [
+      {
+        "name": "Zakuro Alola on GitHub",
+        "url": "https://github.com/nzrbits/zakuro-alola-ps5"
+      }
+    ]
+  },
+  {
+    "id": "floridaperf-v102-car-shadow-fixes",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "FloridaPerf v1.0.2: fixes car shadows in generated frames",
+    "summary": "FloridaPerf v1.0.2 by cicalooo fixes car shadows in FSR3 generated frames by averaging the shadow light and re-lighting the road sample by sample, and reduces the car-copy artefact when the camera tilts up.",
+    "body": [
+      "FloridaPerf v1.0.2 by cicalooo targets GTA VI on the base PS5 at 120 Hz 1440p HDR. The main fix addresses car shadows in FSR3 generated frames: the shadow's light is now judged on averages and kept in one piece at its edges and at the bottom of the screen, while the road underneath is re-lit sample by sample. A light halo that appeared around the phone message next to the car's shadow in FSR3 mode is also fixed. The copy-of-the-car-on-the-road artefact when the camera tilts up is much reduced in FSR3 and MOTION modes, though not fully eliminated.",
+      "FSR4 now reserves its memory only when selected at launch, so switching to FSR4 requires a game restart. The old 3×/4× frame-generation multiplier switches have been removed — every mode generates one frame for each real one. Both the resident autoboot payload (floridaperf.elf) and the one-shot manual payload are included. Restart the game after updating. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "FloridaPerf v1.0.2 release",
+        "url": "https://github.com/cicalooo/FloridaPerf/releases/tag/v1.0.2"
+      }
+    ]
+  },
+  {
+    "id": "mhgurecomp-ps5-v016-multiplayer-cursor-fix",
+    "date": "2026-12-21",
+    "tag": "Port",
+    "title": "MHGURecomp-PS5 v0.1.6: fixes multiplayer supply-box cursor auto-scroll",
+    "summary": "MHGURecomp-PS5 v0.1.6 by Fiqiri-Arifi fixes a multiplayer supply-box cursor auto-scroll bug by guarding the input update against the host-confirmation wait timer and pickup cooldown.",
+    "body": [
+      "MHGURecomp-PS5 v0.1.6 by Fiqiri-Arifi is a patch for the native PS5 port of Monster Hunter Generations Ultimate. The PS5 app (PPSA99888-v0.1.3) fixes a multiplayer supply-box cursor auto-scroll bug introduced by the 08-better-inputs patch. The cursor would scroll on its own during multiplayer supply-box interactions because the input update ran without checking the host-confirmation wait timer and pickup cooldown. The fix guards uUISupplyBox::input_update against both timers in runtime/forge.c.",
+      "The PC Helper remains at v0.1.5 (native hactool .nsp/.xci extraction, prod.keys validation, bundled Python/LLVM auto-selection, SteamOS .tar.gz). Download PPSA99888-v0.1.3.zip from the release page or install directly from ProsperoStore. Transfer to your PS5 over FTP or USB. Bring your own Switch v1.4.0 dump."
+    ],
+    "sources": [
+      {
+        "name": "MHGURecomp-PS5 v0.1.6 release",
+        "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5/releases/tag/v0.1.6"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13150-v13151-split-packages-ps5-installs",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.50–v13.1.51: split package install and PS5-started jobs visible in app",
+    "summary": "PS5 Upload v13.1.50 by phantomptr shows installs started on the PS5 itself in the app and web UI, and v13.1.51 adds split package install — multi-file packages install with Stream & install by picking the first file.",
+    "body": [
+      "PS5 Upload v13.1.50 by phantomptr makes installs started on the PS5 itself visible in the app and web UI. Jobs started in PS5Upload Minion (for example a package from a network share) now appear under \"Started on the PS5\" on Home and Upload & Install, with progress, speed and time left — previously these showed only on the TV. The helper also writes a timed \"still running\" line to its power log every five minutes, so when the PS5 stops answering mid-upload the next Bug Report zip shows when the helper last ran and what it was holding.",
+      "Version 13.1.51 adds split package install. A package kept as several files (Game_0.pkg, Game_1.pkg or Game.pkg, Game.pkg.0) installs with Stream & install by picking its first file — the PS5 receives all parts in order without joining them first. On iPhone, pick all the parts together. Tested on a PS5 Pro (FW 13.60). Available for Windows, Mac, Linux, Android, iPhone and as a PS5/PS4 on-console app."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.51 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.51"
+      },
+      {
+        "name": "PS5 Upload v13.1.50 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.50"
+      }
+    ]
+  },
+  {
+    "id": "gta6-phone-mod-menu-v04-streamer-pin-duration-caps",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "GTA VI Phone Mod Menu v0.4: Streamer Mode pairing PIN and raised duration caps",
+    "summary": "GTA VI Phone Mod Menu v0.4 by gabeparra adds 6-digit Streamer Mode Pairing PIN authentication for HTTP stream triggers, raises timed scene and weather caps to 300/600 seconds, and adds Black Hole strength and radius parameters.",
+    "body": [
+      "GTA VI Phone Mod Menu v0.4 by gabeparra adds authentication for the local HTTP stream trigger system. Enabling Allow stream under Settings → Stream Effects generates a fresh random 6-digit Pairing PIN shown in both the in-game Phone Menu and a PS5 notification. Remote trigger and action endpoints now require the PIN via an HTTP header and return 401 Unauthorized when it is missing or wrong. The PIN is stripped before logging and never returned by the status endpoint. Timed scene and weather duration caps are raised to 300 seconds for a single trigger and 600 seconds with duration boosts, up from the previous limits.",
+      "The Black Hole (vortex) effect now accepts numeric strength (0.25–3.0) and radius (10–80 m) parameters. A bug where Black Hole and Meteors faded too early on longer durations is fixed — the hardcoded 8-second fade window is replaced with the actual remaining scene deadline. PS5 notifications and logs now include the running menu version for quick confirmation after loading. For GTA VI (PPSA38500) offline story mode on PS5 and PS5 Pro — send gta6-phone-menu.elf via any payload loader."
+    ],
+    "sources": [
+      {
+        "name": "GTA VI Phone Mod Menu v0.4 release",
+        "url": "https://github.com/gabeparra/gta6-phone-menu/releases/tag/v0.4"
+      }
+    ]
+  },
+  {
     "id": "mariachii-alpha-11-language-chooser-artwork-cache",
     "date": "2026-12-21",
     "tag": "Emulator",

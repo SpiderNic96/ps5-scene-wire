@@ -173,6 +173,7 @@ export const SOURCES = [
   { cat: T, repo: 'TrophiesHQ/trophieshq-ps5', name: 'TrophiesHQ', about: 'Background trophy watcher and native app for verified trophy tracking' },
   { cat: T, repo: 'CamdenDk/ps5-oled-protector', name: 'PS5 OLED Protector', about: 'OLED burn-in protection with smart standby and auto power-off' },
   { cat: T, repo: 'el3y/Lobbyjack', name: 'Lobbyjack', about: 'Online and LAN play without PSN via encrypted relay' },
+  { cat: T, repo: 'Fiqiri-Arifi/ps5-usb-vol-max', name: 'ps5-usb-vol-max', about: 'Fixes quiet USB headsets by raising mixer channels to 100%' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },
@@ -346,6 +347,7 @@ export const SOURCES = [
   { cat: R, repo: 'hitagila/MarathonRecomp-PS5', name: 'MarathonRecomp PS5', about: 'Sonic 06 recomp, 1440p 60fps, bring your own copy' },
   { cat: R, repo: 'OdobGames/roblox-ps5', name: 'Roblox PS5', about: 'Android client via Hydroid loader, bring your own APK' },
   { cat: R, repo: 'Fiqiri-Arifi/MHGURecomp-PS5', name: 'Monster Hunter Generations Ultimate', about: 'Switch recomp, 4K 120Hz, online multiplayer, bring your own dump' },
+  { cat: R, repo: 'nzrbits/zakuro-alola-ps5', name: 'Zakuro Alola (Pokémon Ultra Sun)', about: '3DS recomp, DualSense touchpad, R1 fast-forward, source only, bring your own dump' },
   { cat: R, repo: 'OdobGames/amongus-ps5', name: 'Among Us PS5', about: 'Android client via Hydroid loader, bring your own APK' },
   { cat: R, repo: 'thesmokesession-bit/smw-ps5', name: 'Super Mario World PS5', about: 'Native SMW port, 4K/60, 16:9 widescreen, bring your own ROM' },
   { cat: R, repo: 'savageforengland-hue/Chrono-Cross-PS5', name: 'Chrono Cross PS5', about: 'OpenCross engine, bring your own disc images' },

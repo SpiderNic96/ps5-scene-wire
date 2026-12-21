@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1399,6 +1399,12 @@
       "tested": [
         "13.60"
       ]
+    },
+    "Fiqiri-Arifi/ps5-usb-vol-max": {
+      "any": true,
+      "tested": [
+        "13.60"
+      ]
     }
   },
   "unstated": [
@@ -1539,6 +1545,7 @@
     "mshivam019/la-ps5",
     "nikay99/PS5MG",
     "notmaj0r/ProsperoMgr",
+    "nzrbits/zakuro-alola-ps5",
     "omerbicer/ps5-pkg-folderizer",
     "pastawithpesto/PS5-14.10-Jailbreak-Research",
     "pristmc-code/ps5-glibren-releases",
