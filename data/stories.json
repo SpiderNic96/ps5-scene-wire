@@ -1,5 +1,107 @@
 [
   {
+    "id": "mariachii-alpha-11-language-chooser-artwork-cache",
+    "date": "2026-12-21",
+    "tag": "Emulator",
+    "title": "Mariachii Alpha 1.1: language chooser, artwork cache clearing and 3D button display",
+    "summary": "Mariachii Alpha 1.1 (01.000.002) by Mihawk-99 adds a language chooser before Home connects, a Clear artwork cache option in Settings, and shows the actual cross, circle, square and triangle symbols on the 3D controller during testing and remapping.",
+    "body": [
+      "Mariachii Alpha 1.1 (01.000.002) by Mihawk-99 is the first update to the independent Switch 2 (NX2) emulator for PS5 and PS5 Pro. A new language chooser appears before Home connects — press L1/R1 to change the notice language, Cross to continue with your download settings, or Circle to keep Home offline for everyone. In Settings → Graphics & Display, a Clear artwork cache option wipes shared artwork (saves stay in place, Triangle confirms, Circle cancels). The 3D controller model now shows the actual ×, ○, □ and △ symbols during testing and remapping instead of generic markers. Unsupported add-on operations are now reported as such, and no purchases are reported.",
+      "Download PPSA99021.zip from the release page and copy the PPSA99021 folder to /data/homebrew/ on a PS5 already set up for homebrew. Keep /data/mariachii/ intact. Back up your saves before updating. The Alpha 1 source and credit materials were also corrected — the updated source restores 197 copyright notices, expands credits and supplies editable components and build instructions."
+    ],
+    "sources": [
+      {
+        "name": "Mariachii Alpha 1.1 release",
+        "url": "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.002"
+      }
+    ]
+  },
+  {
+    "id": "gta6-phone-mod-menu-v03-powers-stream-effects",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "GTA VI Phone Mod Menu v0.3: Powers hub, Stream Effects and 3D donor nametags",
+    "summary": "GTA VI Phone Mod Menu v0.3 by gabeparra adds a 13-category in-game Powers hub, local HTTP Stream Effects triggers with up to 87 actions, reload-safe 3D floating donor nametags, customizable HUD overlays and quiet Never Wanted clamping.",
+    "body": [
+      "GTA VI Phone Mod Menu v0.3 by gabeparra is a major expansion for the in-game phone mod menu. The new Powers (Beta) hub has 13 categories plus Emergency Stop: Self Powers, Vehicle Powers, Combat & Physics, World & Time, Chaos & Teleport, Models & Peds (animal swaps, pedestrian possession), Garage & Tuning (10 saved slots, chrome/gold/stock wraps, ride height, top speed boost), Camera & Visuals (night vision, overhead, orbit, free cam), Fun Guns (gravity, teleport, lightning, vehicle, paint), QoL & Squad, Props & Ramps (5 saved prop builds), Teleports & Maps (10 saved locations and space drop), and Modules & Alerts. Stream Effects adds local HTTP triggers on port 9137 with up to 87 bilingual EN/PT-BR actions including hurricane, meteor-traffic, vortex and water effects.",
+      "The release also adds reload-safe 3D floating donor nametags that display world-space sender tags even with the phone closed, customizable 2-line donor banners across seven screen placements, quiet Never Wanted clamping that avoids stacking duplicate popups, and UI-conflict standby that detects when another menu owns the UI callback. For GTA VI (PPSA38500) offline story mode on PS5 and PS5 Pro — send gta6-phone-menu.elf via any payload loader."
+    ],
+    "sources": [
+      {
+        "name": "GTA VI Phone Mod Menu v0.3 release",
+        "url": "https://github.com/gabeparra/gta6-phone-menu/releases/tag/v0.3"
+      }
+    ]
+  },
+  {
+    "id": "playden-v0140-beta7-poe2-duke-nukem-usb",
+    "date": "2026-12-21",
+    "tag": "PC & Linux",
+    "title": "Playden v0.14.0-beta.7: Path of Exile 2 areas, Duke Nukem Forever and more USB controllers",
+    "summary": "Playden v0.14.0-beta.7 ships runtime kit 0.48, which lets Path of Exile 2 load and play its areas, gets Duke Nukem Forever past its Steam check, keeps Xbox Live sign-ins and broadens USB controller support.",
+    "body": [
+      "Playden v0.14.0-beta.7 by leolobato ships runtime kit 0.48. Path of Exile 2 now loads and plays its areas. Duke Nukem Forever gets past its Steam check. Xbox Live sign-ins are preserved between sessions. DAVE THE DIVER starts with a Steam sign-in. USB controller support is broadened: radios and other controllers that describe themselves as a mouse but report as a gamepad (such as the DJI FPV Remote Controller 3), PlayStation 3 instruments in legacy mode (Stage Tour guitar and drum kit in LM mode), and wired Xbox 360 controllers and instruments all now reach games when USB controllers are enabled in Game settings.",
+      "To get the beta, turn on Settings → System → Beta updates and press Check now. Playden updates the app (about 61 MB) and the runtime kit to 0.48 (about 480 MB) — make sure the console has at least 8 GB free. Games set up with an older kit show \"Kit update available\" and update on Play. This release also includes a kstuff-ng build with Syscall User Dispatch for Denuvo games."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.14.0-beta.7 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.7"
+      }
+    ]
+  },
+  {
+    "id": "longshot-oberon-v401-lossless-scaling-33-lsfg4",
+    "date": "2026-12-21",
+    "tag": "Port",
+    "title": "Longshot Oberon v4.0.1: Lossless Scaling 3.3 support with LSFG 4",
+    "summary": "Longshot Oberon v4.0.1 by rimidalv333 adds support for Lossless Scaling 3.3 and its new LSFG 4 frame generation, fixes the debug menu inventory editor and speeds up memory compares on PS5.",
+    "body": [
+      "Longshot Oberon v4.0.1 by rimidalv333 adds support for Lossless Scaling 3.3. The new DLL runs LSFG 4, which handles fast camera turns better and uses about 30 MB instead of 50. Since Lossless Scaling 3.3 ships only Direct3D bytecode shaders, the title translates them on the console at startup from your own DLL. The 3.2.2 DLL keeps running LSFG 3.1 exactly as before, and you can force 3.1 on the 3.3 DLL with the RX_VK_LOSSLESS_VERSION=3 environment variable. The debug menu inventory editor is fixed — unlocking, relocking and changing amounts now show on the card immediately, and amounts move by as many steps as you press.",
+      "A performance improvement makes memcmp/bcmp compare 32 bytes at a time instead of one, which benefits the renderer. The old MihawkGen frame generation method and its leftovers are removed. kstuff and ShadowMount are still mandatory. Download longshot-oberon-4.0.1.zip and unzip it over your existing folder or copy your work/ folder and oot.nup into a fresh unzip, then rebuild with build.sh or build.cmd. The shader cache carries over."
+    ],
+    "sources": [
+      {
+        "name": "Longshot Oberon v4.0.1 release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v4.0.1"
+      }
+    ]
+  },
+  {
+    "id": "ghostcontrol-8bitdo-v08-rumble-stadia-fixes",
+    "date": "2026-12-21",
+    "tag": "Tool",
+    "title": "ghostcontrol-8bitdo v0.8: rumble, Google Stadia controller and latency improvements",
+    "summary": "ghostcontrol-8bitdo v0.8 by kh-mitya adds rumble/vibration forwarding for XInput, GIP Xbox, DualShock 4, Switch Pro and Stadia pads, experimental Google Stadia USB controller support, and lower input latency with multiple pads.",
+    "body": [
+      "ghostcontrol-8bitdo v0.8 by kh-mitya adds rumble. Vibration from PS4 games, emulators, ports and streaming clients that use the classic pad API now reaches the physical controller over XInput, wired Xbox (GIP), DualShock 4 clones, Switch Pro and Stadia pads. PS5-native games send haptics as audio so they do not rumble through a virtual pad. The mapping page gains an on/off switch, strength 0–200% per motor with live preview, and a Test rumble button. Sticks and triggers now show in Test buttons. An input rate (Hz) display appears for each controller, and a debug log toggle replaces the need for a separate test build. Google Stadia Controller over USB (18d1:9400) is experimental — button layout and rumble are taken from SDL and await real hardware testing.",
+      "Fixes include: a wired DualSense no longer pops the user picker on every press (v0.7 mistook it for a third-party pad), XInput pads no longer drop out with \"stream stalled\", and input latency is lower when several pads are connected because all controllers are now read in one shared wait. Install by adding the payload source URL in Payload Manager or manually uploading GC_v0.8_8bitdo.elf. Requires a jailbroken PS5 with a payload loader."
+    ],
+    "sources": [
+      {
+        "name": "ghostcontrol-8bitdo v0.8 release",
+        "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/tag/v0.8"
+      }
+    ]
+  },
+  {
+    "id": "prosperostore-v1000123-version-parsing-fix",
+    "date": "2026-12-21",
+    "tag": "Store",
+    "title": "ProsperoStore v1.000.123: accepts content versions without leading zero",
+    "summary": "ProsperoStore v1.000.123 by blackbearreloaded fixes version parsing so content versions written without the leading zero (e.g. 1.000.350) are accepted and compared correctly.",
+    "body": [
+      "ProsperoStore v1.000.123 by blackbearreloaded fixes version parsing for content versions written without the leading zero. Versions like 1.000.350 are now accepted and read as the same version as their two-digit form 01.000.350. This applies to catalog entries, installed apps’ param.json, receipts and the journal, and update checks compare both spellings correctly.",
+      "Update through ProsperoStore itself or by installing the new package from the release page. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ProsperoStore v1.000.123 release",
+        "url": "https://github.com/darkxex/ProsperoStore/releases/tag/v1.000.123"
+      }
+    ]
+  },
+  {
     "id": "maxpack-v160-stable-save-resign",
     "date": "2026-12-21",
     "tag": "Tool",
