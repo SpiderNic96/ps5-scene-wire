@@ -1,5 +1,77 @@
 [
   {
+    "id": "ps5upload-v13155-save-copy-ai-agents",
+    "date": "2026-12-23",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.55: save copy fix, AI agent safety prompts and reduced PS5 traffic",
+    "summary": "PS5 Upload v13.1.55 by phantomptr fixes save copies failing on the first try, blocks uninvited players during remote play, adds AI agent confirmation prompts before destructive actions, and reduces background traffic to the PS5.",
+    "body": [
+      "PS5 Upload v13.1.55 fixes a long-standing issue where copying a save to another PS5 would fail on the first attempt with \"fs_delete_path_not_allowed\" (#1101). The race condition between the PS5 refreshing its task list and a file deletion is now handled. Retrying an upload now correctly sends only the missing files instead of falsely reporting completion, and \"Play from another device\" no longer lets previous co-players join without being asked. Save restores now double-check for open games right before replacing the save, and mesh drive trash respects the full 30-day window even when a device clock is wrong.",
+      "For AI integrations, the engine now asks confirmation before destructive actions like deleting, restoring saves, stopping games, running commands or changing PS5 power state, and three new ready-made AI tasks cover install failures, library tidying and save backups. The app reduces PS5 traffic while the Games screen is open (polling stretches from one minute up to ten), moves to Tauri 2.13 and SQLite 3.55, and improves bug report logs. Tested on PS5 Pro (FW 13.60). Available for Windows, Mac, Linux, Android, iOS and as an on-console PS5/PS4 package."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.55 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.55"
+      }
+    ]
+  },
+  {
+    "id": "crate-v153-v160-faster-payload-updates",
+    "date": "2026-12-23",
+    "tag": "Store",
+    "title": "Crate v1.5.3–v1.6.0: payload updates within hours instead of days",
+    "summary": "Crate v1.5.3–v1.6.0 by Dang3rZone reads Haul releases directly and checks each payload's own GitHub repo on rebuild, bringing new payload versions to users within hours instead of waiting for catalog aggregation.",
+    "body": [
+      "Crate v1.5.3 adds direct reading of Haul's own list of releases, so a new Haul version shows up in Crate and in Payload Manager on the next daily run rather than waiting for the other catalogs to list it. This closes the gap where Haul updates could take days to appear.",
+      "Crate v1.6.0 extends this approach to all payloads with their own GitHub repos. On every rebuild, Crate now checks each repo's latest release directly, so a new version no longer waits for third-party catalogs. Rebuilds happen every 6 hours instead of once a day. If a release cannot be matched or has no checksum, Crate keeps the previous version rather than removing it."
+    ],
+    "sources": [
+      {
+        "name": "Crate v1.6.0 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v1.6.0"
+      },
+      {
+        "name": "Crate v1.5.3 release",
+        "url": "https://github.com/Dang3rZone/Crate/releases/tag/v1.5.3"
+      }
+    ]
+  },
+  {
+    "id": "sono-ps5-v018-standby-wake-bluetooth-fix",
+    "date": "2026-12-23",
+    "tag": "Tool",
+    "title": "Sono v0.1.8: automatic resume after PS5 standby and faster Bluetooth reconnect",
+    "summary": "Sono v0.1.8 by diyforfun fixes standby wake-resume so the app auto-runs when the PS5 wakes from rest mode, speeds up Bluetooth and web reconnection, and adds bilingual desktop notifications.",
+    "body": [
+      "Sono v0.1.8 fixes the standby wake-resume issue where Sono would not auto-run after the PS5 woke from rest mode. Pressing the power button to wake the console now automatically restores the web interface and Bluetooth connection without needing to return to the home screen to reload. Bluetooth device reconnection and web page restoration after wake are both faster, and an intermittent issue where external USB Bluetooth adapters failed to start after standby (requiring unplugging and re-plugging) is fixed.",
+      "The release also fixes an occasional \"bad request\" popup when opening web pages and resolves a USB error flood that could slow self-healing during adapter standby recovery. PS5 desktop notifications in the top-left corner now default to Chinese and follow the web interface's language toggle for Chinese/English, while logs remain in English. Volume notifications now display as \"Volume XX%\" and update instantly."
+    ],
+    "sources": [
+      {
+        "name": "Sono v0.1.8 release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v0.1.8"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10230-v10232-settle-delay-fix",
+    "date": "2026-12-23",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.230–v1.0.232: inter-payload settle delay for reliable auto-loading",
+    "summary": "MaxHEN v1.0.230–v1.0.232 by EzioRamesha continues the unified PS5 and PS4 build series and adds a 2-second inter-payload settle delay to the bootstrapper for more reliable auto-payload loading.",
+    "body": [
+      "MaxHEN v1.0.230 is the latest in the unified PS5 and PS4 release series, packaging both MaxHEN.elf for PS5 and MaxHEN-PS4.elf/.bin for PS4 in a single release with verified SHA-256 checksums and an updated Payload Manager JSON feed. Versions v1.0.192 through v1.0.230 are continued iterative builds in this unified format.",
+      "Version v1.0.231 adds a 2-second inter-payload settle delay during the auto-payload loading sequence in the bootstrapper. This prevents payloads from stepping on each other when multiple are queued for automatic loading on boot, improving reliability on consoles that chain several payloads. v1.0.232 updates the autostart scheduling test to match the new delay."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.230 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.230"
+      }
+    ]
+  },
+  {
     "id": "ps5-1423-kernel-rw-offsets-payloads",
     "date": "2026-12-22",
     "tag": "Exploit",
