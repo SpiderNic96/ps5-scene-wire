@@ -1,5 +1,132 @@
 [
   {
+    "id": "tmnt4-ps5-turtles-in-time-native-port",
+    "date": "2026-12-22",
+    "tag": "Port",
+    "title": "Turtles in Time PS5: Native SNES Port at 4K/60 with True 16:9 Widescreen",
+    "summary": "tmnt4-ps5 by thesmokesession-bit is a native PS5 port of Teenage Mutant Ninja Turtles IV: Turtles in Time — not an emulator, but a rewritten SNES core running at 3840×2160 at 60 fps with a widened playfield that extends the gameplay into 16:9.",
+    "body": [
+      "tmnt4-ps5 by thesmokesession-bit (the developer behind Super Mario World PS5) brings the classic SNES beat-em-up to jailbroken PS5 as a native port. The game runs at 3840×2160, 60 fps through a Vulkan presenter using RADV and VK_KHR_display. Unlike a simple stretch to widescreen, the port widens the playfield itself: player bounds, enemy spawns, the sprite builder and collision checks all use the extra columns, so enemies and objects interact across the full 16:9 frame. Title screens, cutscenes and scene cards stay at 4:3. Two geometry options are available: 340×224 (original SNES pixel shape) and 398×224 (square pixels, showing more background at the cost of slightly narrower sprites).",
+      "Version 1.1.1 fixes a camera-lock bug in stage 1 where a wave object could survive outside the camera lock area and stall progression. The port includes DualSense support and two-player co-op. No game code or ROM data is included — bring your own USA ROM and place it in the title folder. Tested on firmware 13.60 with kstuff and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "tmnt4-ps5 repository",
+        "url": "https://github.com/thesmokesession-bit/tmnt4-ps5"
+      },
+      {
+        "name": "Turtles in Time PS5 v1.1.1 release",
+        "url": "https://github.com/thesmokesession-bit/tmnt4-ps5/releases/tag/v1.1.1"
+      }
+    ]
+  },
+  {
+    "id": "othervisor-psvr2-without-psvr2",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "Othervisor: Play PS VR2 Games Without a PS VR2",
+    "summary": "Othervisor by bps2414 lets a jailbroken PS5 run PS VR2 games with a different VR headset such as a Quest 2 — no PS VR2 and no PC in the middle. The PS5 compresses each eye with its own video encoder and streams over Wi-Fi.",
+    "body": [
+      "Othervisor runs on a jailbroken PS5 and fakes a PS VR2 connection. Three substitute system libraries answer the game's VR calls while Othervisor compresses both eye frames with the PS5's hardware video encoder and sends them over Wi-Fi to an OpenXR app on the headset. Head tracking, hand tracking and button inputs go back to the game. A web page on the PS5 also streams the console's flat screen to a virtual big screen inside the headset.",
+      "Version 0.2.0 adds over-the-air updates: the PS5 checks for new versions and the headset gets its app from the PS5. This is experimental software — it has been tried on one console (firmware 13.60) and one headset (Quest 2) with two games. A one-time install from a PC is still required for the first setup. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "Othervisor repository",
+        "url": "https://github.com/bps2414/othervisor"
+      },
+      {
+        "name": "Othervisor v0.2.0 release",
+        "url": "https://github.com/bps2414/othervisor/releases/tag/v0.2.0"
+      }
+    ]
+  },
+  {
+    "id": "shadowmountplus-17beta13-fw-1400-1442",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "ShadowMountPlus 1.7beta13: Firmware 14.00–14.42 Support",
+    "summary": "ShadowMountPlus 1.7beta13 by drakmor adds support for PS5 firmware 14.00 through 14.42, extending the auto-mounter to the latest jailbreakable firmwares. Translation fixes for Spanish, Brazilian Portuguese and Polish are also included.",
+    "body": [
+      "ShadowMountPlus 1.7beta13 is a significant release for anyone on firmware 14.00 or newer. ShadowMountPlus is the tool most PS5 homebrew titles depend on to create home-screen tiles and mount game dumps, and this update brings official support for the 14.xx firmware range (14.00 through 14.42). Until now, SMP users on 14.xx firmwares had to rely on workarounds or older builds.",
+      "The release also fixes Spanish translation issues (contributed by aIA78), Brazilian Portuguese translation (by pristmc-code) and Polish translation (by m-stefanski). Update through the existing ShadowMountPlus update mechanism or download from the GitHub release page."
+    ],
+    "sources": [
+      {
+        "name": "ShadowMountPlus 1.7beta13 release",
+        "url": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta13"
+      }
+    ]
+  },
+  {
+    "id": "kraken-mount-v061-homebrew-poweroff-fix",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "Kraken Mount v0.6.1: Homebrew Power-Off Fix and MkPFS Image Support",
+    "summary": "Kraken Mount v0.6.1 by quer3q fixes a bug where closing a homebrew app that was running when Kraken Mount started could power off the console (CE-108262-9), adds MkPFS image support and bundles ampr-emu-ng 0.5.4.",
+    "body": [
+      "Kraken Mount v0.6.1 fixes a critical issue: if a homebrew app was already running when Kraken Mount started, closing that app could power off the entire console with error CE-108262-9 on firmware 12.00. The fix ensures Kraken Mount only adopts a writable /app0 that it mounted itself, not one the system assigns to a homebrew. The Install tab now refuses PS4 packages with malformed param.sfo ID fields that could also power off the console, and shows a clear message when the PS5 refuses an install with error 0x80B21104 (insufficient free space).",
+      "Images made with MkPFS-based tools (.ffpfs, .ffpfsc) are now readable, and damaged exFAT or UFS2 images with overlapping directories are refused instead of looping. The release bundles ampr-emu-ng 0.5.4 (up from 0.5.1). Update from the web UI or send kraken-mount.elf to elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Kraken Mount v0.6.1 release",
+        "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.6.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5recomphub-v044-wsl2-drive-selection",
+    "date": "2026-12-22",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.4.4: WSL2 Drive Selection, Smart Bug Routing and Case-Insensitive Dump Detection",
+    "summary": "PS5RecompHub v0.4.4 by Cloudiny lets Windows users choose a non-C: drive for the WSL2 engine before first install, routes bug reports to the correct port or hub repository, and fixes case-sensitive ExeFS/RomFS detection on Linux.",
+    "body": [
+      "PS5RecompHub v0.4.4 adds pre-install WSL2 drive selection on Windows: users can pick a non-C: SSD or NVMe drive for the PS5RecompHub-v2 WSL2 engine before the initial import runs, so the C: drive is never filled on fresh setups. A Change Drive button now appears beside the Engine disk bar in every port workspace, and in the top-bar Kit pill for quick access. Relocating an existing ext4.vhdx disk to another drive continues to work at any time.",
+      "The Saves & Logs tab gains a Report Destination selector that routes game or port bugs to each port author's repository and hub bugs to Cloudiny's own repo, with automatic Codeberg fallback for community ports. On Linux and WSL2, ExeFS and RomFS folders are now detected regardless of capitalisation, fixing builds that failed with code 2 when NxDumpTool or Ryujinx produced mixed-case folder names. Nested and update overlay directories are also scanned automatically."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.4.4 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.4.4"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10242-v10244-unified-builds",
+    "date": "2026-12-22",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.242–v1.0.244: continued unified PS5 and PS4 builds",
+    "summary": "MaxHEN v1.0.242 through v1.0.244 by EzioRamesha are three more unified PS5 and PS4 builds with updated binaries and verified checksums, continuing the rapid iteration cycle.",
+    "body": [
+      "MaxHEN v1.0.242, v1.0.243 and v1.0.244 by EzioRamesha continue the project's fast-paced unified build series. Each version packages updated MaxHEN.elf for PS5 and MaxHEN-PS4.elf/.bin for PS4 with fresh SHA-256 checksums and an updated Payload Manager JSON feed. No detailed user-facing changelog is provided beyond the commit identifiers.",
+      "MaxHEN is a homebrew enabler with archive support (RAR, 7Z, ZIP, TAR), a 1-click auto-updater, a WebUI Studio, a built-in browser and an FPKG builder. It is available as a unified PS5 and PS4 release from the GitHub repository."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.244 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.244"
+      }
+    ]
+  },
+  {
+    "id": "smw-ps5-v151-new-homescreen-tile",
+    "date": "2026-12-22",
+    "tag": "Port",
+    "title": "Super Mario World PS5 v1.5.1: New Home-Screen Tile Artwork",
+    "summary": "Super Mario World PS5 v1.5.1 by thesmokesession-bit updates the PS5 home-screen tile with new SMW FOR PS5 artwork. No gameplay, input, save or updater changes.",
+    "body": [
+      "Super Mario World PS5 v1.5.1 is a cosmetic update that replaces the PS5 home-screen tile with new SMW FOR PS5 artwork — a new 512×512 RGB PNG icon included in the title build, the release ZIP and the signed auto-update. After updating, re-register the title to refresh the cached home-screen icon (saves and settings are preserved).",
+      "Existing v1.5.0 installs receive v1.5.1 through the signed automatic updater. Versions 1.2.0 through 1.4.0 still require a one-time manual install. The .zip.ed25519 signature format is used; no .zip.sig asset is published, so older 1.2.0 clients continue to stop safely."
+    ],
+    "sources": [
+      {
+        "name": "Super Mario World PS5 v1.5.1 release",
+        "url": "https://github.com/thesmokesession-bit/smw-ps5/releases/tag/v1.5.1"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v13155-save-copy-ai-agents",
     "date": "2026-12-23",
     "tag": "Tool",

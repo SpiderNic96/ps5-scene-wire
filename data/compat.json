@@ -163,7 +163,7 @@
       "needs": [
         "kstuff-lite 1.07+"
       ],
-      "note": "Supports any jailbroken firmware running kstuff-lite 1.07 or newer, including 2.00."
+      "note": "Supports any jailbroken firmware running kstuff-lite 1.07 or newer. As of 1.7beta13, explicitly supports firmware 14.00 to 14.42."
     },
     "Phoenixx1202/LegacyJB": {
       "range": [
@@ -181,7 +181,7 @@
     "drakmor/nanoDNS": {
       "range": [
         "1.00",
-        "13.60"
+        "14.23"
       ]
     },
     "lvndry/ps5-firmware-pin": {
@@ -1417,6 +1417,22 @@
         "elfldr"
       ],
       "note": "Hard-coded 14.23 kernel offsets; requires an existing 14.23 ELF loader chain."
+    },
+    "thesmokesession-bit/tmnt4-ps5": {
+      "tested": [
+        "13.60"
+      ],
+      "needs": [
+        "kstuff",
+        "ShadowMountPlus"
+      ],
+      "note": "Native SNES port, bring your own ROM."
+    },
+    "bps2414/othervisor": {
+      "tested": [
+        "13.60"
+      ],
+      "note": "Experimental. Tested with one console and one Quest 2."
     }
   },
   "unstated": [

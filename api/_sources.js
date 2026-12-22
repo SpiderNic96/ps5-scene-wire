@@ -71,6 +71,7 @@ export const SOURCES = [
   { cat: T, repo: 'theghostonline1/Ghost-Launcher', name: 'Ghost Launcher', about: 'Installer for theghostonline apps' },
   { cat: T, repo: 'theghostonline1/AstroBotVR2', name: 'AstroBotVR2', about: 'Astro Bot Rescue Mission on PS VR2' },
   { cat: T, repo: 'bps2414/lineup', name: 'Lineup', about: 'Reorder the home screen game row' },
+  { cat: T, repo: 'bps2414/othervisor', name: 'Othervisor', about: 'Play PS VR2 games with any VR headset, no PS VR2 needed' },
   { cat: T, repo: 'cobanov/PS5LM', name: 'PS5LM', about: 'llama.cpp language models on PS5' },
   { cat: T, repo: 'nikay99/PS5MG', name: 'PS5MG', about: 'TRELLIS.2 3D mesh generation on PS5' },
   { cat: T, repo: 'knutwurst/ps5-patchdl', name: 'PatchDL', about: 'Download official game updates' },
@@ -351,6 +352,7 @@ export const SOURCES = [
   { cat: R, repo: 'nzrbits/zakuro-alola-ps5', name: 'Zakuro Alola (Pokémon Ultra Sun)', about: '3DS recomp, DualSense touchpad, R1 fast-forward, source only, bring your own dump' },
   { cat: R, repo: 'OdobGames/amongus-ps5', name: 'Among Us PS5', about: 'Android client via Hydroid loader, bring your own APK' },
   { cat: R, repo: 'thesmokesession-bit/smw-ps5', name: 'Super Mario World PS5', about: 'Native SMW port, 4K/60, 16:9 widescreen, bring your own ROM' },
+  { cat: R, repo: 'thesmokesession-bit/tmnt4-ps5', name: 'Turtles in Time PS5', about: 'Native TMNT IV port, 4K/60, true 16:9 widescreen' },
   { cat: R, repo: 'savageforengland-hue/Chrono-Cross-PS5', name: 'Chrono Cross PS5', about: 'OpenCross engine, bring your own disc images' },
 
   // Utilities
