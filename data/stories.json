@@ -1,5 +1,85 @@
 [
   {
+    "id": "maxhen-v10189-v10191-fileden-browser-fpkg-builder",
+    "date": "2026-12-22",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.189–v1.0.191: FileDen file manager, built-in browser and FPKG builder",
+    "summary": "MaxHEN v1.0.189–v1.0.191 by EzioRamesha integrates FileDen file manager features into the WebUI, adds a fullscreen built-in PS5 web browser, and introduces a streaming FPKG builder with a direct PKG CLI.",
+    "body": [
+      "MaxHEN v1.0.189 integrates FileDen file manager features into the WebUI, letting users browse, copy and manage files on the PS5 directly from the MaxHEN interface. v1.0.190 adds a built-in PS5 web browser with fullscreen support across the daemon, WebUI and ShellUI, giving jailbroken consoles a native browsing experience without leaving MaxHEN. v1.0.191 rounds out the trio with a streaming PS5 FPKG builder and a direct PKG CLI tool, enabling on-console package creation.",
+      "MaxHEN is a homebrew enabler with archive support (RAR, 7Z, ZIP, TAR), a 1-click auto-updater and a WebUI Studio. Download MaxHEN.elf for PS5 or MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4 from the release page. Requires a jailbroken console."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.191 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.191"
+      },
+      {
+        "name": "MaxHEN v1.0.189 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.189"
+      }
+    ]
+  },
+  {
+    "id": "ps5recomphub-v042-obsidian-theme-ffpkg-badges",
+    "date": "2026-12-22",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.4.2: Obsidian Cosmic Lounge theme, install format badges and fPKG guards",
+    "summary": "PS5RecompHub v0.4.2 by Cloudiny adds an Obsidian Cosmic Lounge ambient soundtrack with semantic micro-SFX, PS5 install format badges (Loose/fPKG/both), and smart fPKG Fast Update guards.",
+    "body": [
+      "PS5RecompHub v0.4.2 introduces the Obsidian Cosmic Lounge console identity. A seamless 32-second ambient soundtrack is synthesized and cached locally with zero download weight, pausing automatically on minimize or YouTube playback. Users can override it with a custom track. Full semantic micro-SFX at 48 kHz provides subtle glass-like sound feedback across the entire app — carousel rotation, workspace tabs, popups, build/deploy actions and navigation — with a top-bar mute toggle that persists across sessions.",
+      "New PS5 install format badges detect whether each game on the console is installed as Loose Files, fPKG, or both, displaying a compact pill on Home cards and full details in the Workspace bar. When a game is installed as fPKG, the Fast Update button is disabled with a banner explaining that a Full Rebuild is required. Release Soon (WIP) ports now show a styled modal instead of opening an unbuildable workspace. Available for Windows."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.4.2 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.4.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13153-v13154-background-play-fix",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.53–v13.1.54: background tab play fix and engine log improvements",
+    "summary": "PS5 Upload v13.1.53 by phantomptr fixes play in a background tab restarting its picture every few seconds and adds timestamped engine logs for better bug reports.",
+    "body": [
+      "PS5 Upload v13.1.53 fixes a regression from v13.1.52 where playing in a background tab or app would restart its picture every few seconds. The check added in v13.1.52 for a frozen picture was treating a hidden page as a frozen one, which could also cut the sound. Engine log lines now carry the time they happened rather than the time the window returned to the foreground, making Bug Report logs more reliable for diagnosing issues.",
+      "PS5 Upload is available for Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (x64 AppImage, deb, rpm and ARM), Android, iOS (unsigned IPA via AltStore or Sideloadly), and as an on-console PS5 or PS4 package. v13.1.54 follows with minor fixes."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.53 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.53"
+      },
+      {
+        "name": "PS5 Upload v13.1.54 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.54"
+      }
+    ]
+  },
+  {
+    "id": "ps5-backport-gui-v036-test8-test9-pssr-defaults",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "PS5 Backport GUI 0.3.6-test8/test9: capture hang fix and PS5 Pro features on by default",
+    "summary": "PS5 Backport GUI 0.3.6-test8 fixes a capture hang in the Console Logs tab, and test9 turns PSSR and all PS5 Pro features on by default in every Pro build.",
+    "body": [
+      "PS5 Backport GUI 0.3.6-test8 by kerrdec97 fixes a hang in the Console Logs capture tab. Every thread of the game is now read, not only the ones the program knew by name. Some consoles (seen on firmware 4.50) refused to pause a game's threads one by one, and this is now handled. Build output is identical to test7 — no rebuild is needed.",
+      "Test9 builds on test8 by turning PSSR and every other PS5 Pro feature on by default in all PS5 Pro console builds. This changes the Pro packages of GTA VI, Phantom Blade Zero and Call of Duty 01.113.000. Base PS5 builds and all other games are unaffected. These are testing builds — PS5 Pro owners on firmware 9.00 or later are asked to report their results with their game, firmware, console model and computer platform."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Backport GUI 0.3.6-test9 release",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test9"
+      },
+      {
+        "name": "PS5 Backport GUI 0.3.6-test8 release",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test8"
+      }
+    ]
+  },
+  {
     "id": "ps5-suite-v820-trophy-fixes-kstuff-ng-compat",
     "date": "2026-12-22",
     "tag": "Tool",
