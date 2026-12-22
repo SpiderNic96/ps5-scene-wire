@@ -1,5 +1,56 @@
 [
   {
+    "id": "ps5-suite-v820-trophy-fixes-kstuff-ng-compat",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "PS5-Suite v8.2.0: trophy phantom-unlock fix, kstuff-ng compatibility and SDK v0.50",
+    "summary": "PS5-Suite v8.2.0 fixes phantom trophy unlocks (Ghost of Yōtei DLC), stops killing other payloads on startup, raises the trophy set limit to 128, and rebuilds the payload with SDK v0.50 for firmware 14.20/14.22.",
+    "body": [
+      "PS5-Suite v8.2.0 by manos555555 fixes a trophy phantom-unlock bug where trophies showed as earned without a valid timestamp — the parser now requires the state row's earned flag instead of relying on a mask bit alone. Multi-trophy unlocks are throttled with 600 ms pauses and extra NP callback pumps so the daemon processes each award fully. This resolves the Ghost of Yōtei DLC issue. Trophy refresh flicker is eliminated by stopping the poll loop as soon as the target trophy flips, and the trophy set limit is raised from 64 to 128 with a 48 MB response buffer. Trophy discovery now merges NPWR IDs from both the conf directory and npbind.dat, surfacing games that were previously invisible.",
+      "The kstuff-ng compatibility fix is critical: kill_stale_instances() was matching all processes named payload*, which killed kstuff-ng, ftpsrv, nanodns, shadowmount and other ELF-loaded payloads on startup. It now reads /data/ps5_suite.pid and targets only its own previous instance. The web UI gains Remove Tile and Re-add Tile buttons for the PSUI00001 home screen shortcut. The payload is rebuilt against ps5-payload-sdk v0.50, which adds kernel offsets for firmware 14.20 and 14.22. Send ps5_suite_server.elf to your ELF loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "PS5-Suite v8.2.0 release",
+        "url": "https://github.com/manos555555/PS5-Suite/releases/tag/v8.2.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-backport-gui-v036-test7-pro-console-fixes",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "PS5 Backport GUI 0.3.6-test7: four PS5 Pro console build fixes",
+    "summary": "PS5 Backport GUI 0.3.6-test7 fixes four PS5 Pro console build issues found by reviewing 72 test builds, including AC Black Flag, Gran Turismo 7 Pro mode and Silent Hill Townfall.",
+    "body": [
+      "PS5 Backport GUI 0.3.6-test7 by kerrdec97 fixes four PS5 Pro console build issues found by reading 72 PS5 Pro test builds file by file. Assassin's Creed Black Flag is no longer refused — its PSSR library lists the \"is this a PS5 Pro\" question but answers it internally, and the check now reads the answer instead of flagging the question. Games that were still told \"base mode\" are now told Pro mode: some games query the console's operation mode, and backports below firmware 11.00 previously answered \"base.\" Gran Turismo 7 uses exactly this answer to decide it is on a Pro.",
+      "Silent Hill Townfall and packages with the same PSSR library that have no PSSR version of their own no longer stop early — the step previously found nothing to change in the PSSR library and ended, skipping the game's own Pro checks. Dying Light The Beast is no longer refused because its PSSR model file is already in the package and is now detected and used. Base PS5 builds are unchanged from test6. This is a testing build — PS5 Pro owners on firmware 9.00 or later are asked to report their results."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Backport GUI 0.3.6-test7 release",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test7"
+      }
+    ]
+  },
+  {
+    "id": "cardboard-engine-opengl-game-engine-ps5",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "Cardboard Engine: from-scratch OpenGL game engine for PS5 homebrew",
+    "summary": "Cardboard Engine by daruukgames is a small C11 OpenGL game engine that runs on Linux for development and targets PS5 homebrew through the PS5 OpenGL 4.6 SDK, with a forward renderer, ray tracer and volumetric clouds.",
+    "body": [
+      "Cardboard Engine by daruukgames is a from-scratch game engine written in C11 that runs on Linux with GLFW/OpenGL 4.6 for development and targets PlayStation 5 homebrew through the PS5 OpenGL 4.6 SDK with EGL fullscreen and ScePad controller input. The included demo renders a cardboard-box diorama with kraft-paper textures, a forward lit renderer, an optional in-house ray tracer with RDNA2 compute kernels, real-time directional shadow mapping, raymarched volumetric clouds, one-bounce global illumination, FXAA post-processing, a CPU particle system and a bitmap-font HUD.",
+      "The engine provides a full scene system with entity/component transforms, parent/child hierarchy, mesh renderers, point lights and per-entity shadow-caster flags, plus a math library covering vectors, matrices, quaternions, cameras, frustum culling, ray tests, splines, springs and noise functions. It supports both keyboard/mouse and DualSense controllers through a unified input model. The project is open source on GitHub."
+    ],
+    "sources": [
+      {
+        "name": "Cardboard Engine on GitHub",
+        "url": "https://github.com/daruukgames/cardboard-engine"
+      }
+    ]
+  },
+  {
     "id": "mariachii-01000003-adaptive-frame-gen-language",
     "date": "2026-12-22",
     "tag": "Emulator",
