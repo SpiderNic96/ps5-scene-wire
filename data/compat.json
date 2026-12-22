@@ -1405,6 +1405,18 @@
       "tested": [
         "13.60"
       ]
+    },
+    "Blitzedzz-3/ps5-14.23-kernel-rw": {
+      "only": [
+        "14.23"
+      ],
+      "tested": [
+        "14.23"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Hard-coded 14.23 kernel offsets; requires an existing 14.23 ELF loader chain."
     }
   },
   "unstated": [

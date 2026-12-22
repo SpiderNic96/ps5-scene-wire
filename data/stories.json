@@ -1,5 +1,56 @@
 [
   {
+    "id": "ps5-1423-kernel-rw-offsets-payloads",
+    "date": "2026-12-22",
+    "tag": "Exploit",
+    "title": "ps5-14.23-kernel-rw: verified kernel offsets and R/W payloads for firmware 14.23",
+    "summary": "Blitzedzz-3 publishes live-verified kernel offsets and two SDK payloads — kdump.elf for streaming a kernel dump and krw.elf for kernel read/write — targeting PS5 firmware 14.23.",
+    "body": [
+      "ps5-14.23-kernel-rw by Blitzedzz-3 provides live-verified kernel offsets for PS5 firmware 14.23 (r230729), including security_flags, allproc, rootvnode, pidhashtbl and the full sysent table. The repo ships two SDK payloads: kdump.elf streams kernel .rodata, .data and .bss segments to a host PC over TCP port 9999 (51.9 MB verified with zero failed chunks), while krw.elf exposes kernel read/write, process and ucred helpers plus a selftest check over TCP port 9998. GPU DMA write to the protected LOAD2 flags page has been verified, enabling Debug Settings on console.",
+      "The payloads are designed to plug into an existing 14.23 in-process ELF loader chain such as the one in the V14.00-v14.23-Research repository. No raw kernel dump is included — only derived offsets, hashes and tooling. Requires a jailbroken PS5 on firmware 14.23."
+    ],
+    "sources": [
+      {
+        "name": "ps5-14.23-kernel-rw repository",
+        "url": "https://github.com/Blitzedzz-3/ps5-14.23-kernel-rw"
+      }
+    ]
+  },
+  {
+    "id": "ps5recomphub-v043-codeberg-fallback-community-ports",
+    "date": "2026-12-22",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.4.3: Codeberg fallback mirror and community ports catalog",
+    "summary": "PS5RecompHub v0.4.3 by Cloudiny adds automatic Codeberg fallback when GitHub is unreachable, a community ports catalog with third-party safety notices, and an in-app \"What's New\" changelog popup.",
+    "body": [
+      "PS5RecompHub v0.4.3 introduces seamless GitHub-to-Codeberg failover. If GitHub goes down, the app automatically falls back to the official Codeberg mirror for the port catalog, update checks, AppImage downloads and Hub self-updates, with full SHA-256 verification. An amber pill in the header and workspace footer shows when fallback mode is active. A new community ports catalog lets users browse third-party ports alongside official Cloudiny ports using top-bar filters (All / Official / Community), with clear origin attribution on every card and a one-time safety disclaimer for community ports.",
+      "New Hub releases now show a styled in-app changelog modal before updating. Minimalist green status pills replace the old header indicators, keeping runtime, IP and SSD details accessible on hover. Available for Windows and Linux — existing users on v0.2.x–v0.4.2 can update with a ~487 KB patch (Windows) or ~1.4 MB AppImage (Linux)."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.4.3 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.4.3"
+      }
+    ]
+  },
+  {
+    "id": "floridaperf-v110-ingame-menu-crash-guard",
+    "date": "2026-12-22",
+    "tag": "Tool",
+    "title": "FloridaPerf v1.1.0: in-game settings menu and crash guard",
+    "summary": "FloridaPerf v1.1.0 by cicalooo adds a glass-card in-game menu for changing settings without leaving GTA VI, recognises all three title IDs, and adds a crash guard that skips the payload after a loading crash.",
+    "body": [
+      "FloridaPerf v1.1.0 introduces an in-game settings menu rendered as a small glass card in the stats overlay style. The menu appears at the right-centre of the screen with a compact layout: one header line showing the page and live FPS, row-level help at the bottom, and no large titles or icons. All three GTA VI title IDs are now recognised (previously only one worked), and Mode OFF correctly gives 30 FPS instead of the wrong 40. Graphics switches set manually in /data now persist when other menu options are changed.",
+      "A new crash guard detects if GTA VI crashes during frame generation loading and makes the next launch skip FloridaPerf once, preventing crash loops. Event log writes have been moved to a background thread to reduce work on the game's main thread. The FSR3 dark-box-under-car issue in generated frames remains — the developer recommends MOTION mode for now. Ships as floridaperf.elf (resident autoboot) and floridaperf-oneshot.elf (manual single-session). Restart the game after updating."
+    ],
+    "sources": [
+      {
+        "name": "FloridaPerf v1.1.0 release",
+        "url": "https://github.com/cicalooo/FloridaPerf/releases/tag/v1.1.0"
+      }
+    ]
+  },
+  {
     "id": "maxhen-v10189-v10191-fileden-browser-fpkg-builder",
     "date": "2026-12-22",
     "tag": "Loader",

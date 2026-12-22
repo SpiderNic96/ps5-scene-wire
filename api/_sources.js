@@ -39,6 +39,7 @@ export const SOURCES = [
   { cat: J, repo: 'pastawithpesto/PS5-14.10-Jailbreak-Research', name: 'PS5 14.10 Jailbreak Research', about: 'WebKit exploit research for firmware 14.10' },
   { cat: J, repo: 'logicalpeyote777/ps5-14.00-jailbreak-research', name: 'PS5 14.00 Jailbreak Research', about: 'Open research toward 14.00 jailbreak via User Guide browser' },
   { cat: J, repo: 'devopscodepro/ps5-jailbreak-14.00-research', name: 'PS5 14.00 Research (devopscodepro)', about: 'Independent 14.00 research with kernel KASLR leak' },
+  { cat: J, repo: 'Blitzedzz-3/ps5-14.23-kernel-rw', name: 'ps5-14.23-kernel-rw', about: 'Verified 14.23 kernel offsets, dump and R/W payloads' },
   { cat: J, repo: 'B4ckd0orl/PADRINO-FPKG', name: 'PADRINO FPKG', about: 'All-in-one HEN with fPKG installer, cheats and toolbox' },
   { cat: J, repo: 'EzioRamesha/MaxHEN', name: 'MaxHEN', about: 'Unified PS5 and PS4 HEN with WebUI Studio' },
 
