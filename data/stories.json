@@ -1,5 +1,128 @@
 [
   {
+    "id": "shadowmountplus-17beta14-install-all-pkgs-sorting",
+    "date": "2026-12-24",
+    "tag": "Tool",
+    "title": "ShadowMountPlus 1.7beta14: Install All PKGs with automatic order and library sorting",
+    "summary": "ShadowMountPlus 1.7beta14 by drakmor adds an Install All PKGs feature for local, USB and SMB folders that installs in the correct base-then-update-then-DLC sequence, alphabetical library sorting, and direct installation of local patches and DLC.",
+    "body": [
+      "ShadowMountPlus 1.7beta14 introduces Install All PKGs for local, USB and SMB folders, automatically determining the correct installation order: base games first, then updates, then DLC. Local patches and DLC can now be installed directly without intermediate steps. The library gains alphabetical sorting, making it easier to find games in large collections. Under the hood, stack usage has been reduced and stability with large libraries is improved.",
+      "Several bugs are addressed: background scanning no longer conflicts with application launches and game switching, backport retries and FakeLib merging are fixed, game transfers now check free space and update manual.lst automatically, ShellCore startup reliability is improved with better error diagnostics, and PS5 controller navigation issues are resolved. Update through the existing ShadowMountPlus update mechanism or download from the GitHub release page."
+    ],
+    "sources": [
+      {
+        "name": "ShadowMountPlus 1.7beta14 release",
+        "url": "https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta14"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13157-safer-payload-loading",
+    "date": "2026-12-24",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.57: safer payload loading and less automatic PS5 activity",
+    "summary": "PS5 Upload v13.1.57 by phantomptr stops sending payloads through Payload Manager automatically, no longer replaces elfldr on helper starts, and reduces automatic activity on the PS5 to prevent unexpected shutdowns.",
+    "body": [
+      "PS5 Upload v13.1.57 makes significant changes to how the app interacts with the PS5. The app no longer starts its own copy of the payload loader through Payload Manager when the PS5's loader is closed, after one PS5 Pro shut down unexpectedly during this process. It also stops replacing elfldr with its own build after every helper start. The auto-loader now waits until the PS5 has finished loading its own payloads, and automatic bring-up follows the same limits as other automatic sends to prevent repeated restart loops.",
+      "Other improvements include the ability to rename backport update packages on the PS5, automatic port cleanup when hosting a Play Together room unexpectedly ends, and the removal of automatic helper sends while a game or app is open on the PS5. Available for Windows, Mac, Linux, Android, iOS and as a PS5/PS4 on-console app."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.57 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.57"
+      }
+    ]
+  },
+  {
+    "id": "ps5-medic-v070-backup-restore-174-rules",
+    "date": "2026-12-24",
+    "tag": "Tool",
+    "title": "PS5 Medic v0.7.0: 174 rules, new tool detection and rule update notices",
+    "summary": "PS5 Medic v0.7.0 by strongt1me adds 174 diagnostic rules with detection for ghost tiles, tool conflicts and six more homebrew enablers, a new-rules notification system, and a 72,225-title lookup for naming leftover files.",
+    "body": [
+      "PS5 Medic v0.7.0 expands to 174 rules (revision 2026.11.84). New checks detect ghost tiles whose image or folder is missing, leftovers from update installations, conflicts between tools (CheatRunner, Web File Manager/zftpd, Payload Updater), failed data moves from AniketosHEN, and unclean UniMount shutdowns. Six more homebrew enablers are now recognised: UniMount, OnionHEN, AniketosHEN, BBHEN, nexHEN and HyperHEN. A tool that is merely running is no longer flagged as a finding.",
+      "The app now checks for newer rules at startup and shows a notice on the start screen, with nothing installed without user action. False alarms around Kraken Mount alongside ShadowMount+ when PS5 Cooling Center is running, Home Hider without real changes, and CE-116960-3 when Sony servers are blocked are all eliminated. Leftover files now show the game's name from a bundled list of 72,225 titles. The error code database grows to 152 entries. Built with ps5-payload-sdk 0.52 (prerelease). Install by copying PS5MEDIC to /data/homebrew over FTP or send the launcher ELF. ShadowMount+ is required."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Medic v0.7.0 release",
+        "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/tag/v0.7.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-cleanup-v19-backup-restore-trophy-management",
+    "date": "2026-12-24",
+    "tag": "Tool",
+    "title": "PS5 Cleanup v1.9: Backup and Restore, PS4 trophy management and ten languages",
+    "summary": "PS5 Cleanup v1.9 by xXBneutzerNameXx is the biggest update yet, adding full Backup and Restore for saves, trophies, screenshots, videos, apps and homebrew, the ability to delete and restore individual PS4 game trophies, and four new languages.",
+    "body": [
+      "PS5 Cleanup v1.9 introduces Backup and Restore: press the touchpad on almost any screen to back up saves, trophies, pictures, videos, apps and homebrew to a USB drive or M.2 SSD, then restore exactly what you choose — even after a full cleanup. PS5 Cleanup re-registers saves, captures and PS4 trophies with Sony so the console recognises them again. Individual PS4 game trophies can now be deleted and restored, with PS5 Cleanup properly updating the trophy totals so the overview keeps loading.",
+      "Four new languages bring the total to ten. Collection folders are split up for easier navigation, and more leftover files are now attributed to their originating program. On firmware 14.00–14.22 the app starts but currently only looks and backs up — deleting, restoring and uninstalling will follow in an update once tested. Firmware 14.23 and newer is not yet supported. Available as a standalone ELF, a zip with multilingual guides, or as an app with its own tile under Media."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Cleanup v1.9 release",
+        "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/tag/v1.9"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10256-v10257-unified-builds",
+    "date": "2026-12-24",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.256–v1.0.257: continued unified PS5 and PS4 builds",
+    "summary": "MaxHEN v1.0.256 and v1.0.257 by EzioRamesha continue the unified PS5 and PS4 build series with updated binaries and verified checksums.",
+    "body": [
+      "MaxHEN v1.0.256 and v1.0.257 by EzioRamesha are two more unified PS5 and PS4 builds in the ongoing rapid iteration series. Each version packages updated MaxHEN.elf for PS5 and MaxHEN-PS4.elf/.bin for PS4 with fresh SHA-256 checksums and an updated Payload Manager JSON feed. No detailed user-facing changelog is provided beyond the commit identifiers.",
+      "MaxHEN is a homebrew enabler with archive support (RAR, 7Z, ZIP, TAR), a 1-click auto-updater, a WebUI Studio, a built-in browser and an FPKG builder. It is available as a unified PS5 and PS4 release from the GitHub repository. Requires a jailbroken console."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.257 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.257"
+      },
+      {
+        "name": "MaxHEN v1.0.256 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.256"
+      }
+    ]
+  },
+  {
+    "id": "ps5-backport-gui-036-test11-save-fixes-pkg",
+    "date": "2026-12-24",
+    "tag": "Tool",
+    "title": "PS5 Backport GUI 0.3.6-test11: save fixes for Unity games and .pkg reading",
+    "summary": "PS5 Backport GUI 0.3.6-test11 by kerrdec97 fixes saves for Unity games where Sony's save code was embedded in the main game file, corrects Baldur's Gate 3 saves, and adds reading of game packages (.pkg) through Sony's Publishing Tools.",
+    "body": [
+      "PS5 Backport GUI 0.3.6-test11 fixes a save issue affecting some Unity games. These games carry Sony's save code inside the main game file rather than a separate one, so the save fix was not finding or patching it. The program now searches both locations. Baldur's Gate 3 had a different problem: it requests a save mode that older firmware does not accept, which is now handled. Nickelodeon Extreme Tennis Next! is confirmed working; several other games (Planet of Lana, Baldur's Gate 3, REYNATIS, Ufouria 2 and others) are awaiting community testing.",
+      "Game packages (.pkg) can now be read using Sony's Publishing Tools for PS5, which must be supplied separately. fpkg-cli still works as an alternative for unencrypted packages. The optional update package that installs over the game now holds every file of the backport. This is a testing build — please report results with your game, firmware, console model and computer platform. Available for Windows, Linux and Mac."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Backport GUI 0.3.6-test11 release",
+        "url": "https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test11"
+      }
+    ]
+  },
+  {
+    "id": "ps5-playtime-tracker-v161-session-reliability",
+    "date": "2026-12-24",
+    "tag": "Tool",
+    "title": "PS5 Playtime Tracker v1.6.1: play session reliability fixes",
+    "summary": "PS5 Playtime Tracker v1.6.1 by gowithme-club fixes play sessions that sometimes never reached the profile and sessions lost when the console froze or lost power mid-game.",
+    "body": [
+      "PS5 Playtime Tracker v1.6.1 addresses two reliability issues: play sessions that occasionally failed to reach the user's profile are now delivered consistently, and sessions that were lost when the console froze or lost power during gameplay are now recovered.",
+      "To update, load the new ELF file; the console stays linked to the existing profile. The PS5 Playtime Tracker runs as a payload on a jailbroken PS5 and tracks hours played per game on a web profile."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Playtime Tracker v1.6.1 release",
+        "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/tag/v1.6.1"
+      }
+    ]
+  },
+  {
     "id": "ps5-nano-store-on-console-homebrew-shortcuts",
     "date": "2026-12-23",
     "tag": "Store",
