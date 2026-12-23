@@ -1,5 +1,90 @@
 [
   {
+    "id": "sono-ps5-v019-ldac-lhdc-equalizer",
+    "date": "2026-12-23",
+    "tag": "Tool",
+    "title": "Sono v0.1.9: LDAC and LHDC v5 high-quality Bluetooth codecs, 5-band equalizer",
+    "summary": "Sono v0.1.9 by diyforfun adds Sony LDAC and LHDC v5 high-quality Bluetooth audio codecs at up to 990 kbps, a codec selection menu, a 5-band equalizer with night mode, and a redesigned WebUI audio section.",
+    "body": [
+      "Sono v0.1.9 adds Sony LDAC support (48 kHz stereo, up to 990 kbps with adaptive bitrate) and LHDC v5 support (48 kHz stereo, adaptive bitrate). A new codec selection menu lets users choose between Auto, SBC, LDAC and LHDC v5. Auto mode prioritises the highest quality codec available, the app scans all audio receiver endpoints, and headphones that initiate a connection are now recognised for LDAC/LHDC with saved codec preferences preserved across restarts.",
+      "A 5-band equalizer and night mode have been added, with settings that persist through reboots. The WebUI audio encoding and sound enhancement section has been redesigned: only Auto is shown by default while the other codecs and EQ fold away. Clicking Stop Service now exits the WebUI cleanly and the external USB Bluetooth adapter is released properly on standby. This version is Bluetooth-only; a separate SonoPad build with controller support is under development. Requires a jailbroken PS5 with etaHEN or similar."
+    ],
+    "sources": [
+      {
+        "name": "Sono v0.1.9 release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v0.1.9"
+      }
+    ]
+  },
+  {
+    "id": "othervisor-v030-10bit-120fps-extra-frames",
+    "date": "2026-12-23",
+    "tag": "Tool",
+    "title": "Othervisor v0.3.0: 10-bit color, 90/120 FPS and motion smoothing for PS VR2 games on any headset",
+    "summary": "Othervisor v0.3.0 by bps2414 adds 10-bit color support, optional 90 and 120 FPS modes, GPU-based reprojection for Beat Saber, motion interpolation (extra frames) and adaptive thermal throttling for Quest headsets.",
+    "body": [
+      "Othervisor v0.3.0 delivers higher fidelity from the same bitrate with 10-bit color (smoother dark skies and fog at an 80 MB VRAM cost), and games can now be told to render at 90 or 120 FPS — games that cannot sustain the target drop to 90 then 60 automatically. Beat Saber conversion has been moved from the CPU to the GPU for steadier pacing, and the PS5 now synchronises frame delivery to the headset display for lower perceived latency. An optional extra-frames toggle lets the headset interpolate between game frames.",
+      "Wi-Fi QoS has been improved so video packets get priority, and hot headsets now reduce rendering work before dropping the display refresh rate. A bug where reopening the app froze head and hand tracking has been fixed. Both the PS5 payload and headset app must be updated. Tested on a PS5 (firmware 13.60) with a Quest 2 at 10-bit 4K and 120 Hz with extra frames. This is experimental software; long-session stability and motion-interpolation quality remain untested by real gameplay."
+    ],
+    "sources": [
+      {
+        "name": "Othervisor v0.3.0 release",
+        "url": "https://github.com/bps2414/othervisor/releases/tag/v0.3.0"
+      }
+    ]
+  },
+  {
+    "id": "totk-ps5-recomp-v0116-native-4k-60fps",
+    "date": "2026-12-23",
+    "tag": "Port",
+    "title": "TOTK PS5 Recomp v0.1.16: native 4K 60 FPS overhaul with Zonai FPS HUD and .nup container support",
+    "summary": "TOTK PS5 Recomp v0.1.16 by Cloudiny delivers a verified native 4K 60 FPS experience on PS5 hardware, adds a minimalist 4-tab PS5 menu, a Zonai-themed FPS HUD and native .nup/.nx container loading.",
+    "body": [
+      "TOTK PS5 Recomp v0.1.16 is a major performance overhaul verified at true 3840x2160 native on PS5 hardware, hitting 59.9 FPS average with 54.1 FPS 1% low and zero frames above 50 ms. It syncs with upstream v0.5.4-rc2, enables runtime FP optimisations and parallel Vulkan command recording by default, and introduces adaptive hot-page write-watch hysteresis that eliminates over 21 million redundant kernel traps — cutting shadow sync from 19.5 seconds down to 0.6 seconds per 1,200 frames. A PS5 Low-Level Optimization Pack by ItxFilas adds AVX2 memcmp, RDTSC fast clock, Zen 2 CCX pinning and other hardware-level tuning.",
+      "A new minimalist 4-tab PS5 menu covers Video (1440p, 4K FSR, 4K Native, 1080p with 30/60 FPS toggle), Audio and Input, Mods and Trophies. A Zonai-themed FPS HUD cycles through four states with L3+R3: standard pill, compact counter, detailed telemetry card and hidden. The game language now detects the PS5 console language automatically. Users on v0.1.14 or v0.1.15 can fast-update with eboot.bin only via PS5RecompHub v0.4.5 — no need to re-upload the 15.86 GB romfs. Requires a jailbroken PS5, a legally obtained game dump, PS5RecompHub v0.4.5+ on Windows or the Linux AppImage."
+    ],
+    "sources": [
+      {
+        "name": "TOTK PS5 Recomp v0.1.16 release",
+        "url": "https://github.com/Cloudiny/totk-ps5-recomp/releases/tag/v0.1.16"
+      }
+    ]
+  },
+  {
+    "id": "ps5recomphub-v045-nup-nx-container-support",
+    "date": "2026-12-23",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.4.5: decrypted .nup/.nx container support and WSL2 streaming optimisation",
+    "summary": "PS5RecompHub v0.4.5 by Cloudiny adds direct loading of decrypted .nup and .nx container files for TOTK v0.1.16+, optimises WSL2 streaming for single-container transfers, and adds instant fail-fast validation for unsupported file formats.",
+    "body": [
+      "PS5RecompHub v0.4.5 adds support for decrypted .nup and .nx containers, which can be selected directly via a new file picker option or by pointing at a folder containing a single container file. For Family C ports like TOTK v0.1.16+, the hub forwards the container path cleanly with the --nup flag. On Windows, the WSL2 fast-cache streamer transfers only the single container into ext4 and rewrites the path automatically, avoiding full folder copies.",
+      "An instant fail-fast validation step now rejects unsupported single files (.nsp, .xci, .nsz, .xcz, .zip) with a clear message before streaming gigabytes into WSL2. The Environment Doctor has been updated to validate .nx containers alongside .nup and to flag encrypted console archives. Available as a fresh Windows installer, a Windows core update (applied via the top-left update pill) or a Linux AppImage, each with matching SHA-256 checksums verified automatically by the Hub updater."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.4.5 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.4.5"
+      }
+    ]
+  },
+  {
+    "id": "playden-v0140-beta8-ff7-rebirth-large-saves",
+    "date": "2026-12-23",
+    "tag": "PC & Linux",
+    "title": "Playden v0.14.0-beta.8: Final Fantasy VII Rebirth fix and large Steam Cloud saves",
+    "summary": "Playden v0.14.0-beta.8 by leolobato ships runtime kit 0.49, which fixes Final Fantasy VII Rebirth closing mid-game and supports Steam Cloud saves up to 1 GB per file.",
+    "body": [
+      "Playden v0.14.0-beta.8 brings runtime kit 0.49, which lets Final Fantasy VII Rebirth play past the point where it previously closed. Steam Cloud saves larger than 16 MB now sync correctly, supporting files up to 1 GB each. Previously, any save over 16 MB failed every sync with a \"Cloud save is too large\" error. Saves over 1 GB are skipped with a message while the game's other saves still sync, and a full disk now gets its own error message rather than silently replacing saves.",
+      "USB controllers must now be connected before the game starts rather than plugged in mid-session. To get the beta, turn on Settings → System → Beta updates and press Check now. The update is about 61 MB for the app plus 480 MB for runtime kit 0.49, so the console needs at least 8 GB free. Games set up with an older kit will show \"Runtime kit update available\" and update on Play. This release includes the same kstuff-ng build with Syscall User Dispatch for Denuvo games as beta 7."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.14.0-beta.8 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.8"
+      }
+    ]
+  },
+  {
     "id": "tmnt4-ps5-turtles-in-time-native-port",
     "date": "2026-12-22",
     "tag": "Port",
