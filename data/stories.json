@@ -1,5 +1,26 @@
 [
   {
+    "id": "ps5-reborn-v112-welcome-hub-psn-messaging-companion",
+    "date": "2026-12-23",
+    "tag": "Tool",
+    "title": "PS5 Reborn v1.1.2: restored Welcome Hub, native PSN messaging and voice chat from PC",
+    "summary": "PS5 Reborn by Vintendo restores the PS5 Welcome Hub with live dashboard cards, adds native PSN text and voice messaging from a Windows/Linux/Mac companion app, and lets users customise their news and YouTube feeds — including PS5 SceneWire integration.",
+    "body": [
+      "PS5 Reborn restores the Welcome Hub on the PS5 home screen, repopulating it with working cards for PlayStation Plus, PlayStation Store, Wishlist, Online Friends, Friend Activity and Recently Played. A companion app for Windows, Linux (AppImage) and Mac (test build) keeps the cards updated and adds native PSN text messaging with picture and voice-note support, plus PC-to-console voice chat through PlayStation party voice — no separate platform needed. v1.1.1 removed the need to capture a device ID for party voice, and v1.1.2 added an Options menu with Reload Hub on every Welcome Hub card and removed non-functional buttons like Cart and Redeem Code.",
+      "The dashboard also gains customisable news and YouTube video feeds: PS5 SceneWire is the default news source and Modded Warfare the default YouTube channel, but users can add their own from the companion app or from the News card's Options menu on the console. The companion app sends a relay hook to the PS5 with one click during first-run setup and the PSN sign-in never leaves the app. Requires a jailbroken PS5 on firmware 13.60 and a PC running Windows 10/11 or 64-bit Linux."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Reborn v1.1.2 release",
+        "url": "https://github.com/manchildtechnologies-ui/PS5-REBORN/releases/tag/v1.1.2"
+      },
+      {
+        "name": "PS5 Reborn GitHub",
+        "url": "https://github.com/manchildtechnologies-ui/PS5-REBORN"
+      }
+    ]
+  },
+  {
     "id": "kraken-mount-v062-firmware-1442-ui-fixes",
     "date": "2026-12-23",
     "tag": "Tool",
@@ -10,7 +31,10 @@
       "Phone layouts have been improved with wider tabs and better-fitting color schemes and fan settings. Arabic users get proper right-to-left ordering for the fan chart's time labels, game names, sizes, folder trees and the More menu in Files. Library cards now show the version before the title ID so it is not cut off, and filters wrap correctly on narrow windows. Stop and the GitHub link have moved to Settings > Maintenance. Update from the web UI or send kraken-mount.elf to elfldr on port 9021."
     ],
     "sources": [
-      { "name": "Kraken Mount v0.6.2 release", "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.6.2" }
+      {
+        "name": "Kraken Mount v0.6.2 release",
+        "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.6.2"
+      }
     ]
   },
   {
@@ -24,7 +48,10 @@
       "SmartGlass has been hardened with improved pairing, stale-cookie handling, rate-limit protection and WebSocket stability, plus a responsive Layout Studio with portrait and landscape views. The Interactive Loft TV lets players and visitors watch live Xbox Cloud Gaming streams over WebRTC and play supported games together in multiplayer. PSBox Poker adds an authoritative chip wallet with 8-tier denominations, the TCG gets reworked S01 card art and an expanded 8-card booster reveal animation, and PSBox Kart adds persistent mid-cup resume. A universal in-app auto-updater and a dynamic server-driven seasonal catalog with the festive Santa costume round out the release. Available for PS5, PS4, Android, macOS and experimentally on iOS and LG webOS."
     ],
     "sources": [
-      { "name": "PSBox Cloud Gaming v1.9.9 release", "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.9" }
+      {
+        "name": "PSBox Cloud Gaming v1.9.9 release",
+        "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.9"
+      }
     ]
   },
   {
@@ -38,7 +65,10 @@
       "The in-game menu has been redesigned with two layout choices: a wide panel with save states displayed alongside, or a compact dock along the bottom. An FPS counter with an advanced view (frame time graph, lowest rate, resolution and frame generation status) can be placed in any corner or top/bottom center. Games run faster on PS5 and PS5 Pro with lighter Wii background processing and steadier frame pacing, and Wii games that stopped at a black screen on their second launch now start every time. Realistic molded game cases replace the flat artwork in the library. Requires ShadowMountPlus 1.7 beta 4 or newer; tested up to firmware 13.60."
     ],
     "sources": [
-      { "name": "Porpoise v5.1 release", "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/tag/v5.1" }
+      {
+        "name": "Porpoise v5.1 release",
+        "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/tag/v5.1"
+      }
     ]
   },
   {

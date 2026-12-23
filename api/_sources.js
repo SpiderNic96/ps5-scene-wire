@@ -176,6 +176,7 @@ export const SOURCES = [
   { cat: T, repo: 'CamdenDk/ps5-oled-protector', name: 'PS5 OLED Protector', about: 'OLED burn-in protection with smart standby and auto power-off' },
   { cat: T, repo: 'el3y/Lobbyjack', name: 'Lobbyjack', about: 'Online and LAN play without PSN via encrypted relay' },
   { cat: T, repo: 'Fiqiri-Arifi/ps5-usb-vol-max', name: 'ps5-usb-vol-max', about: 'Fixes quiet USB headsets by raising mixer channels to 100%' },
+  { cat: T, repo: 'manchildtechnologies-ui/PS5-REBORN', name: 'PS5 Reborn', about: 'Restores Welcome Hub, adds PSN messaging and voice chat from PC companion' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },

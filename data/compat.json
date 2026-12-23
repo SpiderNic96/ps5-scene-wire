@@ -1443,6 +1443,12 @@
       "needs": [
         "elfldr"
       ]
+    },
+    "manchildtechnologies-ui/PS5-REBORN": {
+      "only": [
+        "13.60"
+      ],
+      "note": "Made for firmware 13.60. Requires elfldr relay hook."
     }
   },
   "unstated": [
