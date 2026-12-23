@@ -1,5 +1,111 @@
 [
   {
+    "id": "maxhen-v10251-v10253-sdk-v050-14xx",
+    "date": "2026-12-23",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.251–v1.0.253: PS5 Payload SDK v0.50 with 14.20/14.22 support",
+    "summary": "MaxHEN v1.0.251 through v1.0.253 by EzioRamesha upgrade to PS5 Payload SDK v0.50, adding build support for firmware 14.20 and 14.22, alongside continued unified PS5 and PS4 builds.",
+    "body": [
+      "MaxHEN v1.0.252 is the headline release in this batch, upgrading the PS5 Payload SDK from an earlier version to v0.50 and adding firmware targets for 14.20 and 14.22. This follows the broader scene trend of building payloads against the latest SDK to ensure compatibility with newer firmware revisions. v1.0.251 and v1.0.253 are unified PS5 and PS4 builds with updated binaries and SHA-256 checksums.",
+      "All three releases ship MaxHEN.elf for PS5, MaxHEN-PS4.elf and MaxHEN-PS4.bin for PS4, plus a Payload Manager JSON endpoint for automated delivery. MaxHEN requires a jailbroken PS5 or PS4 with an active kernel exploit. Firmware 14.20 and 14.22 consoles need a compatible entry point such as Relapse."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.253 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.253"
+      },
+      {
+        "name": "MaxHEN v1.0.252 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.252"
+      }
+    ]
+  },
+  {
+    "id": "recompstore-v400-big-picture-redesign",
+    "date": "2026-12-23",
+    "tag": "Store",
+    "title": "RecompStore v4.0.0: complete redesign with Big Picture UI, cover art and 440+ titles",
+    "summary": "RecompStore v4.0.0 by elripalda is a ground-up redesign inspired by RecompLauncher's Big Picture mode, featuring real cover art, dynamic color themes, faster downloads with resume support, and over 440 games, emulators and tools.",
+    "body": [
+      "RecompStore v4.0.0 rebuilds every screen from scratch. Home shows Popular Games, Trending This Week (top 10), Latest Games, Recently Updated and Coming Soon rows, all navigable with L1/R1. Each tile displays real cover art with installed and update status badges, and the background, buttons and glow dynamically match the selected game's artwork. The Catalog view combines games, emulators, apps and tools with sort and filter by console, type, popularity or date, and R3 opens search from anywhere. Game pages show a single context-aware action button (Install, Easy Setup, Update or Play), file status, and related recommendations. The Library offers four view modes including Cover Flow.",
+      "Downloads are dramatically faster thanks to 16x larger request chunks and two concurrent fetches. Interrupted downloads resume where they left off, even after closing the store. The UI now includes a \"Check This PS5\" diagnostic in Settings that inspects jailbreak status, payload loader, ShadowMountPlus, internet and clock configuration. A \"Request a Game\" feature lets users submit requests from their phone. Requires a jailbroken PS5 with a homebrew enabler such as etaHEN or MaxHEN, plus ShadowMountPlus for disc-based recompiled ports."
+    ],
+    "sources": [
+      {
+        "name": "RecompStore v4.0.0 release",
+        "url": "https://github.com/elripalda/RecompStore/releases/tag/v4.0.0"
+      }
+    ]
+  },
+  {
+    "id": "mariachii-01000004-alpha13-keyboard-overlay-32lang",
+    "date": "2026-12-23",
+    "tag": "Emulator",
+    "title": "Mariachii Alpha 1.3: on-screen keyboard, upgraded overlay and 32 languages",
+    "summary": "Mariachii Alpha 1.3 (01.000.004) by Mihawk-99 adds a native on-screen Jardin Keyboard for in-game text entry, two overlay themes with live resolution readout and shader HUD, 32 UI languages with RTL support, and a 13-core performance upgrade.",
+    "body": [
+      "Mariachii Alpha 1.3 introduces the Jardin Keyboard, a custom on-screen keyboard built into the emulator's SDF UI engine. Games that invoke the Switch software keyboard applet now open this keyboard directly over a live game backdrop, supporting character naming, save slots, search boxes and password masks with DualSense navigation. The performance overlay gets two selectable themes (Jardin and Sol) with 80–130% scaling, a live internal resolution readout beside frame time, a 120-frame pacing graph, CPU/GPU stage breakdowns and real-time shader compilation progress.",
+      "The Home UI expands from 20 to 32 languages, adding Arabic, Dutch, Danish, Vietnamese, Indonesian, Finnish, Romanian, Norwegian, Greek, Bulgarian, English UK and French CA with full RTL layout and Arabic shaping. Performance improvements include 3-slice demand-sparse UBO overlap, early guest-snapshot wake, AVX2 SIMD vertex/index scanning, CCX-1 L3 cache preservation and Fat/Slim-safe Direct Memory ladder. Graphics fixes cover native sparse 3D volumes, 5-stage hardware tessellation, RDNA2 wave32 WARPSYNC GPU hang elimination, and Host1x NVDEC/VIC video decoding. Requires a jailbroken PS5 or PS5 Pro with a homebrew enabler."
+    ],
+    "sources": [
+      {
+        "name": "Mariachii Alpha 1.3 release",
+        "url": "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.004"
+      }
+    ]
+  },
+  {
+    "id": "othervisor-v031-horizon-triggers-spatial-audio",
+    "date": "2026-12-23",
+    "tag": "Tool",
+    "title": "Othervisor v0.3.1: Horizon Call of the Mountain starts, trigger and spatial audio fixes",
+    "summary": "Othervisor v0.3.1 by bps2414 gets Horizon Call of the Mountain entering VR at 60 FPS, fixes non-functional triggers in Resident Evil Village, corrects spatial audio positioning and reduces extra-frame wobble.",
+    "body": [
+      "Othervisor v0.3.1 adds initial support for Horizon Call of the Mountain, which previously crashed at launch due to a different header format and tight memory budget. The game now starts in VR at 60 FPS in 1440p 8-bit (forced to fit in memory, regardless of user settings; the TV shows no picture during this mode). Resident Evil Village gets working triggers — the functions that report trigger pulls to the game were previously being skipped, and are now restored in memory without modifying any game files.",
+      "Spatial audio is fixed so that surround-sound games like Resident Evil Village deliver sounds from the correct direction, and sounds that stop playing no longer continue in the background. Extra-frame interpolation wobble is reduced by filtering out camera shake and movements too small to trust, with a 10-second rest period when frames consistently arrive late. The headset now reports late frames to the PS5 for faster bitrate adaptation. Both the PS5 payload and the headset app must be updated together. Tested on firmware 13.60 with a Quest 2."
+    ],
+    "sources": [
+      {
+        "name": "Othervisor v0.3.1 release",
+        "url": "https://github.com/bps2414/othervisor/releases/tag/v0.3.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v13156-linux-fix-14xx-support",
+    "date": "2026-12-23",
+    "tag": "Tool",
+    "title": "PS5 Upload v13.1.56: Linux AppImage fix, firmware 14.xx game dumping and 14.23 support",
+    "summary": "PS5 Upload v13.1.56 by phantomptr fixes the broken Linux AppImage and zip from v13.1.55, adds firmware 14.23 recognition and game dumping on 14.xx, and improves AI agent error reporting.",
+    "body": [
+      "PS5 Upload v13.1.56 fixes the Linux AppImage and zip packages that shipped with the wrong file in v13.1.55 and would not start. Users who updated to v13.1.55 on Linux need to download this version manually; subsequent auto-updates will work normally. The .deb and .rpm packages were not affected by the v13.1.55 issue.",
+      "The helper now recognises firmware 14.23, and game dumping can read files on 14.xx consoles. PS5 Upload also leaves the PS5's own payload loader in place on 14.xx instead of replacing it with one that may not start payloads. AI agent integration is improved: when an agent's question dialog is closed or cannot be shown, the agent now receives a \"nobody answered\" response instead of a false rejection, with detailed logging. Play Together over the internet now follows network changes without requiring a restart. Available on Windows, Mac, Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v13.1.56 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.56"
+      }
+    ]
+  },
+  {
+    "id": "legacyjb-v122-sdk-v050-build-update",
+    "date": "2026-12-23",
+    "tag": "Exploit",
+    "title": "LegacyJB v1.2.2: PS5 Payload SDK v0.50 build update",
+    "summary": "LegacyJB v1.2.2 by Phoenixx1202 upgrades the build environment from PS5 Payload SDK v0.43 to v0.50 and adds SHA-256 verification of the SDK archive, with the default firmware target remaining 13.60.",
+    "body": [
+      "LegacyJB v1.2.2 updates the build environment from PS5 Payload SDK v0.43 to v0.50, the same SDK version adopted by MaxHEN and other scene payloads this week. A SHA-256 verification step has been added to validate the SDK archive before extraction, improving build reproducibility and supply-chain security.",
+      "The default firmware target remains 13.60. Compatibility with firmware versions above 13.60, up to and including 14.22, still requires testing on consoles running those versions. LegacyJB is a jailbreak payload for PS5; a compatible kernel exploit entry point is required."
+    ],
+    "sources": [
+      {
+        "name": "LegacyJB v1.2.2 release",
+        "url": "https://github.com/Phoenixx1202/LegacyJB/releases/tag/1.2.2"
+      }
+    ]
+  },
+  {
     "id": "sono-ps5-v019-ldac-lhdc-equalizer",
     "date": "2026-12-23",
     "tag": "Tool",
