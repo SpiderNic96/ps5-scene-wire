@@ -1,5 +1,47 @@
 [
   {
+    "id": "kraken-mount-v062-firmware-1442-ui-fixes",
+    "date": "2026-12-23",
+    "tag": "Tool",
+    "title": "Kraken Mount v0.6.2: firmware 14.42 support, rescan button and UI polish",
+    "summary": "Kraken Mount v0.6.2 by quer3q extends firmware support up to 14.42 via the latest PS5 Payload SDK, adds a Rescan button to the empty Library view, and delivers a wide set of UI fixes including better phone layouts and Arabic RTL corrections.",
+    "body": [
+      "Kraken Mount v0.6.2 picks up new firmware support reaching up to 14.42, courtesy of the PS5 Payload SDK developers. The empty Library now has a Rescan button so you can trigger a fresh scan without navigating away. The UI has been audited across the board: pressing Update during a scan now waits up to a minute for the scan to finish instead of erroring out, one invalid number in Settings no longer blocks the other switches from saving, and the 'Console only' toggle warns before locking out the browser you are using. When a game is running and Play is disabled, the game's sheet now says which one.",
+      "Phone layouts have been improved with wider tabs and better-fitting color schemes and fan settings. Arabic users get proper right-to-left ordering for the fan chart's time labels, game names, sizes, folder trees and the More menu in Files. Library cards now show the version before the title ID so it is not cut off, and filters wrap correctly on narrow windows. Stop and the GitHub link have moved to Settings > Maintenance. Update from the web UI or send kraken-mount.elf to elfldr on port 9021."
+    ],
+    "sources": [
+      { "name": "Kraken Mount v0.6.2 release", "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.6.2" }
+    ]
+  },
+  {
+    "id": "psbox-cloud-gaming-v199-webos-dual-screen-smartglass",
+    "date": "2026-12-23",
+    "tag": "Media",
+    "title": "PSBox Cloud Gaming v1.9.9: LG webOS native port, dual-screen improvements and SmartGlass hardening",
+    "summary": "PSBox Cloud Gaming v1.9.9 by RafaelNGP adds a native LG webOS ARMv7 port at 1080p with hardware H.264 decoding, refines Android dual-screen and SmartGlass, expands the Interactive Loft TV with multiplayer streaming, and updates Poker, TCG and Kart.",
+    "body": [
+      "PSBox Cloud Gaming v1.9.9 introduces a native LG webOS ARMv7 .ipk port featuring hardware H.264 decoding via NDL DirectMedia v2, Magic Remote and controller navigation, persistent storage and full 1080p UI rendering. Performance on webOS is boosted with NEON SIMD rasterization, font and layout caching, bounded LRU card caches and pre-baked Poker and wheel assets, with full cache release when entering a game stream to keep memory low. Android dual-screen support gets a dedicated launcher trampoline and clean exit flow for GammaOS Nano and RG DS handhelds, plus polished dual-screen Poker, UNO and Kart UI.",
+      "SmartGlass has been hardened with improved pairing, stale-cookie handling, rate-limit protection and WebSocket stability, plus a responsive Layout Studio with portrait and landscape views. The Interactive Loft TV lets players and visitors watch live Xbox Cloud Gaming streams over WebRTC and play supported games together in multiplayer. PSBox Poker adds an authoritative chip wallet with 8-tier denominations, the TCG gets reworked S01 card art and an expanded 8-card booster reveal animation, and PSBox Kart adds persistent mid-cup resume. A universal in-app auto-updater and a dynamic server-driven seasonal catalog with the festive Santa costume round out the release. Available for PS5, PS4, Android, macOS and experimentally on iOS and LG webOS."
+    ],
+    "sources": [
+      { "name": "PSBox Cloud Gaming v1.9.9 release", "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v1.9.9" }
+    ]
+  },
+  {
+    "id": "porpoise-v51-phone-wii-remote-switch-controllers-ingame-menu",
+    "date": "2026-12-23",
+    "tag": "Emulator",
+    "title": "Porpoise v5.1: phone as Wii Remote, Switch controllers and new in-game menu",
+    "summary": "Porpoise v5.1 by ripalda turns any phone into a Wii Remote over Wi-Fi, adds Switch Pro Controller and Joy-Con support, introduces a redesigned in-game menu with two themes, and brings performance improvements across PS5 and PS5 Pro.",
+    "body": [
+      "Porpoise v5.1 lets up to four phones on the same Wi-Fi act as Wii Remotes — scan a code and play with no app to install. The phone points, tilts and swings with real motion tracking and can be turned sideways for games that use the Remote horizontally. Controller support expands to Switch Pro Controller by USB, 8BitDo USB Wireless Adapter 2 in Switch mode, Switch 2 Pro Controller and Joy-Con (single sideways or as a pair) via cable or USB Bluetooth adapter. A new Add a Controller screen in Settings shows every connection method and what is currently connected.",
+      "The in-game menu has been redesigned with two layout choices: a wide panel with save states displayed alongside, or a compact dock along the bottom. An FPS counter with an advanced view (frame time graph, lowest rate, resolution and frame generation status) can be placed in any corner or top/bottom center. Games run faster on PS5 and PS5 Pro with lighter Wii background processing and steadier frame pacing, and Wii games that stopped at a black screen on their second launch now start every time. Realistic molded game cases replace the flat artwork in the library. Requires ShadowMountPlus 1.7 beta 4 or newer; tested up to firmware 13.60."
+    ],
+    "sources": [
+      { "name": "Porpoise v5.1 release", "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/tag/v5.1" }
+    ]
+  },
+  {
     "id": "maxhen-v10251-v10253-sdk-v050-14xx",
     "date": "2026-12-23",
     "tag": "Loader",

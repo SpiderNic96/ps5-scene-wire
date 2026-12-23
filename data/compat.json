@@ -69,7 +69,8 @@
     "14.10",
     "14.20",
     "14.22",
-    "14.23"
+    "14.23",
+    "14.42"
   ],
   "fpkg": {
     "max": "11.60",
@@ -1433,6 +1434,15 @@
         "13.60"
       ],
       "note": "Experimental. Tested with one console and one Quest 2."
+    },
+    "quer3q/kraken-mount": {
+      "range": [
+        "1.00",
+        "14.42"
+      ],
+      "needs": [
+        "elfldr"
+      ]
     }
   },
   "unstated": [
@@ -1581,7 +1591,6 @@
     "ps5-payload-dev/ftpsrv",
     "ps5-payload-dev/sdk",
     "ps5-payload-dev/websrv",
-    "quer3q/kraken-mount",
     "rimidalv333/longshot-oberon",
     "rwwo8/yotei-port",
     "savageforengland-hue/Chrono-Cross-PS5",

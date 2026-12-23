@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-10",
-  "latest": "14.23",
-  "axis": { "from": 7, "to": 14.4, "ticks": [7, 8, 9, 10, 11, 12, 13, 14] },
+  "latest": "14.42",
+  "axis": { "from": 7, "to": 14.6, "ticks": [7, 8, 9, 10, 11, 12, 13, 14] },
   "coverage": [
     {
       "label": "Relapse",
@@ -40,7 +40,11 @@
     },
     {
       "version": "14.23",
-      "note": "Latest firmware. Required for GTA VI. No public exploit."
+      "note": "Required for GTA VI. No public exploit."
+    },
+    {
+      "version": "14.42",
+      "note": "Latest firmware. No public exploit. Kraken Mount confirmed support."
     }
   ],
   "footnote": "Older than 7.00? Earlier chains cover those firmwares and aren't shown here."
