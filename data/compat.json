@@ -578,7 +578,7 @@
     "ghost1372/WelcomeHubActivator": {
       "range": [
         "10.00",
-        "13.60"
+        "14.23"
       ],
       "needs": [
         "elfldr"
@@ -1449,6 +1449,13 @@
         "13.60"
       ],
       "note": "Made for firmware 13.60. Requires elfldr relay hook."
+    },
+    "victorgmbraga/ps5-nano-store": {
+      "range": [
+        "3.00",
+        "13.60"
+      ],
+      "note": "Uses Wobkot Relapse exploit chain for offline WebKit payload launching."
     }
   },
   "unstated": [

@@ -1,5 +1,77 @@
 [
   {
+    "id": "ps5-nano-store-on-console-homebrew-shortcuts",
+    "date": "2026-12-23",
+    "tag": "Store",
+    "title": "PS5 Nano Store: on-console homebrew shortcut store with offline payload launchers",
+    "summary": "PS5 Nano Store by victorgmbraga is an on-console homebrew shortcut store that combines an online catalogue with curated offline WebKit payload launchers, supporting firmware 3.00–13.60.",
+    "body": [
+      "PS5 Nano Store by victorgmbraga replaces the earlier ps5-nano-loader with a full on-console store for browsing, installing, batch-updating and uninstalling homebrew shortcuts and jailbreak launchers. The Nano Store app itself launches from the PS5 homescreen or via a single ELF and lets users manage both utility shortcuts and PS5 Nano JB entries over verified HTTPS. Each shortcut's files are cached in the console's local HTML5 AppCache, so after a one-time install everything runs fully offline with no third-party DNS needed.",
+      "PS5 Nano Store supports firmware 3.00 through 13.60 via the Wobkot Relapse exploit chain. The project is derived from itsPLK's ps5-webkit-autoloader and is available on GitHub."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Nano Store on GitHub",
+        "url": "https://github.com/victorgmbraga/ps5-nano-store"
+      }
+    ]
+  },
+  {
+    "id": "welcomehubactivator-v130-14xx-keep-visible",
+    "date": "2026-12-23",
+    "tag": "Tool",
+    "title": "WelcomeHubActivator v1.3.0: firmware 14.xx support and persistent Welcome Hub",
+    "summary": "WelcomeHubActivator v1.3.0 by ghost1372 adds firmware 14.00–14.23 support, keeps the Welcome Hub visible after navigation, and can restart the Home UI.",
+    "body": [
+      "WelcomeHubActivator v1.3.0 by ghost1372 extends firmware support to 14.00, 14.10, 14.20, 14.22 and 14.23, joining the wave of payloads updating for the latest exploitable firmwares. The release also adds the ability to keep the Welcome Hub visible after navigating away, and includes a restart Home UI function so changes take effect immediately without rebooting.",
+      "The Welcome Hub is the content-discovery screen Sony introduced in firmware 10.00. WelcomeHubActivator supports firmware 10.00 through 14.23 and creates a backup of app.db before making changes. Requires an ELF loader on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "WelcomeHubActivator v1.3.0 release",
+        "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/tag/v1.3.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-payload-template-v120-single-instance-14xx",
+    "date": "2026-12-23",
+    "tag": "Tool",
+    "title": "PS5 Payload Template v1.2.0: single instance, media tab shortcut and 14.xx firmware",
+    "summary": "PS5 Payload Template v1.2.0 by ghost1372 adds single-instance enforcement, a media tab shortcut, clean uninstall support, and build targets for firmware 14.00–14.23.",
+    "body": [
+      "PS5 Payload Template v1.2.0 by ghost1372 adds three new features to the payload development scaffold: single-instance mode prevents multiple copies of the same payload from running simultaneously, a media tab shortcut gives quick access from the console's media section, and clean uninstall lets a payload remove its own files and database entries when no longer needed. The release also adds SDK build targets for firmware 14.00, 14.10, 14.20, 14.22 and 14.23.",
+      "PS5 Payload Template is a boilerplate for building PS5 payloads with a built-in HTTP server, web UI and optional SQLite. Developers configure a single config.h file and start adding their own logic. Requires the PS5 Payload SDK."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Payload Template v1.2.0 release",
+        "url": "https://github.com/ghost1372/PS5-Payload-Template/releases/tag/v1.2.0"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10254-v10255-unified-builds",
+    "date": "2026-12-23",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.254–v1.0.255: continued unified PS5 and PS4 builds",
+    "summary": "MaxHEN v1.0.254 and v1.0.255 by EzioRamesha continue the unified PS5 and PS4 build series with updated binaries and verified checksums.",
+    "body": [
+      "MaxHEN v1.0.254 and v1.0.255 by EzioRamesha are two more unified PS5 and PS4 builds in the ongoing rapid iteration series. Each version packages updated MaxHEN.elf for PS5 and MaxHEN-PS4.elf/.bin for PS4 with fresh SHA-256 checksums and an updated Payload Manager JSON feed. No detailed user-facing changelog is provided beyond the commit identifiers.",
+      "MaxHEN is a homebrew enabler with archive support (RAR, 7Z, ZIP, TAR), a 1-click auto-updater, a WebUI Studio, a built-in browser and an FPKG builder. It is available as a unified PS5 and PS4 release from the GitHub repository. Requires a jailbroken console."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.255 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.255"
+      },
+      {
+        "name": "MaxHEN v1.0.254 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.254"
+      }
+    ]
+  },
+  {
     "id": "ps5-reborn-v112-welcome-hub-psn-messaging-companion",
     "date": "2026-12-23",
     "tag": "Tool",

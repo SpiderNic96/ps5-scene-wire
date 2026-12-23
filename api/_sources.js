@@ -183,6 +183,7 @@ export const SOURCES = [
   { cat: S, repo: 'elripalda/RecompStore', name: 'RecompStore', about: 'Installs recompiled ports from your discs' },
   { cat: S, repo: 'JVK3R/JobeesLair', name: 'Jobee’sLair', about: 'Feed-based homebrew download manager' },
   { cat: S, repo: 'Dang3rZone/Crate', name: 'Crate', about: 'Automated trust-scored payload store for Payload Manager' },
+  { cat: S, repo: 'victorgmbraga/ps5-nano-store', name: 'PS5 Nano Store', about: 'On-console homebrew shortcut store with offline payload launchers' },
 
   // Emulators
   { cat: E, repo: 'Swordpdf/PS5SX2', name: 'PS5SX2', about: 'PS2, based on PCSX2' },
