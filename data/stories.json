@@ -1,5 +1,30 @@
 [
   {
+    "id": "othervisor-v034-subtitles-horizon-full-view",
+    "date": "2026-12-24",
+    "tag": "Tool",
+    "title": "Othervisor v0.3.4: subtitles, Horizon full view and performance overlay",
+    "summary": "Othervisor v0.3.4 by bps2414 forwards in-game subtitles and notices to the headset, gives Horizon Call of the Mountain its full field of view, adds a loading indicator and an optional performance overlay with one-button log snapshots.",
+    "body": [
+      "Othervisor v0.3.4 caps a series of rapid updates (v0.3.2 through v0.3.4) with several improvements to PS VR2-to-Quest streaming. Subtitles, tutorials and on-screen notices that games render outside the main picture now reach the headset — Horizon Call of the Mountain previously appeared stuck while waiting for a button press the player could not see. A loading indicator replaces the black screen, and a new Numbers tab in the control panel shows real-time performance metrics with a Mark button that saves a 30-second log snapshot and a screenshot for troubleshooting.",
+      "The v0.3.3 update fixed Horizon displaying through a narrow egg-shaped view: every game now starts with the full PS VR2 field of view, and frame pacing improved from roughly 53 FPS to a steady 60. The TV also shows the game picture during VR for titles like Horizon that previously left it blank. In v0.3.2, the Resident Evil Village trigger fix was generalised to work regardless of how the game was installed, stutter was reduced by better packet-loss handling, and the web UI was simplified with advanced options tucked away. Requires a jailbroken PS5 (tested on 13.60) and a Quest headset in developer mode."
+    ],
+    "sources": [
+      {
+        "name": "Othervisor v0.3.4 release",
+        "url": "https://github.com/bps2414/othervisor/releases/tag/v0.3.4"
+      },
+      {
+        "name": "Othervisor v0.3.3 release",
+        "url": "https://github.com/bps2414/othervisor/releases/tag/v0.3.3"
+      },
+      {
+        "name": "Othervisor v0.3.2 release",
+        "url": "https://github.com/bps2414/othervisor/releases/tag/v0.3.2"
+      }
+    ]
+  },
+  {
     "id": "shadowmountplus-17beta14-install-all-pkgs-sorting",
     "date": "2026-12-24",
     "tag": "Tool",
