@@ -1,5 +1,136 @@
 [
   {
+    "id": "ps5upload-v1400-complete-redesign",
+    "date": "2026-12-24",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.0: complete redesign with natural-language commands and screen sharing",
+    "summary": "PS5 Upload v14.0.0 by phantomptr is a ground-up redesign with a new Home screen, a Ctrl+K command bar that understands plain English, screen sharing with browser-based spectating, one-click installs, improved multi-PS5 management and pages that open instantly.",
+    "body": [
+      "PS5 Upload v14.0.0 is a major release that redesigns the entire interface. Home now shows the art of your last-played game with matching colors, and while something is uploading or installing it leads with a live progress card. A new natural-language command bar (Ctrl+K / Cmd+K) lets you type requests like \"wake the living room\" or \"how much space is left\" and previews the action before running it — no AI required, works in every language. Multi-PS5 management is streamlined into one sidebar list with per-console colors, status and one-click switching, and the app stays on your current page when you switch consoles.",
+      "The release also adds screen sharing — get a link from the Play page so friends can watch in their browser, with optional Play Together rooms. Installs now use a single button that automatically picks the best transfer route, questions are asked upfront instead of mid-upload, and the queue survives individual failures. Save backups are accessible even with the PS5 off, game pages show cover art colors, and pages load in roughly 30 ms instead of 300 ms. Note that v14.0.0 has had limited testing on actual PS5 hardware — the helper is carried over from v13.1.57 with minor additions. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.0 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.0"
+      },
+      {
+        "name": "PS5 Upload changelog",
+        "url": "https://github.com/phantomptr/ps5upload/blob/main/CHANGELOG.md"
+      }
+    ]
+  },
+  {
+    "id": "dread-ps5-metroid-dread-recomp-4k-native",
+    "date": "2026-12-24",
+    "tag": "Port",
+    "title": "Metroid Dread PS5 Recomp: 4K at 60 FPS, built on-console from your own copy",
+    "summary": "Metroid Dread PS5 Recomp by ayanemran brings Metroid Dread to jailbroken PS5 as a native recompiled port running at 4K 60fps with DualSense support, building the game on the PS5 itself from your own Switch copy in about 10 minutes.",
+    "body": [
+      "A new recomp port brings Metroid Dread to the PS5 as a native homebrew game running at 4K resolution and 60 frames per second. Based on Metroid Dread Recomp (SwitchRecomp by MZ Labs), it converts the Switch game's code into a real PS5 program instead of emulating it, drawing through PS5_Vulkan. DualSense is fully supported with PlayStation button prompts shown in-game, and sound, videos and saves all work. The game builds directly on the PS5 from your own files in about 10 minutes.",
+      "You need a jailbroken PS5 with kstuff-lite, ShadowMountPlus and an FTP server (such as ftpsrv) running. Supply your own base game NSP, the 2.1.0 update NSP and your prod.keys — NSZ and XCI files are not supported. The build takes about 7 GB of free space (4.7 GB for files, 2 GB working space). Tested on firmware 13.20. No game files are included or distributed."
+    ],
+    "sources": [
+      {
+        "name": "Metroid Dread PS5 Recomp",
+        "url": "https://github.com/ayanemran/dread-ps5"
+      }
+    ]
+  },
+  {
+    "id": "ps5recomphub-v046-v047-4k-native-wsl2-fixes",
+    "date": "2026-12-24",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.4.6–v0.4.7: first-class 4K native support and automatic WSL2 setup",
+    "summary": "PS5RecompHub v0.4.6–v0.4.7 by Cloudiny adds explicit 4K native, 4K FSR and 1440p native resolution contracts for ports, automatic WSL2 Python dependency provisioning and RAM-aware shader worker scaling to prevent out-of-memory crashes.",
+    "body": [
+      "PS5RecompHub v0.4.7 introduces first-class support for 4K native, 4K FSR and 1440p native rendering. Port authors can now declare a default upscaler (native, FSR 3, FSR 1, TAAU, NIS) and render resolution in their port config, and each workspace clearly shows its target mode — for example \"4K Native (3840x2160) · 60 Hz\" or \"4K FSR 3.1 (1440p → 3840x2160) · 60 Hz\". Options propagation is fully backwards-compatible with existing engines. A new RAM-aware shader worker cap automatically reads available memory and scales workers to prevent out-of-memory crashes on WSL2.",
+      "The v0.4.6 update fixes the \"ModuleNotFoundError: No module named unicorn\" build failure on Windows WSL2 by automatically checking for and installing missing Python lifting dependencies (unicorn, capstone) before port builds, resolving build failures on Echoes of Wisdom and Hyrule Warriors. The install is apt-safe and offline-tolerant. Linux gets an updated Environment Doctor that checks for these dependencies. Download from the GitHub releases page; existing users get a tiny in-app core update."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.4.7 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.4.7"
+      },
+      {
+        "name": "PS5RecompHub v0.4.6 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.4.6"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10270-v10272-unified-builds",
+    "date": "2026-12-24",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.270–v1.0.272: unified PS5 and PS4 builds",
+    "summary": "MaxHEN v1.0.270 through v1.0.272 by EzioRamesha are rapid-fire unified releases shipping PS5 ELF and PS4 ELF/BIN builds with updated checksums.",
+    "body": [
+      "MaxHEN continues its frequent release cadence with three builds in quick succession: v1.0.270, v1.0.271 and v1.0.272. Each is a unified PS5 and PS4 release that ships MaxHEN.elf for PS5 alongside MaxHEN-PS4.elf and MaxHEN-PS4.bin for PS4, with SHA-256 checksums for verification. No specific changelog is listed beyond the commit hashes.",
+      "MaxHEN is an alternative homebrew enabler for PS5 and PS4. Each release includes a Payload Manager JSON for automatic payload updates. Download the latest MaxHEN.elf from the releases page and load it through your preferred loader."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.272 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.272"
+      }
+    ]
+  },
+  {
+    "id": "linux-flasher-v210-m2-linux-boot",
+    "date": "2026-12-24",
+    "tag": "PC & Linux",
+    "title": "Linux Flasher v2.1.0: boot PS5-CachyOS from M.2 with no USB",
+    "summary": "Linux Flasher v2.1.0 by abrocoma adds a new M2 Linux menu that installs the m2linux starter to internal storage so PS5-CachyOS boots from an M.2 SSD without any USB drive attached, plus GPU VRAM allocation for M.2 boots.",
+    "body": [
+      "Linux Flasher v2.1.0 introduces the m2linux menu, accessed via the M2 button, which lets you install the m2linux starter to the PS5's internal storage. Once installed, PS5-CachyOS boots from an M.2 SSD with no USB drive attached — a convenience upgrade for PS5 Linux users who previously needed a USB payload drive plugged in. The menu also lets you set the GPU VRAM allocation for M.2 boots.",
+      "The personal/loader build now also lists USB images. Download Linux_Flasher.elf from the release page, copy it to the root of your payload USB and load it. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Linux Flasher v2.1.0 release",
+        "url": "https://github.com/abrocoma/PS5-Linux-Flasher/releases/tag/v2.1.0"
+      }
+    ]
+  },
+  {
+    "id": "swanstationps5-167-prosperostore-124-firmware-1423-fix",
+    "date": "2026-12-24",
+    "tag": "Firmware",
+    "title": "SwanStationPS5 1.6.7 and ProsperoStore v1.000.124: firmware 14.23 fixes via Payload SDK v0.50",
+    "summary": "SwanStationPS5 1.6.7 by darkxex and ProsperoStore v1.000.124 by BlackBearRevived both fix not opening on PS5 firmware 14.23 by rebuilding their elevation helpers with Payload SDK v0.50, which adds kernel support for 14.23, 14.40 and 14.42.",
+    "body": [
+      "Two popular PS5 homebrew apps ship firmware 14.23 compatibility fixes on the same day. SwanStationPS5 1.6.7 (PS1 emulator with Vulkan and RetroAchievements) and ProsperoStore v1.000.124 (the homebrew.page catalog store) both failed to open on firmware 14.23 because their elevation helpers lacked kernel support for that firmware. Both are now rebuilt with Payload SDK v0.50 plus the commit that adds 14.23 kernel support, which also brings in support for 14.40 and 14.42 along with the SDK's buffer-overflow and library-closing fixes.",
+      "ProsperoStore's links and documentation now point to the BlackBearRevived account. SwanStationPS5's README has been updated to focus on the PS5 version. If you are on firmware 14.23 and either app was crashing on launch, grab the latest release from each project's GitHub page."
+    ],
+    "sources": [
+      {
+        "name": "SwanStationPS5 1.6.7 release",
+        "url": "https://github.com/darkxex/SwanStationPS5/releases/tag/1.6.7"
+      },
+      {
+        "name": "ProsperoStore v1.000.124 release",
+        "url": "https://github.com/darkxex/ProsperoStore/releases/tag/v1.000.124"
+      }
+    ]
+  },
+  {
+    "id": "othervisor-v035-loading-light-instant-discovery",
+    "date": "2026-12-24",
+    "tag": "Tool",
+    "title": "Othervisor v0.3.5: loading light effect and instant PS5 discovery",
+    "summary": "Othervisor v0.3.5 by bps2414 replaces the black loading screen with a cinematic light effect, finds the PS5 instantly during setup and remembers paired devices.",
+    "body": [
+      "Othervisor v0.3.5 adds a cinematic loading sequence: the first time a game enters VR, a stream of dust of light forms around you with a soft sound until the game has a picture, replacing the previous black screen. Mid-game loads get only a subtle calm grain effect without sound, and a \"While loading\" option in the Picture tab lets you turn it off. The installer now finds the PS5 instantly, and the new \"othervisor.py remember\" command saves your paired devices for future sessions.",
+      "Note that v0.3.5 was tested only on a PC with a simulated PS5 — the PS5 side was built in a new way and was not tested on actual hardware or inside a headset before release. If something goes wrong, v0.3.4 is still available in the releases. Requires a jailbroken PS5 (tested on 13.60) and a Quest headset in developer mode."
+    ],
+    "sources": [
+      {
+        "name": "Othervisor v0.3.5 release",
+        "url": "https://github.com/bps2414/othervisor/releases/tag/v0.3.5"
+      }
+    ]
+  },
+  {
     "id": "othervisor-v034-subtitles-horizon-full-view",
     "date": "2026-12-24",
     "tag": "Tool",

@@ -356,6 +356,7 @@ export const SOURCES = [
   { cat: R, repo: 'thesmokesession-bit/smw-ps5', name: 'Super Mario World PS5', about: 'Native SMW port, 4K/60, 16:9 widescreen, bring your own ROM' },
   { cat: R, repo: 'thesmokesession-bit/tmnt4-ps5', name: 'Turtles in Time PS5', about: 'Native TMNT IV port, 4K/60, true 16:9 widescreen' },
   { cat: R, repo: 'savageforengland-hue/Chrono-Cross-PS5', name: 'Chrono Cross PS5', about: 'OpenCross engine, bring your own disc images' },
+  { cat: R, repo: 'ayanemran/dread-ps5', name: 'Metroid Dread PS5 Recomp', about: 'Switch recomp, 4K 60fps, builds on-console, bring your own copy' },
 
   // Utilities
   { cat: T, repo: 'MJAsadi72/ps5-wled-ambient', name: 'PS5 WLED Ambient', about: 'Console-only ambilight, streams to WLED over DDP' },
