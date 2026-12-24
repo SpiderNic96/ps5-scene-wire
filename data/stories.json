@@ -1,5 +1,90 @@
 [
   {
+    "id": "eow-ps5-recomp-v021-4k-fsr-default-memory-optimizations",
+    "date": "2026-12-25",
+    "tag": "Port",
+    "title": "Echoes of Wisdom PS5 Recomp v0.2.1: 4K FSR default, 522 MB heap reduction and FPS HUD labels",
+    "summary": "Echoes of Wisdom PS5 Recomp v0.2.1 by Cloudiny standardizes 4K FSR as the default output, adds clear resolution and upscaler labels to the FPS HUD, and reduces PS5 heap footprint by over 500 MB through low-level memory and clock optimizations.",
+    "body": [
+      "Echoes of Wisdom PS5 Recomp v0.2.1 standardizes output at 3840×2160 HDMI with AMD FSR 1 at 75% internal scale as the default, verified on real PS5 hardware for 60.3 minutes at 59.7 FPS median with zero crashes or errors. The FPS HUD (L3+R3) now shows clear resolution and upscaler labels such as 4K / 4K FSR / 1440p FSR, and is enabled by default as a compact pill. Under the hood, low-level PS5 optimizations include an AVX2 memcmp/bcmp override, a calibrated rdtsc fast path for CLOCK_MONOTONIC, and a RADV 2 MiB linear slab cap with a Piecewise Direct Memory allocator guard that reduces the heap from 978 MB down to 587 MB after extended play — freeing 522 MB and keeping 1.27 GB of direct memory available.",
+      "The release also adds a 120 Hz to 60 Hz display flip-rate guard, enlarged CPU and GPU page table sizes (128 MiB and 64 MiB), and a shader prep OOM guard that bounds worker counts by available memory with automatic single-worker retry. Existing installations can use fast update (eboot.bin only). Built as a headless Linux AppImage for PS5RecompHub. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Echoes of Wisdom v0.2.1 release",
+        "url": "https://github.com/Cloudiny/eow-ps5-recomp/releases/tag/v0.2.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5lm-v0130-gemma4-security-crash-recovery",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "PS5LM v0.13.0: Gemma 4 fix, cross-site security patch and crash recovery",
+    "summary": "PS5LM v0.13.0 by cobanov is a safety release that fixes Gemma 4 loading, patches a cross-site vulnerability that let other websites send chats to the console, and makes saved prompts, settings and downloads survive restarts and crashes.",
+    "body": [
+      "PS5LM v0.13.0 is a safety and repair release that fixes three issues in v0.12.0. Gemma 4 loads again (v0.12.0 would exit during the load), saved prompts now survive a restart, and settings and the download queue survive a crash. Most critically, a cross-origin vulnerability is patched: in v0.12.0 with file tools disabled, any web page open on the same network could send chats to the console and read the answers. Users on v0.12.0 should update.",
+      "The release has been validated through cross-compilation, static package checks and build attestation, then installed on a PS5 Slim (firmware 13.60) over an older version and tested with Qwen3.5 0.8B, Qwen3.5 9B and Gemma 4 E4B including image reading. Download ps5lm-app-v0.13.0.zip from the GitHub releases page and copy the PPSA99575 folder into /data/homebrew, replacing the old application folder."
+    ],
+    "sources": [
+      {
+        "name": "PS5LM v0.13.0 release",
+        "url": "https://github.com/cobanov/PS5LM/releases/tag/v0.13.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1401-rest-mode-safety-folder-recovery",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.1: rest mode safety, automatic folder recovery and install fixes",
+    "summary": "PS5 Upload v14.0.1 by phantomptr adds rest mode awareness that halts all operations while the PS5 is suspended, automatic recovery when the helper's data folder is damaged, and fixes for install timing, unpacking and the send-helper hang.",
+    "body": [
+      "PS5 Upload v14.0.1 adds rest mode safety: once you send the PS5 to rest, restart or turn it off from PS5 Upload, the helper stops starting installs, game launches, copies or clean-ups until the PS5 is back, and the app shows why. The release also fixes a timing issue where installs in the first two minutes after boot could fail with \"pkg_install_daemon_not_up\" because the helper waited 20 seconds for a service that takes 25, and fixes the send-helper button hanging for 90 seconds if pressed again while the helper is starting.",
+      "If the helper's folder (/data/ps5upload) is damaged or a file sits in its place, the helper now moves it aside and creates a new one automatically — nothing is deleted, but settings, cheats and saved network shares will be in the moved folder and re-pairing is required. Unpacking power-failure recovery is also improved so half-made folders no longer block the next attempt. The fix for VPN address detection now reports that the address is not your PS5. The new helper has been tested on a simulated PS5 but not yet on real hardware. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.1 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.1"
+      }
+    ]
+  },
+  {
+    "id": "gtavi-qol-v121-rest-mode-suspend-protection",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "GTA VI QoL Payloads v1.2.1: rest mode suspend and resume protection",
+    "summary": "GTA VI QoL Payloads mandy-face-only v1.2.1 by bemfavivaEC807E52 adds PS5 rest mode protection that hard-pauses all memory access paths while GTA VI is suspended and uses a 5-second post-resume settle window with CR3 cache invalidation.",
+    "body": [
+      "GTA VI QoL Payloads mandy-face-only v1.2.1 adds PS5 rest mode suspend and resume protection. A pure sysctl-based SSTOP suspend detection hard-pauses all init_phys_cr3, phys_rw, mem_read and write paths plus 500 ms polling while GTA VI is suspended. Wall-clock versus monotonic rest mode jump detection catches the console waking from rest, and a 5-second post-resume settle window with CR3 cache invalidation prevents stale memory access before resuming operations.",
+      "The release also fixes the LLVM 23 PT_DYNAMIC section layout (0x150 bytes, zero llvm-readelf warnings). The host unit test suite covering 36 descriptors, config, gates, lifecycle and HTTP passes, and the payload has been verified across 19+ hour in-game PS5 rest mode wake cycles. For GTA VI PPSA38500 v01.002.001 on a jailbroken PS5. Load via elfldr on port 9021 or through Payload Manager."
+    ],
+    "sources": [
+      {
+        "name": "mandy-face-only v1.2.1 release",
+        "url": "https://github.com/bemfavivaEC807E52/gtavi-ps5-qol-payloads/releases/tag/mandy-face-only-v1.2.1"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10274-v10279-stability-fix",
+    "date": "2026-12-25",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.274–v1.0.279: fullscreen safe scan and boot stability",
+    "summary": "MaxHEN v1.0.274 through v1.0.279 by EzioRamesha continue rapid-fire unified releases, with v1.0.277 enabling FULLSCREEN_SAFE_SCAN and auto-clearing failing boot entries for improved stability.",
+    "body": [
+      "MaxHEN v1.0.274 through v1.0.279 by EzioRamesha are six more unified PS5 and PS4 releases shipping PS5 ELF and PS4 ELF/BIN builds with updated checksums and Payload Manager JSON. The notable change is v1.0.277, which enables FULLSCREEN_SAFE_SCAN and adds auto-clearing of failing boot entries — a stability fix that prevents the loader from getting stuck on a bad boot configuration.",
+      "MaxHEN is a PS5 homebrew enabler (HEN) that enables running unsigned code on jailbroken consoles. Each release ships as MaxHEN.elf for PS5, MaxHEN-PS4.elf and MaxHEN-PS4.bin for PS4, with SHA-256 checksums for verification. The Payload Manager JSON is updated at the same URL for automatic updates."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.279 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.279"
+      }
+    ]
+  },
+  {
     "id": "gt7-enhanced-edition-offline-career-import",
     "date": "2026-12-24",
     "tag": "Tool",
