@@ -1468,6 +1468,16 @@
         "ShadowMountPlus"
       ],
       "note": "Builds the game on-console from your own Switch copy. Also needs an FTP server (ftpsrv)."
+    },
+    "lowbit/gt7-enhanced-edition": {
+      "tested": [
+        "13.00"
+      ],
+      "needs": [
+        "kstuff-ng",
+        "kstuff-lite"
+      ],
+      "note": "Tested on 13.00 with kstuff-ng 1.05. kstuff-lite 1.11 and firmwares 12.00–13.60 should work but are not tested. Requires GT7 PPSA01317 at version 1.710."
     }
   },
   "unstated": [

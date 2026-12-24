@@ -1,5 +1,22 @@
 [
   {
+    "id": "gt7-enhanced-edition-offline-career-import",
+    "date": "2026-12-24",
+    "tag": "Tool",
+    "title": "GT7 Enhanced Edition: play Gran Turismo 7 offline with your online career",
+    "summary": "GT7 Enhanced Edition by lowbit is a PS5 payload that patches Gran Turismo 7 to run offline with saving, imports your online career in one press, adds automatic backups and fairer race prizes.",
+    "body": [
+      "GT7 Enhanced Edition is a payload for jailbroken PS5 that patches Gran Turismo 7 (version 1.71) at startup to work offline without PSN. The standout feature is a one-press career import: at first offline launch GT7 asks Import or New, and choosing Import brings in your garage, credits and progress from online play — no PC or save tool needed. The payload also creates automatic backups of offline saves and provides a way back to the online career. 232 of 272 World Circuits races pay more (none pays less), and an in-game settings page works from the controller or from a phone or PC.",
+      "Requires a jailbroken PS5 (tested on firmware 13.00 with kstuff-ng 1.05; kstuff-lite 1.11 and firmwares 12.00 through 13.60 should also work) and Gran Turismo 7 PPSA01317 at version 01.710.000 — do not update to 1.720. Install through PS5 Payload Manager by adding the payload source URL and enabling autoload after kstuff. Two optional DLC-unlock switches are off by default and clearly labelled before activation."
+    ],
+    "sources": [
+      {
+        "name": "GT7 Enhanced Edition on GitHub",
+        "url": "https://github.com/lowbit/gt7-enhanced-edition"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v1400-complete-redesign",
     "date": "2026-12-24",
     "tag": "Tool",
@@ -59,19 +76,19 @@
     ]
   },
   {
-    "id": "maxhen-v10270-v10272-unified-builds",
+    "id": "maxhen-v10270-v10273-unified-builds",
     "date": "2026-12-24",
     "tag": "Loader",
-    "title": "MaxHEN v1.0.270–v1.0.272: unified PS5 and PS4 builds",
-    "summary": "MaxHEN v1.0.270 through v1.0.272 by EzioRamesha are rapid-fire unified releases shipping PS5 ELF and PS4 ELF/BIN builds with updated checksums.",
+    "title": "MaxHEN v1.0.270–v1.0.273: unified PS5 and PS4 builds",
+    "summary": "MaxHEN v1.0.270 through v1.0.273 by EzioRamesha are rapid-fire unified releases shipping PS5 ELF and PS4 ELF/BIN builds with updated checksums.",
     "body": [
-      "MaxHEN continues its frequent release cadence with three builds in quick succession: v1.0.270, v1.0.271 and v1.0.272. Each is a unified PS5 and PS4 release that ships MaxHEN.elf for PS5 alongside MaxHEN-PS4.elf and MaxHEN-PS4.bin for PS4, with SHA-256 checksums for verification. No specific changelog is listed beyond the commit hashes.",
+      "MaxHEN continues its frequent release cadence with four builds in quick succession: v1.0.270, v1.0.271, v1.0.272 and v1.0.273. Each is a unified PS5 and PS4 release that ships MaxHEN.elf for PS5 alongside MaxHEN-PS4.elf and MaxHEN-PS4.bin for PS4, with SHA-256 checksums for verification. No specific changelog is listed beyond the commit hashes.",
       "MaxHEN is an alternative homebrew enabler for PS5 and PS4. Each release includes a Payload Manager JSON for automatic payload updates. Download the latest MaxHEN.elf from the releases page and load it through your preferred loader."
     ],
     "sources": [
       {
-        "name": "MaxHEN v1.0.272 release",
-        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.272"
+        "name": "MaxHEN v1.0.273 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.273"
       }
     ]
   },

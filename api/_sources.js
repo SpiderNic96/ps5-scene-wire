@@ -364,4 +364,5 @@ export const SOURCES = [
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },
   { cat: T, repo: 'daruukgames/cardboard-engine', name: 'Cardboard Engine', about: 'From-scratch C11 OpenGL game engine for Linux and PS5 homebrew' },
+  { cat: T, repo: 'lowbit/gt7-enhanced-edition', name: 'GT7 Enhanced Edition', about: 'Play GT7 offline with career import, backups and fairer prizes' },
 ];
