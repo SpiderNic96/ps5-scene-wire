@@ -1,5 +1,111 @@
 [
   {
+    "id": "ps5sx3-10-rpcs3-ps3-emulator-on-ps5",
+    "date": "2026-12-25",
+    "tag": "Emulator",
+    "title": "PS5SX3 1.0: RPCS3-based PS3 emulator arrives on jailbroken PS5",
+    "summary": "PS5SX3 1.0 by Swordpdf is a port of the RPCS3 PS3 emulator to the PS5, running PS3 games natively on the console's own CPU and GPU with up to 4K rendering, FSR 3 frame generation, and firmware support up to 14.42.",
+    "body": [
+      "PS5SX3 1.0 by Swordpdf is the first versioned release of the RPCS3 port for jailbroken PS5. Unlike cloud streaming, RPCS3's recompilers run on the PS5's own CPU and its Vulkan renderer draws on the PS5's GPU. The emulator plays disc images, game folders and PSN packages, reads PS3 discs from the PS5 drive or a USB Blu-ray drive, and installs updates from Sony's server. Games can be stored on the console, a USB drive or an M.2 drive, and individual titles can be pinned to the PS5 home screen. Rendering goes up to 4K (300% resolution) with FSR 1, NIS or SGSR upscaling, and frame generation is now FSR 3.",
+      "Version 1.0 replaces the earlier test-build numbering (TB1 through TB26) and fixes a TB25 regression that hid games stored on the console or M.2 drive. Firmware support extends to 14.42, with a tester confirmed on 14.09 including disc drive use. Crash fixes cover online games after save-and-continue, unresponsive USB drives, and specific titles including Uncharted 2, Call of Duty 3, Need for Speed: The Run and Resistance 2. Install by copying the zip contents over /data/homebrew/PPSA99303 via FTP, keeping the existing rpcs3 folder. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5SX3 1.0 release",
+        "url": "https://github.com/Swordpdf/PS5SX3/releases/tag/1.0"
+      },
+      {
+        "name": "PS5SX3 on GitHub",
+        "url": "https://github.com/Swordpdf/PS5SX3"
+      }
+    ]
+  },
+  {
+    "id": "greenhatboy-beta1-oot-switch2-performance",
+    "date": "2026-12-25",
+    "tag": "Emulator",
+    "title": "Green Hat Boy beta-1: OoT Switch 2 on PS5 reaches beta with crash fixes and saved shader progress",
+    "summary": "Green Hat Boy beta-1 by Vampinity, GrowingBlackBeans and waveydude graduates the Ocarina of Time Switch 2 emulation project to beta, with crash fixes, saved shader build progress and performance around 20–26 fps on a base PS5.",
+    "body": [
+      "Green Hat Boy beta-1 is the first beta of the project that runs the Switch 2 version of Ocarina of Time on a jailbroken base PS5 via the Eglantine emulator. Performance on a base PS5 sits at roughly 26 fps in Hyrule Field and 19–20 fps in the market. First launch requires a one-time shader build (3–4 minutes), and black screens between areas can take 15–25 seconds but are normal. Under 20 fps the game enters slow motion, a limitation of the emulated game logic.",
+      "Key improvements from the alpha include shader build progress now being saved every 20 seconds so a crash no longer discards it, a fixed crash when leaving Hyrule Field, expanded memory handling that splits large allocations into smaller pieces, and a removed unnecessary wait in the drawing path. Credits go to GrowingBlackBeans, who contributed over 1,000 public test runs on firmware 13.60, and waveydude, who wrote multiple crash and memory fixes. The game is not included — you need your own copy. Requires a jailbroken base PS5."
+    ],
+    "sources": [
+      {
+        "name": "Green Hat Boy beta-1 release",
+        "url": "https://github.com/Vampinity/GreenHatBoy/releases/tag/beta-1"
+      }
+    ]
+  },
+  {
+    "id": "nanodns-04a-firmware-1442-ps4-1404",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "nanoDNS 0.4a: firmware range extended to PS5 14.42 and PS4 14.04",
+    "summary": "nanoDNS 0.4a by drakmor extends the DNS proxy payload's firmware support to PS5 1.00–14.42 and PS4 1.00–14.04.",
+    "body": [
+      "nanoDNS 0.4a by drakmor is a compatibility update to the DNS proxy payload for jailbroken PS5 and PS4. The firmware range now covers PS5 1.00 through 14.42 and PS4 1.00 through 14.04, up from the ranges in v0.4 which topped out at lower firmware. nanoDNS intercepts DNS queries on the console, redirecting PlayStation domains to block update checks while forwarding everything else to upstream resolvers.",
+      "The payload listens on configurable IPv4 and IPv6 addresses, supports shell-style wildcard domain matching, and runs fully on-console with logs written to /data/nanodns/. Update by sending the new nanoDNS.elf to your PS5. Requires a jailbroken PS5 or PS4 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "nanoDNS 0.4a release",
+        "url": "https://github.com/drakmor/nanoDNS/releases/tag/0.4a"
+      }
+    ]
+  },
+  {
+    "id": "ps5-nano-store-v8-utility-catalog-rebuild",
+    "date": "2026-12-25",
+    "tag": "Store",
+    "title": "PS5 Nano Store v8: rebuilt utility catalog with 17 updated shortcuts",
+    "summary": "PS5 Nano Store v8 by victorgmbraga rebuilds 17 utility app shortcuts with engine changes, including ELF Loader v0.28, App Dumper v2.10, PS5 Linux v3.5.14 and PKG Manager v1.5.1.",
+    "body": [
+      "PS5 Nano Store v8 by victorgmbraga is a catalog refresh that rebuilds 17 utility app shortcuts whose underlying engines changed. Updated shortcuts include ELF Loader v0.28, FTP Server v0.23, App Dumper v2.10, PS5 Linux v3.5.14, PKG Manager v1.5.1, Web File Manager v1.18, Garlic Save Manager v2.0.8, CheatRunner v0.18.1, PS5Upload v14.0.1, Date & Time Sync v1.0.0, Disk Space Analyzer v1.6.2, PrefBar v0.4.0, PS4Mount v0.8.0, SMB Server v0.3.0, PS5Save v4, PSWloader v1.4.1 and Web Server v0.35.",
+      "PS5 Nano Store works as an on-console homebrew shortcut store: send a single ELF to the PS5 to browse, install, batch-update or uninstall utility shortcuts and jailbreak launchers. Each shortcut is cached in the console's local storage for fully offline use. Run nano-store_v8.elf directly or install the homescreen app (WKMG00001). Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Nano Store v8 release",
+        "url": "https://github.com/victorgmbraga/ps5-nano-store/releases/tag/v8"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10280-v10282-unified-builds",
+    "date": "2026-12-25",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.280–v1.0.282: continued unified PS5 and PS4 builds",
+    "summary": "MaxHEN v1.0.280 through v1.0.282 by EzioRamesha continue the rapid-fire unified release cadence with fresh PS5 and PS4 builds and updated Payload Manager JSON.",
+    "body": [
+      "MaxHEN v1.0.280 through v1.0.282 by EzioRamesha are the latest in the project's rapid-fire unified release series. Each version ships MaxHEN.elf for PS5 and MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4, along with an updated Payload Manager JSON for automatic updates. The three builds span roughly 30 minutes of commits, continuing the incremental refinement pattern seen in recent batches.",
+      "MaxHEN is a homebrew enabler that provides kernel-level patches on jailbroken PS5 and PS4 consoles. Users on older MaxHEN versions can update through the Payload Manager or by downloading the latest ELF from the GitHub releases page. Requires a jailbroken PS5 or PS4."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.282 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.282"
+      }
+    ]
+  },
+  {
+    "id": "ps5-dev-dumper-v101-firmware-1423-crash-fix",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "ps5-dev-dumper v1.0.1: firmware 14.23 crash fix via SDK rebuild",
+    "summary": "ps5-dev-dumper v1.0.1 by geodox fixes a crash at startup on PS5 firmware 14.23 by rebuilding with an updated ps5-payload-sdk that includes 14.23 kernel support.",
+    "body": [
+      "ps5-dev-dumper v1.0.1 by geodox fixes a startup crash on PS5 firmware 14.23. The v1.0 build used a version of ps5-payload-sdk that did not include 14.23 support, causing the payload to crash before the web page could start. This release rebuilds with ps5-payload-sdk commit dfcd88c, which adds 14.23 kernel support along with 14.40 and 14.42, plus buffer-overflow and use-after-free hardening. The dumper source code is unchanged from v1.0.",
+      "ps5-dev-dumper is a development-focused payload that dumps console information for homebrew developers. To build from source for 14.23, use an SDK that includes commit 6dfb63e or later — the SDK's v0.50 release is too old. Requires a jailbroken PS5 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "ps5-dev-dumper v1.0.1 release",
+        "url": "https://github.com/geodox/ps5-dev-dumper/releases/tag/v1.0.1"
+      }
+    ]
+  },
+  {
     "id": "eow-ps5-recomp-v021-4k-fsr-default-memory-optimizations",
     "date": "2026-12-25",
     "tag": "Port",

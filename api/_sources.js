@@ -187,6 +187,7 @@ export const SOURCES = [
 
   // Emulators
   { cat: E, repo: 'Swordpdf/PS5SX2', name: 'PS5SX2', about: 'PS2, based on PCSX2' },
+  { cat: E, repo: 'Swordpdf/PS5SX3', name: 'PS5SX3', about: 'PS3, based on RPCS3' },
   { cat: E, repo: 'kamb205/KB-RPCS3', name: 'KB-RPCS3', about: 'PS3, based on RPCS3' },
   { cat: E, repo: 'Michele-M-Media/PS3-TO-PS5-LLVM-RPCS3-RECOMPILER', name: 'PS3-TO-PS5 RPCS3 Recompiler', about: 'PS3, per-title LLVM RPCS3 runtime with disc prep tools' },
   { cat: E, repo: 'Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO', name: 'PS3-TO-PS5 Recompiler Studio', about: 'PS3, Windows GUI for preparing PS3 discs with the RPCS3 recompiler' },

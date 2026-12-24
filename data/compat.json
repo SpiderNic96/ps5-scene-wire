@@ -66,6 +66,7 @@
     "13.42",
     "13.60",
     "14.00",
+    "14.09",
     "14.10",
     "14.20",
     "14.22",
@@ -182,7 +183,7 @@
     "drakmor/nanoDNS": {
       "range": [
         "1.00",
-        "14.23"
+        "14.42"
       ]
     },
     "lvndry/ps5-firmware-pin": {
@@ -864,7 +865,7 @@
         "Eglantine",
         "ShadowMountPlus"
       ],
-      "note": "Alpha build. Tested on base PS5 firmware 12.40; 13.x untested with this build (adjust env.txt). PS5 Pro untested."
+      "note": "Beta build. Tested on base PS5 at 12.40 and 13.60. PS5 Pro untested."
     },
     "kh-mitya/ghostcontrol-8bitdo": {
       "tested": [
@@ -1228,12 +1229,12 @@
     "geodox/ps5-dev-dumper": {
       "range": [
         "1.00",
-        "14.23"
+        "14.42"
       ],
       "needs": [
         "elfldr"
       ],
-      "note": "Decrypts SELF/SPRX via MAP_SELF pager; offsets adapted from ftpsrv"
+      "note": "Decrypts SELF/SPRX via MAP_SELF pager; offsets adapted from ftpsrv. SDK rebuilt with 14.23/14.40/14.42 kernel support."
     },
     "r00tastic/dosyahan": {
       "tested": [
@@ -1478,6 +1479,16 @@
         "kstuff-lite"
       ],
       "note": "Tested on 13.00 with kstuff-ng 1.05. kstuff-lite 1.11 and firmwares 12.00–13.60 should work but are not tested. Requires GT7 PPSA01317 at version 1.710."
+    },
+    "Swordpdf/PS5SX3": {
+      "tested": [
+        "14.09"
+      ],
+      "needs": [
+        "kstuff",
+        "ShadowMountPlus"
+      ],
+      "note": "v1.0 stated up to 14.42, tried on 14.09 only. TB24.1 limited to 13.60."
     }
   },
   "unstated": [
