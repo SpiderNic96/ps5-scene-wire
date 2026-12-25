@@ -559,13 +559,15 @@
     },
     "leolobato/playden-ps5": {
       "tested": [
-        "13.60"
+        "13.60",
+        "14.00"
       ],
       "needs": [
         "kstuff-lite",
         "elfldr",
         "ShadowMountPlus"
-      ]
+      ],
+      "note": "Beta 9 adds firmware 14.00-14.42 support via runtime kit 0.51"
     },
     "ShaneBreazeale/ps5-homebrew-tools": {
       "only": [

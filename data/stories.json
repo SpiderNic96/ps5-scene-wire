@@ -1,5 +1,56 @@
 [
   {
+    "id": "playden-v0140-beta9-firmware-1400-1442",
+    "date": "2026-12-25",
+    "tag": "PC & Linux",
+    "title": "Playden v0.14.0-beta.9: Steam games now run on firmware 14.00 to 14.42",
+    "summary": "Playden v0.14.0-beta.9 by leolobato extends PS5 firmware support to 14.00 through 14.42, shipping runtime kit 0.51 so Steam games can start and run on the latest jailbreakable firmwares.",
+    "body": [
+      "Playden v0.14.0-beta.9 is the first Playden release to support firmware 14.00 to 14.42. Previous versions stopped at \"Root access is missing\" on these firmwares because the small helpers that give games access to the console storage did not know the new kernel addresses. Runtime kit 0.51 adds offsets for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42, and at least one player is already running on 14.00. The app itself and the kit update together — about 61 MB for the app and 480 MB for the kit — so make sure at least 8 GB of console storage is free before updating.",
+      "To get the beta from Playden 0.7.0 or newer, enable Settings > System > Beta updates and press Check now. If Playden is stuck at \"Root access is missing\" on 14.x, the in-app updater cannot help: download the ZIP, copy the new FAKE77031 folder over the old one, and your sign-in, games, saves and Game settings are kept. The release also includes an optional kstuff-ng build with Syscall User Dispatch for Denuvo games and updated Playden USB Studio diagnostics for Windows, Mac and Linux. Requires a jailbroken PS5 with kstuff or kstuff-lite."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.14.0-beta.9 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.14.0-beta.9"
+      }
+    ]
+  },
+  {
+    "id": "kraken-mount-v063-backport-fakelib-merge",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "Kraken Mount v0.6.3: backport fakelib layering and permission fix",
+    "summary": "Kraken Mount v0.6.3 by quer3q changes how backport fakelib directories are applied — they now layer over the game's own fakelib instead of replacing it — and fixes missing execute permissions on files copied via FTP.",
+    "body": [
+      "Kraken Mount v0.6.3 changes backport handling so that a backport's fakelib/ directory is merged over the game's own fakelib/ instead of replacing it entirely. This means the game keeps libraries the backport does not ship, which previously disappeared. The change applies to game folders, images and packages. A backport file still wins when it shares a name with a game file, and the fakelib2/ directory is still used alone. Affected games refresh their cache once after the update.",
+      "The release also fixes a permission issue where eboot.bin, .prx and .sprx files copied via FTP could end up without execute permission, preventing games from launching. This now covers game folders and backports of folder and installed games. An install error the console refuses with 0x80B21121 now correctly tells the user that a network connection is needed, rather than pointing to kstuff. Update via the web UI or send kraken-mount.elf to elfldr on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Kraken Mount v0.6.3 release",
+        "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.6.3"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10287-unified-build",
+    "date": "2026-12-25",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.287: unified PS5 and PS4 build",
+    "summary": "MaxHEN v1.0.287 by EzioRamesha continues the unified release series with fresh PS5 and PS4 builds and updated Payload Manager JSON.",
+    "body": [
+      "MaxHEN v1.0.287 is the latest in the project's rapid-fire unified release series, shipping MaxHEN.elf for PS5 and MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4, along with SHA-256 checksums for verification and an updated Payload Manager JSON for automatic updates.",
+      "Send the matching ELF to your console via a compatible loader (elfldr, GoldHEN Host, or a WebKit-based sender). The PS4 BIN can be loaded by hosts that do not support ELF. The Payload Manager JSON allows auto-updaters to discover new versions. Requires a jailbroken PS5 or PS4."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.287 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.287"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v1403-resilient-large-uploads",
     "date": "2026-12-25",
     "tag": "Tool",
