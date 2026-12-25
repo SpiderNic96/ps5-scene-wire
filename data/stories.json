@@ -1,5 +1,124 @@
 [
   {
+    "id": "ps5upload-v1403-resilient-large-uploads",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.3: large uploads recover from damaged blocks",
+    "summary": "PS5 Upload v14.0.3 by phantomptr makes large uploads resilient — a damaged block is re-sent instead of restarting the whole transfer, and files written to during upload are flagged when done.",
+    "body": [
+      "PS5 Upload v14.0.3 fixes a long-standing pain point with large uploads: a single damaged block at 100% no longer forces the entire transfer to restart. When network or memory corruption damages data in transit, only the affected portion is re-sent, and the app reports how much and what to check. If the same spot keeps failing, the upload stops with a clear explanation instead of repeating endlessly. Both the app and the PS5 helper need updating for this to work. Files inside a compressed .zip that are over 2 GB still re-send as a whole if damaged.",
+      "Files that are modified while being uploaded are now named when the transfer finishes, so you know which ones to re-send. This applies to local files but not yet to network shares or archives. A new diagnostic message explains the common \"can't reach port 9021\" error — some autoloaders start an elfldr that only accepts payloads from the PS5 itself; switching to the standard elfldr in Payload Manager resolves it. Available on Windows (x64 and ARM), macOS (Apple Silicon and Intel), Linux, Android and iOS."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.3 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.3"
+      }
+    ]
+  },
+  {
+    "id": "longshot-oberon-v450-native-60fps",
+    "date": "2026-12-25",
+    "tag": "Port",
+    "title": "Longshot Oberon v4.5.0: Ocarina of Time runs at native 60 fps on PS5",
+    "summary": "Longshot Oberon v4.5.0 by rimidalv333 brings native 60 fps to Ocarina of Time on PS5 — no frame generation needed — with experimental 120 Hz interpolation, a rewritten render pipeline and a menu choice of upscaler.",
+    "body": [
+      "Longshot Oberon v4.5.0 is a Christmas release that makes Ocarina of Time run at a genuine 60 frames per second on PS5, stable and set as the default. The game and renderer now work on two frames concurrently on separate cores, the renderer does less work per draw call, the GPU keeps its cache between passes, and the render scale steps down (never below 75%) only when the GPU is the bottleneck. The shipped profile is 1080p at 90% render scale with frame generation off and the frame rate cap unlocked. Frame generation is still available and has been rewritten to cost more than half less GPU time at 1440p. An experimental option interpolates from 60 to 120 Hz via AMD FSR 3.1 or Lossless Scaling, though no 120 Hz TV was available for testing.",
+      "This is marked experimental and may be prone to bugs. The first launch after updating rebuilds a small shader pipeline (about 10 minutes, one time only). kstuff and ShadowMountPlus are mandatory — the game will not start without them. The PC re-lift will take longer than usual because so much has changed. Bring your own game files."
+    ],
+    "sources": [
+      {
+        "name": "Longshot Oberon v4.5.0 release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v4.5.0"
+      }
+    ]
+  },
+  {
+    "id": "legacyjb-v123-firmware-1442-target",
+    "date": "2026-12-25",
+    "tag": "Exploit",
+    "title": "LegacyJB v1.2.3: jailbreak service now targets firmware 14.42",
+    "summary": "LegacyJB v1.2.3 by Phoenixx1202 updates the default firmware target from 13.60 to 14.42, using PS5 Payload SDK commit dfcd88c which adds firmware 14.42 support.",
+    "body": [
+      "LegacyJB v1.2.3 moves the default firmware target to 14.42, following the PS5 Payload SDK's addition of firmware 14.42 kernel addresses. This means LegacyJB can now enable homebrew on consoles running 14.42, provided a compatible kernel exploit entry point is available on that firmware. The previous release (v1.2.2) updated the build environment to SDK v0.50 and added SHA-256 verification but kept the target at 13.60.",
+      "LegacyJB is a jailbreak service (similar to etaHEN) that enables homebrew app installation and execution on PS5. It requires a kernel exploit to be loaded first — such as the Relapse exploit on firmware 7.00-13.60 or ElNino-based chains on higher firmware versions. The service listens on port 9028."
+    ],
+    "sources": [
+      {
+        "name": "LegacyJB v1.2.3 release",
+        "url": "https://github.com/Phoenixx1202/LegacyJB/releases/tag/1.2.3"
+      }
+    ]
+  },
+  {
+    "id": "gt7-enhanced-v110-downshift-on-ps5-cleanup",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "GT7 Enhanced Edition v1.1.0: downshift at any speed and on-console cleanup",
+    "summary": "GT7 Enhanced Edition v1.1.0 by lowbit adds a downshift-at-any-speed option for manual gears and lets you clean an old patched copy directly on the PS5 without a PC.",
+    "body": [
+      "GT7 Enhanced Edition v1.1.0 adds a new Downshift at any speed option (off by default) under Extras. With manual gears, the lower gear engages at any speed and the car rolls without engine braking until it slows enough — removing the restriction that prevented downshifting above certain speeds. A new on-console cleanup feature lets you remove an old patch from GT7's files directly on the PS5, without needing a PC. This is important because a previous patch left in the files can empty your online career. The game is closed a few seconds after starting when old patches are detected.",
+      "For Gran Turismo 7 version 01.710.000. Settings, careers and backups from v1.0.1 carry over. Tested on firmware 13.00 with PPSA01317; players on 13.60 have reported v1.0.0 and v1.0.1 running. PPSA01316 (firmware 9.60-11.60 and firmware 14) is listed as supported but untested. Copy your saves before trying any new firmware or title ID combination. Requires kstuff-ng or kstuff-lite and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "GT7 Enhanced Edition v1.1.0 release",
+        "url": "https://github.com/lowbit/gt7-enhanced-edition/releases/tag/v1.1.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5recomphub-v048-loose-files-shader-guard",
+    "date": "2026-12-25",
+    "tag": "PC & Linux",
+    "title": "PS5RecompHub v0.4.8: loose-files-only builds and shader pack validation",
+    "summary": "PS5RecompHub v0.4.8 by Cloudiny removes the .ffpkg build option in favour of loose files, adds a fail-fast guard that aborts deployment if the shader cache pack is empty or truncated, and notes the next major version will run natively on PS5.",
+    "body": [
+      "PS5RecompHub v0.4.8 drops the single-file .ffpkg build option entirely — all builds now output loose files for faster eboot.bin updates and cleaner deployment. A bilingual notice (English and Spanish) explains that the next major version will run natively on PS5, where .ffpkg will not be supported. Existing .ffpkg installs on the PS5 are still detected and can be cleanly uninstalled from the workspace (save games are kept) when migrating to loose files.",
+      "A new pre-deploy integrity guard inspects generated shader-cache.pack headers (TKSPACK1, NXSPACK1, B2SPACK1) and aborts before both auto-deploy and manual FTP deploy if the pack is 0 bytes, truncated, or contains 0 translated shaders — preventing silent black-screen deployments on PS5. Available for Windows 10/11 (fresh install or in-app auto-update) and Linux x86_64 (AppImage). All downloads include SHA-256 checksum files."
+    ],
+    "sources": [
+      {
+        "name": "PS5RecompHub v0.4.8 release",
+        "url": "https://github.com/Cloudiny/ps5-recomp-windows/releases/tag/v0.4.8"
+      }
+    ]
+  },
+  {
+    "id": "bayo2-ps5-recomp-v016-avx2-clock-memory",
+    "date": "2026-12-25",
+    "tag": "Port",
+    "title": "Bayonetta 2 PS5 Recomp v0.1.6: AVX2 acceleration, clock calibration and memory fixes",
+    "summary": "Bayonetta 2 PS5 Recomp v0.1.6 by Cloudiny adds AVX2 memcmp acceleration for Zen 2, a calibrated RDTSC clock_gettime wrapper, RADV memory slab caps with piecewise direct memory, and a 120 Hz to 60 Hz display pacing guard.",
+    "body": [
+      "Bayonetta 2 PS5 Recomp v0.1.6 brings several low-level performance and stability improvements. A hidden AVX2 memcmp/bcmp override accelerates both lifted game code and Mesa RADV state comparisons on the PS5's Zen 2 CPU. A calibrated RDTSC fast path for clock_gettime cuts monotonic clock calls from about 826 ns (syscall) to roughly 10 ns. RADV linear context slabs are capped at 2 MiB, and large allocations are routed through piecewise direct memory that returns physical memory immediately on free, preventing fragmentation. A display pacing guard handles 120 Hz HDMI TVs that need a 60 Hz flip rate.",
+      "Offline shader compilation is now OOM-safe, capping worker concurrency based on available memory (about 1.8 GiB per worker) and automatically retrying in single-worker mode if killed. A fail-fast guard aborts if the shader pack is empty rather than deploying silently. Fast update (send eboot.bin only) works from v0.1.4 or v0.1.5; upgrading from v0.1.3 or earlier requires a full rebuild to stage all 7 Nintendo shared fonts and offline shaders. Build via PS5RecompHub. Bring your own game files."
+    ],
+    "sources": [
+      {
+        "name": "Bayonetta 2 PS5 Recomp v0.1.6 release",
+        "url": "https://github.com/Cloudiny/bayo2-ps5-recomp/releases/tag/v0.1.6"
+      }
+    ]
+  },
+  {
+    "id": "hwai-ps5-recomp-v035-4k-fsr-60fps-verified",
+    "date": "2026-12-25",
+    "tag": "Port",
+    "title": "Hyrule Warriors: Age of Imprisonment v0.3.5: verified 4K FSR at 60 fps on PS5",
+    "summary": "Hyrule Warriors: Age of Imprisonment v0.3.5 by Cloudiny is verified at 1440p native and 4K FSR (1440p to 4K) at 60 fps on PS5 Fat and Slim, with async FIFO submit, a redesigned Zonai PS5 menu and critical black-screen and OOM fixes.",
+    "body": [
+      "Hyrule Warriors: Age of Imprisonment v0.3.5 is verified running on PS5 Fat and Slim at 58-59 fps combat mean (1% low 37-41 fps, zero fatal errors) in 4K FSR mode (2560x1440 rendered, upscaled to 3840x2160 via AMD FSR 1) with frame generation off. An async FIFO submit thread and lock-free texture slot tokens eliminate the heavy combat frame drops from previous versions. The default build configuration has been updated to 4K FSR at 60 fps. The PS5 menu is redesigned into a clean single-panel English-only layout preserving the Zonai colour palette, with automatic PS5 system language detection and an in-menu language selector.",
+      "Critical bug fixes address the gameplay/menu black screen with audio (the builder now always bundles the shader prep tool and fails fast instead of silently emitting an empty shader pack) and WSL2/16 GB RAM out-of-memory kills (shader translation caps worker count based on available memory and retries in safe single-thread mode). Requires PS5RecompHub v0.4.7 or later. Bring your own decrypted, merged base game and update dump (about 43 GB)."
+    ],
+    "sources": [
+      {
+        "name": "Hyrule Warriors: Age of Imprisonment v0.3.5 release",
+        "url": "https://github.com/Cloudiny/hwai-ps5-recomp/releases/tag/v0.3.5"
+      }
+    ]
+  },
+  {
     "id": "ps5-medic-v071-fewer-false-alarms",
     "date": "2026-12-25",
     "tag": "Tool",
