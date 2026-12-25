@@ -1,5 +1,77 @@
 [
   {
+    "id": "ps5-vrr-unlock-v138-lfc-takeover-gta6",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock v1.3.8: LFC takeover for GTA 6, VRR range popup and lighter CPU usage",
+    "summary": "ps5-vrr-unlock v1.3.8 by hadobedo adds an opt-in LFC takeover that replaces the console's own LFC in GTA 6 on 13.60, shows the real VRR range in a popup, remembers LFC-off across reboots and cuts idle CPU usage by 97%.",
+    "body": [
+      "ps5-vrr-unlock v1.3.8 adds an opt-in LFC takeover for GTA 6 on firmware 13.60. The console normally runs its own low framerate compensation there, and the VRR unlock stayed out of it. Create an empty file or folder at /data/ps5-vrr-unlock/lfc-takeover and the mod's LFC replaces the console's, keeping the refresh rate steadier and reducing stutter below about 40 fps. Deleting the file switches back. A new popup now shows the real VRR range each game gets (for example \"VRR in this game: 48–120 Hz\") and flags when 60 Hz output narrows the range or when VRR is inactive. The \"LFC off\" setting is now remembered after a reboot — send vrr-on.elf again to re-enable it.",
+      "Under the hood, CPU usage while the console runs its own LFC drops from about 1,500 readings per second to about 50. Sending vrr-on.elf twice by accident no longer toggles LFC off. The lfc-even and nowatch options now take effect immediately without a game restart. The version number now appears in popups and logs for easier bug reporting. Download vrr-on.elf from the release page; requires elfldr on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ps5-vrr-unlock v1.3.8 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.3.8"
+      }
+    ]
+  },
+  {
+    "id": "prospero-themes-01000045-restore-defaults-without-backup",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "Prospero Themes 01.000.045: restore the original PlayStation look without a backup",
+    "summary": "Prospero Themes 01.000.045 by Darkatek7 lets you restore default system files from the PS5's own second copy when the backup is gone, and 01.000.044 enables the theme helper on firmware 14.00 to 14.42.",
+    "body": [
+      "Prospero Themes 01.000.045 solves a long-standing problem: restoring the original PlayStation look when the backup is missing or was made from already-themed files. The PS5 keeps its system files twice, and theme tools only change the copy in use. Restore defaults now reads the second copy, verifies each file's size and SHA-256 against known Sony originals, and uses it only when it matches. The built-in catalog covers firmware 9.60 through 13.60 and 14.10. When both copies have been changed or the firmware's originals are not in the catalog yet, the app says what it could not find. A console restart is needed after the update for the new theme helper (v12) to take over.",
+      "The companion release 01.000.044 enabled the theme helper on firmware 14.00 to 14.42 — previously the helper stopped before it ran on 14.x with an ELF loader error. The fix adds the 14.x kernel values from the public ps5-payload-sdk. A user report from a 14.10 console confirmed the helper runs there and provided the firmware catalog that 01.000.045 ships. Install or update through System → App update, or extract PPSA90210.zip and copy the PPSA90210 folder to /data/homebrew/. Requires elfldr on port 9021 and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "Prospero Themes 01.000.045 release",
+        "url": "https://github.com/Darkatek7/ProsperoThemes/releases/tag/01.000.045"
+      },
+      {
+        "name": "Prospero Themes 01.000.044 release",
+        "url": "https://github.com/Darkatek7/ProsperoThemes/releases/tag/01.000.044"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1404-firmware-14-dump-safety",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.4: game dump decryption disabled on firmware 14 to prevent crashes",
+    "summary": "PS5 Upload v14.0.4 by phantomptr disables game dump decryption on firmware 14.00 to 14.42 after reports of PS5 crashes, fixes ELF loader detection on 14.x, and resolves a Tailscale relay crash.",
+    "body": [
+      "PS5 Upload v14.0.4 disables game dump decryption on firmware 14.00 to 14.42 as a safety measure. Decrypting game executables has been crashing PS5 consoles on 14.x, so dumps on those firmwares are now always plain copies. The app enforces this even when the PS5 still runs an older helper, and users on v14.0.3 or older should leave \"Decrypt the game's executables\" off on 14.x. Firmware 13.60 and below is not affected. The ELF loader button now correctly detects firmware 14.x and leaves the console's own loader in place, instead of trying to overwrite it.",
+      "A crash through Tailscale is fixed: when a relay connection closed while data was still being handled, the app, the PS5 helper or PS5Upload Play could crash. Both app and helper need updating. Starting the helper again no longer deletes a package the PS5 is still installing, and Clean Up no longer marks a package that is still being installed. Available for Windows, Mac, Linux, Android, iOS and as a PS5/PS4 package. Requires elfldr on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.4 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.4"
+      }
+    ]
+  },
+  {
+    "id": "gt7-enhanced-v111-test2-firmware-1440",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "GT7 Enhanced Edition v1.1.1-test2: experimental firmware 14.40 build",
+    "summary": "GT7 Enhanced Edition v1.1.1-test2 by lowbit is an experimental build that attempts to fix the patch not loading on firmware 14.40 — untested on a real console and may cause the PS5 to shut down.",
+    "body": [
+      "GT7 Enhanced Edition v1.1.1-test2 is an experimental build targeting firmware 14.40. Version 1.1.0 could not find its place in the system on 14.x, so GT7 started without patches. This test release adjusts how the mod locates itself, but the developer could not try it personally and nobody has run it on firmware 14 yet. The developer warns it may switch the PS5 off and should only be tested if that is acceptable. Users on other firmwares where 1.1.0 works should stay on that version.",
+      "The release includes detailed testing instructions: copy your GT7 saves first, verify GT7 starts without the mod, do not place it in the autoload, and report what happens at each step. Disc or PS Store copies may be locked by the PS5 on firmware 14, in which case the mod does nothing and says so. kstuff-1440 by ReSo72 is suggested for 14.40. Requires a jailbroken PS5 with kstuff or kstuff-lite and GT7 PPSA01317 at version 1.710."
+    ],
+    "sources": [
+      {
+        "name": "GT7 Enhanced Edition v1.1.1-test2 release",
+        "url": "https://github.com/lowbit/gt7-enhanced-edition/releases/tag/v1.1.1-test2"
+      }
+    ]
+  },
+  {
     "id": "playden-v0140-beta9-firmware-1400-1442",
     "date": "2026-12-25",
     "tag": "PC & Linux",

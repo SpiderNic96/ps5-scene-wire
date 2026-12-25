@@ -205,7 +205,7 @@
     "phantomptr/ps5upload": {
       "range": [
         "1.00",
-        "14.23"
+        "14.42"
       ],
       "tested": [
         "5.10",
@@ -303,14 +303,19 @@
       ]
     },
     "Darkatek7/ProsperoThemes": {
+      "range": [
+        "9.60",
+        "14.42"
+      ],
       "tested": [
-        "13.00"
+        "13.00",
+        "14.10"
       ],
       "needs": [
         "elfldr",
         "ShadowMountPlus"
       ],
-      "note": "Tile icons on 13.60 and 10.01 are experimental since 01.000.020; only fully tested on 13.00."
+      "note": "Theme helper works on 14.00–14.42 since 01.000.044. Restore-defaults catalog covers 9.60–13.60 and 14.10. Tile icons on 13.60 and 10.01 are experimental."
     },
     "psksuffsmp/ps5-stream8": {
       "only": [
@@ -1481,7 +1486,7 @@
         "kstuff-ng",
         "kstuff-lite"
       ],
-      "note": "Tested on 13.00 with kstuff-ng 1.05. kstuff-lite 1.11 and firmwares 12.00–13.60 should work but are not tested. Requires GT7 PPSA01317 at version 1.710."
+      "note": "Tested on 13.00 with kstuff-ng 1.05. kstuff-lite 1.11 and firmwares 12.00–13.60 should work but are not tested. v1.1.1-test2 targets 14.40 but is untested on a real console. Requires GT7 PPSA01317 at version 1.710."
     },
     "Swordpdf/PS5SX3": {
       "tested": [
