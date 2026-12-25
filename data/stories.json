@@ -1,5 +1,73 @@
 [
   {
+    "id": "ps5-reborn-v200-standalone-no-pc",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "PS5 Reborn v2.0.0: runs entirely on the PS5, no PC needed",
+    "summary": "PS5 Reborn 2.0 is a standalone console edition that restores the Welcome Hub, PSN messaging, parties, voice chat, Gaming Hub and news cards without a companion PC app.",
+    "body": [
+      "PS5 Reborn v2.0.0 replaces the PC companion model with a single ELF that runs directly on the PS5. After starting reborn.elf, you sign in by scanning a QR code on your phone through PlayStation's own website — the app never sees your password. The console then talks to PlayStation directly instead of routing through a PC, and in the developer's tests live messages appeared within seconds of launch. New features include on-screen message pop-ups, stickers and reactions in PS5 Messages, parties and voice chat through the console's own party screen, a Gaming Hub that lists every owned and installed game with favorites and trophies, and news and YouTube cards filled by the PS5 itself. An optional \"remember my sign-in\" keeps the session alive across restarts.",
+      "Requires a jailbroken PS5 on firmware 13.60. The 1.x PC companion app is still available for setups that need it. The custom icons and backgrounds shown in the developer's screenshots are from Vintendo's setup and are not included. Source and downloads on the GitHub release page."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/manchildtechnologies-ui/PS5-REBORN/releases/tag/v2.0.0"
+      }
+    ]
+  },
+  {
+    "id": "othervisor-v036-re-village-audio",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "Othervisor v0.3.6: Resident Evil Village audio reaches the headset",
+    "summary": "Othervisor v0.3.6 fixes audio for Resident Evil Village so sound now plays through the VR headset instead of only the TV, and adds subtitle mirroring on the TV screen.",
+    "body": [
+      "Othervisor v0.3.6 is a PS5-side update (the Quest headset app stays at v0.3.5) that routes Resident Evil Village's audio to the VR headset — previously it came through the TV only. Subtitles, tutorials and on-screen notices now also appear on the TV at a slightly reduced size so a spectator can follow along. The developer tested Village's menu audio, wind sounds and a loaded save with a simulated headset on firmware 13.60 and confirmed they reach the headset correctly.",
+      "The project remains experimental, tested on one PS5, one Quest 2 and three games. Voice audio and DualSense vibration in Village, Horizon Call of the Mountain's audio on a real headset, and long play sessions have not been verified with this version. Requires a jailbroken PS5 on firmware 13.60 and a Quest 2 in developer mode. Installation uses the same Windows batch installer or Linux/macOS uv script as before."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/bps2414/othervisor/releases/tag/v0.3.6"
+      }
+    ]
+  },
+  {
+    "id": "gt7-enhanced-edition-v101-original-disc-fix",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "GT7 Enhanced Edition v1.0.1: original disc and store copies now work",
+    "summary": "GT7 Enhanced Edition v1.0.1 fixes two bugs: original copies from disc or PlayStation Store are no longer rejected, and the used car dealer no longer shows an empty list.",
+    "body": [
+      "GT7 Enhanced Edition v1.0.1 fixes two issues from the initial release. Games purchased from the PlayStation Store or installed from disc were refused with a \"the game files were changed before\" error — the patch now accepts unmodified copies as-is. The used car dealer, which previously showed an empty list (\"Failed to get sales list\") and could block new career progress, now works without requiring ShadowMountPlus. Credit for the original-copy fix goes to WonderWerks, with store testing by dougheater.",
+      "For Gran Turismo 7 PPSA01317 01.710.000. To update, replace the old gt7-ee.elf with the new one and restart the PS5; if installed through Payload Manager, press Update and restart. Saves and settings carry over. The European disc (PPSA01316) is not supported yet, but the developer says a test version for it is coming."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/lowbit/gt7-enhanced-edition/releases/tag/v1.0.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1402-older-macos-ios-fix",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.2: older macOS and iOS support restored, folder downloads fixed",
+    "summary": "PS5 Upload v14.0.2 fixes a black-window bug on macOS 11–13.2 and iOS/iPadOS 15.0–16.3, adds better port-closed diagnostics and fixes large folder downloads from the PS5.",
+    "body": [
+      "PS5 Upload v14.0.2 restores the app on older Apple platforms: since v14.0.0 the app showed only a black window on macOS 11, 12 and 13.0–13.2, and on iOS/iPadOS 15.0–16.3. The built-in updater cannot start on those versions, so a manual download is needed. If the app still cannot start, it now displays an error message immediately instead of leaving the window black. When port 9021 on the PS5 is closed, the Send helper now reports what the PS5 itself sees — whether elfldr needs to be restarted, the port is restricted, or something in between is blocking it.",
+      "Other fixes include a workaround for the Send helper hanging for 90 seconds when pressed repeatedly (a leftover from v14.0.1), and large folder downloads from the PS5 now start correctly even when the PS5 needs more than 10 minutes to enumerate the directory. Available for Windows (x64 and ARM), macOS (Apple Silicon and Intel), Linux (x64 and ARM AppImage, deb and rpm), Android, iOS (unsigned IPA via AltStore or Sideloadly), and as fPKG packages for PS5 and PS4."
+    ],
+    "sources": [
+      {
+        "name": "GitHub Release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.2"
+      }
+    ]
+  },
+  {
     "id": "ps5sx3-10-rpcs3-ps3-emulator-on-ps5",
     "date": "2026-12-25",
     "tag": "Emulator",
