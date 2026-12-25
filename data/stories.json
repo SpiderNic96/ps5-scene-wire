@@ -1,5 +1,124 @@
 [
   {
+    "id": "ps5-medic-v071-fewer-false-alarms",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "PS5 Medic v0.7.1: fewer false alarms after rest mode and recovery",
+    "summary": "PS5 Medic v0.7.1 by strongt1me reduces false positives — nanoDNS notes clear after rest mode, ShadowMount+ warnings disappear once recovery finishes, and the SDK now covers up to firmware 14.42.",
+    "body": [
+      "PS5 Medic v0.7.1 tackles false alarms that made check-ups noisier than they needed to be. nanoDNS is now only flagged if it is genuinely unresponsive, its port is closed or its config has invalid lines — the previous note that appeared after rest mode is gone. ShadowMount+ problems like a lost ShellCore hook, a busy mount slot, failed registrations and retries that have been used up now disappear from the check-up once ShadowMount+ has recovered, and logs from before the console last started no longer count. Rest mode is no longer mistaken for a restart, so a running UniMount is correctly recognised. The error code 0x80A30008 note now actually appears where needed.",
+      "Built with ps5-payload-sdk 0.52 including firmware 14.42 kernel support and three upstream fixes. Rules updated to 2026.11.86 (176 rules), error codes to 2026.11.20 (152). Tested with 10,880 automated checks on PC and development builds on a PS5 Pro at firmware 12.00 — other firmware versions are untested. Requires a jailbroken PS5 with ShadowMount+ running."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Medic v0.7.1 release",
+        "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/tag/v0.7.1"
+      }
+    ]
+  },
+  {
+    "id": "othervisor-v040-comfort-panel-visitor-mode",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "Othervisor v0.4.0: comfort panel, visitor mode and ambient effects",
+    "summary": "Othervisor v0.4.0 by bps2414 adds a seven-tab control panel for in-headset comfort, a visitor mode for handing off the headset, ambient lighting and transition effects, and a fix for Five Nights at Freddy's: Help Wanted.",
+    "body": [
+      "Othervisor v0.4.0 is a major update to the PS VR2-without-PS VR2 project, requiring updates on both the PS5 and the Quest headset. A new panel with seven tabs lets you adjust comfort settings — standing or sitting mode, in-game height and hand tilt — directly from inside the headset. Visitor mode simplifies handing the headset to someone else by showing only the game on TV, sending sound to both outputs and presenting a controller guide. Short fades now smooth transitions between the PS5 screen, game and waiting area; the colours from the PS5 screen light up the surroundings; and light vibration with short sounds accompanies state changes (both toggleable). Battery, connection drop and long-load notifications are shown on the headset with a small sign on the TV. Five Nights at Freddy's: Help Wanted no longer stays black after three pictures.",
+      "Still experimental, tested on one PS5 (firmware 13.60) and a Quest 2, with three games. The panel, fades and comfort settings were only verified in a PC simulation with the real app and a simulated PS5 — real Quest behaviour and TV display remain untested for this version. Both PS5 and headset apps must be updated together. Requires a jailbroken PS5 and a Quest 2 in developer mode."
+    ],
+    "sources": [
+      {
+        "name": "Othervisor v0.4.0 release",
+        "url": "https://github.com/bps2414/othervisor/releases/tag/v0.4.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-dev-dumper-v102-fw-1440-1442-decryption-fix",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "ps5-dev-dumper v1.0.2: system file decryption fixed on firmware 14.40 and 14.42",
+    "summary": "ps5-dev-dumper v1.0.2 by geodox fixes decryption of system files on PS5 firmware 14.40 and 14.42 — v1.0.1 could only dump @hbc and @hub on those firmwares while other files failed.",
+    "body": [
+      "ps5-dev-dumper v1.0.2 fixes a decryption issue on PS5 firmware 14.40 and 14.42 where v1.0.1 could only successfully save @hbc and @hub files — all other system files failed with 'FAIL decrypted'. The fix comes from a kernel offset contributed by Pharaoh2k via ftpsrv pull request #41. Firmware 14.42 is confirmed working on a real console with every requested file decrypting successfully; 14.40 uses the same offset but has not been tested with this dumper specifically.",
+      "Built with ps5-payload-sdk commit dfcd88c. To build from source for 14.40 or 14.42, use an SDK that includes that commit or later. Requires a jailbroken PS5 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "ps5-dev-dumper v1.0.2 release",
+        "url": "https://github.com/geodox/ps5-dev-dumper/releases/tag/v1.0.2"
+      }
+    ]
+  },
+  {
+    "id": "sono-ps5-v10-controller-support-sonopad",
+    "date": "2026-12-25",
+    "tag": "Tool",
+    "title": "Sono v1.0: SonoPad brings Bluetooth controller support alongside audio",
+    "summary": "Sono v1.0 (SonoPad) by diyforfun adds Bluetooth gamepad support with up to four controllers (PS5, PS4, Xbox, Xbox BLE) running alongside audio on the same adapter, plus redesigned UI and a new icon set.",
+    "body": [
+      "Sono v1.0, branded SonoPad, is the first release to combine Bluetooth audio streaming with Bluetooth controller support. Classic Bluetooth gamepads (PS4 DualShock 4, Xbox) and BLE Xbox controllers (labelled XboxB) can connect simultaneously — up to four controllers (players 2–5) alongside one audio device, all sharing one or two Bluetooth adapters without conflicts. Paired controllers reconnect automatically, and the UI now shows unified PS5/PS4/Xbox/XboxB icons. Controller vibration works in PS4 games (backward-compatible titles) for DualShock 4 and Xbox controllers, though PS5 native games currently send no vibration data to virtual gamepads and the developer says this is unlikely to be resolved.",
+      "Known limitations include the PS5's own DualSense not waking from standby when Sono is managing the Bluetooth adapter (a system-level restriction), and slight reconnection delays when sharing the console's built-in Bluetooth chip. The release notes are in Chinese; the UI supports both Chinese and English. Install by sending the ELF to the console. Requires a jailbroken PS5 with etaHEN or similar."
+    ],
+    "sources": [
+      {
+        "name": "Sono v1.0 (SonoPad) release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v1.0"
+      }
+    ]
+  },
+  {
+    "id": "dread-ps5-v021-memory-leak-fix",
+    "date": "2026-12-25",
+    "tag": "Port",
+    "title": "Metroid Dread PS5 Recomp v0.2.1: memory leak crash fix",
+    "summary": "Metroid Dread PS5 Recomp v0.2.1 by ayanemran fixes a memory leak that caused the game to crash with 'could not create a system thread' after long play sessions.",
+    "body": [
+      "Metroid Dread PS5 Recomp v0.2.1 fixes a crash that could occur after a long play session. Each time the game finished with one of its background threads, 8 MB of memory was never reclaimed. After enough threads completed, the system ran out of memory entirely and the game would close with the error 'could not create a system thread'. That memory is now properly released. The update also adds logging that identifies whether slowdowns are caused by the GPU or the CPU.",
+      "To update, open the game with the PS5 online and accept the update, or replace PPSA96410 in /data/homebrew. Saves, settings and game code carry over and nothing needs to be rebuilt. No game files are included — bring your own Switch copy. A port of Metroid Dread Recomp (SwitchRecomp by MZ Labs). Requires a jailbroken PS5 with kstuff-lite, ShadowMountPlus and an FTP server."
+    ],
+    "sources": [
+      {
+        "name": "Metroid Dread PS5 Recomp v0.2.1 release",
+        "url": "https://github.com/ayanemran/dread-ps5/releases/tag/v0.2.1"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10284-v10286-unified-builds",
+    "date": "2026-12-25",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.284–v1.0.286: continued unified PS5 and PS4 builds",
+    "summary": "MaxHEN v1.0.284 through v1.0.286 by EzioRamesha continue the rapid-fire unified release cadence with fresh PS5 and PS4 builds and updated Payload Manager JSON.",
+    "body": [
+      "MaxHEN v1.0.284 through v1.0.286 by EzioRamesha are three more unified PS5 and PS4 releases. Each version ships MaxHEN.elf for PS5 and MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4, with SHA-256 checksums for verification. The three builds continue the rapid-fire commit cadence with incremental refinements, shipping updated Payload Manager JSON for automatic updates.",
+      "MaxHEN is a homebrew enabler that provides kernel-level patches on jailbroken PS5 and PS4 consoles. Users on older MaxHEN versions can update through the Payload Manager or by downloading the latest ELF from the GitHub releases page. Requires a jailbroken PS5 or PS4."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.286 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.286"
+      }
+    ]
+  },
+  {
+    "id": "ps5-nano-store-v9-utility-catalog-engine-rebuild",
+    "date": "2026-12-25",
+    "tag": "Store",
+    "title": "PS5 Nano Store v9: engine rebuild for 17 utility shortcuts",
+    "summary": "PS5 Nano Store v9 by victorgmbraga rebuilds 17 utility shortcuts with an updated engine, covering tools from CheatRunner and ELF Loader to PS5Upload and Linux, all launchable from the PS5 browser.",
+    "body": [
+      "PS5 Nano Store v9 rebuilds 17 utility shortcuts with an updated engine. The rebuilt catalog includes CheatRunner v0.18.1, Date & Time Sync v1.0.0, Disk Space Analyzer v1.6.2, ELF Loader v0.28, FTP Server v0.23, Garlic Save Manager v2.0.8, PKG Manager v1.5.1, PrefBar v0.4.1, PS4Mount v0.8.0, App Dumper v2.10, PS5 Linux v3.5.14, SMB Server v0.3.0, PS5Save v4, PS5Upload v14.0.2, PSWloader v1.4.12, File Manager v1.18 and Web Server v0.35. Send a single ELF to the PS5 to browse, install or batch-update all utility shortcuts directly from the PS5 browser.",
+      "PS5 Nano Store works as an on-console homebrew shortcut store: each shortcut is cached in local storage for fully offline use. The homescreen app (WKMG00001) can also be installed as a persistent tile. Run nano-store_v9.elf directly or install the shortcut. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Nano Store v9 release",
+        "url": "https://github.com/victorgmbraga/ps5-nano-store/releases/tag/v9"
+      }
+    ]
+  },
+  {
     "id": "ps5-reborn-v200-standalone-no-pc",
     "date": "2026-12-25",
     "tag": "Tool",

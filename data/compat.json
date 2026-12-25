@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -913,7 +913,7 @@
     "strongt1me/ps5-medic-ui-tool": {
       "range": [
         "1.00",
-        "14.22"
+        "14.42"
       ],
       "tested": [
         "12.00"
@@ -921,7 +921,7 @@
       "needs": [
         "kstuff"
       ],
-      "note": "v0.4.4 built with SDK 0.50 (start code covers up to 14.22). Tested on PS5 Slim (CFI-2116) at FW 12.00. Range states where SDK and app are meant to run, not full test coverage."
+      "note": "v0.7.1 built with SDK 0.52 (kernel support through 14.42). Tested on PS5 and PS5 Pro at FW 12.00; other firmware versions untested."
     },
     "eudanh/Trofy": {
       "tested": [
@@ -1234,7 +1234,7 @@
       "needs": [
         "elfldr"
       ],
-      "note": "Decrypts SELF/SPRX via MAP_SELF pager; offsets adapted from ftpsrv. SDK rebuilt with 14.23/14.40/14.42 kernel support."
+      "note": "Decrypts SELF/SPRX via MAP_SELF pager. v1.0.2 fixes system-file decryption on 14.40/14.42 (offset from ftpsrv PR #41). 14.42 confirmed on console."
     },
     "r00tastic/dosyahan": {
       "tested": [
