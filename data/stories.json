@@ -1,5 +1,56 @@
 [
   {
+    "id": "ps5-vrr-unlock-v139-lfc-home-screen-fgng-fix",
+    "date": "2026-12-26",
+    "tag": "Tool",
+    "title": "ps5-vrr-unlock v1.3.9: LFC takeover survives the home screen, FGNG false-trigger fixed",
+    "summary": "ps5-vrr-unlock v1.3.9 by hadobedo keeps LFC takeover active after visiting the PS5 home screen and stops LFC from switching on by mistake when FGNG is running near 30 fps.",
+    "body": [
+      "ps5-vrr-unlock v1.3.9 fixes two issues introduced or exposed in v1.3.8. The LFC takeover feature, which replaces the console's own low framerate compensation in games like GTA 6, now stays active after a visit to the home screen. In v1.3.8, returning from the home screen could hand LFC control back to the console until the game was restarted. The fix re-applies the takeover a few seconds after the game resumes, without showing a popup.",
+      "The release also stops LFC from switching on by mistake when FGNG (Frame Generation Next Gen) is active. With a 48–60 Hz VRR range and the game running just under 30 fps, LFC would misread FGNG's doubled output as a single slow frame, toggling on and off every few seconds and flooding the log. Download vrr-on.elf from the release page and send it to elfldr on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ps5-vrr-unlock v1.3.9 release",
+        "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/tag/v1.3.9"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1405-queue-stop-np-fake-signin",
+    "date": "2026-12-26",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.5: upload queue Stop now always stops, np-fake-signin link updated",
+    "summary": "PS5 Upload v14.0.5 by phantomptr fixes the upload queue Stop button, points the np-fake-signin link to its GitHub releases, and cleans up helper logging and error messages.",
+    "body": [
+      "PS5 Upload v14.0.5 fixes three upload queue issues: the Stop button now stops the queue immediately in every case, removing a file mid-upload no longer leaves it queued on the PS5, and pressing Start after a pause re-runs the whole queue instead of only the first file. The np-fake-signin link on the Accounts page, in the help and in the Payloads list now opens its GitHub releases instead of the old URL, and the app tells you to use the latest version.",
+      "A damaged or incomplete package now gets a clear warning instead of a cryptic header error. When the helper cannot update because port 9021 is closed, the app explains in the user's language and suggests the autoloader workaround. Helper logging is lighter — no more lines for every missing file — making bug reports easier to read. Available for Windows, Mac, Linux, Android, iOS and as a PS5/PS4 package. Requires elfldr on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.5 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.5"
+      }
+    ]
+  },
+  {
+    "id": "linux-flasher-v211-m2-menu-readability",
+    "date": "2026-12-26",
+    "tag": "PC & Linux",
+    "title": "Linux Flasher v2.1.1: M2 menu readability fix",
+    "summary": "Linux Flasher v2.1.1 by abrocoma makes the M2 menu's USB-less boot button readable, shows the destination path, and removes duplicate UI elements.",
+    "body": [
+      "Linux Flasher v2.1.1 is a UI-only fix for the M2 menu introduced in v2.1.0. The \"Set up USB-less boot\" button is now readable and shows where the files go (/data/ps5-linux). A duplicate Cancel button and an empty box in the confirmation windows have been removed. Flashing itself is unchanged from v2.1.0.",
+      "Download Linux_Flasher.elf and copy it to the root of your payload USB. The separate m2loader.elf (unchanged from v2.1.0) is only needed to start Linux from the M.2 drive without USB — see the m2linux guide on the project page. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Linux Flasher v2.1.1 release",
+        "url": "https://github.com/abrocoma/PS5-Linux-Flasher/releases/tag/v2.1.1"
+      }
+    ]
+  },
+  {
     "id": "ps5-vrr-unlock-v138-lfc-takeover-gta6",
     "date": "2026-12-25",
     "tag": "Tool",
