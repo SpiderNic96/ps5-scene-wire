@@ -1,5 +1,200 @@
 [
   {
+    "id": "recompstore-v401-firmware-1400-1442",
+    "date": "2026-12-26",
+    "tag": "Store",
+    "title": "RecompStore v4.0.1: now works on firmware 14.00 to 14.42",
+    "summary": "RecompStore v4.0.1 by elripalda adds firmware 14.00–14.42 support. The installer, game installs, game setup, opening games, phone companion and store updates all work on 14.xx.",
+    "body": [
+      "RecompStore v4.0.1 by elripalda brings full firmware 14.xx support. The installer now starts on 14.00 through 14.42 — before this update, sending it on 14.xx did nothing, with no message and no app. Installing games, game setup, opening games, sending files from a phone and store updates all use the same underlying fix.",
+      "Users on 14.xx who installed RecompStore 4.0.0 from the zip need to send the new RecompStore-Installer.elf once, since the 4.0.0 copy cannot update itself on 14.xx. Games and settings are preserved. On firmware 13.60 and older, the usual in-app Downloads update works as before. Requires kstuff on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "RecompStore v4.0.1 release",
+        "url": "https://github.com/elripalda/RecompStore/releases/tag/v4.0.1"
+      }
+    ]
+  },
+  {
+    "id": "prospero-themes-01000047-background-restore-fix",
+    "date": "2026-12-26",
+    "tag": "Tool",
+    "title": "Prospero Themes 01.000.047: restore defaults catches more stubborn app backgrounds",
+    "summary": "Prospero Themes 01.000.047 by Darkatek7 fixes Restore defaults missing app backgrounds that were re-backed-up while a theme was active, and adds firmware 14.22 to the catalog.",
+    "body": [
+      "Prospero Themes 01.000.047 fixes a case where games and apps kept a theme's background after Restore defaults, without any message. This happened when backups had been recreated while a theme was already on the console — for example after /data/prospero-themes had been deleted. For games registered by ShadowMountPlus the app now takes the original from a second copy on the console. Games with no second copy are reported clearly, and reinstalling them restores their original background.",
+      "Firmware 14.22 is added to the built-in catalog (01.000.044 and later already load it from the store). Users who had backgrounds stuck after 01.000.045 or 01.000.046 should install this version and run System → Restore defaults again. Coming from 01.000.044 or older, restart the console once after updating. Install through System → App update or extract PPSA90210.zip and copy the PPSA90210 folder to /data/homebrew/. Requires elfldr and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "Prospero Themes 01.000.047 release",
+        "url": "https://github.com/Darkatek7/ProsperoThemes/releases/tag/01.000.047"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1408-privacy-and-timeout",
+    "date": "2026-12-26",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.8: settings no longer shared across PS5 consoles, download timeout added",
+    "summary": "PS5 Upload v14.0.8 by phantomptr stops the app from sharing your console list and settings across every PS5 you use, adds a 15-minute download timeout for silent links, and cleans up export bundles.",
+    "body": [
+      "PS5 Upload v14.0.8 fixes a privacy issue: the app kept your console list and settings on every PS5 it connected to, so anyone using that PS5 could see them. Settings are now kept only when you explicitly turn on \"Keep my set-up on this PS5\" in Settings. The old data is removed when the app connects to each PS5 after updating. Consoles no longer share settings automatically — turn on the option on each device that is only yours.",
+      "Export bundles no longer include Play Room passes or remembered-device credentials. A download from a link that goes silent now gives up after roughly 15 minutes instead of hanging for hours. Folder uploads over FTP now report the actual error (such as a changed server key or refused password) instead of saying the folder was not found. Available for Windows, Mac, Linux, Android, iOS and as a PS5/PS4 package. Requires elfldr on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.8 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.8"
+      }
+    ]
+  },
+  {
+    "id": "patchdl-v0319-sdk-firmware-14xx",
+    "date": "2026-12-26",
+    "tag": "Tool",
+    "title": "PatchDL v0.3.19: SDK updated for firmware 14.00 through 14.42",
+    "summary": "PatchDL v0.3.19 by knutwurst rebuilds the payload with the current SDK, adding firmware 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42 support. Not yet tested on 14.xx.",
+    "body": [
+      "PatchDL v0.3.19 by knutwurst is rebuilt with the current payload SDK, which knows firmware 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. The previous version 0.3.18 stopped at 14.23. No other changes were made — this is strictly an SDK update so the payload can run on the newer firmwares.",
+      "PatchDL has not been tested on 14.xx yet, so users are asked to report how it runs in issue #43. Send patchdl_0.3.19.elf to your PS5 with any ELF loader and open the address from the notification. PatchDL downloads official, unmodified game updates for titles already installed on your console."
+    ],
+    "sources": [
+      {
+        "name": "PatchDL v0.3.19 release",
+        "url": "https://github.com/knutwurst/ps5-patchdl/releases/tag/v0.3.19"
+      }
+    ]
+  },
+  {
+    "id": "payload-template-v130-welcomehub-v140-fw-1440-1442",
+    "date": "2026-12-26",
+    "tag": "Tool",
+    "title": "PS5 Payload Template v1.3.0 and WelcomeHubActivator v1.4.0: firmware 14.40 and 14.42 support",
+    "summary": "ghost1372 updates both PS5 Payload Template (v1.3.0) and WelcomeHubActivator (v1.4.0) with support for firmware 14.40 and 14.42.",
+    "body": [
+      "PS5 Payload Template v1.3.0 by ghost1372 adds SDK offsets for firmware 14.40 and 14.42, extending the template's coverage to all 14.xx firmware versions released so far (14.00, 14.10, 14.20, 14.22, 14.23 from v1.2.0, plus the two new ones). Payloads built from this template can now run on the latest firmware.",
+      "WelcomeHubActivator v1.4.0 receives the same firmware 14.40 and 14.42 support, extending its range from 10.00–14.23 to 10.00–14.42. The Welcome Hub is a hidden PS5 feature introduced in firmware 10.00, and this payload enables it. Both payloads require elfldr on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Payload Template v1.3.0 release",
+        "url": "https://github.com/ghost1372/PS5-Payload-Template/releases/tag/v1.3.0"
+      },
+      {
+        "name": "WelcomeHubActivator v1.4.0 release",
+        "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/tag/v1.4.0"
+      }
+    ]
+  },
+  {
+    "id": "miami-ytradio-v21-fruitbasket-phone-app",
+    "date": "2026-12-26",
+    "tag": "Media",
+    "title": "Miami YTRadio v2.1: iFruit phone app, music player UI and search",
+    "summary": "Miami YTRadio v2.1 by tepaseointenso adds a full music player inside the iFruit phone with FruitBasket integration, song search, queue management, YouTube account login and fixes for audio buzzing.",
+    "body": [
+      "Miami YTRadio v2.1 adds an iFruit phone app when FruitBasket 0.2.9 or newer is installed — the radio registers itself automatically and keeps the app up to date. The phone app is a full music player with cover art, progress bar, previous/play/next controls, shuffle, endless radio, a like button and volume. An Explore tab shows YouTube Music suggestions, playlists, podcasts and recent plays, plus GTA radio stations. Search works with the console keyboard or by pasting a link, and a queue view lets you reorder, remove or start any song.",
+      "On the radio wheel, song covers now show per-song art instead of the playlist's cover, and song names display correctly even when other mods (like FGNG's settings menu) use the same HUD slot. Audio fixes eliminate the loud buzz that occurred when music couldn't keep up — the station now fades out and back instead — and volume no longer blows out when the station starts on a low-volume song. Available in English and Spanish. Requires elfldr and kstuff on a jailbroken PS5 with GTA VI (PPSA38500 v01.002.001)."
+    ],
+    "sources": [
+      {
+        "name": "Miami YTRadio v2.1 release",
+        "url": "https://github.com/tepaseointenso/miami-ytradio/releases/tag/v2.1"
+      }
+    ]
+  },
+  {
+    "id": "gta6-phone-mod-menu-v051-flying-cars-physique-builtin",
+    "date": "2026-12-26",
+    "tag": "Tool",
+    "title": "GTA VI Phone Mod Menu v0.5.1: Flying Cars and Physique built in, npc ragdoll wave fixed",
+    "summary": "GTA VI Phone Mod Menu v0.5.1 by gabeparra bundles Flying Cars and Physique directly into the payload (no separate companion ELFs), adds DualSense rumble/shake cleanup, and fixes npc_ragdoll_wave for a true non-drop collapse.",
+    "body": [
+      "GTA VI Phone Mod Menu v0.5 by gabeparra bundles the Flying Cars and Physique companion payloads directly into gta6-phone-menu.elf, so they no longer need to be sent separately. The release also adds live activeeffects[] telemetry, a unified All Clear to deactivate everything, new chaos presets, and cleans up DualSense rumble and camera shake during active effects. A 45-second post-exit despawn_vehicle twin cleanup and full-duration hurricane support are included.",
+      "The v0.5.1 hotfix, released shortly after, fixes npc_ragdoll_wave: nearby standing NPCs now collapse straight into a ragdoll with zero upward lift, zero player stagger and zero wanted stars, using the verified SET_PED_TO_RAGDOLL handler instead of the previous 3 m air lift. The compiled cave shrinks from 63,206 to 62,871 bytes. For GTA VI (PPSA38500) offline story mode on PS5 and PS5 Pro. Send gta6-phone-menu.elf to your PS5 payload loader."
+    ],
+    "sources": [
+      {
+        "name": "GTA VI Phone Mod Menu v0.5.1 release",
+        "url": "https://github.com/gabeparra/gta6-phone-menu/releases/tag/v0.5.1"
+      },
+      {
+        "name": "GTA VI Phone Mod Menu v0.5 release",
+        "url": "https://github.com/gabeparra/gta6-phone-menu/releases/tag/v0.5"
+      }
+    ]
+  },
+  {
+    "id": "jobeeslair-v100-firmware-14xx-fpkg-normalized",
+    "date": "2026-12-26",
+    "tag": "Store",
+    "title": "Jobee'sLair v1.0.0: firmware 14.00–14.42, fPKG treated as a normal format",
+    "summary": "Jobee'sLair v1.0.0 by JVK3R adds firmware 14.00–14.42 support (tested on 14.40), treats fake packages as a normal download choice alongside .exfat and other formats, and fills in missing game details automatically.",
+    "body": [
+      "Jobee'sLair v1.0.0 by JVK3R brings full firmware 14.xx support — downloads, unpacking, installs, updates and the phone companion all know firmware up to 14.42, tested on 14.40. The app also includes its own jailbreak at jb.jobees.org for 14.00–14.42 (tested on 14.40, using ElNino's exploit and kstuff). After the first run it creates a home-screen tile, so no PC is needed. kstuff, ShadowMount+ and FTP are set up automatically.",
+      "Fake packages are now listed as a normal format alongside .exfat images, FFPFS images, folder dumps and backports — the old 13.60 restriction row, tags and warnings are removed. fPKG still requires kstuff. Direct download is added to the Browse page. The catalog no longer freezes after launch, game pages no longer redraw their download button during downloads, and games missing genres, release dates, publishers, summaries or covers now get them from an external list. Updating from 0.5.x is handled in-app; fresh installs copy JobeesLair.exfat to /data/homebrew over FTP. Requires ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "Jobee'sLair v1.0.0 release",
+        "url": "https://github.com/JVK3R/JobeesLair/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "linux-flasher-v212-cachyos-kernel-7311",
+    "date": "2026-12-26",
+    "tag": "PC & Linux",
+    "title": "Linux Flasher v2.1.2: CachyOS image updated with kernel 7.3.11",
+    "summary": "Linux Flasher v2.1.2 by abrocoma ships the December 2026 PS5-CachyOS image with kernel 7.3.11, experimental rest mode on firmware 3.00–13.60 and all packages updated.",
+    "body": [
+      "Linux Flasher v2.1.2 by abrocoma downloads the newest PS5-CachyOS image (dated 2026-12-26) featuring kernel 7.3.11, all packages updated and experimental rest mode support on PS5 system software 3.00–13.60 (off by default). Only the image changed — the flasher app itself works the same as v2.1.1.",
+      "A previously downloaded 7.3.8 image stays on the PS5 until you delete it via the bin icon. Download Linux_Flasher.elf and copy it to the root of your payload USB to load it. The separate m2loader.elf (unchanged from v2.1.1) is only needed to start Linux from the M.2 without USB."
+    ],
+    "sources": [
+      {
+        "name": "Linux Flasher v2.1.2 release",
+        "url": "https://github.com/abrocoma/PS5-Linux-Flasher/releases/tag/v2.1.2"
+      }
+    ]
+  },
+  {
+    "id": "prosperotorrent-torrent-manager-on-ps5",
+    "date": "2026-12-26",
+    "tag": "Tool",
+    "title": "ProsperoTorrent: download torrents directly on your PS5",
+    "summary": "ProsperoTorrent by x-1de is a torrent manager that runs as a PS5 payload, controlled with the gamepad or from a phone. Tested on a PS5 Slim with firmware 14.42.",
+    "body": [
+      "ProsperoTorrent by x-1de is a new torrent manager that runs directly on the PS5 as an ELF payload. It downloads torrents without a PC and can be controlled with the gamepad or from a phone or computer via a web interface. The app shows download speed, free space and active transfers on a dashboard. It's available in Russian and English.",
+      "Version 0.1.1 has been tested on one PS5 Slim with firmware 14.42 — other consoles and firmware versions have not been verified yet. Install by copying ProsperoTorrent.elf to the pldmgr folder on a USB drive and launching it from Payload Manager, or by sending the ELF from a PC. After a reboot the payload needs to be launched again. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "ProsperoTorrent on GitHub",
+        "url": "https://github.com/x-1de/ProsperoTorrent"
+      }
+    ]
+  },
+  {
+    "id": "nuvio-rs-ps5-native-media-player",
+    "date": "2026-12-26",
+    "tag": "Media",
+    "title": "Nuvio RS: native Nuvio TV media player ported to PS5 in Rust",
+    "summary": "Nuvio RS for PS5 by mutexfs is an unofficial native port of the Nuvio TV app, written in Rust and C with 4K HDR on the hardware decoder, Stremio add-ons, TorBox, USB playback and no browser inside.",
+    "body": [
+      "Nuvio RS for PS5 by mutexfs is an unofficial port of the Nuvio TV Android TV app to jailbroken PS5 consoles. Built in Rust and C, it runs as a real PS5 app with no embedded browser. It supports H.264, HEVC and VP9 up to 4K, AV1 in software, HDR10, and passes Dolby Digital, DD+ and TrueHD (with Atmos) to a receiver. Sign in with a QR code to get your Nuvio account's library, add-ons and Continue Watching. Stremio add-ons, TorBox and Usenet with your own provider are supported.",
+      "The app can play films from a USB drive (exFAT or FAT32) with subtitle files, and supports text, bitmap and ASS subtitles. Profiles with PINs, parental controls and a gamepad-driven UI are included. This is a fan project — not made by or connected to Nuvio or Sony. The developer notes it was written with Claude AI and encourages reviewing the source code. No warranty is provided."
+    ],
+    "sources": [
+      {
+        "name": "Nuvio RS for PS5 on GitHub",
+        "url": "https://github.com/mutexfs/nuvio-rs-ps5"
+      }
+    ]
+  },
+  {
     "id": "prospero-themes-01000046-tile-icon-restore",
     "date": "2026-12-26",
     "tag": "Tool",

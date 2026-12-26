@@ -96,6 +96,7 @@ export const SOURCES = [
   { cat: T, repo: 'VoxDon3/vox-launcher', name: 'VoX Launcher', about: 'Payload launcher with built-in web dashboard' },
   { cat: T, repo: 'VoxDon3/PrefBar', name: 'PrefBar', about: 'Standalone DualSense battery overlay for PS5' },
   { cat: T, repo: 'AdamGoodApp/prosperokit', name: 'ProsperoKit', about: 'React + Tailwind framework for native PS5 homebrew apps' },
+  { cat: T, repo: 'x-1de/ProsperoTorrent', name: 'ProsperoTorrent', about: 'Torrent manager on PS5, controlled by gamepad or phone' },
   { cat: T, repo: 'ghost1372/PS5-Payload-Template', name: 'PS5 Payload Template', about: 'Boilerplate for payloads with a web UI and SQLite' },
   { cat: T, repo: 'ghost1372/PlayTime', name: 'PlayTime', about: 'View and edit per-user game play times' },
   { cat: T, repo: 'icepuente/tailscale-ps5', name: 'Tailscale PS5', about: 'Join your PS5 to your Tailscale tailnet' },
@@ -255,6 +256,7 @@ export const SOURCES = [
   { cat: M, repo: 'manchildtechnologies-ui/PlayPod', name: 'PlayPod', about: 'SMB music player with phone remote and synced lyrics' },
   { cat: M, repo: 'theghostonline1/RE7-PSVR2', name: 'RE7-PSVR2', about: 'Resident Evil 7 in PS VR2 via prospero-win' },
   { cat: M, repo: 'theghostonline1/Ghost-Play', name: 'Ghost Play', about: 'Media player with 4K HDR, IPTV, torrents and disc backups' },
+  { cat: M, repo: 'mutexfs/nuvio-rs-ps5', name: 'Nuvio RS', about: 'Native Nuvio TV port with 4K HDR, Stremio add-ons and USB playback' },
   { cat: M, repo: 'jet2230/ps5-al-quran', name: 'Al-Quran', about: 'Native PS5 Quran reader with Uthmani text, translation and recitation' },
 
   // Recomps and ports

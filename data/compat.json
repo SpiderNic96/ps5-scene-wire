@@ -219,7 +219,7 @@
     "knutwurst/ps5-patchdl": {
       "range": [
         "1.00",
-        "13.60"
+        "14.42"
       ],
       "tested": [
         "11.60",
@@ -227,7 +227,8 @@
       ],
       "needs": [
         "elfldr"
-      ]
+      ],
+      "note": "v0.3.19 SDK supports up to 14.42 but not yet tested on 14.xx."
     },
     "xvvulcanvx/PS5-TabShifter": {
       "range": [
@@ -339,11 +340,13 @@
     },
     "JVK3R/JobeesLair": {
       "tested": [
-        "13.60"
+        "13.60",
+        "14.40"
       ],
       "needs": [
         "ShadowMountPlus"
-      ]
+      ],
+      "note": "v1.0.0 helpers know firmware up to 14.42, tested on 14.40."
     },
     "kamb205/KB-RPCS3": {
       "tested": [
@@ -414,6 +417,19 @@
         "OnionHEN",
         "ShadowMountPlus"
       ]
+    },
+    "elripalda/RecompStore": {
+      "range": [
+        "14.00",
+        "14.42"
+      ],
+      "tested": [
+        "14.40"
+      ],
+      "needs": [
+        "kstuff"
+      ],
+      "note": "v4.0.1 adds firmware 14.00–14.42 support. Installer, game installs, setup and phone companion all work on 14.xx."
     },
     "elripalda/Porpoise-Dolphin-Emulator-for-PS5": {
       "tested": [
@@ -580,6 +596,16 @@
       ],
       "note": "Thread probes hard-locked to FW 13.60 / PS5 Pro SoC 0x840fd0. Console validation pending."
     },
+    "ghost1372/PS5-Payload-Template": {
+      "range": [
+        "14.00",
+        "14.42"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Payload template with SDK offsets for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40, 14.42."
+    },
     "ghost1372/PlayTime": {
       "any": true,
       "needs": [
@@ -589,12 +615,12 @@
     "ghost1372/WelcomeHubActivator": {
       "range": [
         "10.00",
-        "14.23"
+        "14.42"
       ],
       "needs": [
         "elfldr"
       ],
-      "note": "Welcome Hub was introduced in FW 10.00; not available below that."
+      "note": "Welcome Hub was introduced in FW 10.00; not available below that. v1.4.0 adds 14.40 and 14.42."
     },
     "Marice/ps5-homeassistant": {
       "tested": [
@@ -1497,6 +1523,12 @@
         "ShadowMountPlus"
       ],
       "note": "v1.0 stated up to 14.42, tried on 14.09 only. TB24.1 limited to 13.60."
+    },
+    "x-1de/ProsperoTorrent": {
+      "tested": [
+        "14.42"
+      ],
+      "note": "v0.1.1 tested on one PS5 Slim with 14.42 only."
     }
   },
   "unstated": [
@@ -1597,7 +1629,6 @@
     "el3y/Lobbyjack",
     "eladharels/ps5-60FPS",
     "elmonomalvad0/PortWorld-PS5",
-    "elripalda/RecompStore",
     "elripalda/SvR2008-Recomp-PS5",
     "elripalda/dbz-budokai3-ps5",
     "elripalda/fifastreet-ps5",
@@ -1608,7 +1639,6 @@
     "etaHEN/etaHEN",
     "extoverflow/ps5-remote-monitor",
     "gabeparra/gta6-phone-menu",
-    "ghost1372/PS5-Payload-Template",
     "ghostyshell/godsend-ps5",
     "gmorb/nor-studio",
     "griches/PS5_Burnout3",
@@ -1636,6 +1666,7 @@
     "mihawk-99/PS5_Mariachii",
     "mpereiraesaa/prospero-win",
     "mshivam019/la-ps5",
+    "mutexfs/nuvio-rs-ps5",
     "nikay99/PS5MG",
     "notmaj0r/ProsperoMgr",
     "nzrbits/zakuro-alola-ps5",
