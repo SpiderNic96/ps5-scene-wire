@@ -1,5 +1,43 @@
 [
   {
+    "id": "prospero-themes-01000046-tile-icon-restore",
+    "date": "2026-12-26",
+    "tag": "Tool",
+    "title": "Prospero Themes 01.000.046: restore defaults now covers tile icons too",
+    "summary": "Prospero Themes 01.000.046 by Darkatek7 fixes Restore defaults to put Game Library, App Library and Media Gallery tile icons back to Sony originals, and adds firmware 14.00, 14.23, 14.40 and 14.42 to the built-in catalog.",
+    "body": [
+      "Prospero Themes 01.000.046 fixes a gap in 01.000.045's Restore defaults: on some consoles the Game Library, App Library and Media Gallery tile icons stayed themed because the app mistook a theme's copy for the original. The app now carries Sony's original tile icons and, when the backup is gone, reads the spare system copy on the console — the same approach 01.000.045 uses for other system files. Firmware 14.00, 14.23, 14.40 and 14.42 have been added to the built-in catalog from user-submitted firmware reports.",
+      "If tile icons stayed after 01.000.045, install this version, run System → Restore defaults again, and choose \"Show now\" or restart the console. Coming from 01.000.044 or older, restart the console once after updating so the new theme helper runs. Install through System → App update inside the app, or extract PPSA90210.zip and copy the PPSA90210 folder to /data/homebrew/. Requires elfldr on port 9021 and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "Prospero Themes 01.000.046 release",
+        "url": "https://github.com/Darkatek7/ProsperoThemes/releases/tag/01.000.046"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v1406-helper-update-save-safety",
+    "date": "2026-12-26",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.6: helper can update when port 9021 is closed, save edits preserved",
+    "summary": "PS5 Upload v14.0.6 by phantomptr adds an \"Update for the next restart\" option when the helper can't reach port 9021, keeps in-game save edits safe when the game saves during editing, and fixes FTP connection limits. v14.0.7 followed as a quick patch.",
+    "body": [
+      "PS5 Upload v14.0.6 tackles the biggest helper-update pain point: some autoloaders close port 9021, so Send helper cannot connect. The app now offers \"Update for the next restart\" — it replaces the helper file inside the autoloader, keeps the old one beside it and touches nothing that is running. After a PS5 restart the new helper starts automatically. Edits in an open game save are also safer: if the game saved while you were editing, closing the save could silently delete the edit on some firmware. The app now keeps the edit whenever there is any doubt. Both features need the new helper.",
+      "FTP uploads from servers that allow only a few connections no longer fail with \"Too many connections\", a folder an FTP server cannot read now stops the upload instead of silently skipping it, and a package still being downloaded is reported as \"not complete yet\" instead of damaged. On Windows, the app now queries the firewall in a way less likely to trigger antivirus false positives. v14.0.7 followed a few hours later as a quick patch. Available for Windows, Mac, Linux, Android, iOS and as a PS5/PS4 package. Requires elfldr on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.7 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.7"
+      },
+      {
+        "name": "PS5 Upload v14.0.6 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.6"
+      }
+    ]
+  },
+  {
     "id": "ps5-vrr-unlock-v139-lfc-home-screen-fgng-fix",
     "date": "2026-12-26",
     "tag": "Tool",
