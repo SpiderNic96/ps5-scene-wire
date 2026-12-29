@@ -878,7 +878,7 @@
         "kstuff",
         "etaHEN"
       ],
-      "note": "Experimental. Tested on one console on firmware 13.60."
+      "note": "Tested on 13.60. v0.7.0 adds experimental support up to 14.42 (finding system functions by name instead of hard-coded addresses). On 14.x also needs elfldr and kstuff that support your firmware."
     },
     "leetlamer/PStube": {
       "tested": [
@@ -1527,15 +1527,17 @@
     "lowbit/gt7-enhanced-edition": {
       "tested": [
         "13.00",
+        "14.00",
         "14.10",
         "14.23",
+        "14.40",
         "14.42"
       ],
       "needs": [
         "kstuff-ng",
         "kstuff-lite"
       ],
-      "note": "Dev-tested on 13.00 with PPSA01317. Players confirm 14.10 and 14.23 with PPSA01316, and 14.42. On 14.40 GT7 launches but racing/saving not confirmed. Requires GT7 at version 1.710."
+      "note": "Dev-tested on 13.00 with PPSA01317. Players confirm 14.00, 14.10, 14.23, 14.40 and 14.42. Requires GT7 at version 1.710."
     },
     "Swordpdf/PS5SX3": {
       "tested": [
@@ -1587,6 +1589,45 @@
         "elfldr"
       ],
       "note": "Ocarina of Time native recomp. v2.5.0 added 14.00–14.42; v4.6.0 adds FSR 4 and HDR10."
+    },
+    "MisterTemaki/snes9xPS5": {
+      "range": [
+        "1.00",
+        "14.42"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Firmware 1.00 to 14.42. Built with newest SDK start-up code; v2.12 did not start on 14.20 and later."
+    },
+    "diyforfun/ps5-cn-home": {
+      "range": [
+        "11.00",
+        "14.42"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "v0.4 covers 11.x to 14.42. Firmware 14.xx not yet tested on real console."
+    },
+    "v0idwalker-ai855/v0idFPS": {
+      "range": [
+        "14.00",
+        "14.42"
+      ],
+      "tested": [
+        "14.23"
+      ],
+      "note": "Very early stage. Tested on one console with 14.23. Below 14.00 not supported."
+    },
+    "krulAfryki/Transmission-PS5": {
+      "tested": [
+        "11.20"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Developed and tested on 11.20. User reports on 10.01, 11.60 and 13.60."
     }
   },
   "unstated": [
@@ -1632,7 +1673,6 @@
     "Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO",
     "MisterTemaki/beetlepcePS5",
     "MisterTemaki/fbneo-ps5",
-    "MisterTemaki/snes9xPS5",
     "Nazky/UnleashedRecomp-Prospero",
     "NotSoTypicalGamer/ShadowPKG",
     "OdobGames/amongus-ps5",
@@ -1681,7 +1721,6 @@
     "daruukgames/cardboard-engine",
     "devopscodepro/ps5-jailbreak-14.00-research",
     "diyforfun/Sono-PS5",
-    "diyforfun/ps5-cn-home",
     "drakmor/kstuff-lite",
     "el3y/Lobbyjack",
     "eladharels/ps5-60FPS",
@@ -1754,6 +1793,7 @@
     "tmghd272/ProsperoCraft",
     "tsuramatsu1/psp5",
     "waite1209rec/botw-recomp-ps5",
-    "yeistark/Longshot_ps5"
+    "yeistark/Longshot_ps5",
+    "RogerioSobrinho/PS5_SSX3"
   ]
 }

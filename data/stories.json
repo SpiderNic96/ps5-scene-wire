@@ -1,5 +1,158 @@
 [
   {
+    "id": "regaliant-v030-native-renderer",
+    "date": "2026-12-30",
+    "tag": "PC & Linux",
+    "title": "Regaliant v0.3.0: fully native renderer for Demon's Souls on PC",
+    "summary": "Regaliant v0.3.0 by SulphurS16 replaces all remaining PS5-derived rendering with a native PC renderer, adds Frames In Between for smoother motion, and cuts CPU and memory usage roughly in half.",
+    "body": [
+      "Regaliant v0.3.0 is the biggest update yet for the unofficial PC port of Demon's Souls (PS5). The renderer is now entirely native — a custom engine built for PC graphics cards replaces everything that still followed the PS5's pipeline. Prepare Shaders in the launcher processes every effect in the game up front, finishing in under ten minutes on a fast PC instead of 20, and first-time visits no longer stutter. A new Frames In Between option draws real interpolated pictures between the game's own for smoother motion, with Automatic mode showing as many as possible while keeping the game at around 60 fps. DLSS and FSR Frame Generation work alongside it. New frame rate limits (90, 120, 144, 165, 240, your display's own or a custom value) join V-Sync On, Fast and Off as settings. Low Latency is on by default for all cards, with NVIDIA Reflex and AMD Anti-Lag 2 available where supported.",
+      "Performance is significantly better: at the same frame rate the game uses about 40 percent less CPU, less than half the RAM, and less GPU. Cards with 4 and 6 GB of memory hold only what is in use. Areas load about a third faster. Shadow Quality, Shadow Distance, Detail Distance and Geometry Detail go beyond the PS5 or below it for more frames. Field of View is adjustable. The Performance Overlay shows one unified FPS counter. Download Regaliant-0.3.0.zip and run regaliant-launcher.exe — bring your own legally obtained game files (update 1.007)."
+    ],
+    "sources": [
+      {
+        "name": "Regaliant v0.3.0 release",
+        "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.3.0"
+      }
+    ]
+  },
+  {
+    "id": "gt7-enhanced-v120-career-import",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "GT7 Enhanced Edition v1.2.0: import your online career into offline play",
+    "summary": "GT7 Enhanced Edition v1.2.0 by lowbit lets you bring your GT7 1.72 or 1.73 online career — cars, tuning sheets, credits, licences and results — into the offline game, with undo and backup.",
+    "body": [
+      "GT7 Enhanced Edition v1.2.0 adds the ability to import an online career from a newer Gran Turismo 7 (version 1.72 or 1.73) into the offline game running on version 01.710.000. After starting a new career and reaching the world map, close GT7 and choose Import Online Career on the page to bring over cars with their parts, tuning sheets, paint, wheels, credits, menu books, results and licences. Cars and menu books that 1.71 does not have are skipped, and collector levels above 70 are capped at 70. The offline save is backed up first and Undo the Import brings it back. The layout is confirmed from a 1.73 save; no real 1.72 save has been tested yet.",
+      "Paint and wheel assignment is also fixed: after restoring an older backup or after an import when cars had been sold offline, cars could inherit another car's paint and wheels — this is now corrected, and the import gives affected cars their original look back. When GT7 cannot use saves at all (error 0x809f0001), the page now identifies which file is most likely missing. Players report GT7 EE running on firmware 14.00, 14.10, 14.23, 14.40 and 14.42 with various title IDs. Requires a jailbroken PS5 with PPSA01317 or PPSA01316."
+    ],
+    "sources": [
+      {
+        "name": "GT7 Enhanced Edition v1.2.0 release",
+        "url": "https://github.com/lowbit/gt7-enhanced-edition/releases/tag/v1.2.0"
+      }
+    ]
+  },
+  {
+    "id": "parallax-browser-v070-firmware-14x",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "Parallax Browser v0.7.0: experimental firmware 14.x and file uploads",
+    "summary": "Parallax Browser v0.7.0 by rikleigh adds experimental firmware 14.x support (up to 14.42), website file uploads, flat 3D video in VR, and fixes 4K video stutter.",
+    "body": [
+      "Parallax Browser v0.7.0 brings experimental firmware 14.x support — the browser should now start on firmware up to 14.42 with hardware video decoding, View in VR and the on-screen keyboard. It finds the system functions it needs by name instead of hard-coded addresses from firmware 13.60. The developer has only tested on 13.60, so community reports on 14.x are welcome. On 14.x you also need an elfldr and kstuff that support your firmware. A new file upload feature lets you press X on a page's file button to choose a file from the menu's Files list, with multi-file support on pages that accept it.",
+      "Flat 3D videos (side-by-side and top-and-bottom that aren't 180° or 360°) now display in 3D on a flat screen in the VR headset. 4K video stutter caused by saving interfering with playback on sites like DeoVR is fixed. Wide and tall HEVC videos (such as 5120×1440 and 7680×2160 at 120 fps) now use the hardware decoder and play smoothly. Firmware below 13.60 also gains hardware video decoding and View in VR. A crash on some pages with rounded shapes is fixed. Requires a jailbroken PS5 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "Parallax Browser v0.7.0 release",
+        "url": "https://github.com/rikleigh/parallax-browser/releases/tag/v0.7.0"
+      }
+    ]
+  },
+  {
+    "id": "snes9xps5-v213-hd-mode7-runahead",
+    "date": "2026-12-30",
+    "tag": "Emulator",
+    "title": "Snes9x PS5 v2.13: HD Mode 7, run-ahead, rewind and netplay on firmware up to 14.42",
+    "summary": "Snes9x PS5 v2.13 by MisterTemaki adds HD Mode 7, CPU overclock, run-ahead, rewind, 4:3 integer scaling, netplay improvements, and extends firmware support from 1.00 to 14.42.",
+    "body": [
+      "Snes9x PS5 v2.13 is a feature-packed update for the SNES emulator on PS5. HD Mode 7 draws the turning and zooming Mode 7 plane (F-Zero, Super Mario Kart, Pilotwings, RPG maps) at twice the width and height for finer detail — written for Snes9x's own renderer without bsnes code. CPU overclock (Off to +200%) adds extra lines per frame so games that slow down from CPU load run smoother. Run-ahead (1–4 frames) makes games respond instantly to button presses, as in RetroArch. Rewind (hold L2 + Triangle) goes back frame-by-frame up to a minute or more. A new 4:3 integer height aspect ratio ensures every scanline is exactly even. Fast forward is now off by default to prevent accidental trigger-activated speedup, with Hold R2 and Toggle R2 modes.",
+      "Netplay now shows the console's internet address so others can join over the internet. MSU-1 bugs with save states and track headers are fixed. The core is updated to Snes9x's latest changes (2026-12-13), with security fixes for oversized battery RAM, Super FX and SA-1 edge cases, and DSP-4 buffer overflows. Works on firmware 1.00 to 14.42 — the payload is now built with the newest SDK start-up code, fixing the launch failure on 14.20 and later that affected v2.12. Install by sending the ELF to your loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Snes9x PS5 v2.13 release",
+        "url": "https://github.com/MisterTemaki/snes9xPS5/releases/tag/v2.13"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10338-v10339-unified-builds",
+    "date": "2026-12-30",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.338–v1.0.339: continued unified builds",
+    "summary": "MaxHEN v1.0.338 and v1.0.339 by EzioRamesha continue the unified PS5 and PS4 release cadence with fresh builds and updated Payload Manager JSON.",
+    "body": [
+      "MaxHEN v1.0.338 and v1.0.339 by EzioRamesha are two more unified PS5 and PS4 releases following the v1.0.335–v1.0.337 batch. Each version ships MaxHEN.elf for PS5 and MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4, with SHA-256 checksums for verification. The builds continue the rapid commit cadence with incremental refinements and updated Payload Manager JSON for automatic updates.",
+      "No specific changelog is provided beyond the new commit hashes and checksums. If you are already on a recent MaxHEN version, updating is optional. Download from the GitHub release page and send the ELF to your PS5 via the ELF loader on port 9021, or let Payload Manager update automatically."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.339 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.339"
+      }
+    ]
+  },
+  {
+    "id": "ps5-cn-home-v04-firmware-1442",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "ps5-cn-home v0.4: Chinese language switch now covers firmware 11.x–14.42",
+    "summary": "ps5-cn-home v0.4 by diyforfun adds firmware 14.42 support, extending the one-click Chinese language switch for Japan-region PS5 Slim consoles to firmware 11.x through 14.42.",
+    "body": [
+      "ps5-cn-home v0.4 extends the one-click Chinese language switch to firmware 14.42, covering firmware 11.x through 14.42. The tool ships six ELF variants: ps5-chs-home.elf and ps5-cht-home.elf switch to Simplified or Traditional Chinese and return to the home screen; ps5-chs.elf and ps5-cht.elf switch the language only; and ps5-chs-payload.elf and ps5-cht-payload.elf switch the language and redirect to the Payload Manager auto-start page. Each file has a matching .sha256 checksum file.",
+      "The developer notes that firmware 14.xx has not been tested on a real console yet — reports and issue submissions are welcome. The payload variants require Payload Manager to be running. After a console restart the system language reverts to Japanese and the ELF needs to be sent again. Inject via elfldr on port 9021 or through Payload Manager autoload."
+    ],
+    "sources": [
+      {
+        "name": "ps5-cn-home v0.4 release",
+        "url": "https://github.com/diyforfun/ps5-cn-home/releases/tag/v0.4"
+      }
+    ]
+  },
+  {
+    "id": "ps5-ssx3-xbox-recomp",
+    "date": "2026-12-30",
+    "tag": "Port",
+    "title": "SSX 3 for PS5: snowboarding classic arrives via Xbox recompilation",
+    "summary": "PS5_SSX3 by RogerioSobrinho is a native PS5 port of SSX 3 built from the European Xbox version using static recompilation, running at 4K 60 fps with DualSense haptics and adaptive triggers.",
+    "body": [
+      "PS5_SSX3 is a new homebrew port of SSX 3, the classic snowboarding game, built from the European original Xbox version using the SSX3-recomp static recompilation toolkit and xboxrecomp. The game's translated code runs natively on the PS5 CPU with graphics drawn through Vulkan on RADV using the PS5 Mesa stack. It targets 3840×2160 at 60 fps with 4× MSAA, 4× rider shadows and 1.5× draw distance. DualSense features include full analog input mapping, waveform haptics for landings, rails, boost, rider contact, obstacles, surface changes and nearby avalanches, adaptive triggers, and Light Bar feedback.",
+      "The latest release (v0.2.1) includes a first-run installer that passed extraction tests on Linux — PS5 testing of the installer, USB access and launch after extraction is pending. Private development builds have run in Snow Jam and Metro City on a jailbroken PS5. Requires etaHEN or equivalent, with optional HD texture pack support. Bring your own European original Xbox disc. No game files are included. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "PS5_SSX3 on GitHub",
+        "url": "https://github.com/RogerioSobrinho/PS5_SSX3"
+      }
+    ]
+  },
+  {
+    "id": "transmission-ps5-torrent-client",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "Transmission for PS5: open-source torrent client runs as a payload",
+    "summary": "Transmission-PS5 by krulAfryki brings the Transmission 4.1.4 BitTorrent client to PS5 as a single payload file with a web UI, folder management, USB disk safety, sleep integration and in-app updates.",
+    "body": [
+      "Transmission-PS5 is an unofficial port of the well-known Transmission BitTorrent client (version 4.1.4) to the PS5 homebrew scene. It runs as a single ELF payload and serves its web interface on port 9091 with a PS5-optimized dark/light theme, plus a settings page on port 9092. Download folders are user-controlled — torrents can only go to folders you explicitly allow, and a folder on an unplugged disk is never used. A built-in .torrent file chooser works around the PS5 browser's missing file picker by listing disks and .torrent files on them.",
+      "The client includes a watchdog that restarts Transmission on hangs or network changes, automatic sleep/power-off when downloads finish, clean shutdown before rest mode, and USB disk safety with a per-torrent fix for exFAT/FAT32 hang issues. Updates install from the settings page. English and Russian are built in, with other languages supported via plain text files. Tested on firmware 11.20, with user reports on 10.01, 11.60 and 13.60. Requires a PS5 that can already run payloads via port 9021. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "Transmission-PS5 on GitHub",
+        "url": "https://github.com/krulAfryki/Transmission-PS5"
+      }
+    ]
+  },
+  {
+    "id": "v0idfps-universal-fps-unlocker",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "v0idFPS: universal 30-to-60 FPS unlocker for PS5 games",
+    "summary": "v0idFPS by v0idwalker-ai855 is a new PS5 homebrew tool that lifts the 30 FPS limit in PS4 and PS5 games with one generic patch, with per-game switches, a built-in FPS counter and 120 Hz support.",
+    "body": [
+      "v0idFPS is a new homebrew tool that lifts the 30 FPS cap on PS4 and native PS5 games running on a jailbroken PS5. Unlike title-specific patches, it uses a single generic approach — intercepting the frame rate request the game makes to the system and answering with every refresh. It installs as an app under Media with a clean UI in 20 languages, featuring a master switch for all games and individual per-game toggles that work even while a game is running. A built-in FPS counter shows the measured frame rate, and 120 Hz output is supported for TVs and games that allow it.",
+      "Experimental features include Unreal Engine integration (holding t.MaxFPS and rhi.SyncInterval), shortened waits for self-limiting games, and a Graphics tab for sharper PS4 game visuals and Unreal/Unity enhancements. The tool is at a very early stage (version 0.15) — it has been tested on one console with firmware 14.23 and a few games. Game files are never modified; everything happens in memory. No frame generation is used. The developer is seeking community testing reports. Licensed under GPL-3.0."
+    ],
+    "sources": [
+      {
+        "name": "v0idFPS on GitHub",
+        "url": "https://github.com/v0idwalker-ai855/v0idFPS"
+      }
+    ]
+  },
+  {
     "id": "longshot-oberon-v460-fsr4-hdr10",
     "date": "2026-12-30",
     "tag": "Port",

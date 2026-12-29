@@ -361,8 +361,11 @@ export const SOURCES = [
   { cat: R, repo: 'thesmokesession-bit/tmnt4-ps5', name: 'Turtles in Time PS5', about: 'Native TMNT IV port, 4K/60, true 16:9 widescreen' },
   { cat: R, repo: 'savageforengland-hue/Chrono-Cross-PS5', name: 'Chrono Cross PS5', about: 'OpenCross engine, bring your own disc images' },
   { cat: R, repo: 'ayanemran/dread-ps5', name: 'Metroid Dread PS5 Recomp', about: 'Switch recomp, 4K 60fps, builds on-console, bring your own copy' },
+  { cat: R, repo: 'RogerioSobrinho/PS5_SSX3', name: 'SSX 3 PS5', about: 'Xbox recomp of SSX 3, 4K/60, DualSense haptics, bring your own disc' },
 
   // Utilities
+  { cat: T, repo: 'v0idwalker-ai855/v0idFPS', name: 'v0idFPS', about: 'Universal 30-to-60 FPS unlocker for PS4 and PS5 games' },
+  { cat: T, repo: 'krulAfryki/Transmission-PS5', name: 'Transmission PS5', about: 'Transmission 4.1.4 BitTorrent client as a PS5 payload' },
   { cat: T, repo: 'MJAsadi72/ps5-wled-ambient', name: 'PS5 WLED Ambient', about: 'Console-only ambilight, streams to WLED over DDP' },
 
   // Developer tools
