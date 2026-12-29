@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1529,6 +1529,22 @@
         "14.42"
       ],
       "note": "v0.1.1 tested on one PS5 Slim with 14.42 only."
+    },
+    "MisterTemaki/genplusgxPS5": {
+      "range": [
+        "1.00",
+        "14.42"
+      ]
+    },
+    "mutexfs/nuvio-rs-ps5": {
+      "tested": [
+        "14.23"
+      ],
+      "needs": [
+        "kstuff",
+        "ShadowMountPlus"
+      ],
+      "note": "User reports of working on 14.42."
     }
   },
   "unstated": [
@@ -1574,7 +1590,6 @@
     "Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO",
     "MisterTemaki/beetlepcePS5",
     "MisterTemaki/fbneo-ps5",
-    "MisterTemaki/genplusgxPS5",
     "MisterTemaki/snes9xPS5",
     "Nazky/UnleashedRecomp-Prospero",
     "NotSoTypicalGamer/ShadowPKG",
@@ -1666,7 +1681,6 @@
     "mihawk-99/PS5_Mariachii",
     "mpereiraesaa/prospero-win",
     "mshivam019/la-ps5",
-    "mutexfs/nuvio-rs-ps5",
     "nikay99/PS5MG",
     "notmaj0r/ProsperoMgr",
     "nzrbits/zakuro-alola-ps5",

@@ -1,5 +1,107 @@
 [
   {
+    "id": "genesis-plus-gx-v250-32x-fw1442",
+    "date": "2026-12-29",
+    "tag": "Emulator",
+    "title": "Genesis Plus GX v2.5.0: 32X games and firmware 1.00–14.42",
+    "summary": "Genesis Plus GX v2.5.0 by MisterTemaki adds Sega 32X emulation via a built-in PicoDrive core and extends firmware support from 1.00 all the way to 14.42.",
+    "body": [
+      "Genesis Plus GX v2.5.0 adds Sega 32X games through PicoDrive 2.05, a second emulator built into the app. The app picks the right emulator for each game automatically: 32X ROMs (.32x, or .bin/.md with a 32X header) run on PicoDrive, everything else stays on Genesis Plus GX. Place 32X ROMs in /data/genplus/roms/32X or anywhere in the roms folder, including inside .zip or .7z archives or on a network share. No BIOS is needed. The shelf gets a 32X tab, 74 No-Intro titles get their names, covers and bezels are matched automatically, and saves, save states, rewind, fast forward, cheats and RetroAchievements all work. PicoDrive’s SH-2 recompiler is not available on PS5, so the SH-2 processors run on its interpreter. Sega CD 32X discs and netplay are not supported for 32X games.",
+      "The other major change is firmware support: v2.5.0 is built with the latest ps5-payload-dev SDK start-up code, so the installer and helper payloads now launch on every firmware from 1.00 to 14.42, including 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42 which v2.4.0 could not reach. Installation is unchanged: send the GenesisPlusGXPS5-v2.5.0.elf installer payload to your PS5 through the ELF loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Genesis Plus GX v2.5.0 release",
+        "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/tag/v2.5.0"
+      }
+    ]
+  },
+  {
+    "id": "webkit-autoloader-v091-faster-elf-loading",
+    "date": "2026-12-29",
+    "tag": "Loader",
+    "title": "WebKit Autoloader v0.9.1: faster ELF loading",
+    "summary": "WebKit Autoloader v0.9.1 by itsPLK speeds up ELF loading with bulk writes and updates its bundled elfldr to v0.28.1 and Payload Manager to v0.6.7.",
+    "body": [
+      "WebKit Autoloader v0.9.1 stages ELF payloads with bulk writes instead of per-word writes, making loading noticeably faster. The change was contributed by rdmrocha. Under the hood, ps5-elfldr is updated to v0.28.1 and ps5-unified-autoloader to v0.1.9, which bundles Payload Manager v0.6.7.",
+      "Installation is unchanged: send the webkit-autoloader-installer_v0.9.1.elf to your PS5 through the ELF loader on port 9021, or use the host script available for Windows, macOS, Linux and WSL."
+    ],
+    "sources": [
+      {
+        "name": "WebKit Autoloader v0.9.1 release",
+        "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.9.1"
+      }
+    ]
+  },
+  {
+    "id": "stremio-ps5-v153-usenet-crash-fix",
+    "date": "2026-12-29",
+    "tag": "Media",
+    "title": "Stremio PS5 v1.5.3: Usenet streams and a crash fix",
+    "summary": "Stremio PS5 v1.5.3 by Sp9nky adds Usenet streaming for add-ons that support it, fixes a crash that closed the app at 70% of the first episode of a series, and syncs watched episodes to your Stremio account.",
+    "body": [
+      "Stremio PS5 v1.5.3 adds Usenet streams for add-ons that support them (AIOStreams, for example) with your own Usenet account, contributed by arvkmr. Your account password is stored on your PS5 so Continue Watching works. The release also fixes a crash where the app closed at 70% of the first episode watched in a series when signed in, fixes episode watched status syncing to your Stremio account so other devices see it too, and fixes scrolling in long lists such as the Discover genres.",
+      "Other improvements include the search text now showing in the search bar as you type, triangle opening search from every main screen, and reduced memory usage when playing many videos in a row. Update from inside the app if on v1.3 or newer, or manually by copying the PPSA77711 folder to /data/homebrew/. The release ZIP includes a GitHub attestation for verification."
+    ],
+    "sources": [
+      {
+        "name": "Stremio PS5 v1.5.3 release",
+        "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/tag/v1.5.3"
+      }
+    ]
+  },
+  {
+    "id": "payload-manager-v067-fw1442-sdk",
+    "date": "2026-12-29",
+    "tag": "Tool",
+    "title": "Payload Manager v0.6.7: firmware 14.42 SDK rebuild",
+    "summary": "Payload Manager v0.6.7 by itsPLK is rebuilt with the latest SDK, adding firmware 14.42 support.",
+    "body": [
+      "Payload Manager v0.6.7 is rebuilt with the latest ps5-payload-dev SDK, which adds support for firmware 14.42. No other functional changes are listed in this release.",
+      "You do not need to manually download a new ELF file. Install the update directly within the Payload Manager app from the repository. The updated version will automatically launch on every subsequent startup, regardless of whether you load the old or new .elf file initially."
+    ],
+    "sources": [
+      {
+        "name": "Payload Manager v0.6.7 release",
+        "url": "https://github.com/itsPLK/ps5-payload-manager/releases/tag/v0.6.7"
+      }
+    ]
+  },
+  {
+    "id": "nuvio-rs-v0148-self-update-usenet-fixes",
+    "date": "2026-12-29",
+    "tag": "Media",
+    "title": "Nuvio RS v0.14.8: self-updating, Continue Watching and Usenet fixes",
+    "summary": "Nuvio RS v0.14.8 by mutexfs adds in-app self-updating with signed downloads, fixes Continue Watching resume, and resolves several Usenet playback issues.",
+    "body": [
+      "Nuvio RS v0.14.8 adds self-updating: a banner on Home shows an \"Update now\" button when a new version is available. The download is verified and signed, refusing damaged, older or unofficial builds. It installs when you close the app and never starts on its own. Continue Watching now resumes at the right position with the last-used source when you press a title. Usenet fixes prevent crashes when opening many sources, handle uploads with missing or duplicated pieces gracefully, and add support for indexers on custom ports and older RAR uploads with comments.",
+      "Other fixes include links with usernames, passwords or spaces now playing correctly, next-episode autoplay no longer starting unreleased episodes, and titles from add-ons with their own IDs keeping their library position. Tested on firmware 14.23, with user reports of it working on 14.42. Install by copying the PPSA98787 folder to /data/homebrew/ via FTP. This is the last version requiring manual install — future updates will use the new self-update button."
+    ],
+    "sources": [
+      {
+        "name": "Nuvio RS v0.14.8 release",
+        "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/tag/v0.14.8"
+      }
+    ]
+  },
+  {
+    "id": "eclipse-ps5-v10-glass-hud-keyboard",
+    "date": "2026-12-29",
+    "tag": "Media",
+    "title": "Eclipse PS5 v1.0: glass overlay HUD and virtual keyboard",
+    "summary": "Eclipse PS5 v1.0 by shad0w77-code is the first tagged release, adding a three-level translucent glass overlay HUD with auto 2× scaling at 4K, a virtual keyboard, an Alt+F4 shortcut for stubborn games, and Solaris 1.00 compatibility.",
+    "body": [
+      "Eclipse PS5 v1.0 is the first official tagged release of the PC-to-PS5 game streaming app. The headline feature is a translucent glass overlay HUD in three levels (toggled with Touchpad + R1 and auto-scaling 2× at 4K): Minimal shows a discreet pill with FPS and total latency, Compact (680×40) shows a centered top bar with FPS, Mbps, network, decode, packet loss, codec and HDR tag, and Detailed (540×212) shows four telemetry cards with a smooth frametime curve.",
+      "A new virtual glass keyboard (Touchpad + △) adds six full rows including ESC, F1–F12, modifier keys that lock in amber, arrow keys and common shortcuts. Touchpad + ○ sends Alt+F4 to close games that have no exit option. Network limit warnings can now be hidden in settings. The release adds Solaris 1.00 compatibility with native DualSense via gamepad=vhf and a UDP network test on port 48100. Install the PPSA99770.pkg via Package Installer, Itemzflow or etaHEN."
+    ],
+    "sources": [
+      {
+        "name": "Eclipse PS5 v1.0 release",
+        "url": "https://github.com/shad0w77-code/eclipse-ps5/releases/tag/v1.0"
+      }
+    ]
+  },
+  {
     "id": "recompstore-v401-firmware-1400-1442",
     "date": "2026-12-26",
     "tag": "Store",
