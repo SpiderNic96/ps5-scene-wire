@@ -1,5 +1,39 @@
 [
   {
+    "id": "stremio-ps5-v161-updater-improvement",
+    "date": "2026-12-29",
+    "tag": "Media",
+    "title": "Stremio PS5 v1.6.1: improved updater reliability",
+    "summary": "Stremio PS5 v1.6.1 by Sp9nky improves the in-app updater so that from the next update onward, Stremio reopens by itself after updating, with clearer error messages when something goes wrong.",
+    "body": [
+      "Stremio PS5 v1.6.1 improves the in-app updater. Starting with the next update after this one, Stremio will reopen automatically after the update completes — no manual restart needed. When something goes wrong during an update, the error messages are now clearer about what happened. For this particular update, users should wait 15 seconds and then open the app themselves; the automatic reopen takes effect from the following update onward.",
+      "On version 1.3 or newer, update from inside the app. On 1.2 or older, update to 1.3 first. For manual installation, close Stremio, delete any old PPSA77711.ffpfsc, and copy the PPSA77711 folder from the zip to /data/homebrew/. Download integrity can be verified with GitHub attestation. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Stremio PS5 v1.6.1 release",
+        "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/tag/v1.6.1"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10329-v10333-unified-builds",
+    "date": "2026-12-29",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.329–v1.0.333: continued unified PS5 and PS4 builds",
+    "summary": "MaxHEN v1.0.329 through v1.0.333 by EzioRamesha continue the rapid-fire unified release cadence with fresh PS5 and PS4 builds and updated Payload Manager JSON.",
+    "body": [
+      "MaxHEN v1.0.329 through v1.0.333 by EzioRamesha are five more unified PS5 and PS4 releases. Each version ships MaxHEN.elf for PS5 and MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4, with SHA-256 checksums for verification. The builds continue the rapid-fire commit cadence with incremental refinements, shipping updated Payload Manager JSON for automatic updates.",
+      "MaxHEN is a homebrew enabler that provides kernel-level patches on jailbroken PS5 and PS4 consoles. Users on older MaxHEN versions can update through the Payload Manager or by downloading the latest ELF from the GitHub releases page. Requires a jailbroken PS5 or PS4."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.333 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.333"
+      }
+    ]
+  },
+  {
     "id": "ps5upload-v14015-cheat-fix-ios-controller",
     "date": "2026-12-29",
     "tag": "Tool",
