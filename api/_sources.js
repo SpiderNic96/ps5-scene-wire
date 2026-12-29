@@ -42,6 +42,7 @@ export const SOURCES = [
   { cat: J, repo: 'Blitzedzz-3/ps5-14.23-kernel-rw', name: 'ps5-14.23-kernel-rw', about: 'Verified 14.23 kernel offsets, dump and R/W payloads' },
   { cat: J, repo: 'B4ckd0orl/PADRINO-FPKG', name: 'PADRINO FPKG', about: 'All-in-one HEN with fPKG installer, cheats and toolbox' },
   { cat: J, repo: 'EzioRamesha/MaxHEN', name: 'MaxHEN', about: 'Unified PS5 and PS4 HEN with WebUI Studio' },
+  { cat: J, repo: 'cloudx99/ps5-1422-hvdump', name: 'ps5-1422-hvdump', about: 'PS5 14.22 hypervisor dump and A53 research' },
 
   // Managers and tools
   { cat: T, repo: 'itsPLK/ps5-payload-manager', name: 'Payload Manager', about: 'Web dashboard for payloads and autoload' },

@@ -379,13 +379,13 @@
     "aydencharles/onionHEN": {
       "range": [
         "4.03",
-        "13.60"
+        "14.42"
       ],
       "needs": [
         "elfldr",
         "kstuff"
       ],
-      "note": "v0.0.13 stated 4.03–12.70; v0.9.0 added 13.0–13.6 and some 5.50; v1.0.0-beta2 added 4.03 OTA home screen. kstuff no longer bundled from v1.0.0."
+      "note": "v1.1.0 extends Toolbox to 14.00–14.42; 14.10 and 14.22 expected but unconfirmed. kstuff no longer bundled from v1.0.0."
     },
     "blackbearreloaded/ProsperoEden": {
       "tested": [
@@ -1568,6 +1568,25 @@
         "ShadowMountPlus"
       ],
       "note": "User reports of working on 14.42."
+    },
+    "cloudx99/ps5-1422-hvdump": {
+      "only": [
+        "14.22"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Research payload for hypervisor dumping; kernel panics likely, console damage reported. Not a jailbreak."
+    },
+    "rimidalv333/longshot-oberon": {
+      "range": [
+        "1.00",
+        "14.42"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Ocarina of Time native recomp. v2.5.0 added 14.00–14.42; v4.6.0 adds FSR 4 and HDR10."
     }
   },
   "unstated": [
@@ -1713,7 +1732,6 @@
     "ps5-payload-dev/ftpsrv",
     "ps5-payload-dev/sdk",
     "ps5-payload-dev/websrv",
-    "rimidalv333/longshot-oberon",
     "rwwo8/yotei-port",
     "savageforengland-hue/Chrono-Cross-PS5",
     "seregonwar/PS5FileExplorer",

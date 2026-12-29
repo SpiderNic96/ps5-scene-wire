@@ -1,5 +1,124 @@
 [
   {
+    "id": "longshot-oberon-v460-fsr4-hdr10",
+    "date": "2026-12-30",
+    "tag": "Port",
+    "title": "Longshot Oberon v4.6.0: AMD FSR 4 upscaling and real HDR10",
+    "summary": "Longshot Oberon v4.6.0 by rimidalv333 adds AMD FSR 4 as the default upscaler, real HDR10 output, rewritten texture encoders, and fixes for crashes, missing walls, and area-change closures.",
+    "body": [
+      "Longshot Oberon v4.6.0 brings AMD FSR 4 as the new default upscaler for Ocarina of Time on PS5, built on AMD's FSR 4.1.2 Lite network reworked for the base PS5 with bit-exact AMD output. The upscaler menu now offers Off, AMD FSR 3.1, and AMD FSR 4 out of the box. The release also adds real HDR10 output — enable Expanded or Native under Graphics → HDR and copy the updated sce_sys/param.json. The GPU BC1 and BC7 texture encoders were rewritten with roughly 60% less error, solid textures use BC7 while free memory allows, and all mip levels encode in one batched pass.",
+      "Several stability and visual fixes round out the release: a GPU-progress counter wrap that caused random flashes, judder and crashes is fixed; missing and flat walls in some dungeons and houses are corrected; free direct memory is now tracked live to reduce closures on area changes; and descriptor pools are pre-allocated on a worker thread for smoother entry into busy places. The title works on firmware 1.00 to 14.42. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "Longshot Oberon v4.6.0 release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v4.6.0"
+      }
+    ]
+  },
+  {
+    "id": "onionhen-v110-toolbox-fw1442",
+    "date": "2026-12-30",
+    "tag": "Loader",
+    "title": "OnionHEN v1.1.0: Toolbox extended to firmware 14.42",
+    "summary": "OnionHEN v1.1.0 by aydencharles extends the OnionHEN Toolbox to firmware 14.00–14.42, fixes game patch compatibility, and improves 120 Hz game recognition on 14.x.",
+    "body": [
+      "OnionHEN v1.1.0 extends the Toolbox to firmware 14.00, 14.20, 14.23, 14.40 and 14.42, accessible from the home screen or Settings. Firmware 14.10 and 14.22 are expected to work but have not been confirmed yet — the developer is asking for community reports. A game-patch bug from beta10 that prevented some multi-version patch files from applying is fixed, and 120 Hz output recognition on 14.x is improved. Upgrading from beta10 preserves settings, saved cheats, game patches, and the 120 Hz list.",
+      "Known issues include the Toolbox disappearing after waking from Rest Mode (which may also cause a home screen freeze or system error), and one report of GTA VI running at 1080p instead of 4K in 120 Hz mode. A payload-loading issue on 14.x is also fixed. OnionHEN works on firmware 4.03 through 14.42. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "OnionHEN v1.1.0 release",
+        "url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.1.0"
+      }
+    ]
+  },
+  {
+    "id": "genesis-plus-gx-v260-runahead",
+    "date": "2026-12-30",
+    "tag": "Emulator",
+    "title": "Genesis Plus GX v2.6.0: run-ahead for less input lag",
+    "summary": "Genesis Plus GX v2.6.0 by MisterTemaki adds RetroArch-style run-ahead (1–3 frames) for lower input lag on Genesis, Master System, Game Gear, and 32X games, and fixes Game Gear LCD ghosting.",
+    "body": [
+      "Genesis Plus GX v2.6.0 adds run-ahead under Settings > Emulation, letting players choose 1, 2, or 3 frames of look-ahead to reduce input lag — the same technique RetroArch uses. The emulator runs extra frames invisibly each display frame, so button presses appear on screen sooner. Sound remains clean with no cuts or repeats, matching RetroArch's \"second instance\" mode. The developer verified that run-ahead produces byte-identical save states and audio with or without it, including 32X games via PicoDrive. RetroAchievements counts only real frames, so run-ahead is allowed in hardcore mode.",
+      "The release also fixes Game Gear LCD ghosting that was bleeding into other systems' games. Genesis Plus GX works on firmware 1.00 to 14.42. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "Genesis Plus GX v2.6.0 release",
+        "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/tag/v2.6.0"
+      }
+    ]
+  },
+  {
+    "id": "playden-v0150-beta1-deathloop-playable",
+    "date": "2026-12-30",
+    "tag": "PC & Linux",
+    "title": "Playden v0.15.0-beta.1: DEATHLOOP is now playable",
+    "summary": "Playden v0.15.0-beta.1 by leolobato makes DEATHLOOP playable, fixes doubled button presses and the \"Root access is missing\" error on some consoles, and ships runtime kit 0.52.",
+    "body": [
+      "Playden v0.15.0-beta.1 adds DEATHLOOP to the list of playable Steam games on PS5, and many more games with a Steam Input layout now use it automatically. The release fixes button presses that counted twice and resolves the \"Root access is missing\" (code 35) error that blocked some consoles. It ships runtime kit 0.52 (about 480 MB), which Playden downloads automatically — make sure the console has at least 8 GB free.",
+      "To get the beta, enable Settings → System → Beta updates, then Check now. Users stuck on the \"Root access is missing\" screen should install this version by hand by copying the FAKE77031 folder. The release also includes a custom kstuff-ng build with Syscall User Dispatch for Denuvo games on firmware 13.60 or older. Playden signs into your real Steam account and uses Steam Cloud saves. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.15.0-beta.1 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.15.0-beta.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5-memcard-v060-game-names",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "PS5 Memcard v0.6.0: shows game names for uninstalled titles",
+    "summary": "PS5 Memcard v0.6.0 by heydemoura displays game names instead of raw IDs for saves of uninstalled games, using a persistent titles.tsv file on each memory card.",
+    "body": [
+      "PS5 Memcard v0.6.0 improves the save manager so that saves of uninstalled games show the game's name rather than just its title ID. Each memory card stores names in /memcard/titles.tsv, which grows as games are backed up. Cards from earlier versions get the file filled in from names already stored on them. Names persist when a save is deleted and update when the console has a newer name for a game. Games installed while the payload is running now also get their names recorded.",
+      "The v0.5.0 web UI redesign is included. Note that v0.6.0 and v0.5.0 have not been tested on a real console yet — the last console-verified version is v0.4.3 on firmware 12.20. Real game saves, PS4 saves, and two drives at once are also untested so far. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Memcard v0.6.0 release",
+        "url": "https://github.com/heydemoura/ps5-memcard/releases/tag/v0.6.0"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10335-v10337-unified-builds",
+    "date": "2026-12-30",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.335–v1.0.337: continued unified builds",
+    "summary": "MaxHEN v1.0.335 through v1.0.337 by EzioRamesha continue the unified PS5 and PS4 release cadence with fresh builds and updated Payload Manager JSON.",
+    "body": [
+      "MaxHEN v1.0.335 through v1.0.337 by EzioRamesha are three more unified PS5 and PS4 releases. Each version ships MaxHEN.elf for PS5 and MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4, with SHA-256 checksums for verification. The builds continue the rapid commit cadence with incremental refinements and updated Payload Manager JSON for automatic updates.",
+      "MaxHEN is a homebrew enabler that provides kernel-level patches on jailbroken PS5 and PS4 consoles. Users on older MaxHEN versions can update through the Payload Manager or by downloading the latest ELF from the GitHub releases page. Requires a jailbroken PS5 or PS4."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.337 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.337"
+      }
+    ]
+  },
+  {
+    "id": "ps5-1422-hvdump-hypervisor-research",
+    "date": "2026-12-30",
+    "tag": "Scene",
+    "title": "ps5-1422-hvdump: PS5 hypervisor located and dumped on firmware 14.22",
+    "summary": "A new research repo by cloudx99 documents locating and dumping the live PS5 hypervisor at PA 0x64000000 on firmware 14.22, with kernel R/W via the elfldr/krw chain, A53 subsystem access, and decoded ioctl surfaces.",
+    "body": [
+      "A new research repository by cloudx99 documents the process of locating and dumping the live PS5 hypervisor on firmware 14.22. The researcher confirmed kernel R/W via a patched krw-1422.elf through the elfldr chain, found the hypervisor sitting at physical address 0x64000000–0x64800000 (8 MB across four 2M pages), and decoded the A53 subsystem ioctl surface through /dev/a53io, /dev/a53mmsys, and related devices. Page-table writes and ucred manipulation (bit62 caps and system-class authid) also work.",
+      "This is early-stage research with significant warnings: kernel panics occurred repeatedly during testing, and one run left the console booting only into Safe Mode until a full system reinstall was performed. The repository explicitly states this is not a jailbreak and that no results are independently reproduced. The developer warns against running prebuilt ELFs on a primary console. All work was done on a single console on firmware 14.22."
+    ],
+    "sources": [
+      {
+        "name": "ps5-1422-hvdump repository",
+        "url": "https://github.com/cloudx99/ps5-1422-hvdump"
+      }
+    ]
+  },
+  {
     "id": "stremio-ps5-v161-updater-improvement",
     "date": "2026-12-29",
     "tag": "Media",
