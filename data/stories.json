@@ -1,5 +1,158 @@
 [
   {
+    "id": "ps5upload-v14015-cheat-fix-ios-controller",
+    "date": "2026-12-29",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.15: cheat loading fix and iOS controller prompt",
+    "summary": "PS5 Upload v14.0.15 by phantomptr fixes cheats that stopped with 'module 6 is not loaded' and resolves an iOS bug where the app repeatedly asked for a controller.",
+    "body": [
+      "PS5 Upload v14.0.15 fixes cheat files that failed with 'module 6 is not loaded'. Newer cheat files describe a location in a new way, and the helper misread part of it, breaking 72 of the offered cheat files including LEGO Batman. The fix needs the new helper. On iPhone and iPad, the app no longer repeatedly asks for a controller while playing — it now asks once when the session starts and remembers the choice.",
+      "PS5 Upload is available on Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (x64 and ARM AppImage, deb and rpm), Android, iOS (unsigned IPA via AltStore or Sideloadly), and as a PS5 and PS4 on-console app. Requires a jailbroken PS5 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.15 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.15"
+      }
+    ]
+  },
+  {
+    "id": "ps5-memcard-v050-new-ui-multi-card",
+    "date": "2026-12-29",
+    "tag": "Tool",
+    "title": "PS5 Memcard v0.5.0: redesigned web UI and multi-drive support",
+    "summary": "PS5 Memcard v0.5.0 by heydemoura redesigns the save manager web page with a grouped list view, adds support for multiple USB drives, and brings animated visual feedback during copies.",
+    "body": [
+      "PS5 Memcard v0.5.0 overhauls the web UI with a single list grouped by game and then by user, plus a Console/Memory Card toggle at the top. A spinning disc animation plays during copies and the UI locks until the operation finishes. Importing saves now pauses automatic backup so a running copy finishes first, and backup resumes automatically afterwards. Multiple USB drives are supported — press the turning card icon to switch between drives or name them.",
+      "Built with PS5 Payload SDK v0.50, which adds offsets for firmware 14.20 and 14.22. However, v0.5.0 has not been tested on a real console yet — the previous version, v0.4.3, was tested on firmware 12.20 with one USB drive. Requires a jailbroken PS5 with an ELF loader on port 9021. Plug an exFAT or FAT32 USB drive into the PS5 and send ps5-memcard.elf to get started."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Memcard v0.5.0 release",
+        "url": "https://github.com/heydemoura/ps5-memcard/releases/tag/v0.5.0"
+      }
+    ]
+  },
+  {
+    "id": "linux-flasher-v220-clean-shutdown-m2-only",
+    "date": "2026-12-29",
+    "tag": "PC & Linux",
+    "title": "Linux Flasher v2.2.0: clean drive shutdown and M.2-only loader",
+    "summary": "Linux Flasher v2.2.0 by abrocoma eliminates the 'wasn't turned off properly' storage repair after Linux by cleanly closing PS5 drives before boot, and m2loader.elf no longer requires unplugging USB drives.",
+    "body": [
+      "Linux Flasher v2.2.0 fixes the most common annoyance when dual-booting Linux on PS5: the console no longer needs to repair its storage after returning from Linux. Both the USB loader and M.2 loader now close the PS5's drives cleanly before handing off to Linux, based on a fix by Delta (hexadecimal-2048). The M.2 loader (m2loader.elf) now exclusively starts from the M.2 drive, so USB drives no longer need to be unplugged before booting. A new 'Get the newest loaders' menu option downloads both loaders into Payload Manager with SHA-256 verification.",
+      "The loader fix is tested on a PS5 Fat with firmware 13.60 but has not yet been confirmed on a Slim, Pro, or other system software versions. If anything goes wrong, the older m2loader.elf from v2.1.2 can be used as a fallback. Download Linux_Flasher.elf and copy it to the root of your payload USB to get started. The PS5-CachyOS image is unchanged from v2.1.2."
+    ],
+    "sources": [
+      {
+        "name": "Linux Flasher v2.2.0 release",
+        "url": "https://github.com/abrocoma/PS5-Linux-Flasher/releases/tag/v2.2.0"
+      }
+    ]
+  },
+  {
+    "id": "gt7-enhanced-v112-newer-save-protection",
+    "date": "2026-12-29",
+    "tag": "Tool",
+    "title": "GT7 Enhanced Edition v1.1.2: newer online save protection",
+    "summary": "GT7 Enhanced Edition v1.1.2 by lowbit prevents crashes from importing incompatible GT7 1.72+ online saves and adds community firmware reports for 14.10, 14.23, and 14.42.",
+    "body": [
+      "GT7 Enhanced Edition v1.1.2 fixes a crash that occurred when choosing to import an online save from GT7 version 1.72 or later, which GT7 1.71 (the offline version) cannot read. Instead of crashing, the game now starts a new career and explains why. When a newer GT7 version changed driver data, styles, or liveries, those are skipped during offline play and the originals are preserved for the online game.",
+      "Tested by the developer on firmware 13.00 with PPSA01317. Community reports confirm GT7 EE running on firmware 14.10 and 14.23 with PPSA01316, and on 14.42. On 14.40, GT7 and an offline career launch with PPSA01317 but racing and saving are not yet confirmed. Firmware 14.00, 14.20, and 14.22 remain untried. Requires a jailbroken PS5 with Gran Turismo 7 installed. Update via Payload Manager or download from the GitHub release page."
+    ],
+    "sources": [
+      {
+        "name": "GT7 Enhanced Edition v1.1.2 release",
+        "url": "https://github.com/lowbit/gt7-enhanced-edition/releases/tag/v1.1.2"
+      }
+    ]
+  },
+  {
+    "id": "ghostcontrol-8bitdo-v081-fw1360-touchpad-swipes",
+    "date": "2026-12-29",
+    "tag": "Tool",
+    "title": "ghostcontrol-8bitdo v0.8.1: firmware 13.60 fix and touchpad swipes",
+    "summary": "ghostcontrol-8bitdo v0.8.1 by kh-mitya fixes held buttons releasing on XInput pads, restores firmware 13.60 support, and adds configurable touchpad swipes and click button mappings.",
+    "body": [
+      "ghostcontrol-8bitdo v0.8.1 fixes a bug where held buttons released by themselves on XInput pads like the 8BitDo Ultimate 2 over 2.4 GHz — v0.8 mistook pads that only report on changes for stalled ones and reset their input after 500ms. Firmware 13.60 support is restored: the v0.8 build exited silently on 13.60 because it was compiled with an older PS5 Payload SDK. This release is built with SDK v0.50. Both fixes were contributed by community members jtcs95-cmyk and sumuen.",
+      "New in this release: touchpad swipes via holding View and flicking the right stick (off by default, configurable per profile under Sticks & triggers), and customizable touchpad click button combos — View + Menu, View + R3, View + L3, or L3 + R3. Install through Payload Manager by adding the source URL, or download GC_v0.8.1_8bitdo.elf and send it to port 9021. Requires a jailbroken PS5 with kstuff-lite."
+    ],
+    "sources": [
+      {
+        "name": "ghostcontrol-8bitdo v0.8.1 release",
+        "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/tag/v0.8.1"
+      }
+    ]
+  },
+  {
+    "id": "astrobotvr2-v1113-firmware-1040-hand-tracking",
+    "date": "2026-12-29",
+    "tag": "Tool",
+    "title": "AstroBotVR2 v1.1.13: firmware 10.40 with hand tracking",
+    "summary": "AstroBotVR2 v1.1.13 by theghostonline1 adds firmware 10.40 support with hand tracking to the Astro Bot Rescue Mission VR mod.",
+    "body": [
+      "AstroBotVR2 v1.1.13 adds firmware 10.40 payloads with hand tracking support to the PS VR2 mod for Astro Bot Rescue Mission. The firmware files were contributed by community members astrobot and rombo. Hand tracking can be disabled by writing 0 to /data/astrobotvr2/hands.txt if it causes issues. The developer notes this has not been tested on a 10.40 console yet and welcomes reports.",
+      "AstroBotVR2 now supports firmwares 5.50, 7.20, 7.40, 7.61, 8.40, 8.60, 9.00, 9.05, 9.40, 9.60, 10.01, 10.20, 10.40, 10.60, 11.00, 11.40, 11.60, 12.00, 12.02, 12.20, 12.40, 12.60, 12.70, 13.00, 13.20, 13.40, 13.42, and 13.60. Requires kstuff and CUSA12392 version 1.00. The developer recommends Ghost VR for a more actively maintained Astro Bot VR experience. Install by sending the new astrobotvr2.elf to your payload loader."
+    ],
+    "sources": [
+      {
+        "name": "AstroBotVR2 v1.1.13 release",
+        "url": "https://github.com/theghostonline1/AstroBotVR2/releases/tag/v1.1.13"
+      }
+    ]
+  },
+  {
+    "id": "stremio-ps5-v16-skip-intro-next-episode",
+    "date": "2026-12-29",
+    "tag": "Media",
+    "title": "Stremio v1.6: skip intro, next episode, and themed player",
+    "summary": "Stremio v1.6 for PS5 by Sp9nky adds a Skip Intro button, a Next Episode card at credits, and a player that takes colours from the show's artwork.",
+    "body": [
+      "Stremio v1.6 for PS5 adds three quality-of-life features to the unofficial port. A 'Skip intro' button appears when an episode's intro starts, using chapter data or IntroDB timing. At the credits, a card shows the next episode with its picture and title — press X to play or O to dismiss. Neither action is automatic, and both features can be turned off in Settings. The video player now takes its colour scheme from the film's or series' artwork, matching the loading screen's style, and shows the title logo at the top left.",
+      "On version 1.3 or newer, update from inside the app. Older versions should update to 1.3 first. For manual installation, close Stremio, delete any old PPSA77711.ffpfsc, and copy the PPSA77711 folder from the zip to /data/homebrew/. Download integrity can be verified with GitHub's attestation system. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Stremio v1.6 release",
+        "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/tag/v1.6"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10328-unified-build",
+    "date": "2026-12-29",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.328: unified PS5 and PS4 build",
+    "summary": "MaxHEN v1.0.328 by EzioRamesha continues the unified release series with fresh PS5 and PS4 builds and updated Payload Manager JSON.",
+    "body": [
+      "MaxHEN v1.0.328 is the latest in the project's unified PS5 and PS4 release series, shipping MaxHEN.elf for PS5 and MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4, along with SHA-256 checksums for verification. Since the last covered version (v1.0.287), v1.0.324 introduced live zip extract progress and pkg install status improvements in the web studio.",
+      "MaxHEN is a homebrew enabler that provides kernel-level patches on jailbroken PS5 and PS4 consoles. Users on older MaxHEN versions can update through the Payload Manager JSON or by downloading the latest ELF from the GitHub releases page. Requires a jailbroken PS5 or PS4."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.328 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.328"
+      }
+    ]
+  },
+  {
+    "id": "ps5-reborn-v210-preview13-screen-share-fw14x",
+    "date": "2026-12-29",
+    "tag": "Tool",
+    "title": "PS5 Reborn v2.1.0-preview.13: screen sharing and firmware 14.x beta",
+    "summary": "PS5 Reborn v2.1.0-preview.13 by manchildtechnologies-ui adds screen sharing from the PS5 to any device with a shareable link, and extends firmware support to 14.42 in beta.",
+    "body": [
+      "PS5 Reborn v2.1.0-preview.13 is a beta that adds screen sharing: stream your PS5's display to a phone, tablet, or PC, or send a friend a private link with picture, sound, and chat. The Gaming Hub from v2.0.0 has been removed in this version — games on the PS5 are unaffected. Custom icons and backgrounds shown in screenshots are the developer's own setup and are not included.",
+      "This beta is confirmed working on firmware 13.60. Firmwares 13.20, 14.00, 14.10, 14.23, 14.40, and 14.42 passed PC-side checks but have not been confirmed on a real console. Firmware 14.20 and 14.22 are explicitly not supported. The developer warns to use a PS5 you can recover. For the stable version, use v2.0.0 (13.60 only). Requires a jailbreak, kstuff, and ShadowMountPlus for your firmware. Install by copying the PPSA99175 folder to /data/homebrew/ and adding the three ELF files in Payload Manager."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Reborn v2.1.0-preview.13 release",
+        "url": "https://github.com/manchildtechnologies-ui/PS5-REBORN/releases/tag/v2.1.0-preview.13"
+      }
+    ]
+  },
+  {
     "id": "genesis-plus-gx-v250-32x-fw1442",
     "date": "2026-12-29",
     "tag": "Emulator",

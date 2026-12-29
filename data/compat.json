@@ -903,12 +903,13 @@
     },
     "kh-mitya/ghostcontrol-8bitdo": {
       "tested": [
-        "12.60"
+        "12.60",
+        "13.60"
       ],
       "needs": [
         "kstuff-lite"
       ],
-      "note": "Tested on PS5 Slim FW 12.60 with kstuff-lite."
+      "note": "Tested on PS5 Slim FW 12.60 with kstuff-lite. v0.8.1 built with SDK v0.50 fixes silent exit on 13.60."
     },
     "wnzzer/ps5-wireguard": {
       "tested": [
@@ -1328,14 +1329,20 @@
       ],
       "only": [
         "5.50",
+        "7.20",
         "7.40",
         "7.61",
         "8.40",
+        "8.60",
         "9.00",
+        "9.05",
+        "9.40",
         "9.60",
         "10.01",
         "10.20",
+        "10.40",
         "10.60",
+        "11.00",
         "11.40",
         "11.60",
         "12.00",
@@ -1482,10 +1489,23 @@
       ]
     },
     "manchildtechnologies-ui/PS5-REBORN": {
-      "only": [
+      "tested": [
         "13.60"
       ],
-      "note": "Made for firmware 13.60. Requires elfldr relay hook."
+      "only": [
+        "13.20",
+        "13.60",
+        "14.00",
+        "14.10",
+        "14.23",
+        "14.40",
+        "14.42"
+      ],
+      "needs": [
+        "kstuff",
+        "ShadowMountPlus"
+      ],
+      "note": "v2.1.0-preview.13 beta. 13.60 confirmed on a real PS5. Other listed firmwares passed PC checks only. 14.20 and 14.22 not supported."
     },
     "victorgmbraga/ps5-nano-store": {
       "range": [
@@ -1506,13 +1526,16 @@
     },
     "lowbit/gt7-enhanced-edition": {
       "tested": [
-        "13.00"
+        "13.00",
+        "14.10",
+        "14.23",
+        "14.42"
       ],
       "needs": [
         "kstuff-ng",
         "kstuff-lite"
       ],
-      "note": "Tested on 13.00 with kstuff-ng 1.05. kstuff-lite 1.11 and firmwares 12.00–13.60 should work but are not tested. v1.1.1-test2 targets 14.40 but is untested on a real console. Requires GT7 PPSA01317 at version 1.710."
+      "note": "Dev-tested on 13.00 with PPSA01317. Players confirm 14.10 and 14.23 with PPSA01316, and 14.42. On 14.40 GT7 launches but racing/saving not confirmed. Requires GT7 at version 1.710."
     },
     "Swordpdf/PS5SX3": {
       "tested": [
