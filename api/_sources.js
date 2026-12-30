@@ -327,6 +327,7 @@ export const SOURCES = [
   { cat: R, repo: 'milh0usec/ac6-ps5recomp', name: 'AC6Recomp PS5', about: 'Ace Combat 6 Xbox 360 recomp, 1440p/60fps, source-only, bring your own disc' },
   { cat: R, repo: 'codemasterv/Legend-of-Legaia-PS5-Recomp', name: 'Legend of Legaia Recomp', about: 'PS1 PSXRecomp, widescreen and save states, bring your own disc' },
   { cat: R, repo: 'MyNameIsAwoo/CHEncore-PS5', name: 'Clone Hero: Encore', about: 'Native PS5 Clone Hero port with local multiplayer' },
+  { cat: R, repo: 'natedogg118/GH-Infinity', name: 'GH: Infinity', about: 'Native PS5 Guitar Hero: Warriors of Rock port, 1440p 120 Hz, USB guitars' },
   { cat: R, repo: 'chonzytron/Dead-Space-2-PS5', name: 'Dead Space 2', about: 'Xbox 360 recomp, native 4K 60fps, bring your own disc' },
   { cat: R, repo: 'KongaTime/The-Nightmare-Before-Christmas-PS5-Port', name: 'The Nightmare Before Christmas: Oogie\'s Revenge', about: 'Xbox recomp, up to 4K, bring your own disc' },
   { cat: R, repo: 'KongaTime/pokopia-ps5-port', name: 'Pokémon Pokopia', about: 'Switch 2 recomp, Vulkan, bring your own copy' },
@@ -374,6 +375,7 @@ export const SOURCES = [
   { cat: T, repo: 'daruukgames/cardboard-engine', name: 'Cardboard Engine', about: 'From-scratch C11 OpenGL game engine for Linux and PS5 homebrew' },
   { cat: T, repo: 'lowbit/gt7-enhanced-edition', name: 'GT7 Enhanced Edition', about: 'Play GT7 offline with career import, backups and fairer prizes' },
   { cat: T, repo: 'maeldz/godot-ps5-3d', name: 'Godot PS5 3D', about: 'Godot 4.7.2 with 3D renderer for PS5 homebrew games' },
+  { cat: T, repo: 'maeldz/godot-ps5', name: 'Godot PS5', about: 'Godot 4.7.2 with 2D and 3D, DualSense features, game app builder' },
   { cat: T, repo: 'hydraxis0/qRemoteLan', name: 'qRemoteLan', about: 'Native PS Portal Remote Play over LAN without PSN' },
   { cat: T, repo: 'TheUnwelcomed/Apollo5', name: 'Apollo5', about: 'Save manager with snapshots, backups, signing and restore' },
 ];

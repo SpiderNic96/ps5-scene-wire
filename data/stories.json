@@ -1,5 +1,73 @@
 [
   {
+    "id": "gh-infinity-guitar-hero-ps5",
+    "date": "2026-12-30",
+    "tag": "Port",
+    "title": "GH: Infinity: Guitar Hero Warriors of Rock natively on PS5",
+    "summary": "GH: Infinity by natedogg118 is a native PS5 homebrew port of Guitar Hero: Warriors of Rock running at 1440p up to 120 Hz, with USB guitar support, on-console disc import and a phone companion app.",
+    "body": [
+      "GH: Infinity by natedogg118 brings Guitar Hero: Warriors of Rock to jailbroken PS5 as a native homebrew title (PPSA99883), built on ElGuslml's GHWoR: Ultimate Edition and powered by ReXGlue with Xenos Vulkan (RADV). It renders at 2560×1440 with FXAA and 4K Contrast Adaptive Sharpening, running at 60 or 120 Hz — the frame rate can be switched from the start screen. Seventeen USB guitar IDs are supported including the CRKD Gibson Les Paul, PlayStation RIFFMASTER and wired Xbox 360 Xplorer, with analog whammy bar and tilt. DualSense works with the GH III fret layout. An on-console disc setup extracts your own Warriors of Rock Xbox 360 ISO on first launch with no PC needed, and an importer brings in songs and characters from Guitar Hero II, III, Aerosmith, World Tour, Metallica, Smash Hits, Van Halen, GH5, Band Hero, Xbox 360 DLC and Clone Hero .sng charts.",
+      "A phone companion web app on port 8085 provides a song library, live queue, Chorus Encore search and download, per-song timing advice and save backups — all protected by a local PIN and accessible via QR code. The port includes a redesigned Modern highway style, Guitar Check calibration wizard and Chart Guard data protection so title updates never overwrite saves or songs. Requires a jailbroken PS5 and your own Xbox 360 copy of Warriors of Rock. No game assets are included in the release."
+    ],
+    "sources": [
+      {
+        "name": "GH: Infinity on GitHub",
+        "url": "https://github.com/natedogg118/GH-Infinity"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10351-v10353-unified-builds",
+    "date": "2026-12-30",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.351–v1.0.353: continued unified builds",
+    "summary": "MaxHEN v1.0.351 through v1.0.353 by EzioRamesha continue the unified PS5 and PS4 release cadence with fresh builds and updated Payload Manager JSON.",
+    "body": [
+      "MaxHEN v1.0.351 through v1.0.353 by EzioRamesha are three more unified PS5 and PS4 releases. Each version ships MaxHEN.elf for PS5 and MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4, with SHA-256 checksums for verification. The builds continue the rapid commit cadence with incremental refinements and updated Payload Manager JSON for automatic updates.",
+      "MaxHEN is a homebrew enabler that provides kernel-level patches on jailbroken PS5 and PS4 consoles. Users on older MaxHEN versions can update through the Payload Manager or by downloading the latest ELF from the GitHub releases page. Requires a jailbroken PS5 or PS4."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.353 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.353"
+      }
+    ]
+  },
+  {
+    "id": "regaliant-v032-amd-fixes",
+    "date": "2026-12-30",
+    "tag": "PC & Linux",
+    "title": "Regaliant v0.3.2: AMD RX 5000/6000 and RTX 5060 Ti fixes",
+    "summary": "Regaliant v0.3.2 fixes driver crashes, corrupted visuals and the logo/title screen on AMD RX 5000 and 6000 cards, and addresses crashes on RTX 5060 Ti and RX 9070.",
+    "body": [
+      "Regaliant v0.3.2 by SulphurS16, the unofficial native PC port of Demon's Souls (PS5), focuses on AMD GPU compatibility. The game no longer stops with 'The graphics driver stopped responding' on RX 5000 and 6000 cards — AMD's driver left stale shader data that read memory at random. The logo, title screen and opening film are restored on those cards (they showed green and purple blocks in v0.3.1). Water circles and flickering ground message squares caused by effects drawn from stale data are also fixed. The launcher no longer warns about a missing Tower of Latria file that many copies never had.",
+      "Crashes on RTX 5060 Ti (8 GB) and RX 9070 cards should be resolved, though the developer could not test on those cards directly — the log now captures more detail if crashes recur. The launcher asks for a one-time shader recompile after updating; RX 5000 and 6000 cards need a full rebuild while others keep most cached shaders. Regaliant plays your own copy of Demon's Souls with update 1.007. Nothing of the game is included."
+    ],
+    "sources": [
+      {
+        "name": "Regaliant v0.3.2 release",
+        "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.3.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v14019-space-checks-portal",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.19: space checks, folder uploads, Portal and Remote Play fixes",
+    "summary": "PS5 Upload v14.0.19 adds upfront storage checks for game installs, web UI folder drag-and-drop, PlayStation Portal improvements and steadier Remote Play with keyboard and mouse.",
+    "body": [
+      "PS5 Upload v14.0.19 by phantomptr adds early detection when a game reinstall will not fit — the PS5 needs about 2 GB more free than the game's size, and PS5Upload now counts that before starting instead of letting the console refuse. When a game package has become an update-only package, the app tries once and tells you to install from the original. The web UI now accepts dropped folders (not only files), keeping subfolders intact, with partial-failure recovery and a space warning before the first file. The PS5 Minion phone interface gets readable queue and task views with steady install speeds shown across all screens.",
+      "PlayStation Portal improvements include removing the on-screen controller overlay after updates and hiding the 'Connect a controller' prompt since the Portal has its own. Remote Play with keyboard and mouse on Windows keeps the cursor hidden after pressing Esc, and the 'press Ctrl+Alt' reminder no longer pops up during gameplay. Payload downloads and offline Remote Play sign-in now work where github.com is unreachable by falling back to api.github.com. Two Linux security fixes patch a local notification hijack (RUSTSEC-2026-0740 and 0741). Cheat logging now records each switch result for bug reports."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.19 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.19"
+      }
+    ]
+  },
+  {
     "id": "discord-ng-remaster",
     "date": "2026-12-30",
     "tag": "Media",
