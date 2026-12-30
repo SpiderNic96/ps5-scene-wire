@@ -1638,6 +1638,15 @@
         "ELF loader"
       ],
       "note": "Requires ELF loader on port 9021. PKG/fPKG features need kstuff or equivalent."
+    },
+    "hydraxis0/qRemoteLan": {
+      "tested": [
+        "13.40"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Other 13.xx may work if offsets match. Requires a rooted PS Portal."
     }
   },
   "unstated": [
@@ -1803,6 +1812,9 @@
     "tsuramatsu1/psp5",
     "waite1209rec/botw-recomp-ps5",
     "yeistark/Longshot_ps5",
-    "RogerioSobrinho/PS5_SSX3"
+    "RogerioSobrinho/PS5_SSX3",
+    "ps5workshop/discord-ng-remaster",
+    "maeldz/godot-ps5-3d",
+    "TheUnwelcomed/Apollo5"
   ]
 }

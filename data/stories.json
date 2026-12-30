@@ -1,5 +1,158 @@
 [
   {
+    "id": "discord-ng-remaster",
+    "date": "2026-12-30",
+    "tag": "Media",
+    "title": "Discord NG Remaster: voice chat, streams and Go Live on PS5",
+    "summary": "Discord NG Remaster by ps5workshop brings Discord voice chat, stream watching and Go Live to a jailbroken PS5, controlled from a web panel on a phone or PC.",
+    "body": [
+      "Discord NG Remaster is an unofficial homebrew Discord client payload for jailbroken PS5, built by Law (@upstander). It runs as an ELF payload and delivers voice chat with a speaking overlay that shows who is talking, stream watching in a corner window or full screen with adjustable smoothness, and Go Live from a controller button combo with an optional BRB screen. All settings are controlled from a web panel at the PS5's IP on port 8099, including mute, deafen, a never-unmute lock, volume control and overlay customization for size, colors, opacity and corner placement.",
+      "An optional 1440p/4K capture mode is available behind a confirmation switch. Stream watching is rendered as a fast series of pictures through the PS5 UI, so it is smoother than a slideshow but not identical to native video. Requires a jailbroken PS5 with an ELF loader such as etaHEN and both the PS5 and control device on the same network. Not affiliated with Discord Inc. or Sony Interactive Entertainment."
+    ],
+    "sources": [
+      {
+        "name": "Discord NG Remaster on GitHub",
+        "url": "https://github.com/ps5workshop/discord-ng-remaster"
+      }
+    ]
+  },
+  {
+    "id": "qremotelan",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "qRemoteLan: native PS Portal Remote Play over LAN without PSN",
+    "summary": "qRemoteLan by hydraxis0 bridges the PlayStation Portal's native Remote Play to a homebrew PS5 over local LAN, keeping adaptive triggers, haptic feedback and low-latency video without needing PSN or a PC while playing.",
+    "body": [
+      "qRemoteLan is an open-source tool that lets a rooted PlayStation Portal use its built-in native Remote Play (Qmaster/DWC stack) with a homebrew PS5 over local LAN — no PSN cloud, no third-party streaming client and no PC needed during play. Because it uses the Portal's own Remote Play hardware path, 100% of native features work out of the box: adaptive triggers, haptic feedback, low-latency video and audio, and the stock Portal UI. Setup involves loading an ELF payload on the PS5 and running a one-time Python script on a computer to configure the Portal via wireless ADB.",
+      "Tested on PS5 firmware 13.40 with other 13.xx firmwares expected to work if offsets match. The Portal needs firmware 7.3.0 with wireless ADB root. The PS5 requires a payload loader such as elfldr or Payload Manager. The setup computer needs Python 3 and ADB (Android Platform Tools) but is only required once per Portal boot — after that, the Portal connects directly to the PS5. Contains no firmware exploits, firmware files or piracy functionality."
+    ],
+    "sources": [
+      {
+        "name": "qRemoteLan on GitHub",
+        "url": "https://github.com/hydraxis0/qRemoteLan"
+      }
+    ]
+  },
+  {
+    "id": "apollo5-save-manager",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "Apollo5: save manager with snapshots, backups and signing for PS5",
+    "summary": "Apollo5 by TheUnwelcomed is a save manager for PS5 homebrew developers that handles snapshots, automatic backups, restore, export, import, signing and PS1/PS2 memory card images.",
+    "body": [
+      "Apollo5 is a save manager built for PS5 homebrew developers by TheUnwelcomed. Its core feature is dated, checksummed snapshots of every save on the console — it takes them automatically when you close a game and can restore any snapshot to return to a known state. This solves the problem of kernel panics and crashes wiping out carefully prepared save data during development. Around the snapshot system it provides a full save workbench: inspect files inside a snapshot, export saves to edit on a computer, import them back, manage keystones and reassign saves between users.",
+      "Apollo5 covers PS5 titles, PS4 titles and homebrew that uses plain files, plus PS1 and PS2 memory card images. Version 0.5.1 is the current release. The app is written in C and C++ using the payload SDK and licensed under GPL-3.0-or-later. Install by placing the app on a jailbroken PS5 that runs homebrew."
+    ],
+    "sources": [
+      {
+        "name": "Apollo5 on GitHub",
+        "url": "https://github.com/TheUnwelcomed/Apollo5"
+      }
+    ]
+  },
+  {
+    "id": "godot-ps5-3d",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "Godot PS5 3D: reproducible 3D game engine build for PS5 homebrew",
+    "summary": "Godot PS5 3D by maeldz extends the community Godot PS5 port with 3D rendering, 3D physics and the modules needed to ship a Godot 4.7.2 game as its own PS5 app.",
+    "body": [
+      "Godot PS5 3D by maeldz builds on YAHBALLON's PS5_Godot port (Godot 4.7.2, GLES3/Compatibility renderer) and adds what that release left out: the 3D renderer, Godot Physics 3D and 2D, Vorbis/Ogg, WebP, RegEx, WebSocket with mbedTLS, noise and FreeType. It is a reproducible build from the same pinned sources and toolchain, producing a release engine with no debug checks. The build has already run a complete 3D game, Rage Machines, on a PS5.",
+      "A clean boot mode keeps the system splash visible until Godot's first frame and replaces the port's blue test screen with black. A BUNDLED_PCK option compiles an app that runs your .pck file with its own title ID and name on the PS5 home screen, instead of using the runtime that reads a launch file. The repository also includes tools for building a raw exFAT image for USB deployment. Requires a jailbroken PS5 with the community payload SDK. No Sony SDK or proprietary files are included."
+    ],
+    "sources": [
+      {
+        "name": "Godot PS5 3D on GitHub",
+        "url": "https://github.com/maeldz/godot-ps5-3d"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10346-v10348-unified-builds",
+    "date": "2026-12-30",
+    "tag": "Exploit",
+    "title": "MaxHEN v1.0.346–v1.0.348: continued unified builds",
+    "summary": "MaxHEN v1.0.346 through v1.0.348 by EzioRamesha continue the unified PS5 and PS4 release cadence with fresh builds and updated Payload Manager JSON.",
+    "body": [
+      "MaxHEN v1.0.346 through v1.0.348 by EzioRamesha are three more unified PS5 and PS4 releases. Each version ships MaxHEN.elf for PS5 and MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4, with SHA-256 checksums for verification. The builds continue the rapid commit cadence with incremental refinements and updated Payload Manager JSON for automatic updates.",
+      "MaxHEN is a homebrew enabler that provides kernel-level patches on jailbroken PS5 and PS4 consoles. Users on older MaxHEN versions can update through the Payload Manager or by downloading the latest ELF from the GitHub releases page. Requires a jailbroken PS5 or PS4."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.348 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.348"
+      }
+    ]
+  },
+  {
+    "id": "openpsapp-v036-diagnostics-trophy-fixes",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "OpenPSApp v0.3.6: diagnostics endpoint, fPKG trophy fix, rest mode recovery",
+    "summary": "OpenPSApp v0.3.6 adds a diagnostics API for bug reports, fixes trophy display for fPKG-installed games, and recovers automatically after PS5 rest mode.",
+    "body": [
+      "OpenPSApp v0.3.6 by marcelorsdd adds /api/v1/diagnostics, a new endpoint that describes how the console stores playtime and trophies and warns about what could not be read — missing playtime, earned trophies with no date, or games with no trophy list. The endpoint provides counts and title IDs only, and the bug report and compatibility forms now ask for it. The README's tested firmware table has been expanded with per-feature columns and adds firmware 9.00 from a user report.",
+      "Games installed from an fPKG now show their trophies — these games lack npbind.dat, so OpenPSApp matches them to the trophy list by name (ignoring case, trademark and registered symbols). The console app now recovers automatically after rest mode instead of refusing connections until restarted, logging the error once and reopening its port. The website prompts linked consoles to update until they report a version. A new server-side counter tracks update checks per version per day while keeping nothing else from those requests."
+    ],
+    "sources": [
+      {
+        "name": "OpenPSApp v0.3.6 release",
+        "url": "https://github.com/marcelorsdd/OpenPSApp/releases/tag/v0.3.6"
+      }
+    ]
+  },
+  {
+    "id": "v0idfps-022-resolution-temperature",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "v0idFPS v0.22: internal resolution readout, temperature throttle, in-app updates",
+    "summary": "v0idFPS v0.22 adds per-game internal resolution in the Graphics tab, a temperature monitor that throttles to 30 FPS at 95°C, an in-app update checker, sharper PS4 games, and more unlocked titles.",
+    "body": [
+      "v0idFPS v0.22 by v0idwalker-ai855 is a substantial update to the universal PS5 FPS unlocker. More games now have their 30 FPS limit lifted and the unlock persists when you reopen them. The FPS counter works in more PS5 games. A new Graphics tab shows each game's internal resolution. PS4 games get a sharper picture. The app now shows the console's temperature, and at 95 degrees games automatically drop back to 30 FPS until the console cools down.",
+      "An in-app update checker lets you see and install new versions without visiting GitHub. Tested on one PS5 with system software 14.23. The release notes highlight that Crash Team Racing Nitro-Fueled runs at 60 FPS with the sharper picture enabled. Requires a PS5 that already runs homebrew with kstuff loaded. Do not use while playing online."
+    ],
+    "sources": [
+      {
+        "name": "v0idFPS 0.22 release",
+        "url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/tag/0.22"
+      }
+    ]
+  },
+  {
+    "id": "turtles-in-time-v135-v136-fixes",
+    "date": "2026-12-30",
+    "tag": "Port",
+    "title": "Turtles in Time PS5 v1.3.5–v1.3.6: dagger range and HUD fixes",
+    "summary": "Turtles in Time PS5 v1.3.5 fixes Shredder's thrown dagger disappearing at screen edges, and v1.3.6 removes repeated HUD copies that appeared at the sides of the wide playfield.",
+    "body": [
+      "Turtles in Time PS5 v1.3.5 by thesmokesession-bit adds a range gate for Shredder's thrown dagger. The original SNES code rejected any X value outside 0–255, causing the dagger to vanish when the player was in the left or right extensions of the widescreen playfield. The fix extends the range check to cover the full widescreen area so the dagger travels correctly across the entire screen.",
+      "Version v1.3.6 removes repeated, clipped HUD copies that appeared at the left and right edges of the wide playfield. The game's status HUD uses background layer 3 as a 32×32 tilemap, which is exactly 256 pixels wide — the same as the original SNES screen width. At wider resolutions the layer repeated, showing partial HUD copies in the extended areas. Requires a jailbroken PS5 with kstuff and ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "Turtles in Time PS5 v1.3.6 release",
+        "url": "https://github.com/thesmokesession-bit/tmnt4-ps5/releases/tag/v1.3.6"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v14018-sourceforge-updates",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.18: SourceForge mirror, resilient updates for blocked networks",
+    "summary": "PS5 Upload v14.0.18 adds SourceForge as an alternative update source for networks where GitHub is unreachable, with automatic fallback, resumable downloads and a chooser in Settings.",
+    "body": [
+      "PS5 Upload v14.0.18 by phantomptr addresses networks where github.com is unreachable, particularly in China. The app now gets the same release from GitHub's alternative address when github.com stays silent for 8 seconds, and downloads that break off resume from where they stopped. The newest version is also published at SourceForge (sourceforge.net/projects/phantomptr/files/PS5Upload/), and when GitHub does not answer, the app fetches the update from there automatically. All downloaded updates are verified with the developer's own signature before installation.",
+      "A new Update from chooser in Settings lets users pick between Automatic, GitHub or SourceForge. Everything about an update now leads straight to the Updates section instead of opening Settings at the top. The search also finds update-related terms. Available for Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (x64 and ARM, as AppImage, .deb and .rpm), Android, iOS (unsigned IPA for AltStore/Sideloadly), and as an on-console PKG for PS5 and PS4."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.18 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.18"
+      }
+    ]
+  },
+  {
     "id": "ps5-suite-v830-3d-ui-10-languages",
     "date": "2026-12-30",
     "tag": "Tool",

@@ -259,6 +259,7 @@ export const SOURCES = [
   { cat: M, repo: 'theghostonline1/Ghost-Play', name: 'Ghost Play', about: 'Media player with 4K HDR, IPTV, torrents and disc backups' },
   { cat: M, repo: 'mutexfs/nuvio-rs-ps5', name: 'Nuvio RS', about: 'Native Nuvio TV port with 4K HDR, Stremio add-ons and USB playback' },
   { cat: M, repo: 'jet2230/ps5-al-quran', name: 'Al-Quran', about: 'Native PS5 Quran reader with Uthmani text, translation and recitation' },
+  { cat: M, repo: 'ps5workshop/discord-ng-remaster', name: 'Discord NG Remaster', about: 'Unofficial Discord voice chat, streams and Go Live on PS5' },
 
   // Recomps and ports
   { cat: R, repo: 'MooBooMaboo/super-odyssey-ps5', name: 'Super Odyssey PS5', about: 'Super Mario Odyssey native recomp, 60 fps, bring your own copy' },
@@ -372,4 +373,7 @@ export const SOURCES = [
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },
   { cat: T, repo: 'daruukgames/cardboard-engine', name: 'Cardboard Engine', about: 'From-scratch C11 OpenGL game engine for Linux and PS5 homebrew' },
   { cat: T, repo: 'lowbit/gt7-enhanced-edition', name: 'GT7 Enhanced Edition', about: 'Play GT7 offline with career import, backups and fairer prizes' },
+  { cat: T, repo: 'maeldz/godot-ps5-3d', name: 'Godot PS5 3D', about: 'Godot 4.7.2 with 3D renderer for PS5 homebrew games' },
+  { cat: T, repo: 'hydraxis0/qRemoteLan', name: 'qRemoteLan', about: 'Native PS Portal Remote Play over LAN without PSN' },
+  { cat: T, repo: 'TheUnwelcomed/Apollo5', name: 'Apollo5', about: 'Save manager with snapshots, backups, signing and restore' },
 ];
