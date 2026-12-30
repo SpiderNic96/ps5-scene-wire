@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1628,6 +1628,16 @@
         "elfldr"
       ],
       "note": "Developed and tested on 11.20. User reports on 10.01, 11.60 and 13.60."
+    },
+    "manos555555/PS5-Suite": {
+      "range": [
+        "1.00",
+        "14.42"
+      ],
+      "needs": [
+        "ELF loader"
+      ],
+      "note": "Requires ELF loader on port 9021. PKG/fPKG features need kstuff or equivalent."
     }
   },
   "unstated": [
@@ -1757,7 +1767,6 @@
     "lamarkingru/grfs-ps5",
     "leafyjerk/PS5_LuigisMansion",
     "logicalpeyote777/ps5-14.00-jailbreak-research",
-    "manos555555/PS5-Suite",
     "marcelorsdd/OpenPSApp",
     "mihawk-99/PS5_Mariachii",
     "mpereiraesaa/prospero-win",

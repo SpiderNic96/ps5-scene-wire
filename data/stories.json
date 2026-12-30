@@ -1,5 +1,111 @@
 [
   {
+    "id": "ps5-suite-v830-3d-ui-10-languages",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "PS5-Suite v8.3.0: 3D home screen, 10 languages, PKG install without etaHEN",
+    "summary": "PS5-Suite v8.3.0 adds an interactive 3D PlayStation 5 home screen, 10 language translations, resumable large uploads, PKG installation without etaHEN, and fixes for fan control, remote access and controllers.",
+    "body": [
+      "PS5-Suite v8.3.0 by manos555555 introduces a 3D PlayStation 5 model as the new home screen — every part of the console opens its corresponding page, and a search box finds any feature. All twelve pages have been redrawn with 3D elements that work on both computer and phone. A Classic look option brings back the previous interface. The app now supports 10 languages (English, Greek, Spanish, Portuguese, French, German, Italian, Russian, Simplified Chinese and Japanese) with a flag button to switch on the fly; the console-side web page stays in English. Suite Link pairing has been reworked with separate code and key fields, plus a Connect without Remote Play option and a Connect from outside button for external connections.",
+      "Large uploads over 100 MB can now resume after an interruption. PKG installation works without etaHEN, with multi-package queuing. Fan control now genuinely changes the console temperature, Refresh shows the current setting, and Balanced restores factory defaults. The System page shows correct NAT type, public IP and console IP. Controller display now shows connection state, sticks and triggers instead of raw internal values. The trophy set limit has been raised to 500. Folder downloads are roughly twice as fast, and empty files no longer stall transfers. Remote access is faster and more stable, with working image loading and an Android crash fix. Update both the app and the ps5_suite_server.elf on the console."
+    ],
+    "sources": [
+      {
+        "name": "PS5-Suite v8.3.0 release",
+        "url": "https://github.com/manos555555/PS5-Suite/releases/tag/v8.3.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-suite-v822-trophy-firmware-1442",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "PS5-Suite v8.2.2: trophy activity fix, firmware 14.42 support, web UI redesign",
+    "summary": "PS5-Suite v8.2.2 fixes trophy activity outcomes, custom trophy rules and game image mounting, rebuilds the payload for firmware up to 14.42, and redesigns the web UI for phone and console browsers.",
+    "body": [
+      "PS5-Suite v8.2.2 by manos555555 fixes the trophy activity outcome event, which was sent with a damaged property name and now correctly carries outcome: completed. Custom trophy rules no longer skip events with \"Clear\" or \"Preset\" in their name, text trigger conditions are sent as text, and long event or property names no longer overwrite neighbouring data. Trophy refresh now reliably stops when the trophy shows as unlocked, and failed unlocks are reported as failed with a warning if the trophy remains locked.",
+      "Game image mounting waits for the virtual disk to appear, remounts images whose device stopped responding, and refuses to mount files still being copied. Unmount All handles up to 512 mounted titles (up from 64). Launch permissions now add execute permission to eboot.bin and modules on writable UFS mounts. The payload startup code has been rebuilt for firmware up to 14.42. The web UI has been redesigned with game covers, trophy progress bars, clear notifications and confirmation dialogs for destructive actions. Fan control presets are now correct (Cool 50°C, Balanced 60°C, Quiet 70°C)."
+    ],
+    "sources": [
+      {
+        "name": "PS5-Suite v8.2.2 release",
+        "url": "https://github.com/manos555555/PS5-Suite/releases/tag/v8.2.2"
+      }
+    ]
+  },
+  {
+    "id": "regaliant-v031-amd-dlss-frame-limiter",
+    "date": "2026-12-30",
+    "tag": "PC & Linux",
+    "title": "Regaliant v0.3.1: AMD color fix, DLSS memory, frame rate limiter rework",
+    "summary": "Regaliant v0.3.1 fixes the black-screen startup, restores correct colors on AMD RX 5000/6000 GPUs, restores DLSS memory allocation on RTX 50 cards, and reworks the frame rate limiter to count correctly with Frame Generation.",
+    "body": [
+      "Regaliant v0.3.1 by SulphurS16 is a bugfix release for the unofficial Demon's Souls (PS5) PC port. The game once again starts from a .zar archive — in v0.3.0 the window stayed black at every launch. Colors are restored on AMD RX 5000 and RX 6000 GPUs where the picture was yellow, green or purple due to a missing step in AMD's driver pipeline. DLSS has its memory allocation back on some PCs with an RTX 50 card where it was broken in v0.3.0, and FSR and XeSS now gracefully take over when DLSS cannot start.",
+      "The frame rate limiter has been reworked to count added frames correctly — a 60 fps limit with Frame In Between or Frame Generation no longer reports up to 120. The Visual Mode Cinematic limit now gives 60 fps instead of 30. Loading screens respect the frame rate limit without slowing down load times, and external limiters like RivaTuner no longer cause stuttering. The launcher now checks whether all game files are present and reports missing files before shader preparation. Closing the game during startup or shader preparation no longer counts as a crash. Shaders prepared for v0.3.0 remain valid; AMD RX 5000/6000 users need to reprepare them once."
+    ],
+    "sources": [
+      {
+        "name": "Regaliant v0.3.1 release",
+        "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.3.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v14017-fullscreen-play-avatar-fix",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.17: full-screen keyboard-and-mouse play, avatar verification fix",
+    "summary": "PS5 Upload v14.0.17 fixes full-screen play with keyboard and mouse so a quick Esc reaches the PS5 game menu without leaving full screen, removes the accidental verified-profile tick when changing avatars, and adds an activity indicator for automatic save backups.",
+    "body": [
+      "PS5 Upload v14.0.17 by phantomptr reworks full-screen Play with keyboard and mouse. Previously, pressing Esc in the desktop app took the mouse away instead of opening the game's menu, and a second Esc left full screen. Now a quick Esc sends the keypress to the PS5, full screen stays, and holding Esc leaves it. Ctrl+Alt still returns keyboard and mouse control. If the pointer appears after Esc, the next key or click recaptures it. Each Esc in full screen is logged with who had the keyboard and what was done.",
+      "Changing a user's avatar no longer sets Sony's officially verified profile tick on the PS5. PS5Upload was setting this flag by mistake — users who already have it can update the app, re-apply their avatar and restart the PS5 to remove it. Running automatic save backups now appear in the activity indicator and under Activity & Logs > Tasks. A follow-up v14.0.18 was also released with minor fixes. Available for Windows, Mac, Linux, Android, iOS, and as an on-console PKG."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.17 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.17"
+      }
+    ]
+  },
+  {
+    "id": "ssx3-ps5-v022-v023-disc-installer",
+    "date": "2026-12-30",
+    "tag": "Port",
+    "title": "SSX 3 PS5 v0.2.3: first-run disc installer now works on PS5",
+    "summary": "SSX 3 for PS5 v0.2.2 adds a first-run disc installer that finds your European Xbox ISO on the PS5 or a USB drive, verifies it, and extracts the game automatically; v0.2.3 fixes a permissions issue that blocked extraction on the console.",
+    "body": [
+      "PS5_SSX3 v0.2.2 by RogerioSobrinho adds a first-run disc installer to the SSX 3 PS5 port. Launch the game and it finds your European original Xbox SSX 3 ISO on /data/SSX3/ or at the root of an exFAT USB drive, verifies the European executable, checks all 121 files by size and CRC-32 during extraction, and writes the game data to /data/SSX3/GameData/. The game starts by itself when done, and later launches skip the setup. A previous partial install is preserved as GameData.previous-N/. The app now closes through the PS5 shell instead of returning from main, so quitting no longer looks like a crash.",
+      "The v0.2.3 follow-up fixes an EPERM error where the installer refused to create its staging folder on the PS5 — the sandbox only accepts the widest permission mode, so folders are now created with 0777. The failing path and errno are reported if extraction still cannot start. Install by copying the PPSA92048 folder to /data/homebrew/ (or use RecompStore) and launch SSX 3. Allow 3 GB free in addition to the ISO image. Keep the USB drive connected until the game starts. No game files are included — bring your own European original Xbox disc."
+    ],
+    "sources": [
+      {
+        "name": "SSX 3 PS5 v0.2.3 release",
+        "url": "https://github.com/RogerioSobrinho/PS5_SSX3/releases/tag/v0.2.3"
+      },
+      {
+        "name": "SSX 3 PS5 v0.2.2 release",
+        "url": "https://github.com/RogerioSobrinho/PS5_SSX3/releases/tag/v0.2.2"
+      }
+    ]
+  },
+  {
+    "id": "ps4mount-v081-hdr-homebrew-ids",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "ps4mount v0.8.1: HDR screenshot colors, homebrew title IDs",
+    "summary": "ps4mount v0.8.1 fixes HDR-to-SDR screenshot conversion colors, accepts games with homebrew title IDs (not just CUSA), and describes packages in place instead of moving them into the ps4 folder.",
+    "body": [
+      "ps4mount v0.8.1 by gasb07 fixes HDR screenshot conversion for the Panel and Settings views — screenshots captured in HDR are now converted to SDR with correct colors. The tool now accepts games with homebrew title IDs, not only standard CUSA ones, and only refuses add-on service IDs the system genuinely cannot handle rather than rejecting every non-standard value. Packages are described where they are instead of being moved into the ps4 folder.",
+      "Users updating from v0.7.x receive a warning that folders must stay in the search list. The log now explains why a package is not usable, and the process shows as ps4mount.elf in the process list. This is a maintenance release focused on correctness — no new features. Requires a jailbroken PS5 with etaHEN or equivalent."
+    ],
+    "sources": [
+      {
+        "name": "ps4mount v0.8.1 release",
+        "url": "https://github.com/gasb07/ps4mount/releases/tag/v0.8.1"
+      }
+    ]
+  },
+  {
     "id": "regaliant-v030-native-renderer",
     "date": "2026-12-30",
     "tag": "PC & Linux",
