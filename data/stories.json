@@ -1,5 +1,153 @@
 [
   {
+    "id": "v0idfps-039-040-frame-gen-firmware-1442",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "v0idFPS 0.39–0.40: frame generation, FPS overlay and firmware 1.00–14.42",
+    "summary": "v0idFPS 0.39 adds experimental frame generation, an on-screen FPS and temperature counter, and broadens firmware support to 1.00–14.42. v0.40 follows with a report tab, improved Frame Gen and a smaller UI.",
+    "body": [
+      "v0idFPS 0.39 by v0idwalker-ai855 is a pre-release that extends firmware support from 14.23 down to 1.00 and up to 14.42, though sub-14.00 firmwares are untested. The headline feature is experimental Frame Gen: the game keeps running at 30 FPS while the app generates intermediate frames, with an option to toggle it per game. An FPS and temperature counter draws on top of the game, and the app can be opened with button shortcuts during play. GTA VI's 30 FPS cap is now held until manually toggled, and games that run too fast are corrected where their internal clock allows it. The developer warns that Frame Gen is early — one test on Crash Team Racing previously caused a shutdown, with the likely causes now fixed but not yet proven on hardware.",
+      "v0.40 adds a Report tab that fills in a bug report with the game name, versions and log, displaying a QR code on the TV so you can scan and submit from your phone — nothing is sent until you choose to. Frame Gen is improved for fast camera turns, and PS4 games that render at 4K are told to draw at 1080p while Frame Gen is active. The app detects when a game reaches 60 FPS on its own and flags that Frame Gen is unnecessary. The UI is smaller to fit more games and options. Frame Gen still does not start in every game. Tested on firmware 14.23. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "v0idFPS 0.40 release",
+        "url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/tag/0.40"
+      },
+      {
+        "name": "v0idFPS 0.39 release",
+        "url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/tag/0.39"
+      }
+    ]
+  },
+  {
+    "id": "kraken-mount-v064-v065-hide-games-rest-mode",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "Kraken Mount v0.6.4–v0.6.5: hide installed games, rest-mode safety and Polish UI",
+    "summary": "Kraken Mount v0.6.5 lets you hide installed PS5 and PS4 games from the home screen, browse installed games read-only in the Files tab, and stops all work during rest mode. v0.6.4 adds Polish, recognises non-CUSA PS4 titles and fixes installer timeouts.",
+    "body": [
+      "Kraken Mount v0.6.5 by quer3q adds the ability to hide installed games. The Hide option in a game's sheet removes it from the home screen and library for every console user — the game stays installed, and a Hidden screen lets you unhide it. Before each hide, the console's app.db is backed up to /data/krakenmount/app.db.bak. A new setting lets the Files tab show the console's installed games under /user/app as read-only — you can copy games and unpack PS4 packages from it, but nothing can be changed. The release also makes Kraken Mount stop all work while the console is in rest mode, preventing panics like the one in issue #190 where klog capture continued writing during sleep. Kernel memory access is now serialised across threads (#195), and cancelling an install step no longer breaks the next one.",
+      "v0.6.4 adds a Polish translation (#194) and recognises PS4 games whose title ID doesn't start with CUSA — PCAS, PLAS and homebrew IDs like KILL00095 now appear on the home screen without installing. A console-installer call that never returns no longer blocks all scans and installs until a restart: each call now has a time limit. Web ports close during rest mode and reopen about 10 seconds after wake, and time spent in rest no longer counts toward the 15-minute install timeout. Update via the web UI or send kraken-mount.elf to elfldr. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Kraken Mount v0.6.5 release",
+        "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.6.5"
+      },
+      {
+        "name": "Kraken Mount v0.6.4 release",
+        "url": "https://github.com/quer3q/kraken-mount/releases/tag/v0.6.4"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10356-v10357-unified-builds",
+    "date": "2026-12-30",
+    "tag": "Exploit",
+    "title": "MaxHEN v1.0.356–v1.0.357: PS4 elfldr.bin v0.7 embed and unified builds",
+    "summary": "MaxHEN v1.0.356 embeds elfldr.bin v0.7 in the PS4 binary so WebKit/Vue boots correctly, followed by v1.0.357 with updated hashes.",
+    "body": [
+      "MaxHEN v1.0.356 by EzioRamesha fixes the PS4 side by embedding elfldr.bin v0.7 directly into MaxHEN-PS4.bin, ensuring the WebKit/Vue loader boots properly without needing a separate elfldr download. v1.0.357 follows as a unified PS5 and PS4 release with updated SHA-256 hashes for all three binaries — MaxHEN.elf (PS5), MaxHEN-PS4.elf and MaxHEN-PS4.bin.",
+      "Both releases continue the unified build approach covering PS5 and PS4 from a single project. The Payload Manager JSON is available at the latest release download URL for automatic integration. Requires a jailbroken PS5 or PS4."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.357 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.357"
+      },
+      {
+        "name": "MaxHEN v1.0.356 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.356"
+      }
+    ]
+  },
+  {
+    "id": "psbox-cloud-gaming-v202-ps4-webos-bitrate",
+    "date": "2026-12-30",
+    "tag": "Media",
+    "title": "PSBox Cloud Gaming v2.0.2: PS4 decoding fix, webOS improvements and bitrate slider",
+    "summary": "PSBox Cloud Gaming v2.0.2 fixes PS4 hardware decoding freezes, improves LG webOS playback with Magic Remote input, adds a 1 Mbps-step bitrate slider, and improves GeForce NOW reliability.",
+    "body": [
+      "PSBox Cloud Gaming v2.0.2 by RafaelNGP is a major stability and streaming quality update. PlayStation 4 hardware decoding freezes are fixed, LG webOS playback gets improved along with Magic Remote input support, and live resolution and bitrate control is now available across all platforms. A new bitrate slider in Settings lets you set the maximum streaming bitrate from 1 to 75 Mbps in 1 Mbps steps, plus an Auto option.",
+      "GeForce NOW streaming gets bitrate and input reliability improvements. The Android updates including background queue keep-alive and redesigned touch controls are included in the codebase, with the signed v2.0.2 Android APK to follow once the release signing keystore is available — the v2.0.1 APK is attached in the meantime. Available for PS5, PS4, Android, macOS, and experimentally on iOS and LG webOS. Requires a jailbroken PS5 or PS4 for console use."
+    ],
+    "sources": [
+      {
+        "name": "PSBox Cloud Gaming v2.0.2 release",
+        "url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/tag/v2.0.2"
+      }
+    ]
+  },
+  {
+    "id": "stremio-ps5-v162-updater-firmware-14-fix",
+    "date": "2026-12-30",
+    "tag": "Media",
+    "title": "Stremio PS5 v1.6.2: updater fix for firmware 14 and cache clearing",
+    "summary": "Stremio v1.6.2 by Sp9nky fixes the updater error on firmware 14 and up, adds a cache-clearing option in Settings, and enables self-updating with automatic restart.",
+    "body": [
+      "Stremio v1.6.2 by Sp9nky addresses the updater error that appeared on firmware 14 and above, where the helper did not respond during an update. The fix lets Stremio update itself and restart automatically going forward. If the update still fails, the developer recommends uninstalling Stremio, deleting the PPSA77711 folder from /data/homebrew/, and installing 1.6.2 fresh from the zip. Updating from v1.2 or v1.1 now goes straight to v1.6.2.",
+      "A new \"Clear cache\" option is available in Settings. The .ffpfsc file in the release is only needed for the updater in Stremio v1.2 and older — fresh installs should use the .zip. GitHub builds the files from source, with SHA-256 checksums provided for verification. Install via ProsperoStore or by copying the PPSA77711 folder to /data/homebrew/. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Stremio PS5 v1.6.2 release",
+        "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/tag/v1.6.2"
+      }
+    ]
+  },
+  {
+    "id": "ssx3-ps5-v024-4k-shadows-60fps",
+    "date": "2026-12-30",
+    "tag": "Port",
+    "title": "SSX 3 PS5 v0.2.4: native 4K output, sharper shadows and steadier 60 FPS",
+    "summary": "SSX 3 PS5 v0.2.4 brings native 4K output with 2× MSAA, 8× sharper rider shadows, 16× anisotropic filtering and frame-pacing tuning for a steadier 60 FPS.",
+    "body": [
+      "SSX 3 PS5 v0.2.4 by RogerioSobrinho brings the RC2–RC10 tuning work into the public 4K build. Visuals include 8× sharper rider shadows, native 4K output, 2× MSAA, 16× anisotropic filtering and a tested 1.5× draw distance increase. Frame pacing gets sub-millisecond alignment with a faster guest-CPU wakeup (1 ms scheduler poll, 2 ms quantum). Vulkan improvements include precompiled pipelines with a persistent validated cache, direct MSAA resolve and a 1:1 swapchain copy at native 4K.",
+      "Controller handling adds DualSense read-error recovery with rebind, and guest input no longer blocks the settings menu — the PS2-style layout is kept. Stability fixes include skipping the temporary quality probe during the reused installer Vulkan context (which could crash on the first draw), and the pipeline cache is now saved on menu return and every minute. Requires a jailbroken PS5 and your own SSX 3 game files."
+    ],
+    "sources": [
+      {
+        "name": "SSX 3 PS5 v0.2.4 release",
+        "url": "https://github.com/RogerioSobrinho/PS5_SSX3/releases/tag/v0.2.4"
+      }
+    ]
+  },
+  {
+    "id": "sono-ps5-v12-firmware-1442-usb-auto",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "Sono v1.2: firmware 14.42 support, bundled Bluetooth firmware and USB auto-assignment",
+    "summary": "Sono v1.2 by diyforfun adds firmware 11.x–14.42 compatibility, bundles RTL8761BU Bluetooth adapter firmware, and auto-assigns USB and built-in adapters at startup.",
+    "body": [
+      "Sono v1.2 by diyforfun upgrades the SDK launch layer for PS5 firmware 14.42 compatibility, covering 11.x through 14.42. The RTL8761BU Bluetooth adapter firmware (AUR rtl8761bu-firmware 1.9.1038.3023) is now bundled and written automatically to /data/sono/firmware/ on first launch, eliminating manual copying. External adapter stability is improved with device-level USB resets for adapters like the Ugreen BT6 that could previously lock up, along with LE ACL fragmentation by controller capability and ATT MTU negotiation.",
+      "The app now auto-assigns work across USB Bluetooth adapters and the built-in chip at startup: with zero external adapters, the internal chip handles both audio and controllers; with one, USB takes audio while internal handles controllers; with two or more, both roles go to USB adapters and the internal Bluetooth is disabled to prevent native controller disconnects. Supported controllers include PS4, old and new Xbox, Xbox Series, Switch Pro and USB/2.4G gamepads with automatic reconnection. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Sono v1.2 release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v1.2"
+      }
+    ]
+  },
+  {
+    "id": "commandos-bcd-ps5-beyond-call-of-duty",
+    "date": "2026-12-30",
+    "tag": "Port",
+    "title": "Commandos: Beyond the Call of Duty ported to PS5 via static recompilation",
+    "summary": "tibelchior brings the 1999 Commandos stand-alone expansion Beyond the Call of Duty to jailbroken PS5, built from your own GOG copy through static recompilation.",
+    "body": [
+      "Commandos: Beyond the Call of Duty PS5 by tibelchior ports Pyro Studios' 1999 stand-alone expansion to jailbroken PS5 using the same static recompilation approach as the Behind Enemy Lines port. The game's x86 program from the GOG version is translated to C via Norther85's recomp and sp00nz's pcrecomp, then compiled for the console. Missions, speech, the 1280×720 picture and mission passwords work, though the game has not been played from start to finish. Network play is not offered.",
+      "Building requires macOS or Linux with Docker, git, python3, curl, rsync and innoextract, plus about 20 GB free. The toolchain Docker volume is shared with the Behind Enemy Lines port — built once, it serves both. DualSense controls mirror the BEL port: left stick for the pointer, right stick for map scrolling, Cross/Circle for clicks, and D-pad for weapon selection. Copy the resulting PPSA94101 folder to /data/homebrew/. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Commandos BCD PS5 on GitHub",
+        "url": "https://github.com/tibelchior/Commandos-BCD-PS5"
+      }
+    ]
+  },
+  {
     "id": "eduke32-ps5-duke-nukem-3d",
     "date": "2026-12-30",
     "tag": "Port",

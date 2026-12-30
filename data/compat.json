@@ -1613,13 +1613,13 @@
     },
     "v0idwalker-ai855/v0idFPS": {
       "range": [
-        "14.00",
+        "1.00",
         "14.42"
       ],
       "tested": [
         "14.23"
       ],
-      "note": "Very early stage. Tested on one console with 14.23. Below 14.00 not supported."
+      "note": "As of 0.39: starts on 1.00 to 14.42. Below 14.00 not tested by anyone yet."
     },
     "krulAfryki/Transmission-PS5": {
       "tested": [
@@ -1669,6 +1669,13 @@
         "elfldr"
       ],
       "note": "SDK updated to 14.42 in 01.011.000. Untested on 14.x by developer."
+    },
+    "diyforfun/Sono-PS5": {
+      "range": [
+        "11.00",
+        "14.42"
+      ],
+      "note": "As of v1.2: SDK updated for 11.x to 14.42."
     }
   },
   "unstated": [
@@ -1762,7 +1769,6 @@
     "dannyboyjaros/ps5classof09thereup",
     "daruukgames/cardboard-engine",
     "devopscodepro/ps5-jailbreak-14.00-research",
-    "diyforfun/Sono-PS5",
     "drakmor/kstuff-lite",
     "el3y/Lobbyjack",
     "eladharels/ps5-60FPS",
@@ -1830,6 +1836,7 @@
     "theghostonline1/PS5-Game-Updater",
     "theghostonline1/PS5VR",
     "thesmokesession-bit/perfect-eye",
+    "tibelchior/Commandos-BCD-PS5",
     "tibelchior/Commandos-PS5",
     "tibelchior/GLES-PS5-GPU",
     "tibelchior/Glide-PS5-GPU",

@@ -365,6 +365,7 @@ export const SOURCES = [
   { cat: R, repo: 'ayanemran/dread-ps5', name: 'Metroid Dread PS5 Recomp', about: 'Switch recomp, 4K 60fps, builds on-console, bring your own copy' },
   { cat: R, repo: 'RogerioSobrinho/PS5_SSX3', name: 'SSX 3 PS5', about: 'Xbox recomp of SSX 3, 4K/60, DualSense haptics, bring your own disc' },
   { cat: R, repo: 'tibelchior/Commandos-PS5', name: 'Commandos PS5', about: 'Static recomp of Commandos: Behind Enemy Lines, bring your own GOG copy' },
+  { cat: R, repo: 'tibelchior/Commandos-BCD-PS5', name: 'Commandos BCD PS5', about: 'Static recomp of Commandos: Beyond the Call of Duty, bring your own GOG copy' },
   { cat: R, repo: 'libre-sce-dev/eduke32', name: 'EDuke32 PS5', about: 'Duke Nukem 3D engine port with shareware, full-game and HD pack add-ons' },
 
   // Utilities
