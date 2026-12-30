@@ -1375,13 +1375,14 @@
       "note": "Runs the PC game through prospero-win with REFramework VR. Only tested on 13.60."
     },
     "theghostonline1/Ghost-Play": {
-      "tested": [
-        "13.60"
+      "range": [
+        "5.50",
+        "14.42"
       ],
       "needs": [
         "elfldr"
       ],
-      "note": "Tested on 13.60 with Relapse, kstuff, ShadowMountPlus and etaHEN. Other firmware not tested yet."
+      "note": "Helper rebuilt for 5.50–14.42 as of v1.3.0. Tested on 13.60."
     },
     "Diner0l/GTA6-Water-Sun-Fix": {
       "tested": [
@@ -1647,12 +1648,32 @@
         "elfldr"
       ],
       "note": "Other 13.xx may work if offsets match. Requires a rooted PS Portal."
+    },
+    "theghostonline1/Hitman-PS5": {
+      "range": [
+        "5.50",
+        "14.42"
+      ],
+      "needs": [
+        "elfldr"
+      ],
+      "note": "Both .elf files built for 5.50–14.42 as of v0.5.4."
+    },
+    "7tg/sahin": {
+      "range": [
+        "5.50",
+        "14.42"
+      ],
+      "needs": [
+        "ShadowMountPlus",
+        "elfldr"
+      ],
+      "note": "SDK updated to 14.42 in 01.011.000. Untested on 14.x by developer."
     }
   },
   "unstated": [
     "0xFlan/prospero-vault",
     "0xZ3n0x/BlueV",
-    "7tg/sahin",
     "AdamGoodApp/prosperokit",
     "AldySan/SM-Toolbox",
     "Alexandre78500/xpad-ps5",
@@ -1697,6 +1718,7 @@
     "OdobGames/amongus-ps5",
     "OdobGames/roblox-ps5",
     "Richie133/fceuxs5",
+    "RogerioSobrinho/PS5_SSX3",
     "Rufidj/MKW-RECOMP-PS5",
     "Starter-ps5/Common-FPS-for-PS5",
     "SulphurS16/Regaliant",
@@ -1705,6 +1727,7 @@
     "Techsociology/ps5_download_manager",
     "TheCriicom/omega-dashboard",
     "TheRealRetro/mupen64plus-ps5",
+    "TheUnwelcomed/Apollo5",
     "TrophiesHQ/trophieshq-ps5",
     "Valevixi/chiaki4ps5",
     "VenezuelanBiggie24/MacheteSVG-PS5-Save-Manager",
@@ -1775,11 +1798,15 @@
     "kamb205/TNA-iMPACT-Reloaded-PS5",
     "lamarkingru/grfs-ps5",
     "leafyjerk/PS5_LuigisMansion",
+    "libre-sce-dev/eduke32",
     "logicalpeyote777/ps5-14.00-jailbreak-research",
+    "maeldz/godot-ps5",
+    "maeldz/godot-ps5-3d",
     "marcelorsdd/OpenPSApp",
     "mihawk-99/PS5_Mariachii",
     "mpereiraesaa/prospero-win",
     "mshivam019/la-ps5",
+    "natedogg118/GH-Infinity",
     "nikay99/PS5MG",
     "notmaj0r/ProsperoMgr",
     "nzrbits/zakuro-alola-ps5",
@@ -1789,6 +1816,7 @@
     "ps5-payload-dev/ftpsrv",
     "ps5-payload-dev/sdk",
     "ps5-payload-dev/websrv",
+    "ps5workshop/discord-ng-remaster",
     "rwwo8/yotei-port",
     "savageforengland-hue/Chrono-Cross-PS5",
     "seregonwar/PS5FileExplorer",
@@ -1799,10 +1827,10 @@
     "stupiditytries/StremiBrew",
     "theghostonline1/007-First-Light-PS5",
     "theghostonline1/Ghost-Launcher",
-    "theghostonline1/Hitman-PS5",
     "theghostonline1/PS5-Game-Updater",
     "theghostonline1/PS5VR",
     "thesmokesession-bit/perfect-eye",
+    "tibelchior/Commandos-PS5",
     "tibelchior/GLES-PS5-GPU",
     "tibelchior/Glide-PS5-GPU",
     "tibelchior/Godot-PS5",
@@ -1811,12 +1839,6 @@
     "tmghd272/ProsperoCraft",
     "tsuramatsu1/psp5",
     "waite1209rec/botw-recomp-ps5",
-    "yeistark/Longshot_ps5",
-    "RogerioSobrinho/PS5_SSX3",
-    "ps5workshop/discord-ng-remaster",
-    "maeldz/godot-ps5-3d",
-    "TheUnwelcomed/Apollo5",
-    "natedogg118/GH-Infinity",
-    "maeldz/godot-ps5"
+    "yeistark/Longshot_ps5"
   ]
 }

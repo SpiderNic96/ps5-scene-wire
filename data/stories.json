@@ -1,5 +1,153 @@
 [
   {
+    "id": "eduke32-ps5-duke-nukem-3d",
+    "date": "2026-12-30",
+    "tag": "Port",
+    "title": "EDuke32: Duke Nukem 3D engine ported to PS4 and PS5",
+    "summary": "libre-sce-dev ports EDuke32, the Duke Nukem 3D source port, to jailbroken PS4 and PS5 consoles with shareware included, full-game add-on support and an optional high-resolution pack.",
+    "body": [
+      "EDuke32 by libre-sce-dev brings the long-running Duke Nukem 3D source port to jailbroken PS4 and PS5 consoles. The package includes the first episode from the shareware and can be extended with your own full game data (duke3d.grp), a High Resolution Pack (890 MB of Polymost-rendered textures) and an SC-55 soundtrack — each installed as separate add-on content packages. Building requires Clang/LLD/LLVM 21 and the LibreSCE SDK.",
+      "EDuke32 runs the upstream engine code unmodified; only a console-specific startup file and an absolute-path helper are added. Config, saves and logs are stored in the title download data at /download0/.config/eduke32/. Requires a jailbroken PS4 or PS5 able to install packages."
+    ],
+    "sources": [
+      {
+        "name": "EDuke32 PS5 on GitHub",
+        "url": "https://github.com/libre-sce-dev/eduke32"
+      }
+    ]
+  },
+  {
+    "id": "commandos-ps5-behind-enemy-lines",
+    "date": "2026-12-30",
+    "tag": "Port",
+    "title": "Commandos PS5: Behind Enemy Lines via static recompilation",
+    "summary": "tibelchior ports Commandos: Behind Enemy Lines (1998) to PS5 through static recompilation of the GOG version, with full DualSense controls and 720p output.",
+    "body": [
+      "Commandos PS5 by tibelchior brings Pyro Studios' 1998 real-time tactics classic Commandos: Behind Enemy Lines to jailbroken PS5, built from your own GOG copy via static recompilation using Norther85's recomp and sp00nz's pcrecomp. The x86 program is translated to C on your computer and compiled for the console. Missions, speech and the 1280×720 picture work, though the game has not been played start to finish. Network play and Beyond the Call of Duty are not included yet.",
+      "The DualSense maps left stick to the pointer, right stick to map scrolling, Cross/Circle to mouse clicks, and D-pad to weapon selection including each commando's speciality. Building requires macOS or Linux with Docker and about 20 GB free. Copy the resulting PPSA94100 folder to /data/homebrew/. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Commandos PS5 on GitHub",
+        "url": "https://github.com/tibelchior/Commandos-PS5"
+      }
+    ]
+  },
+  {
+    "id": "hitman-ps5-v054-firmware-14x-packed-games",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "Hitman-PS5 v0.5.4: firmware 14.00–14.42 and packed-game support",
+    "summary": "Hitman-PS5 v0.5.4 extends firmware support to 14.42, reads games directly from their .pkg via kraken-mount and TITAN-CORE, and fixes early-close and connection issues.",
+    "body": [
+      "Hitman-PS5 v0.5.4 by theghostonline1 rebuilds both .elf files for firmware 5.50 to 14.42, up from the previous 13.60 ceiling. Games run from their .pkg (via kraken-mount or TITAN-CORE) are now supported — the server reads game files directly out of the package, eliminating the \"resource package hasn't been loaded\" error. Games on the M.2 drive are also found, and the log no longer warns about files that are always missing.",
+      "The update fixes games closing 1–2 seconds after launch (the server now waits for the console to finish loading libraries) and the \"stuck on connecting\" issue where the game noted you as signed out of PSN during startup. Blank challenge pictures get a stand-in tile, and loaded pictures are cached on the console. Bug reports now include the crash record even when the game recovered, and can optionally attach the game's eboot.bin. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Hitman-PS5 v0.5.4 release",
+        "url": "https://github.com/theghostonline1/Hitman-PS5/releases/tag/v0.5.4"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v14020-resilient-transfers",
+    "date": "2026-12-30",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.20: resilient large-file and folder transfers",
+    "summary": "PS5 Upload v14.0.20 fixes large-file transfers stalling after repeated connection breaks and improves folder transfers over unreliable connections.",
+    "body": [
+      "PS5 Upload v14.0.20 by phantomptr solves a problem where very large file transfers (100 GB+) stalled permanently after repeated connection breaks. Previously, both sides re-verified everything already transferred after each reconnect — with slow drives this check alone could exceed ten minutes, and another break during it meant the transfer never finished. Now the app and PS5 remember what has been verified and resume immediately. In testing, a 600 MB transfer with breaks every 4 seconds finished in 45 seconds instead of stalling.",
+      "Folder transfers with thousands of files are also more resilient: the PS5 no longer waits for a full megabyte of small files to accumulate before sending, so a connection break mid-listing no longer forces a restart from scratch. Available for Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (x64 and ARM), Android, iOS (unsigned IPA via AltStore/Sideloadly) and directly on PS5 and PS4. The new helper should be re-sent after updating."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.20 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.20"
+      }
+    ]
+  },
+  {
+    "id": "eclipse-ps5-v11-hidpi-overlay-scaling",
+    "date": "2026-12-30",
+    "tag": "Media",
+    "title": "Eclipse PS5 v1.1: sharp 2× HiDPI overlay and scalable size",
+    "summary": "Eclipse PS5 v1.1 fixes pixelated overlay text on 4K TVs with native 2× HiDPI rendering, adds bilinear-filtered Vulkan video decoding and an overlay size selector from 75% to 150%.",
+    "body": [
+      "Eclipse PS5 v1.1 by shad0w77-code fixes the pixelated overlay that appeared on 4K displays by generating Inter-SemiBold fonts at native 2× resolution and rendering all three overlay levels (Minimal, Compact and Detailed) on 2× canvases. The PyroWave Vulkan fragment shader (yuv.frag) is updated with pre-multiplied bilinear filtering to eliminate the 2×2 block artifacts and dark halos in decoded video, and the NV12 converter for HEVC/H.264 now uses 2×2 chroma averaging for cleaner edges.",
+      "A new overlay size selector in Settings (75%, 90%, 100%, 115%, 130%, 150%) lets you scale the HUD to your preference with edge-of-screen protection, and the home screen shows the current percentage alongside the overlay style. Spacing in the Compact bar is adjusted to separate the packet-loss indicator from the PyroWave/HDR badges. Install via the PPSA99770 package. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Eclipse PS5 v1.1 release",
+        "url": "https://github.com/shad0w77-code/eclipse-ps5/releases/tag/v1.1"
+      }
+    ]
+  },
+  {
+    "id": "ghost-play-v130-reports-firmware-14x",
+    "date": "2026-12-30",
+    "tag": "Media",
+    "title": "Ghost Play v1.3.0: bug reporting and firmware 14.00–14.42 helper",
+    "summary": "Ghost Play v1.3.0 adds in-app bug reporting with privacy stripping, rebuilds the helper for firmware 5.50–14.42, and improves crash logging.",
+    "body": [
+      "Ghost Play v1.3.0 by theghostonline1 adds a bug reporting feature accessible from Settings > About or the error page when a video won't play. Reports include logs and diagnostic data but strip addresses, logins and file names before leaving the console — only the developer can read them. You get a tracking number to reference in the Ghost Play Discord. The drive/network/disc helper is rebuilt for firmware 5.50 to 14.42 (up from 13.60), and now shows an on-screen message explaining why it can't start if there's no ELF loader on port 9021 or the firmware is unrecognised.",
+      "Crash logging is improved: the log now retains the last lines before a crash and reports where it happened. Log files are capped at 1 MB to prevent unbounded growth. A bug where long text overflowed the on-screen keyboard input field is also fixed. Install by copying the PPSA99461 folder to /data/homebrew/ over FTP. Requires a jailbroken PS5 with an ELF loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Ghost Play v1.3.0 release",
+        "url": "https://github.com/theghostonline1/Ghost-Play/releases/tag/v1.3.0"
+      }
+    ]
+  },
+  {
+    "id": "sahin-blur-01009-01011-offline-firmware-14x",
+    "date": "2026-12-30",
+    "tag": "Port",
+    "title": "Sahin (Blur) 01.009–01.011: offline install, controller fixes and firmware 14.x",
+    "summary": "Sahin ships three updates: 01.009 removes trigger vibration and fixes split-screen controllers, 01.010 enables fully offline installation, and 01.011 adds firmware 14.00–14.42 support.",
+    "body": [
+      "Sahin 01.009.000 by 7tg removes the DualSense adaptive trigger effects on L2/R2 so they no longer vibrate with rumble, while keeping normal rumble intact. Split-screen controller support is reworked — other signed-in users' DualSenses are assigned as controllers 2–4 through merged prospero-win code and are opened only when the game requests them. Sahin 01.010.000 bundles the Ultimate ASI Loader directly with the app so Blur can be installed and repaired without an internet connection. For offline use, turn off both Amax options and Turkish text before installing.",
+      "Sahin 01.011.000 extends firmware support to 14.00–14.42. The permission helper and file worker were built with a payload SDK that only recognised firmware up to 13.60 and quit silently on 14.x — they now use a newer SDK. The developer notes this is untested on 14.x hardware and asks users to report results. Requires a jailbroken PS5 with ShadowMount+ and your own DRM-free copy of Blur."
+    ],
+    "sources": [
+      {
+        "name": "Sahin 01.011.000 release",
+        "url": "https://github.com/7tg/sahin/releases/tag/01.011.000"
+      },
+      {
+        "name": "Sahin 01.010.000 release",
+        "url": "https://github.com/7tg/sahin/releases/tag/01.010.000"
+      },
+      {
+        "name": "Sahin 01.009.000 release",
+        "url": "https://github.com/7tg/sahin/releases/tag/01.009.000"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10354-v10355-unified-builds",
+    "date": "2026-12-30",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.354–v1.0.355: overlay clock fix and unified build",
+    "summary": "MaxHEN v1.0.354 fixes the overlay clock by resolving sceRtcGetCurrentClockLocalTime via PS5 NID, and v1.0.355 follows as a unified PS5 and PS4 release.",
+    "body": [
+      "MaxHEN v1.0.354 by EzioRamesha fixes the overlay's real-time clock display by resolving sceRtcGetCurrentClockLocalTime through the correct PS5 NID (ZPD). The function was previously unresolved, causing the clock readout in the HEN overlay to fail silently. MaxHEN v1.0.355 follows as a unified PS5 and PS4 release with updated hashes, continuing the rapid cadence of incremental builds.",
+      "Both releases ship as MaxHEN.elf for PS5 and MaxHEN-PS4.elf / MaxHEN-PS4.bin for PS4. A Payload Manager JSON is provided for automatic updates. Requires a jailbroken PS5 or PS4 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.355 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.355"
+      },
+      {
+        "name": "MaxHEN v1.0.354 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.354"
+      }
+    ]
+  },
+  {
     "id": "gh-infinity-guitar-hero-ps5",
     "date": "2026-12-30",
     "tag": "Port",
