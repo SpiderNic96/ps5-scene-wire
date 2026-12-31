@@ -1,5 +1,111 @@
 [
   {
+    "id": "qremotelan-v020b-v021b-multi-firmware",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "qRemoteLan v0.2.0b–v0.2.1b: multi-firmware PS5 support and Portal auto-detection",
+    "summary": "qRemoteLan v0.2.0b adds dynamic multi-firmware PS5 support (8.00–13.60+), automatic PS Portal firmware detection (5.1.0, 6.0.0, 7.3.0), and a cleaner 2-byte RAM patch with status reporting. The v0.2.1b hotfix improves cold-start compatibility on Portal firmwares 6.0.0 and 5.1.0.",
+    "body": [
+      "qRemoteLan v0.2.0b by hydraxis0 replaces the single hardcoded firmware offset with a dynamic compatibility scan, so the PS5 ELF now supports firmware 8.00 through 13.60 and beyond. If a firmware is unsupported, it aborts safely instead of crashing. The in-memory patch has been reduced to a minimal 2 bytes with backwards-compatible revert support, and compatibility details now show in /status, the PS5 Web UI and qremotelan.py status output. On the Portal side, v0.2.0b auto-detects the installed firmware (5.1.0, 6.0.0 or 7.3.0) at runtime without hardcoded offsets or manual flags, while keeping manual override flags available.",
+      "The v0.2.1b hotfix, released shortly after, improves offline cold-start initialization on older Portal firmwares 6.0.0 and 5.1.0. qRemoteLan lets a rooted PlayStation Portal use its native Remote Play with a homebrew PS5 over local LAN — no PSN, no PC during play, with full adaptive triggers, haptic feedback and low-latency video. Requires a jailbroken PS5 and a rooted Portal."
+    ],
+    "sources": [
+      {
+        "name": "qRemoteLan v0.2.1b release",
+        "url": "https://github.com/hydraxis0/qRemoteLan/releases/tag/v0.2.1b"
+      },
+      {
+        "name": "qRemoteLan v0.2.0b release",
+        "url": "https://github.com/hydraxis0/qRemoteLan/releases/tag/v0.2.0b"
+      }
+    ]
+  },
+  {
+    "id": "ps5-suite-v834-trophy-unlock-play-together",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "PS5-Suite v8.3.4: trophy Unlock All, Play Together and improved Remote Play",
+    "summary": "PS5-Suite v8.3.4 by manos555555 adds Unlock All for trophies one at a time while the game runs, PS4 trophy management with backup and restore, a Play Together mode with voice chat where friends join via play codes, and improved Remote Play with H.265/H.264 selection and touchpad support.",
+    "body": [
+      "PS5-Suite v8.3.4 by manos555555 is a feature-packed update covering trophies, multiplayer and Remote Play. Trophies gain Unlock All for the selected game, unlocking one trophy after another while the game runs. Unlock dates can be changed with the game closed on both PS5 and PS4 games, and PS4 games now appear with their trophies and dates listed. Backup and Restore for PS4 trophies is included, and the trophy limit is raised from 256 to 1024. Caution: if changed trophies sync with PSN, your account can be banned.",
+      "Play Together is a new feature where friends join with a play code and each gets their own controller on the console. The PS5 can host by itself — press Start and no computer is needed. Voice chat is included with the microphone starting off. Remote Play now offers picture quality and video format selection (H.265 or H.264), on-screen keyboard, full touchpad support, vibration and plugged-in controller passthrough. The console web page now speaks the same 10 languages as the app. Update both the app and ps5_suite_server.elf on the console."
+    ],
+    "sources": [
+      {
+        "name": "PS5-Suite v8.3.4 release",
+        "url": "https://github.com/manos555555/PS5-Suite/releases/tag/v8.3.4"
+      }
+    ]
+  },
+  {
+    "id": "mw3-recomp-v03-online-multiplayer-menus",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "MW3 Recomp v0.3: online multiplayer through the game's own menus",
+    "summary": "MW3 Recomp v0.3 by bloohunnits adds online multiplayer through the game's native menu system with friends lists, invites with Accept/Decline, Find Match and version checking, plus reduced input delay and faster texture loading.",
+    "body": [
+      "MW3 Recomp v0.3 moves online play into the game's own menus instead of using an external system. Friends, Add Friend and your friend code now look like part of the original game. Invites appear in a box with Accept and Decline buttons, and Find Match works between friends — when both press it, the match starts. The game also shows a warning when one player has an older version. This is still a test version that has not yet been run on a PS5 at time of posting.",
+      "Performance improvements include fixing input delay where controls stayed slower for a second or two after a late frame, faster drawing that uses less processor time, and reduced cost when loading new textures during quick turns. The release was built and checked on a Mac. You need a jailbroken PS5 and your own Xbox 360 disc .iso (USA or Europe). To update, close the game and copy the new folder over the old one — setup does not run again. Do not delete the old folder; your saves carry over."
+    ],
+    "sources": [
+      {
+        "name": "MW3 Recomp v0.3 release",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5/releases/tag/v0.3"
+      }
+    ]
+  },
+  {
+    "id": "playden-v0150-beta2-usb-keyboard-poe2",
+    "date": "2026-12-31",
+    "tag": "PC & Linux",
+    "title": "Playden v0.15.0-beta.2: USB keyboard and mouse fixes, Path of Exile 2 starts again at 4K",
+    "summary": "Playden v0.15.0-beta.2 by leolobato fixes USB keyboards that did nothing, adds mouse side button support, fixes Path of Exile 2 crashing after playing at 4K, and makes DAVE THE DIVER and more MonoGame games playable, shipping runtime kit 0.53.",
+    "body": [
+      "Playden v0.15.0-beta.2 ships runtime kit 0.53 with significant USB input and game compatibility fixes. USB keyboards that did nothing now respond — the PS5 has two keyboard ports and only the first was being read, so a mouse or wireless receiver that also counted as a keyboard could block it. The back and forward buttons of a USB mouse now reach games. Path of Exile 2 starts again after being played at 4K, as it previously crashed on every subsequent launch after saving 3840x2160 as its resolution. Movies now show their picture at 1440p and 4K in games like Knights of the Old Republic.",
+      "DAVE THE DIVER and more MonoGame games (Quaver, Star Singularity) now start instead of showing graphics initialization errors — start DAVE THE DIVER from Playden, not the PS5 Home screen. Operation Wolf Returns correctly starts its non-VR version, Dead Space 2 and older EA games get proper settings, and the firmware 14.x CE-108255-1 crash when quitting games like Deltarune is fixed. Friends' open lobbies now show up in online games. To get the beta, enable Settings > System > Beta updates and press Check now. Requires at least 8 GB free storage."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.15.0-beta.2 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.15.0-beta.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5-playtime-tracker-v170-firmware-14x",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "PS5 Playtime Tracker v1.7.0: firmware 14.00–14.42 support and connection fixes",
+    "summary": "PS5 Playtime Tracker v1.7.0 by gowithme-club adds support for firmware 14.00 to 14.42, shows error codes when the tracker cannot connect, and fixes connection drops on consoles that block updates through DNS.",
+    "body": [
+      "PS5 Playtime Tracker v1.7.0 by gowithme-club extends firmware support to cover 14.00 through 14.42. The tracker tile now shows a specific error code when it cannot connect to the console, making it easier to diagnose problems and report them to support. Two connection issues have been fixed: the tracker no longer loses its connection until a full restart on consoles that block system updates through DNS, and the tile no longer gets stuck on \"Getting a code…\" when the console cannot reach gowithme.club.",
+      "To update, load the new ELF file; the console stays linked to your account. The PS5 Playtime Tracker runs as a payload on a jailbroken PS5 and reports play sessions and trophy activity to gowithme.club."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Playtime Tracker v1.7.0 release",
+        "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/tag/v1.7.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-cleanup-v20-tile-ui-firmware-14x",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "PS5 Cleanup v2.0: tile-based UI redesign and firmware 14.00–14.42 support",
+    "summary": "PS5 Cleanup v2.0 by xXBneutzerNameXx brings a visual overhaul with game tiles and cover art, extends support to firmware 14.00–14.42, and continues the Backup and Restore feature from v1.9 with save, trophy and app restoration.",
+    "body": [
+      "PS5 Cleanup v2.0 by xXBneutzerNameXx gives the app a new look: games, media and everything else now appear as tiles with their pictures instead of text lists. The update extends firmware support to cover 14.00 through 14.42. Backup and Restore from v1.9 continues to work — saves, trophies, screenshots, videos, apps and homebrew can be backed up to USB and restored, with PS5 Cleanup re-registering saves, captures and PS4 trophies with Sony. Trophies already on the console are never overwritten, and items are only replaced if you confirm it.",
+      "Three download options are available: the standalone ELF for payload loaders, a ZIP with guides and checksums, or an optional app package that installs with its own tile under Media. An in-app updater lets you jump from older versions to 2.0 directly. Never choose \"Rebuild Database\" in Sony's repair menu — it deletes games installed from PKG files. For best results, restart the PS5 and load the jailbreak before starting PS5 Cleanup."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Cleanup v2.0 release",
+        "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/tag/v2.0"
+      }
+    ]
+  },
+  {
     "id": "mw3-recomp-ps5-survival-60fps",
     "date": "2026-12-31",
     "tag": "Port",

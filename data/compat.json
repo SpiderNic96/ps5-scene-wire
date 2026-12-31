@@ -582,14 +582,15 @@
     "leolobato/playden-ps5": {
       "tested": [
         "13.60",
-        "14.00"
+        "14.00",
+        "14.42"
       ],
       "needs": [
         "kstuff-lite",
         "elfldr",
         "ShadowMountPlus"
       ],
-      "note": "Beta 9 adds firmware 14.00-14.42 support via runtime kit 0.51"
+      "note": "v0.15.0-beta.2 ships runtime kit 0.53. Firmware 14.00-14.42 via runtime kit offsets."
     },
     "ShaneBreazeale/ps5-homebrew-tools": {
       "only": [
@@ -703,8 +704,11 @@
       "tested": [
         "12.00",
         "13.20",
-        "13.60"
-      ]
+        "13.60",
+        "14.00",
+        "14.42"
+      ],
+      "note": "v2.0 adds firmware 14.00–14.42 support."
     },
     "disco-trooper/hush": {
       "tested": [
@@ -837,12 +841,14 @@
     },
     "gowithme-club/ps5-playtime-tracker": {
       "tested": [
-        "13.40"
+        "13.40",
+        "14.00",
+        "14.42"
       ],
       "needs": [
-        "elfldr"
+        "ELF loader"
       ],
-      "note": "Playtime and trophy tracker for gowithme.club. Tested on firmware 13.40."
+      "note": "v1.7.0 adds support for firmware 14.00 to 14.42."
     },
     "Samclay8/CBFD-Recompiled-PS5": {
       "tested": [
@@ -1644,13 +1650,14 @@
       "note": "Requires ELF loader on port 9021. PKG/fPKG features need kstuff or equivalent."
     },
     "hydraxis0/qRemoteLan": {
-      "tested": [
-        "13.40"
+      "range": [
+        "8.00",
+        "13.60"
       ],
       "needs": [
-        "elfldr"
+        "ELF loader"
       ],
-      "note": "Other 13.xx may work if offsets match. Requires a rooted PS Portal."
+      "note": "v0.2.0b scans dynamically for compatibility. Developer states 8.00–13.60+. Requires a rooted PS Portal."
     },
     "theghostonline1/Hitman-PS5": {
       "range": [
