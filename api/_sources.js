@@ -368,6 +368,8 @@ export const SOURCES = [
   { cat: R, repo: 'tibelchior/Commandos-BCD-PS5', name: 'Commandos BCD PS5', about: 'Static recomp of Commandos: Beyond the Call of Duty, bring your own GOG copy' },
   { cat: R, repo: 'libre-sce-dev/eduke32', name: 'EDuke32 PS5', about: 'Duke Nukem 3D engine port with shareware, full-game and HD pack add-ons' },
   { cat: R, repo: 'bloohunnits/thug-hd-recomp-ps5', name: 'THUG HD Recomp', about: 'Tony Hawk\'s Underground Xbox recomp, 4K/60, online multiplayer, bring your own disc' },
+  { cat: R, repo: 'bloohunnits/mw3-recomp-ps5', name: 'MW3 Recomp', about: 'Call of Duty: Modern Warfare 3 Xbox 360 recomp, Survival co-op, bring your own disc' },
+  { cat: R, repo: 'mshivam019/NSMF2012-PS5', name: 'New Super Mario Forever 2012', about: 'Fan game port via OpenGMK, widescreen, DualSense controls' },
 
   // Utilities
   { cat: T, repo: 'v0idwalker-ai855/v0idFPS', name: 'v0idFPS', about: 'Universal 30-to-60 FPS unlocker for PS4 and PS5 games' },

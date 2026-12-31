@@ -1685,6 +1685,18 @@
         "12.40"
       ],
       "note": "Public alpha; tested on base PS5 at 12.40 with Crimson Desert Enhanced."
+    },
+    "bloohunnits/mw3-recomp-ps5": {
+      "tested": [
+        "14.42"
+      ],
+      "note": "Test version, only verified on one console running firmware 14.42."
+    },
+    "mshivam019/NSMF2012-PS5": {
+      "tested": [
+        "9.00"
+      ],
+      "note": "Tested on firmware 9.00 only. Later levels not yet verified."
     }
   },
   "unstated": [

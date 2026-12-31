@@ -1,5 +1,149 @@
 [
   {
+    "id": "mw3-recomp-ps5-survival-60fps",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "MW3 Recomp: Call of Duty Modern Warfare 3 (Xbox 360) arrives on PS5",
+    "summary": "MW3 Recomp by bloohunnits brings Call of Duty: Modern Warfare 3 (2011) to jailbroken PS5 as a native recompilation from the Xbox 360 version, starting with Special Ops Survival at 60 FPS with two-player co-op via friend codes.",
+    "body": [
+      "MW3 Recomp is a native PS5 recompilation of Call of Duty: Modern Warfare 3 from the Xbox 360. The PS5 converts the game from your own disc image once in about two minutes, and after that it opens like any homebrew title. The recomp targets 60 FPS with a sharper picture than the original console, and includes Survival mode co-op between two consoles using direct friend codes — no server required. This is a test version that has so far only been verified on firmware 14.42.",
+      "You need a jailbroken PS5 and your own Xbox 360 disc as an .iso (USA or Europe). Copy the PPSA99134 folder to /data/homebrew/ and place your .iso in /data/mw3/. The campaign, Missions mode and other firmware versions have not been tested yet. Regular multiplayer is not part of this release. MW3 Recomp comes from the same developer behind THUG HD Recomp."
+    ],
+    "sources": [
+      {
+        "name": "MW3 Recomp v0.2 release",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5/releases/tag/v0.2"
+      },
+      {
+        "name": "MW3 Recomp GitHub",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5"
+      }
+    ]
+  },
+  {
+    "id": "nsmf2012-ps5-super-mario-forever",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "New Super Mario Forever 2012: fan game ported to PS5 via OpenGMK",
+    "summary": "NSMF2012-PS5 by mshivam019 is a native PS5 port of the 2012 fan game New Super Mario Forever, built on the OpenGMK open-source GameMaker 8 engine with widescreen, DualSense controls and persistent saves.",
+    "body": [
+      "New Super Mario Forever 2012 for PS5 brings Softendo's well-known fan game to jailbroken PS5 as a native port built on OpenGMK, an open-source reimplementation of the GameMaker 8 engine. The port adds real widescreen support, DualSense controller mapping, and saves that also remember your language, checkpoint and power-up. The game has been tested through the first level, map and menus on firmware 9.00.",
+      "No game files are included — you need to get the Slightly-Fixed Edition v1.1.1 from its GitHub separately, and the developer provides a SHA-256 checksum to verify the download is safe. The port has a licensing note: it combines GPL-2.0-only and GPL-3.0-or-later code that needs additional permission from the original authors, who have been asked but have not responded yet. If they object, the download will be removed. From the same developer behind the Ship of Harkinian PS5 ports."
+    ],
+    "sources": [
+      {
+        "name": "NSMF2012-PS5 GitHub",
+        "url": "https://github.com/mshivam019/NSMF2012-PS5"
+      }
+    ]
+  },
+  {
+    "id": "v0idfps-058-real-60fps-ps4-engines",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "v0idFPS 0.58: real 60 FPS for 30fps-locked games, auto frame gen toggle",
+    "summary": "v0idFPS 0.58 by v0idwalker-ai855 unlocks real 60 FPS in games locked to 30 by their engine, auto-disables frame generation when games already run at 60, and moves the app from Media to your games list.",
+    "body": [
+      "v0idFPS 0.58 is a major step up from 0.41. Games that hold themselves at 30 FPS inside their engine can now run at 60 without frame generation, working for two PS4 engine types so far. Games are recognized correctly from launch — no need to close and reopen. Frame generation now turns itself off in games that already reach 60 and comes back if they drop. PS4 games see fewer broken edges when the camera turns, and the app now appears in your games list instead of Media. Settings persist across restarts and updates, and the app automatically restarts when the console wakes from rest mode.",
+      "The FPS counter no longer flickers between a number and \"--\" and also counts during PS4 game cutscenes. Crashes are reduced: PS5 game memory is no longer searched unnecessarily, and sending a new version now properly ends the old one. Known issues include one PS4 racing game where the driver flickers, games that run slower when they momentarily drop below 60 with certain engines, and Unreal Engine PS5 games intentionally showing no FPS counter for safety. Early version — save your game first. Made and tested on firmware 14.23; user reports indicate it works on other firmware versions too."
+    ],
+    "sources": [
+      {
+        "name": "v0idFPS 0.58 release",
+        "url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/tag/0.58"
+      }
+    ]
+  },
+  {
+    "id": "ps5sx3-v110-86k-reports-bugfix",
+    "date": "2026-12-31",
+    "tag": "Emulator",
+    "title": "PS5SX3 v1.10: PS3 emulator fixes built from 86,637 user reports",
+    "summary": "PS5SX3 v1.10 by Swordpdf fixes the most common crashes and issues from the 1.0 launch, addressing memory problems on firmware 14.x, frame generation at 60 FPS, disc updates, and game-specific fixes for titles like Portal 2 and Driver: San Francisco.",
+    "body": [
+      "PS5SX3 v1.10 is a major stability update for the RPCS3-based PS3 emulator on PS5, built from every crash and bug report received since the 1.0 launch — 86,637 reports from 1,882 consoles in one week. The biggest fix addresses firmware 14.x consoles crashing when memory was temporarily refused: PS5SX3 now retries and the game continues. Frame generation no longer halves real frames of 60 FPS games to 30 (593 reports), and 60 FPS mode survives game restarts. Disc games in the drive now receive their updates on the home screen, and stopped downloads resume where they left off.",
+      "Game-specific fixes include proper file installation for Driver: San Francisco, Max Payne 3 and Saints Row, freeze fixes for Portal 2 and Star Wars: The Force Unleashed II, and online fixes for Batman: Arkham Origins, LittleBigPlanet, DiRT 3 and others. Real Buzz! buzzers are now supported, and USB drive games reconnect after rest mode. Important: v1.10 has not run on a console yet — fixes were verified on PC. Keep your 1.0 backup. Install by copying the new PPSA99303 contents over the existing folder. A fast build optimized for speed is also available."
+    ],
+    "sources": [
+      {
+        "name": "PS5SX3 v1.10 release",
+        "url": "https://github.com/Swordpdf/PS5SX3/releases/tag/v1.10"
+      }
+    ]
+  },
+  {
+    "id": "thug-hd-recomp-v091-v092-shader-precompile",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "THUG HD Recomp v0.9.1–v0.9.2: unlocked save files and shader precompilation",
+    "summary": "THUG HD Recomp v0.9.1 by bloohunnits unlocks save files for deletion and replacement on the PS5 and adds new visuals, while v0.9.2 precompiles shaders during level loads to reduce first-time stuttering.",
+    "body": [
+      "THUG HD Recomp v0.9.1 fixes a problem from the initial 0.9.0 release where folders and save files the game created could not be deleted or replaced using file tools on the PS5 — they were locked. The update also adds a new cover image, icon and backgrounds. Files created by 0.9.0 remain locked, but new files from 0.9.1 onward can be managed normally.",
+      "v0.9.2 follows with shader precompilation: the game now prepares most visual effects during level loading instead of when they first appear on screen, resulting in fewer pauses the first time you skate a level. Both updates are drop-in replacements — close the game and copy the new PPSA90331 folder over the old one; saves carry over, and v0.9.2 does not require a rebuild from v0.9.1. Requires a jailbroken PS5 and your own original Xbox disc as a USA .iso."
+    ],
+    "sources": [
+      {
+        "name": "THUG HD Recomp v0.9.2 release",
+        "url": "https://github.com/bloohunnits/thug-hd-recomp-ps5/releases/tag/v0.9.2"
+      },
+      {
+        "name": "THUG HD Recomp v0.9.1 release",
+        "url": "https://github.com/bloohunnits/thug-hd-recomp-ps5/releases/tag/v0.9.1"
+      }
+    ]
+  },
+  {
+    "id": "gh-infinity-v120-import-screen",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "GH: Infinity v1.2.0: import discs and songs on-screen, no phone needed",
+    "summary": "GH: Infinity v1.2.0 by natedogg118 adds an on-console import screen that lets you import disc images, Xbox 360 song packages and Rock Band packages using just the controller — no phone or network required.",
+    "body": [
+      "GH: Infinity v1.2.0 adds an Import screen accessible from TV Settings > System > Import games and songs. It lists disc images, Xbox 360 song packages and Rock Band packages in the import folder and on USB drives, alongside games already imported. Everything can be scanned, added and imported directly with the controller. The screen shows progress and explains why something does not work, and when no files are found, it tells you where to put them. Imports now also work when the phone companion page is off.",
+      "The phone page retains exclusive controls for deleting disc images, discarding imports, and toggling imported games on or off. Not yet tested: disc imports started from the new screen (packages are tested), the new screen with a real guitar, and imports with the phone page completely disabled. Update by closing the game and replacing the PPSA99883 folder. Never delete the ghwor-infinity folder — it holds your saves and songs. Requires your own Xbox 360 disc image; no songs or original game files are included."
+    ],
+    "sources": [
+      {
+        "name": "GH: Infinity v1.2.0 release",
+        "url": "https://github.com/natedogg118/GH-Infinity/releases/tag/v1.2.0"
+      }
+    ]
+  },
+  {
+    "id": "jobeeslair-v102-redesign-one-press",
+    "date": "2026-12-31",
+    "tag": "Store",
+    "title": "Jobee'sLair v1.0.2: full redesign with one-press downloads and resume",
+    "summary": "Jobee'sLair v1.0.2 by JVK3R redesigns every page to match the PS4 app, adds one-press game+update+DLC downloads matched to your firmware, and fixes downloads that stopped on network drops.",
+    "body": [
+      "Jobee'sLair v1.0.2 is a major visual and functional overhaul. Every screen now matches the PS4 version: a large game image on the current selection, shelves navigated with L2/R2, and refreshed Downloads, Library, Search, Settings and game pages. A new startup flow shows the terms on one clear page and jumps straight into the store, and the app automatically sets its home screen picture. One press now downloads a game together with its update and DLC, matched to your region and firmware. Installed games show their version, and duplicates are skipped.",
+      "Download reliability is improved: short network drops trigger an automatic retry, stopped downloads keep their progress, and incorrect catalog sizes no longer kill valid downloads. Space checks now show how much room is needed and available before downloading. Archives try 69 additional passwords automatically, and unpacking crashes no longer block retries. When downloads finish, the console can enter rest mode or power off with a countdown. Search now supports title IDs and a \"Runs on my firmware\" filter. The update offers itself in-app from v1.0.0 or v1.0.1; fresh installs copy JobeesLair.exfat to /data/homebrew over FTP. Requires ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "Jobee'sLair v1.0.2 release",
+        "url": "https://github.com/JVK3R/JobeesLair/releases/tag/v1.0.2"
+      }
+    ]
+  },
+  {
+    "id": "maxpack-v173-icon-payload-manager",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "MaxPack v1.7.3: icon fix for Payload Manager",
+    "summary": "MaxPack v1.7.3 by DeLFuS77 fixes the app's icon in ps5-payload-manager, which previously showed a generic icon instead of MaxPack's own.",
+    "body": [
+      "MaxPack v1.7.3 is a cosmetic fix: ps5-payload-manager was showing its generic icon for MaxPack instead of the app's own icon. The payloads.json now references an icon catalog (ps5/icons.json) with MaxPack's SVG icon, so the store card and Launch Payload list display it correctly. The payload itself works identically to v1.7.2.",
+      "The Payload Manager refreshes its icon cache within seven days, or immediately if you go to Settings > Repository Cache > Clear Cache. The fix was requested by user iManu900809. No functional changes — if you are on v1.7.2, updating is optional."
+    ],
+    "sources": [
+      {
+        "name": "MaxPack v1.7.3 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.7.3"
+      }
+    ]
+  },
+  {
     "id": "maxhen-v10358-frame-gen-fps-overlay",
     "date": "2026-12-31",
     "tag": "Exploit",
