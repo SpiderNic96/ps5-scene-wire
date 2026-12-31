@@ -1679,6 +1679,12 @@
         "14.42"
       ],
       "note": "As of v1.2: SDK updated for 11.x to 14.42."
+    },
+    "douglasdock/CrimsonFX": {
+      "tested": [
+        "12.40"
+      ],
+      "note": "Public alpha; tested on base PS5 at 12.40 with Crimson Desert Enhanced."
     }
   },
   "unstated": [
@@ -1756,6 +1762,7 @@
     "bizkut/ps5-pokemmo",
     "bizkut/ps5-runescape",
     "blackbearreloaded/ProsperoTube",
+    "bloohunnits/thug-hd-recomp-ps5",
     "bornaradusin/Emby5",
     "bornaradusin/ProsperoRadio",
     "botopy-dev/psxnet",
@@ -1829,6 +1836,7 @@
     "rwwo8/yotei-port",
     "savageforengland-hue/Chrono-Cross-PS5",
     "seregonwar/PS5FileExplorer",
+    "sg-carlyon/PS5-Kraken-Pi",
     "shad0w77-code/eclipse-ps5",
     "slashbot28/Buzz-USB-drivers-for-PS5",
     "slashbot28/Kinect-driver-for-PS5",
@@ -1849,7 +1857,6 @@
     "tmghd272/ProsperoCraft",
     "tsuramatsu1/psp5",
     "waite1209rec/botw-recomp-ps5",
-    "yeistark/Longshot_ps5",
-    "bloohunnits/thug-hd-recomp-ps5"
+    "yeistark/Longshot_ps5"
   ]
 }

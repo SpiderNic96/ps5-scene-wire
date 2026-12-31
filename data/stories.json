@@ -1,5 +1,166 @@
 [
   {
+    "id": "maxhen-v10358-frame-gen-fps-overlay",
+    "date": "2026-12-31",
+    "tag": "Exploit",
+    "title": "MaxHEN v1.0.358: overlay shows native and displayed FPS during frame generation",
+    "summary": "MaxHEN v1.0.358 by EzioRamesha updates the performance overlay to show both the native game FPS and the displayed FPS when PS5 FGNG frame generation is active, so users can see the real uplift at a glance.",
+    "body": [
+      "MaxHEN v1.0.358 adds frame-generation awareness to the on-screen performance overlay. When the PS5's FGNG (Frame Generation Next Gen) system is active, the overlay now reads the FGNG status file and displays two numbers: the native FPS the game is rendering and the higher displayed FPS after frame generation inserts interpolated frames. The tracker validates that FGNG is in a running state and that the generated FPS is plausible before showing the split readout. If FGNG is inactive or the data is stale, the overlay falls back to the standard single FPS counter.",
+      "This is a unified PS5 and PS4 release. The PS5 ELF, PS4 ELF and PS4 BIN are all updated with new SHA-256 hashes. The Payload Manager JSON is available at the latest release download URL. Requires a jailbroken PS5 or PS4."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.358 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.358"
+      }
+    ]
+  },
+  {
+    "id": "regaliant-v033-save-folder-dlss-sharpness",
+    "date": "2026-12-31",
+    "tag": "PC & Linux",
+    "title": "Regaliant v0.3.3: flexible save folder, DLSS/XeSS sharpness and shadow fixes",
+    "summary": "Regaliant v0.3.3 by SulphurS16 lets you store Demon's Souls saves in any folder on any drive, fixes DLSS and XeSS looking blurry, and resolves shadow and lighting issues at higher quality settings.",
+    "body": [
+      "Regaliant v0.3.3 adds a save-folder picker: saves can now live on any drive in any folder, and they follow when you change the location — nothing is deleted. The launcher gains a button to the new Reshelve Launcher, a unified launcher for all of the developer's PC ports. DLSS and XeSS no longer look blurry beside the game's own picture, and Frames In Between are clearer with both upscalers. DLSS no longer falls back to FSR when NVIDIA's driver returns an error once. Shadows from lamps are smooth on Max Shadow Quality, lights no longer flicker with Detail Distance above 100%, and small objects keep their shadows farther from the camera with higher Shadow Distance. Texture Quality on the Original (PS5) preset now only uses the VRAM your card actually has instead of always requesting 8 GB.",
+      "An attempted fix for the RX 9070 crash in world 1-1 is included but could not be tested on that hardware. DLC is now found in the game's own folder too. The update installs with one click, and the launcher no longer asks you to close a game that is not running. The first launch now works without the launcher while RivaTuner or MSI Afterburner is running. No game files are included. Requires your own decrypted copy of Demon's Souls (PS5) with update 1.007."
+    ],
+    "sources": [
+      {
+        "name": "Regaliant v0.3.3 release",
+        "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.3.3"
+      }
+    ]
+  },
+  {
+    "id": "soh-ps5-v121-v122-settings-antialiasing-fix",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "Ship of Harkinian PS5 v1.2.1–v1.2.2: anti-aliasing crash fix and settings persistence",
+    "summary": "Ship of Harkinian (Ocarina of Time) for PS5 v1.2.1 fixes the MSAA anti-aliasing freeze and upside-down picture, and v1.2.2 fixes settings with decimals being lost on restart, including Internal Resolution dropping to 0%.",
+    "body": [
+      "Ship of Harkinian for PS5 v1.2.1 by mshivam019 fixes a freeze caused by turning on MSAA anti-aliasing. The setting is now hidden from the menu because the port's graphics driver cannot support it. If your game was stuck after enabling MSAA, updating to v1.2.1 or later gets you back in with your save intact — do not delete download0.dat. The upside-down picture when Internal Resolution was not at 100% is also fixed, and the graphics driver writes less to its log.",
+      "v1.2.2 fixes settings with decimal values being lost on restart: earlier versions dropped everything after the decimal point, so 0.5 became 0 and 1.5 became 1. Internal Resolution below 100% was loaded as 0%, leaving only the menu visible; v1.2.2 resets it to 100% if an older version left it at 0%. To update, install the new PPSA99620.zip over the old app and keep your oot.o2r, mods folder and saves. You need your own game. None is included. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Ship of Harkinian PS5 v1.2.2 release",
+        "url": "https://github.com/mshivam019/oot64-ps5/releases/tag/v1.2.2"
+      },
+      {
+        "name": "Ship of Harkinian PS5 v1.2.1 release",
+        "url": "https://github.com/mshivam019/oot64-ps5/releases/tag/v1.2.1"
+      }
+    ]
+  },
+  {
+    "id": "2s2h-ps5-v111-v112-gyro-settings-fix",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "2 Ship 2 Harkinian PS5 v1.1.1–v1.1.2: gyro aiming, 120 Hz and settings persistence",
+    "summary": "2 Ship 2 Harkinian (Majora's Mask) for PS5 v1.1.1 adds DualSense gyro aiming, 120 Hz output and fixes the MSAA crash. v1.1.2 fixes settings with decimals being lost and Internal Resolution dropping to 0% on restart.",
+    "body": [
+      "2 Ship 2 Harkinian for PS5 v1.1.1 by mshivam019 adds gyro aiming: you can aim by moving the DualSense in first person, with the feature off by default. The app now tells the PS5 it supports 120 Hz output — the game still runs at up to 60 FPS but the console no longer refuses the higher refresh rate. The MSAA anti-aliasing crash is fixed by hiding the setting, since the port's graphics driver cannot support it. If your game was stuck, this update gets you back in with your save. The upside-down picture at non-100% Internal Resolution is fixed and the graphics driver writes far less to its log.",
+      "v1.1.2 fixes settings with decimal values being lost on restart: 0.5 became 0 and 1.5 became 1, affecting Internal Resolution and gyro/camera sensitivities. Internal Resolution below 100% was loaded as 0%, leaving only the menu visible; v1.1.2 resets it to 100% if an older version left it at 0%. To update, install the new PPSA99621.zip over the old app and keep your mm.o2r, mods folder and saves. You need your own game. None is included. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "2 Ship 2 Harkinian PS5 v1.1.2 release",
+        "url": "https://github.com/mshivam019/tmm64-ps5/releases/tag/v1.1.2"
+      },
+      {
+        "name": "2 Ship 2 Harkinian PS5 v1.1.1 release",
+        "url": "https://github.com/mshivam019/tmm64-ps5/releases/tag/v1.1.1"
+      }
+    ]
+  },
+  {
+    "id": "gh-infinity-v110-controller-guitar-rockband",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "GH: Infinity v1.1.0: controller and guitar configuration, Rock Band song import",
+    "summary": "GH: Infinity v1.1.0 by natedogg118 adds on-screen controller and guitar configuration screens, a button tester, CRKD Les Paul keyboard-mode mapping, and Rock Band Xbox 360 song package import.",
+    "body": [
+      "GH: Infinity v1.1.0 (Build 153) by natedogg118 adds new controller and guitar configuration screens in both the TV settings menu (Settings → System → Controller and guitar) and the companion phone page (Controls tab). You can remap each colour button, the open note and Star Power, with buttons swapping if another note already has the assignment. A 16-button test for controllers and a separate USB guitar test are included, and CRKD Les Paul keyboard-mode mappings (dial 9) can be customized. The phone page has a toggle to turn the extra UI off.",
+      "This release also adds Rock Band Xbox 360 song package import (.rb3con format) from the phone page or the Import tab. Guitar, bass and drums are supported, and new songs appear in the song list without a restart — just leave and re-enter the list. Rock Band packages with encrypted audio are detected and skipped with a message. To update, close the game and replace the homebrew/PPSA99883 folder, or update through RecompStore. Never delete the ghwor-infinity folder, which holds saves and songs. No game files are included. Requires a jailbroken PS5 with your own Xbox 360 disc image."
+    ],
+    "sources": [
+      {
+        "name": "GH: Infinity v1.1.0 release",
+        "url": "https://github.com/natedogg118/GH-Infinity/releases/tag/v1.1.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v14021-cloud-drives",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.21: Google Drive, OneDrive and Baidu Netdisk as game sources",
+    "summary": "PS5 Upload v14.0.21 by phantomptr adds Google Drive, OneDrive and Baidu Netdisk as shared folder sources, letting you browse and install games from cloud storage alongside local NAS drives.",
+    "body": [
+      "PS5 Upload v14.0.21 by phantomptr introduces cloud storage as a game source. Google Drive, OneDrive and Baidu Netdisk can now be added under Shared Folders: sign in on the service's own page, pick games and packages, and install them as if they were on a NAS. PS5 Upload only reads from the cloud drives. Each service requires your own API key, explained in the FAQ. Baidu Netdisk through OpenList or AList also works, with PS5 Upload now sending the correct app-name header. A new Shared Folders interface lets you add a NAS, server or cloud drive without knowing its protocol.",
+      "Available on Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (x64, ARM, AppImage, .deb and .rpm), Android, iOS (unsigned IPA via AltStore or Sideloadly), and as an on-console PS5 or PS4 app. Cloud drive integration has not yet been tested with real accounts. Requires a jailbroken PS5 for console features."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.21 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.21"
+      }
+    ]
+  },
+  {
+    "id": "ps5-mcp-v120-ipv6-dual-stack",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "ps5-mcp v1.2.0: IPv6 dual-stack for link-local connectivity",
+    "summary": "ps5-mcp v1.2.0 by Gl0ttis adds IPv6 dual-stack listening, so MCP clients on the same network can connect via link-local IPv6 addresses alongside IPv4.",
+    "body": [
+      "ps5-mcp v1.2.0 by Gl0ttis adds IPv6 dual-stack support. The MCP server payload now listens on both IPv4 and IPv6, enabling link-local connectivity for MCP clients on the same network segment. This is useful for setups where IPv4 addresses are unavailable or where link-local IPv6 is the simplest path between the PS5 and a connected client.",
+      "ps5-mcp turns a jailbroken PS5 into an MCP server that any MCP client on the same network can drive directly. Tools include virtual DualSense input, native 4K screenshot capture, process inspection, kernel-log filtering and the ability to launch or close titles and ELF payloads. Requires elfldr on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ps5-mcp v1.2.0 release",
+        "url": "https://github.com/Gl0ttis/ps5-mcp/releases/tag/v1.2.0"
+      }
+    ]
+  },
+  {
+    "id": "crimsonfx-crimson-desert-ps5-graphics",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "CrimsonFX: 1440p, 4K and frame generation for Crimson Desert on PS5",
+    "summary": "CrimsonFX by douglasdock is a Prism5-based graphics enhancement for Crimson Desert Enhanced on jailbroken PS5, offering 1440p or 4K output, FSR 3.1 frame generation, LSFG 4 support, on-screen metrics and thermal monitoring.",
+    "body": [
+      "CrimsonFX is an open-source graphics enhancement project built specifically for Crimson Desert Enhanced on jailbroken PS5, based on HSgod's Prism5. It delivers 1440p (2560×1440) or 4K (3840×2160) output targets in Performance mode using the game's own upscaling, plus built-in FSR 3.1 2× frame generation. An experimental FSR 3.1 Edge Polish pass aims to reduce interpolation artifacts during camera movement. Optional LSFG 4 (Lossless Scaling Frame Generation) support is available with compatible user-provided .ngp packs. An on-screen display shows real and generated FPS, CPU and SoC temperatures, and resolution, with configurable screen position.",
+      "A bilingual web dashboard (English and Brazilian Portuguese) provides resolution controls, frame generation toggles, thermal monitoring with an adjustable fan target (55–85°C), and downloadable diagnostic reports. Tested on a base PS5 at firmware 12.40 with Crimson Desert Enhanced (PPSA25286). Other firmware versions, PS5 Pro and 120 Hz displays have not been validated. This is a public alpha that modifies the running game in memory — save your progress before testing. Distributed as a single ELF payload. Not affiliated with Sony or Pearl Abyss."
+    ],
+    "sources": [
+      {
+        "name": "CrimsonFX on GitHub",
+        "url": "https://github.com/douglasdock/CrimsonFX"
+      }
+    ]
+  },
+  {
+    "id": "ps5-kraken-pi-raspberry-pi-jailbreak-host",
+    "date": "2026-12-31",
+    "tag": "Loader",
+    "title": "PS5-Kraken-Pi: plug-and-play Raspberry Pi jailbreak host",
+    "summary": "PS5-Kraken-Pi by sg-carlyon turns a Raspberry Pi into a self-contained PS5 jailbreak host with DNS-based exploit delivery, automatic HEN loading, a web dashboard for managing homebrew, and optional WireGuard VPN.",
+    "body": [
+      "PS5-Kraken-Pi by sg-carlyon is a plug-and-play jailbreak host for Raspberry Pi. Point the PS5's DNS at the Pi, open the User Guide in the browser, and hit Jailbreak — the Pi serves the WebKit/Inkjet exploit chain over HTTPS with fake DNS, loads HEN via kstuff-ng-p2k and nexHEN payloads on TCP 9021, and provides a web dashboard at port 8080 for installing emulators, stores and tools. It automatically detects the PS5's firmware version and shows compatibility.",
+      "Game management includes USB auto-detection, drag-and-drop remote upload, NAS sync and one-tap copy to the PS5. The service auto-updates from GitHub every hour, restarting only when needed. An optional WireGuard VPN provides split-tunnel remote access without touching the host network. Built for Raspberry Pi 3 Model B v1.2 and also works on Pi 3B+, Pi 4 and Pi 5. Setup requires flashing Raspberry Pi OS Lite (64-bit) and running the included setup script."
+    ],
+    "sources": [
+      {
+        "name": "PS5-Kraken-Pi on GitHub",
+        "url": "https://github.com/sg-carlyon/PS5-Kraken-Pi"
+      }
+    ]
+  },
+  {
     "id": "thug-hd-recomp-ps5-4k-60fps",
     "date": "2026-12-31",
     "tag": "Port",

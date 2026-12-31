@@ -382,4 +382,6 @@ export const SOURCES = [
   { cat: T, repo: 'maeldz/godot-ps5', name: 'Godot PS5', about: 'Godot 4.7.2 with 2D and 3D, DualSense features, game app builder' },
   { cat: T, repo: 'hydraxis0/qRemoteLan', name: 'qRemoteLan', about: 'Native PS Portal Remote Play over LAN without PSN' },
   { cat: T, repo: 'TheUnwelcomed/Apollo5', name: 'Apollo5', about: 'Save manager with snapshots, backups, signing and restore' },
+  { cat: T, repo: 'douglasdock/CrimsonFX', name: 'CrimsonFX', about: 'Graphics enhancement for Crimson Desert: 1440p/4K, FSR 3.1 frame gen, thermal monitoring' },
+  { cat: J, repo: 'sg-carlyon/PS5-Kraken-Pi', name: 'PS5-Kraken-Pi', about: 'Plug-and-play Raspberry Pi jailbreak host with web dashboard' },
 ];
