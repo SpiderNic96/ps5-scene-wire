@@ -367,6 +367,7 @@ export const SOURCES = [
   { cat: R, repo: 'tibelchior/Commandos-PS5', name: 'Commandos PS5', about: 'Static recomp of Commandos: Behind Enemy Lines, bring your own GOG copy' },
   { cat: R, repo: 'tibelchior/Commandos-BCD-PS5', name: 'Commandos BCD PS5', about: 'Static recomp of Commandos: Beyond the Call of Duty, bring your own GOG copy' },
   { cat: R, repo: 'libre-sce-dev/eduke32', name: 'EDuke32 PS5', about: 'Duke Nukem 3D engine port with shareware, full-game and HD pack add-ons' },
+  { cat: R, repo: 'bloohunnits/thug-hd-recomp-ps5', name: 'THUG HD Recomp', about: 'Tony Hawk\'s Underground Xbox recomp, 4K/60, online multiplayer, bring your own disc' },
 
   // Utilities
   { cat: T, repo: 'v0idwalker-ai855/v0idFPS', name: 'v0idFPS', about: 'Universal 30-to-60 FPS unlocker for PS4 and PS5 games' },

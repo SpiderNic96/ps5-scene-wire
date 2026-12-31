@@ -1,5 +1,123 @@
 [
   {
+    "id": "thug-hd-recomp-ps5-4k-60fps",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "THUG HD Recomp: Tony Hawk's Underground on PS5 in 4K at 60 FPS",
+    "summary": "THUG HD Recomp by bloohunnits brings Tony Hawk's Underground to jailbroken PS5 as a native recomp with 4K rendering, 60 FPS, real-time sun shadows, improved lighting and peer-to-peer online multiplayer for up to 8 players.",
+    "body": [
+      "THUG HD Recomp by bloohunnits is a native recompilation of the original Xbox version of Tony Hawk's Underground for jailbroken PS5. The skating engine is the original code, so gameplay feels identical to the 2003 release. The visual upgrade includes true 3840×2160 widescreen output, 60 FPS, real-time sun shadows cast by rails, buildings, cars and skaters, softer lighting with depth where geometry meets, and reduced input latency. Online play works via simple room codes for up to 8 players with no PSN account or external server required. All cheats — Moon Gravity, Perfect Manual, all levels — are available as toggles in the menu. The full story mode, Create-A-Skater, Create-A-Park, Create-A-Trick and Create-A-Deck are included.",
+      "Install by copying the PPSA90331 folder to /data/homebrew/ and placing your own Xbox USA disc as an .iso in /data/thug/. The first launch builds the game in about two and a half minutes; after that it starts normally. Each visual enhancement — resolution, lighting, shadows, camera shake and reduced input delay — can be toggled individually in the pause menu. Expect short stutters the first time new effects are seen, as shaders compile on demand. No game files are included. Requires a jailbroken PS5 with your own disc."
+    ],
+    "sources": [
+      {
+        "name": "THUG HD Recomp 0.9.0 release",
+        "url": "https://github.com/bloohunnits/thug-hd-recomp-ps5/releases/tag/0.9.0"
+      },
+      {
+        "name": "THUG HD Recomp on GitHub",
+        "url": "https://github.com/bloohunnits/thug-hd-recomp-ps5"
+      }
+    ]
+  },
+  {
+    "id": "v0idfps-041-crash-fix-ps4-frame-gen",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "v0idFPS 0.41: possible crash fix and PS4 Frame Gen improvements",
+    "summary": "v0idFPS 0.41 by v0idwalker-ai855 addresses the console crash some users experienced and fixes PS4 Frame Gen so characters no longer break into blocks. Frame Gen now frees memory at the next game start if the game leaves none.",
+    "body": [
+      "v0idFPS 0.41 by v0idwalker-ai855 is a pre-release focused on stability. The main change is a possible fix for the console crash that a few users reported when PS5 games started — the developer notes this is not yet proven on hardware, so backing up saves first is recommended. Frame Gen on PS4 games no longer breaks characters into blocks, though see-through traces and broken textures can still appear. When a game leaves no memory for Frame Gen, the app now makes room automatically at the next start. One PS4 game that could freeze above 30 FPS now keeps its cap by default, with an option to try 60 FPS using an experimental fix.",
+      "The app continues to accept system software 1.00 to 14.42, made on 14.23, with user reports of working on 11.60 and 14.42. Frame Gen remains off by default and does not work in every game. Reports with system software version, game name and what happened are encouraged. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "v0idFPS 0.41 release",
+        "url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/tag/0.41"
+      }
+    ]
+  },
+  {
+    "id": "maxpack-v170-v172-pkg-install-queue",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "MaxPack v1.7.0–v1.7.2: .pkg install queue with space checks",
+    "summary": "MaxPack v1.7.0 by DeLFuS77 adds a .pkg install queue that installs games, updates and DLC in order from the PC companion. v1.7.1 refuses packages that do not fit before the install starts, and v1.7.2 follows with further refinements.",
+    "body": [
+      "MaxPack v1.7.0 by DeLFuS77 introduces a .pkg install queue: MaxPack for the PC v1.8.0 sends packages to the console, and this version installs them in order — base game first, then updates, then DLC — using the system's own installer. An update or DLC whose base game is not installed is refused before anything starts, with a clear message. Once an install begins it cannot be cancelled, because cancelling an update can delete the game underneath. v1.7.1 adds pre-install space checks: a package that does not fit is now refused before calling the console's installer, showing how much room the roomiest drive has. Installer errors 0x80B21104 (not enough free space) and 0x80B21121 (network connection required) are now shown in words. v1.7.2 follows with additional refinements.",
+      "MaxPack for the console is built for firmware 14.00 to 14.42 (14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42) and tested on 13.60 only — reports from other firmwares are welcome. Update by loading the new maxpack.elf through your payload loader or let the console update itself. Works with MaxPack for the PC v1.8.0. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "MaxPack v1.7.2 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.7.2"
+      },
+      {
+        "name": "MaxPack v1.7.1 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.7.1"
+      },
+      {
+        "name": "MaxPack v1.7.0 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.7.0"
+      }
+    ]
+  },
+  {
+    "id": "links-awakening-v011-v012-language-crash-fix",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "Link's Awakening PS5 v0.1.1–v0.1.2: crash fix and 11 languages",
+    "summary": "Link's Awakening PS5 v0.1.1 by mshivam019 fixes crashes at warp portals and Martha's Bay, and v0.1.2 adds a language setting with 11 languages including Japanese, Korean and Chinese.",
+    "body": [
+      "Link's Awakening PS5 v0.1.1 by mshivam019 addresses crashes that occurred at warp portals and under the bridge in Martha's Bay. The PS5 app binary is unchanged from v0.1.0 — only the converted game code was fixed. v0.1.2 adds a Gameplay > Game language setting that lets you choose from English, Japanese, French, German, Italian, Spanish, Dutch, Russian, Korean, Simplified Chinese or Traditional Chinese. English remains the default, and the change applies on the next game start. The app's own menus stay in English. In Japanese, Korean and Chinese, some labels may show as empty boxes due to missing characters in the replacement system font.",
+      "Update by installing the new PPSA99670.zip and keeping your existing extracted and user folders, which hold game files, saves and settings. Coming from v0.1.1 or v0.1.0, existing game files work without reconversion. Coming from v0.1.0, the crash fix requires regenerating the game data with the v0.1.2 setup tool. Neither release has been tested on a console yet. Requires a jailbroken PS5 and your own copy of the game."
+    ],
+    "sources": [
+      {
+        "name": "Link's Awakening PS5 v0.1.2 release",
+        "url": "https://github.com/mshivam019/la-ps5/releases/tag/v0.1.2"
+      },
+      {
+        "name": "Link's Awakening PS5 v0.1.1 release",
+        "url": "https://github.com/mshivam019/la-ps5/releases/tag/v0.1.1"
+      }
+    ]
+  },
+  {
+    "id": "stremio-ps5-v163-faster-torrents",
+    "date": "2026-12-31",
+    "tag": "Media",
+    "title": "Stremio PS5 v1.6.3: torrents start in 4 seconds",
+    "summary": "Stremio v1.6.3 by Sp9nky makes torrents start much faster — about 4 seconds instead of 11 — fixes previously broken torrents, and resolves a freeze when switching films quickly.",
+    "body": [
+      "Stremio v1.6.3 by Sp9nky focuses on torrent performance. Torrents now start in about 4 seconds instead of 11 in the developer's tests, and some torrents that never started before now do. Seeking within a torrent stream is quicker. A bug where choosing another film right after the first could freeze the app has been fixed.",
+      "Measured on a PS5 on firmware 13.60 with seven freely shareable old films. Actual startup speed depends on the number of seeders — files with few sharers will still be slow. Update inside the app via Settings > Check for updates. From v1.2 or v1.1, the updater goes straight to v1.6.3. If the updater shows an error on firmware 14 and above (known with v1.4 to v1.6.1), uninstall Stremio, delete PPSA77711 from /data/homebrew/, and install fresh from the zip. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Stremio PS5 v1.6.3 release",
+        "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/tag/v1.6.3"
+      }
+    ]
+  },
+  {
+    "id": "nuvio-rs-v0149-faster-menus-4k-subtitles",
+    "date": "2026-12-31",
+    "tag": "Media",
+    "title": "Nuvio RS v0.14.9: faster menus, 4K seek fix and bigger subtitles",
+    "summary": "Nuvio RS v0.14.9 by mutexfs makes menus load instantly with cached posters, fixes 4K films freezing after a seek, adds adjustable text and subtitle sizes, and auto-tries the next source when one fails.",
+    "body": [
+      "Nuvio RS v0.14.9 by mutexfs overhauls menu performance. Posters are cached on the console, so Home shows all rows at once instead of loading them one by one. Videos start sooner, especially replays. 4K films that froze after seeking now play through. Text and subtitles are larger by default, matching the Android TV version, with sizes adjustable in Settings > Appearance. The picture output setting is now HDR-or-SDR only, and a sources filter can show all, only HDR or only SDR sources. When a source fails to start, the app automatically tries the next one, up to four more. Blu-ray disc copies are marked and sorted last. The left menu is reorganised, with Usenet and USB drive moved to Settings > Integrations.",
+      "Update from v0.14.8 by choosing \"Update now\" on Home, then closing Nuvio — login and settings are preserved. From an older version, replace the PPSA98787 folder manually. Tested on firmware 14.23 and reported working on 14.42. Requires a jailbroken PS5 with kstuff, ShadowMountPlus and an ELF loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Nuvio RS v0.14.9 release",
+        "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/tag/v0.14.9"
+      }
+    ]
+  },
+  {
     "id": "v0idfps-039-040-frame-gen-firmware-1442",
     "date": "2026-12-30",
     "tag": "Tool",
