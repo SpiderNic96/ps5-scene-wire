@@ -1,5 +1,132 @@
 [
   {
+    "id": "etahen-30b-firmware-1442-homescreen-button",
+    "date": "2026-12-31",
+    "tag": "Exploit",
+    "title": "etaHEN 3.0 Beta: firmware 14.42 support, home screen button and 14-language notifications",
+    "summary": "etaHEN 3.0 Beta brings official firmware 14.00–14.42 support with Kstuff-NG v1.06 built in, a home screen button, notifications in 14 languages and donation QR codes. Several features are disabled in this beta, and Rest Mode is not safe on 14.xx.",
+    "body": [
+      "etaHEN 3.0 Beta is a major update to the popular PS5 homebrew enabler. It adds support for firmware 14.00 to 14.42, with the official Kstuff-NG v1.06 (14.xx build) by EchoStretch and contributors built in. A new etaHEN button appears on the home screen for quick access, and notifications now follow the console's language across 14 languages. BTC, ETH, TRON and SOL donation QR codes have been added to the Support the Project menu. The release also fixes the console freezing at shutdown (black screen with pulsing white light) when the toolbox was loaded with Kstuff-NG 1.06, and fixes crashes when launching etaHEN and loading the toolbox on 14.42.",
+      "Important caveats: Rest Mode is not safe on this release — on firmware 14.42 the console can crash and restart when waking up, with reports of storage repairs and data loss on 14.xx. Turn off automatic Rest Mode and use a full shutdown instead. Several features are temporarily disabled in this beta including Direct Package Installer, PS5Debug-NG, Custom Background, PS5 webMAN Games, the Plugins menu launcher, Game Dumper, Run Linux and the TestKit menu. On firmware 13.60 and below, the built-in kstuff is skipped — stay on etaHEN 2.5B or place a compatible kstuff at /data/etaHEN/kstuff.elf. Back up your save data before using this beta."
+    ],
+    "sources": [
+      {
+        "name": "etaHEN 3.0 Beta release",
+        "url": "https://github.com/etaHEN/etaHEN/releases/tag/3.0B"
+      }
+    ]
+  },
+  {
+    "id": "mw3-recomp-v04-v05-ps5-settings-short-codes",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "MW3 Recomp v0.4–v0.5: PS5 Settings in the game menus and shorter friend codes",
+    "summary": "MW3 Recomp v0.4 adds animated setup screens, PlayStation button prompts and an unlock-everything toggle, while v0.5 moves PS5 Settings into the main menus and shortens friend codes from 20 to 16 characters.",
+    "body": [
+      "MW3 Recomp v0.4 and v0.5 by bloohunnits bring two rapid updates to the Call of Duty: Modern Warfare 3 Xbox 360 recompilation for PS5. Version 0.4 adds new setup screens that play the opening film and show Survival maps from your disc while the game builds, replaces Xbox button prompts with PlayStation icons, and adds an option to turn off the everything-unlocked default so your own rank opens maps and shop items like the original. Version 0.5 moves PS5 Settings into the game's own menus — press Square on the first screen or find PS5 Settings in the Special Ops menu.",
+      "Version 0.5 also shortens friend codes from 20 to 16 characters with better error detection for mistyped codes. Friends added with old codes stay connected, but old codes still work. Neither version had been run on a PS5 at time of posting. You need a jailbroken PS5 and your own Xbox 360 disc .iso (USA or Europe). To update, close the game and copy the new folder over the old one — setup does not run again and saves carry over."
+    ],
+    "sources": [
+      {
+        "name": "MW3 Recomp v0.5 release",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5/releases/tag/v0.5"
+      },
+      {
+        "name": "MW3 Recomp v0.4 release",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5/releases/tag/v0.4"
+      }
+    ]
+  },
+  {
+    "id": "nuvio-rs-v0150-scrubbing-subtitles-actors",
+    "date": "2026-12-31",
+    "tag": "Media",
+    "title": "Nuvio RS v0.15.0: scrubbing previews, subtitle auto sync and actor pages",
+    "summary": "Nuvio RS v0.15.0 adds video scrubbing previews, automatic subtitle synchronization, actor pages, a redesigned player with chapters and Next Episode cards, custom subtitle fonts from USB, and optional 4K menus.",
+    "body": [
+      "Nuvio RS v0.15.0 by mutexfs is a feature-packed update to the native PS5 media player. Scrubbing previews let you press Left or Right during a film to see scenes before you jump. Auto Sync for subtitles works like Android TV — add-on subtitles take over the timing of the ones inside the video, finding delays, speed differences and even cut scenes. The player has been redesigned with a Next Episode card near the end of episodes, a chapter list (Up or Down), and an Info screen with optional playback stats. Actor pages let you press Cross on someone in the cast to see what else they are in.",
+      "Subtitle customization now includes position, thickness, font, outline, background and shadow, adjustable in Settings or with Square during playback. You can load your own .ttf or .otf fonts from a USB drive. Sources can now show their own text with languages and flags. Under the hood, 0.15.0 improves stereo picture timing, louder surround-to-stereo mixing, finer sound and color handling, and DVDs now display in the correct aspect ratio. Network outages of up to a minute no longer end a film. An experimental 4K menus option is available in Settings > Advanced. Update from 0.14.8 or 0.14.9 by choosing Update now on Home."
+    ],
+    "sources": [
+      {
+        "name": "Nuvio RS v0.15.0 release",
+        "url": "https://github.com/mutexfs/nuvio-rs-ps5/releases/tag/v0.15.0"
+      }
+    ]
+  },
+  {
+    "id": "crimsonfx-v12-frame-gen-hud-improvements",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "CrimsonFX v.12: frame generation with native motion data and HUD improvements",
+    "summary": "CrimsonFX v.12 adds MOTION frame generation using the game's native motion and depth data for Crimson Desert Enhanced on PS5, reduces HUD icon duplication and ghosting, improves 4K metrics rendering and FSR 3.1 text protection.",
+    "body": [
+      "CrimsonFX v.12 by douglasdock is a significant update to the open-source graphics enhancement project for Crimson Desert Enhanced on PS5. The headline feature is MOTION frame generation, which uses the game's native motion and depth data instead of optical flow estimation. The stamina HUD now shows reduced icon duplication and ghosting, LSFG 4 metrics rendering at 4K is improved to reduce flickering, and FSR 3.1 gains better text and HUD protection through Edge Polish. The 4K control display now only appears for game version 01.000.568, and the web interface has been cleaned up.",
+      "MOTION requires game version 01.000.828 (the latest Crimson Desert Enhanced update). CrimsonFX also supports version 01.000.568 and auto-detects which one is running. Minor visual artifacts may still occur around characters and HUD elements, and quality mode may not maintain a stable native frame rate. This remains an experimental alpha — save your progress before testing, as freezes or console crashes may occur. PS5 hardware validation of this build was pending at time of release."
+    ],
+    "sources": [
+      {
+        "name": "CrimsonFX v.12 release",
+        "url": "https://github.com/douglasdock/CrimsonFX/releases/tag/v.12"
+      }
+    ]
+  },
+  {
+    "id": "smw-ps5-v170-v171-artwork-120hz-fix",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "Super Mario World PS5 v1.7.0–v1.7.1: new home screen artwork and 120 Hz pacing fix",
+    "summary": "Super Mario World PS5 v1.7.0 adds custom 4K home screen artwork and v1.7.1 fixes the game running at double speed on PS5 consoles with 120 Hz output enabled.",
+    "body": [
+      "Super Mario World PS5 v1.7.0 by thesmokesession-bit adds custom 4K backgrounds for the PS5 home screen and launch screen, made from supplied SMW FOR PS5 artwork. After updating, re-register the title to refresh the tile. Version 1.7.1 follows with an important fix for the game running at double speed on displays or consoles that expose 120 Hz modes.",
+      "The root cause: even when the PS5 selects a 59.94 Hz mode, it can present frames at 119.88 Hz if any 120 Hz mode is available. The game loop ran one SNES frame per presentation, doubling the game speed. The fix makes the Vulkan presenter detect whether any offered display mode exceeds 60 Hz and applies explicit 60 fps pacing whenever one does. The SNES runs at 60 Hz — 120 fps was never intended. Displays offering only 59.94 Hz modes are unaffected. The signed auto-update installs both versions. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Super Mario World PS5 v1.7.1 release",
+        "url": "https://github.com/thesmokesession-bit/smw-ps5/releases/tag/v1.7.1"
+      },
+      {
+        "name": "Super Mario World PS5 v1.7.0 release",
+        "url": "https://github.com/thesmokesession-bit/smw-ps5/releases/tag/v1.7.0"
+      }
+    ]
+  },
+  {
+    "id": "sahin-blur-01012-random-crash-fix",
+    "date": "2026-12-31",
+    "tag": "Port",
+    "title": "Sahin (Blur) 01.012.000: random mid-race crash fixed",
+    "summary": "Sahin 01.012.000 fixes a random crash where Blur could close to the home screen without an error mid-race, caused by Wine's low-precision trigonometry writing past its own memory on very large angles.",
+    "body": [
+      "Sahin 01.012.000 by 7tg fixes a random crash that could close Blur to the PS5 home screen with no error — sometimes in the middle of a race. The root cause was in Wine's math code: when the game asked for the sine or cosine of a very large angle in the low-precision mode that Direct3D 9 games use, Wine could write past its own memory. The bug was traced from the log of a crashed online race and reproduced and fixed on a PC.",
+      "The fix has not had a long play test on a console yet. If Blur still closes unexpectedly with this version, the developer asks you to attach your /data/prospero-win/logs/ folder to issue #2 on GitHub. Sahin requires a PS5 that runs homebrew with ShadowMount+ and elfldr on port 9021, plus your own Blur game folder. The retail exe carries SecuROM copy protection which does not run under Wine — Sahin does not remove or work around it. To update, copy the new PPSA99404 folder over the old one; saves and installed copies stay."
+    ],
+    "sources": [
+      {
+        "name": "Sahin 01.012.000 release",
+        "url": "https://github.com/7tg/sahin/releases/tag/01.012.000"
+      }
+    ]
+  },
+  {
+    "id": "ps5-cec2pad-tv-remote-controller",
+    "date": "2026-12-31",
+    "tag": "Tool",
+    "title": "ps5-cec2pad: control your PS5 with your TV remote via HDMI-CEC",
+    "summary": "ps5-cec2pad by nikkon404 turns your TV remote into a virtual DualSense controller on a jailbroken PS5 via HDMI-CEC — arrows for D-pad, OK for Cross, Back for Circle, with remappable buttons and automatic handoff when a real DualSense is turned on.",
+    "body": [
+      "ps5-cec2pad by nikkon404 is a new PS5 homebrew tool that lets you use your TV remote as a virtual DualSense controller via HDMI-CEC. It works out of the box — arrows map to the D-pad, OK to Cross, Back to Circle, Menu to Options, and holding OK acts as the PS button. A web panel at http://<PS5-IP>:8420 lets you remap any TV remote button to any controller button, and your setup saves automatically. If you turn on a real DualSense, the virtual controller steps aside; turn it off and your remote takes over again.",
+      "The tool is ideal for navigating PS5 menus, launching apps and media playback without needing your DualSense, saving its battery. It has been tested on firmware 14.40 and should work on other versions up to 14.42. Load the ELF with your payload manager or any ELF loader on port 9021. The web panel has no password and is open on your local network while running — set web=0 in /data/cec2pad/cec2pad.conf to disable it. A crash is possible so save your game first; reboot to recover."
+    ],
+    "sources": [
+      {
+        "name": "ps5-cec2pad on GitHub",
+        "url": "https://github.com/nikkon404/ps5-cec2pad"
+      }
+    ]
+  },
+  {
     "id": "qremotelan-v020b-v021b-multi-firmware",
     "date": "2026-12-31",
     "tag": "Tool",

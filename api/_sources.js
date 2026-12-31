@@ -385,5 +385,6 @@ export const SOURCES = [
   { cat: T, repo: 'hydraxis0/qRemoteLan', name: 'qRemoteLan', about: 'Native PS Portal Remote Play over LAN without PSN' },
   { cat: T, repo: 'TheUnwelcomed/Apollo5', name: 'Apollo5', about: 'Save manager with snapshots, backups, signing and restore' },
   { cat: T, repo: 'douglasdock/CrimsonFX', name: 'CrimsonFX', about: 'Graphics enhancement for Crimson Desert: 1440p/4K, FSR 3.1 frame gen, thermal monitoring' },
+  { cat: T, repo: 'nikkon404/ps5-cec2pad', name: 'ps5-cec2pad', about: 'TV remote as virtual DualSense via HDMI-CEC' },
   { cat: J, repo: 'sg-carlyon/PS5-Kraken-Pi', name: 'PS5-Kraken-Pi', about: 'Plug-and-play Raspberry Pi jailbreak host with web dashboard' },
 ];

@@ -1704,6 +1704,25 @@
         "9.00"
       ],
       "note": "Tested on firmware 9.00 only. Later levels not yet verified."
+    },
+    "etaHEN/etaHEN": {
+      "range": [
+        "14.00",
+        "14.42"
+      ],
+      "tested": [
+        "14.42"
+      ],
+      "note": "3.0B: built-in Kstuff-NG v1.06 for 14.00–14.42. On 13.60 and below the built-in kstuff is skipped; place your own at /data/etaHEN/kstuff.elf."
+    },
+    "nikkon404/ps5-cec2pad": {
+      "tested": [
+        "14.40"
+      ],
+      "needs": [
+        "ELF loader"
+      ],
+      "note": "Tested on 14.40. Developer states should work up to 14.42."
     }
   },
   "unstated": [
@@ -1809,7 +1828,6 @@
     "elripalda/skate3-ps5",
     "elripalda/wwe13-ps5",
     "emporeoo/arkhamorigins-ps5",
-    "etaHEN/etaHEN",
     "extoverflow/ps5-remote-monitor",
     "gabeparra/gta6-phone-menu",
     "ghostyshell/godsend-ps5",
