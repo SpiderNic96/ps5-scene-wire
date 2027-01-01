@@ -264,6 +264,7 @@ export const SOURCES = [
   { cat: M, repo: 'mutexfs/nuvio-rs-ps5', name: 'Nuvio RS', about: 'Native Nuvio TV port with 4K HDR, Stremio add-ons and USB playback' },
   { cat: M, repo: 'jet2230/ps5-al-quran', name: 'Al-Quran', about: 'Native PS5 Quran reader with Uthmani text, translation and recitation' },
   { cat: M, repo: 'ps5workshop/discord-ng-remaster', name: 'Discord NG Remaster', about: 'Unofficial Discord voice chat, streams and Go Live on PS5' },
+  { cat: M, repo: 'joaomendesz/pstv', name: 'PSTV', about: 'Native IPTV player with M3U playlists, FFmpeg 7, zapping and favorites' },
 
   // Recomps and ports
   { cat: R, repo: 'MooBooMaboo/super-odyssey-ps5', name: 'Super Odyssey PS5', about: 'Super Mario Odyssey native recomp, 60 fps, bring your own copy' },
@@ -378,6 +379,7 @@ export const SOURCES = [
   { cat: R, repo: 'Aykoth/Exiled-Kingdoms-Recompiled', name: 'Exiled Kingdoms Recompiled', about: 'Java recomp for PS5 and Steam Deck, bring your own Steam copy' },
   { cat: R, repo: 'Aykoth/majoras-mask-3d-recompiled-ps5', name: 'Majora\'s Mask 3D Recompiled', about: '3DS recomp via TriAevum, bring your own dump' },
   { cat: R, repo: 'MrGoodGuy2144/ps5-rs3-native', name: 'RuneScape 3 Native', about: 'RuneScape 3 Linux client as a PS5 app' },
+  { cat: R, repo: 'Aykoth/ocarina-of-time-3d-recompiled-ps5', name: 'Ocarina of Time 3D Recompiled', about: '3DS OoT recomp via TriAevum, 1080p DualSense, bring your own dump' },
 
   // Utilities
   { cat: T, repo: 'v0idwalker-ai855/v0idFPS', name: 'v0idFPS', about: 'Universal FPS unlocker for PS4 and PS5 games, up to 120 FPS' },
@@ -399,5 +401,7 @@ export const SOURCES = [
   { cat: T, repo: 'nikkon404/ps5-cec2pad', name: 'ps5-cec2pad', about: 'TV remote as virtual DualSense via HDMI-CEC' },
   { cat: T, repo: 'Maleficent-Fee-6131/PS5-SaveGuard', name: 'PS5 SaveGuard', about: 'Automatic save backups to M.2 or USB with Re-Region' },
   { cat: T, repo: 'm-behnam/Ps5-Persian', name: 'Ps5-Persian', about: 'Persian (Farsi) UI localization' },
+  { cat: T, repo: 'douglasdock/GOW-Universal-Save-Editor', name: 'GOW Universal Save Editor', about: 'On-console save editor for recompiled PS3 God of War games' },
+  { cat: T, repo: 'yogesh1239/ps5-offline-games', name: 'ps5-offline-games', about: 'Local DNS responder for faster game launches while keeping LAN alive' },
   { cat: J, repo: 'sg-carlyon/PS5-Kraken-Pi', name: 'PS5-Kraken-Pi', about: 'Plug-and-play Raspberry Pi jailbreak host with web dashboard' },
 ];

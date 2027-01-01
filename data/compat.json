@@ -1800,6 +1800,15 @@
         "14.42"
       ],
       "note": "Targets homebrew-enabled consoles up to firmware 14.42."
+    },
+    "yogesh1239/ps5-offline-games": {
+      "tested": [
+        "14.00"
+      ],
+      "needs": [
+        "kstuff"
+      ],
+      "note": "Built with ps5-payload-sdk v0.50 for FW 14.00+. Verified on PS5 Pro with kstuff-ng + Kraken Mount + ElNino autoloader."
     }
   },
   "unstated": [
@@ -1974,6 +1983,9 @@
     "tmghd272/ProsperoCraft",
     "tsuramatsu1/psp5",
     "waite1209rec/botw-recomp-ps5",
-    "yeistark/Longshot_ps5"
+    "yeistark/Longshot_ps5",
+    "joaomendesz/pstv",
+    "Aykoth/ocarina-of-time-3d-recompiled-ps5",
+    "douglasdock/GOW-Universal-Save-Editor"
   ]
 }

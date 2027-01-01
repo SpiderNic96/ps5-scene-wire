@@ -1,5 +1,247 @@
 [
   {
+    "id": "oot-3d-recompiled-ps5-v090-trieavum",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "Ocarina of Time 3D Recompiled: the 3DS remake running natively on PS5",
+    "summary": "Ocarina of Time 3D Recompiled v0.9.0 by Aykoth is a native PS5 port of the 3DS remake via TriAevum, running at 1080p with DualSense controls, Master Quest support and optional cheats.",
+    "body": [
+      "Ocarina of Time 3D Recompiled v0.9.0 brings the Nintendo 3DS remake of Ocarina of Time to the PS5 as a native homebrew app, based on the TriAevum (Echoes of Time) decompilation by coccofresco. It renders at 1080p on a single screen with full DualSense controls and matching button prompts. Master Quest is supported, along with optional cheats and a return-to-title-screen feature. The port also works with TriAevum's optional HD menus and new Link model if you add them on a PC beforehand. An in-game problem reporting system (press R3 → Game → Report a problem) saves a diagnostic file you can attach to GitHub Issues.",
+      "No game files are included — you need your own American or European copy and a Windows PC for the initial build. See the README for setup instructions. The game has been tested on one PS5 with the American version but not from start to end. This is a first public release from the same developer behind Majora's Mask 3D Recompiled and Exiled Kingdoms Recompiled. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Ocarina of Time 3D Recompiled v0.9.0 release",
+        "url": "https://github.com/Aykoth/ocarina-of-time-3d-recompiled-ps5/releases/tag/v0.9.0"
+      }
+    ]
+  },
+  {
+    "id": "pstv-v100-native-iptv-ps5",
+    "date": "2027-01-01",
+    "tag": "Media",
+    "title": "PSTV: native IPTV player for PS5 with M3U playlists and zapping",
+    "summary": "PSTV v1.0.0 by joaomendesz is a native IPTV app for jailbroken PS5, running full-screen with audio via FFmpeg 7 — supporting M3U playlists, favorites, search and rapid channel zapping.",
+    "body": [
+      "PSTV v1.0.0 is a native PS5 homebrew IPTV player that runs directly from the home screen in full-screen with audio, without needing a browser or PC. It uses FFmpeg 7 to play HLS, MPEG-TS, MP4 and direct links. The app supports M3U playlists loaded by URL using the PS5's native keyboard, plus public presets from iptv-org, M3UPT, open-tv-atlas, tolfo97/iptv and m3u.codes, with local caching. Tabs include Home, Playlists, Favorites, Recent and Search, with group filtering via L2/R2 and name/group search.",
+      "Rapid channel zapping is handled by L1/R1 with a lateral overlay for browsing. Multiple audio track switching is supported. Download the PPSA91234.exfat image and write it to your homebrew folder. The interface is in Portuguese. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PSTV v1.0.0 release",
+        "url": "https://github.com/joaomendesz/pstv/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-offline-games-v130-dns-lan",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "ps5-offline-games: keep LAN alive while games go offline for faster launches",
+    "summary": "ps5-offline-games v1.3.0 by yogesh1239 eliminates the ~11-second DNS stall when launching games offline by running a local NXDOMAIN DNS responder, while keeping FTP and other LAN payloads working.",
+    "body": [
+      "ps5-offline-games v1.3.0 is a PS5 payload that runs a local NXDOMAIN DNS responder on UDP port 53 to eliminate the roughly 11-second pre-launch DNS stall that occurs on offline LANs. This makes Kraken Mount dlc_emu.ini redirects mount reliably (1.3 seconds vs 11.1 seconds on firmware 14.00). Per-game network API isolation redirects libSceNetCtl and libSceNet import slots inside PS5 (PPSA) and PS4 (CUSA/CUSB) games without modifying shared library code, game files, or saves.",
+      "System payloads, FTP and other LAN services retain full network access while games see no network. An HTTP status and control endpoint on port 8766 provides a plain-text log (mirrored to /data/offline-games.log) and clean shutdown via /quit. Built with the official ps5-payload-sdk v0.50 for firmware 14.00+. Send offline-games.elf to your PS5 via your ELF loader. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "ps5-offline-games v1.3.0 release",
+        "url": "https://github.com/yogesh1239/ps5-offline-games/releases/tag/v1.3.0"
+      }
+    ]
+  },
+  {
+    "id": "gow-save-editor-v114-on-console",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "GOW Universal Save Editor: edit God of War recomp saves directly on PS5",
+    "summary": "GOW Universal Save Editor v1.1.4 by douglasdock runs directly on the PS5, letting you edit health, magic, orbs, weapons and items in the recompiled PS3 God of War Collection, III and Ascension.",
+    "body": [
+      "GOW Universal Save Editor v1.1.4 is a PS5 homebrew payload that edits saves for the recompiled PS3 God of War games running on a jailbroken PS5 — including God of War Collection (I and II), God of War III and God of War Ascension. The editor runs entirely on the console in English and Portuguese. It finds saves automatically or lets you open any folder, edits health, magic, orbs, weapons and items, verifies the result after each write, and creates backups with restore capability.",
+      "Important: do not use it with any cheat injector open. Close CheatRunner, ps5debug, etaHEN cheats or any similar tool first — together they can cause a kernel panic and crash the console. The editor detects the most common ones and refuses to start, but cannot detect all of them. Send GOW_SaveEditor_1.1.4.elf with your payload loader; the browser UI opens automatically. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "GOW Universal Save Editor v1.1.4 release",
+        "url": "https://github.com/douglasdock/GOW-Universal-Save-Editor/releases/tag/v1.1.4"
+      }
+    ]
+  },
+  {
+    "id": "ps5-hub-v180-v190-setup-ps2-trainer",
+    "date": "2027-01-01",
+    "tag": "PC & Linux",
+    "title": "PS5 Hub v1.8.0–v1.9.0: one-button setup, trainer upgrades and PS2 game support",
+    "summary": "PS5 Hub v1.8.0–v1.9.0 by Bueskyting adds a one-button setup that installs homebrew tools automatically, new trainer features (People Fly, Cars Fly, super speed), and PS2 game support for PS5SX2.",
+    "body": [
+      "PS5 Hub v1.8.0 introduces a one-button Setup: press a single button and PS5 Hub adds what is missing to Payload Manager, starts nexHEN, loads the kstuff that firmware 14.00 to 14.42 needs, and sets the start order — existing tools stay as they are. Version 1.8.1 expands the GTA trainer with People Fly and Cars Fly (punch or kick anything and it goes airborne from the first hit), 5x speed instead of 3x, and super jump up to about 8 meters.",
+      "Version 1.9.0 adds PS2 game support: Add Games now accepts PS2 disc images (.iso, .chd, .cso, .zso, .bin, .img) for PS5SX2 and distinguishes PS1, PS2 and PS3 games by disc content. Download PS5-Hub-1.9.0.zip, unpack it and run PS5-Hub.exe. Tested on firmware 14.42 with Windows 11. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Hub v1.9.0 release",
+        "url": "https://github.com/Bueskyting/PS5-Hub/releases/tag/v1.9.0"
+      }
+    ]
+  },
+  {
+    "id": "saveguard-v0103-v0105-update-agent-fix",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "PS5 SaveGuard v0.10.3–v0.10.5: update notification and agent update fixes",
+    "summary": "PS5 SaveGuard v0.10.3–v0.10.5 by Maleficent-Fee-6131 fixes the self-update process for legacy agents and corrects the update notification timing so users know when the update is complete.",
+    "body": [
+      "PS5 SaveGuard v0.10.3 fixes automatic completion for agents older than v0.10.0 whose /health response lacks a PID field. The updater now identifies the single remaining payload.elf process after excluding itself and refuses to kill it if none is found. Version 0.10.4 fixes legacy PS5 process lookup for agent updates.",
+      "Version 0.10.5 corrects the update notification and reopen timing — the opening toast before SaveGuard closes now says \"SaveGuard Update in progress. This can take up to a minute. Please wait,\" and the app reopens as soon as the installer has started the new agent. Send the latest SaveGuard ELF to your PS5 via your payload loader. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 SaveGuard v0.10.5 release",
+        "url": "https://github.com/Maleficent-Fee-6131/PS5-SaveGuard/releases/tag/v0.10.5"
+      }
+    ]
+  },
+  {
+    "id": "hitman-ps5-v055-eu-043-addons",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "Hitman-PS5 v0.5.5: EU game version 01.043.000 and add-on improvements",
+    "summary": "Hitman-PS5 v0.5.5 by theghostonline1 adds support for the EU version of HITMAN World of Assassination on game version 01.043.000, alongside existing 01.017.000 and 01.041.000 support.",
+    "body": [
+      "Hitman-PS5 v0.5.5 extends game version support to include the EU version of HITMAN World of Assassination on 01.043.000 (PPSA16387), thanks to files contributed by community member malla. This joins the existing 01.017.000 and 01.041.000 support. The release also includes add-on improvements.",
+      "Hitman-PS5 is a PS5 homebrew server that lets you play HITMAN World of Assassination with full progression, unlocks and elusive targets offline on a jailbroken PS5. Send the updated .elf to your PS5 via your ELF loader. Requires firmware 5.50 to 14.42."
+    ],
+    "sources": [
+      {
+        "name": "Hitman-PS5 v0.5.5 release",
+        "url": "https://github.com/theghostonline1/Hitman-PS5/releases/tag/v0.5.5"
+      }
+    ]
+  },
+  {
+    "id": "mw3-recomp-v073-survival-bo2-perks",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "MW3 Recomp v0.7.3: Black Ops 2 perks in Survival mode",
+    "summary": "MW3 Recomp v0.7.3 by bloohunnits adds Black Ops 2 perks to the Survival airdrop shop — Juggernog, Double Tap, Mule Kick, PhD Flopper and more, up to 4 at once.",
+    "body": [
+      "MW3 Recomp v0.7.3 expands Survival mode with Black Ops 2's perk lineup in the airdrop shop at their original prices: Juggernog, Double Tap, Mule Kick, PhD Flopper, Deadshot, Electric Cherry, Tombstone, Who's Who and Vulture Aid. You can hold 4 perks at once or change the maximum in settings.",
+      "MW3 Recomp is a native PS5 recompilation of Call of Duty: Modern Warfare 3 with online multiplayer, Survival and Spec Ops. Download the latest release and install it to your homebrew folder. You need your own compatible disc backup. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "MW3 Recomp v0.7.3 release",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5/releases/tag/v0.7.3"
+      }
+    ]
+  },
+  {
+    "id": "longshot-oberon-v470-1440p-default",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "Longshot Oberon v4.7.0: 1440p as default with near-60 fps benchmarks",
+    "summary": "Longshot Oberon v4.7.0 by rimidalv333 makes 1440p at 90% render scale the default, with benchmarks showing 59.9 fps median at 1440p and 59.9 fps median at 4K (80% scale).",
+    "body": [
+      "Longshot Oberon v4.7.0 sets 1440p as the default resolution at 90% render scale for Ocarina of Time on PS5. In logged sessions, 4K ran at 59.9 fps median and 59.0 on average over 10 minutes (render scale set to 80%, running at 60–70%), while 1440p hit 59.9 fps median and 58.6 on average. These benchmarks show the game is essentially locked at 60 fps in most scenarios.",
+      "Longshot Oberon is a native PS5 port of Ocarina of Time with AMD FSR 4 upscaling, real HDR10 output and frame generation support. Download longshot-oberon-4.7.0.zip and unzip over your existing folder. You need your own legally obtained game files. kstuff and ShadowMount are required. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Longshot Oberon v4.7.0 release",
+        "url": "https://github.com/rimidalv333/longshot-oberon/releases/tag/v4.7.0"
+      }
+    ]
+  },
+  {
+    "id": "majoras-mask-3d-v092-problem-reporting",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "Majora's Mask 3D Recompiled v0.9.2: in-game problem reporting and title ID fix",
+    "summary": "Majora's Mask 3D Recompiled v0.9.2 by Aykoth adds an in-game problem reporting tool (press R3) and changes the title ID from PPSA99471 to PPSA83150 to avoid conflicts with another app.",
+    "body": [
+      "Majora's Mask 3D Recompiled v0.9.2 adds an in-game problem reporting system — press R3, then Game → Report a problem within a minute of seeing something wrong. The game saves a small diagnostic file you can attach in GitHub Issues. If the game freezes or closes by itself, a report is kept automatically for the next start. The file contains no name, account or network address.",
+      "Version 0.9.1 changed the title ID from PPSA99471 to PPSA83150 because the old one was already used by another app (Jobee'sLair), causing them to overwrite each other. If you installed v0.9.0, remove it from the home screen before installing. The game itself is unchanged from v0.9.0. Requires a jailbroken PS5 and your own copy of the game."
+    ],
+    "sources": [
+      {
+        "name": "Majora's Mask 3D Recompiled v0.9.2 release",
+        "url": "https://github.com/Aykoth/majoras-mask-3d-recompiled-ps5/releases/tag/v0.9.2"
+      }
+    ]
+  },
+  {
+    "id": "maxpack-v174-safer-pc-receives",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "MaxPack v1.7.4: safer file receives from PC",
+    "summary": "MaxPack v1.7.4 by DeLFuS77 fixes a reliability issue where a file receive from the PC could end as done even after a flush to disk failed.",
+    "body": [
+      "MaxPack v1.7.4 makes file receives from the PC safer: a receive now ends as done only for the specific file that the PC sent, and never after a flush to the disk that fails. Previously, a failed flush could still mark the transfer as complete.",
+      "MaxPack is a PS5 file manager and installer that works with its PC companion app to transfer and install packages. Update by loading the new maxpack.elf through your payload loader or let the console update itself. Built for firmware 14.00 to 14.42. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "MaxPack v1.7.4 release",
+        "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/tag/v1.7.4"
+      }
+    ]
+  },
+  {
+    "id": "ps5-persian-v121-jit-trampoline-fix",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "Ps5-Persian v1.2.1: power menu and lazy JIT trampoline fix",
+    "summary": "Ps5-Persian v1.2.1 by m-behnam fixes patchimagesubclasses skipping DescriptionLabelElement and other subclasses on fresh boot when their VTable slots still contained lazy JIT trampolines.",
+    "body": [
+      "Ps5-Persian v1.2.1 fixes an issue where patchimagesubclasses could skip DescriptionLabelElement and other subclasses on a fresh boot when their VTable slots still contained lazy JIT trampolines. This affected the Power Menu and description labels that would remain untranslated until the slots were resolved.",
+      "Ps5-Persian is a RAM-only Persian (Farsi) UI localization for PS5 that translates the system UI using a 24,684-string hash-table dictionary. It works on firmware 4.xx through 14.42 and beyond, with automatic rest mode recovery and CFI-2200 support. Send Ps5-Persian-v1.2.1.elf to your ELF loader on port 9021. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Ps5-Persian v1.2.1 release",
+        "url": "https://github.com/m-behnam/Ps5-Persian/releases/tag/v1.2.1"
+      }
+    ]
+  },
+  {
+    "id": "nsmf2012-v110-auto-download",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "New Super Mario Forever 2012 v1.1.0: auto-downloads the free fan game on PS5",
+    "summary": "NSMF2012 v1.1.0 by mshivam019 now downloads the free fan game automatically — start the app, press Cross, and it fetches, verifies and launches the 101 MB game from the Slightly-Fixed Edition.",
+    "body": [
+      "New Super Mario Forever 2012 v1.1.0 removes the need for a PC to set up the game files. Start the app on your PS5, press Cross, and it downloads the free fan game (101 MB) from the Slightly-Fixed Edition's release page, verifies the files and starts the game. The download has not yet been tested on a PS5 but worked on a PC with the same code.",
+      "New Super Mario Forever 2012 is a native PS5 port of the free PC fan game. The original game is not included and is downloaded on first run. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "NSMF2012 v1.1.0 release",
+        "url": "https://github.com/mshivam019/NSMF2012-PS5/releases/tag/v1.1.0"
+      }
+    ]
+  },
+  {
+    "id": "soh-2s2h-on-console-rom-conversion",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "Ship of Harkinian v1.3.0 and 2 Ship 2 Harkinian v1.2.0: on-console ROM conversion",
+    "summary": "Ship of Harkinian v1.3.0 (OoT) and 2 Ship 2 Harkinian v1.2.0 (MM) by mshivam019 no longer need a PC — copy your ROM to the PS5 and the app converts it on the console.",
+    "body": [
+      "Ship of Harkinian v1.3.0 (Ocarina of Time) and 2 Ship 2 Harkinian v1.2.0 (Majora's Mask) by mshivam019 both add on-console ROM conversion, eliminating the need for a PC. Copy your own ROM file to the PS5, start the app, and it handles the conversion automatically. The conversion code has been tested on a PC but not yet on a PS5.",
+      "These are native PS5 ports of the Ship of Harkinian open-source projects for Ocarina of Time and Majora's Mask. No game files are included — you need your own legally obtained ROM. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Ship of Harkinian v1.3.0 release",
+        "url": "https://github.com/mshivam019/oot64-ps5/releases/tag/v1.3.0"
+      },
+      {
+        "name": "2 Ship 2 Harkinian v1.2.0 release",
+        "url": "https://github.com/mshivam019/tmm64-ps5/releases/tag/v1.2.0"
+      }
+    ]
+  },
+  {
     "id": "ps5-persian-v120-rest-mode-recovery",
     "date": "2027-01-01",
     "tag": "Tool",
