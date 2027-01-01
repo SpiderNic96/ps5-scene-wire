@@ -1735,6 +1735,31 @@
         "14.42"
       ],
       "note": "Tested on firmware 14.42."
+    },
+    "spacealtctrl/music-player-ps5": {
+      "tested": [
+        "14.42"
+      ],
+      "note": "Only tested on firmware 14.42. Other firmwares may not work."
+    },
+    "Bueskyting/PS5-Hub": {
+      "range": [
+        "14.00",
+        "14.42"
+      ],
+      "tested": [
+        "14.42"
+      ],
+      "note": "Windows companion app. PS5 needs firmware 14.00 to 14.42. Tested on 14.42."
+    },
+    "tooftarangi/STFU": {
+      "tested": [
+        "14.23"
+      ],
+      "needs": [
+        "kstuff"
+      ],
+      "note": "Experimental. Confirmed working on 14.23 with Kstuff and Payload Manager."
     }
   },
   "unstated": [

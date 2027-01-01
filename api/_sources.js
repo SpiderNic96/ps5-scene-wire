@@ -233,6 +233,7 @@ export const SOURCES = [
   { cat: P, repo: 'ilukinov/ps5-linux-llm', name: 'ps5-linux-llm', about: 'Qwen4-35B on PS5 under Linux via Citron, ~100 tok/s' },
   { cat: P, repo: 'Cloudiny/ps5-recomp-windows', name: 'PS5RecompHub', about: 'Universal launcher for all Cloudiny PS5 recomps on Windows and Linux' },
   { cat: P, repo: 'rwwo8/yotei-port', name: 'Ghost of Yotei Port', about: 'PS5-to-PC port via HLE runtime and Kyty GPU emulator, early stage' },
+  { cat: P, repo: 'Bueskyting/PS5-Hub', name: 'PS5 Hub', about: 'Windows companion app for PS5 homebrew tools' },
 
   // Media and streaming
   { cat: M, repo: 'RafaelNGP/psbox-cloud-gaming', name: 'PSBox Cloud Gaming', about: 'Xbox Cloud Gaming client' },
@@ -255,6 +256,7 @@ export const SOURCES = [
   { cat: M, repo: 'shad0w77-code/eclipse-ps5', name: 'Eclipse PS5', about: 'Stream PC games to PS5 via Sunshine/Apollo' },
   { cat: M, repo: 'hadobedo/FruityFish', name: 'FruityFish', about: 'Jellyfin music on GTA VI car radio' },
   { cat: M, repo: 'manchildtechnologies-ui/PlayPod', name: 'PlayPod', about: 'SMB music player with phone remote and synced lyrics' },
+  { cat: M, repo: 'spacealtctrl/music-player-ps5', name: 'Music Player', about: 'Navidrome music player with background play and PS menu card' },
   { cat: M, repo: 'theghostonline1/RE7-PSVR2', name: 'RE7-PSVR2', about: 'Resident Evil 7 in PS VR2 via prospero-win' },
   { cat: M, repo: 'theghostonline1/Ghost-Play', name: 'Ghost Play', about: 'Media player with 4K HDR, IPTV, torrents and disc backups' },
   { cat: M, repo: 'mutexfs/nuvio-rs-ps5', name: 'Nuvio RS', about: 'Native Nuvio TV port with 4K HDR, Stremio add-ons and USB playback' },
@@ -379,6 +381,7 @@ export const SOURCES = [
   { cat: T, repo: 'krulAfryki/Transmission-PS5', name: 'Transmission PS5', about: 'Transmission 4.1.4 BitTorrent client as a PS5 payload' },
   { cat: T, repo: 'MJAsadi72/ps5-wled-ambient', name: 'PS5 WLED Ambient', about: 'Console-only ambilight, streams to WLED over DDP' },
   { cat: T, repo: 'baliboyish/Elf-Bucket', name: 'Elf Bucket', about: 'Unified ELF manager with QR pairing and anti-double protection' },
+  { cat: T, repo: 'tooftarangi/STFU', name: 'STFU', about: 'Standalone debug notification suppressor' },
   { cat: T, repo: 'gangouskhan/qssr-sdk-converter', name: 'QSSR SDK Converter', about: 'SDK-match QSSR modules for any running game' },
 
   // Developer tools

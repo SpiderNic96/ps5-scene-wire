@@ -1,5 +1,124 @@
 [
   {
+    "id": "music-player-ps5-v100-navidrome",
+    "date": "2027-01-01",
+    "tag": "Media",
+    "title": "Music Player: stream your Navidrome library on PS5 with background play",
+    "summary": "Music Player v1.0.0 by spacealtctrl lets you browse and stream your own Navidrome (OpenSubsonic) music library on a jailbroken PS5, with gapless playback, background play during games and full PS menu integration.",
+    "body": [
+      "Music Player v1.0.0 is a new PS5 homebrew app that connects to your Navidrome or other OpenSubsonic server. It provides a full music experience with album, artist, playlist and favorites browsing, search, a play queue, lyrics display and a full-screen player. The app plays original files without server-side conversion — FLAC, ALAC, WAV, DSD, MP3, AAC, Opus and more — with gapless playback. It plays in the background while you play games, with controls available from the music card in the PS menu for play, skip, volume and favorites. Version 1.0.1 followed quickly with memory usage improvements and a fix for the app closing when playing a song with background play disabled.",
+      "Installation uses a single musicplayerinstaller.elf sent to the ELF loader on port 9021. The app installs itself and appears as a tile. Background play requires ShadowMountPlus and the ELF loader to be running after every console start. Only tested on firmware 14.42 — other firmwares may not work. Updates are available from within the app under Settings. No music files are included; you need your own Navidrome or OpenSubsonic server."
+    ],
+    "sources": [
+      {
+        "name": "Music Player v1.0.1 release",
+        "url": "https://github.com/spacealtctrl/music-player-ps5/releases/tag/v1.0.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5-hub-v171-windows-companion",
+    "date": "2027-01-01",
+    "tag": "PC & Linux",
+    "title": "PS5 Hub: Windows companion app for PS5 homebrew tools",
+    "summary": "PS5 Hub v1.7.1 by Bueskyting is a Windows companion app that brings Payload Manager, File Manager, Save Manager, screen streaming with keyboard and mouse, and more into one window for managing a jailbroken PS5.",
+    "body": [
+      "PS5 Hub v1.7.1 is the first public release of a Windows companion app that collects PS5 homebrew tools in a single interface. It integrates Payload Manager, File Manager, Save Manager, PSXS5, and Package Installer with a status indicator showing which services are running. A Play mode streams the PS5 screen at 1080p 60 fps with sound, keyboard and mouse input. The app also shows controller battery level and can collect crash logs from the console. Users can add their own tools by name and port, and the app checks which installed tools have newer versions available.",
+      "Download the ZIP, unpack it and run PS5-Hub.exe. Tested on one PS5 with firmware 14.42 and Windows 11. Windows 10 may require Microsoft's WebView2 runtime. The developer does not distribute pirated games and none are included. Back up your saves before making changes. Keep the PS5 on your home network only — some tools have no password protection."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Hub v1.7.1 release",
+        "url": "https://github.com/Bueskyting/PS5-Hub/releases/tag/v1.7.1"
+      }
+    ]
+  },
+  {
+    "id": "stfu-v011-debug-notification-suppressor",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "STFU v0.1.1: suppress debug notification pop-ups on PS5",
+    "summary": "STFU v0.1.1 by tooftarangi is a standalone PS5 ELF payload that suppresses debug notification pop-ups without requiring etaHEN, OnionHEN or nexHEN. Confirmed working on firmware 14.23 with Kstuff.",
+    "body": [
+      "STFU v0.1.1 is a lightweight standalone payload that filters out debug notification pop-ups from ShellUI on a jailbroken PS5. It works independently of etaHEN, OnionHEN and nexHEN, requiring only Kstuff and an ELF loader. The payload finds all verified /dev/notification0 descriptors in ShellUI and installs a 416-byte position-independent filter stub that consumes debug messages while passing through everything else. A companion STFU-restore.elf switches the filter to pass-through mode; rebooting removes the hook entirely.",
+      "This is an experimental release — notification suppression was confirmed working by one user on firmware 14.23 with Kstuff and Payload Manager. Restore behavior and rest-mode survival remain unverified. The filter suppresses all debug notification messages, including potentially useful debug status information. Ordinary PS5 system toasts use a separate path and are not affected. Send the ELF to your console's ELF loader or start it from Payload Manager."
+    ],
+    "sources": [
+      {
+        "name": "STFU v0.1.1 release",
+        "url": "https://github.com/tooftarangi/STFU/releases/tag/v0.1.1"
+      }
+    ]
+  },
+  {
+    "id": "patchdl-v0320-v0322-gta6-rejection",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "PatchDL v0.3.20–v0.3.22: GTA 6 updates and early rejection detection",
+    "summary": "PatchDL v0.3.20 by knutwurst raises the download limit from 200 GiB to 512 GiB so GTA 6 updates download successfully. Version 0.3.22 detects when the console rejects an update immediately and offers alternatives.",
+    "body": [
+      "PatchDL v0.3.20 fixes GTA 6 update downloads that previously failed at 200 GiB with a 'badmanifest' error. The download limit is now 512 GiB. PS4 games on firmware below 11.x now show their installed version on the card. Version 0.3.22 adds early rejection detection — when the console turns an update down after the first 128 KB, PatchDL now tells you on the card and offers to install the update as the whole game instead. If the update builds on an installed version, the card lists what to check. The pre-replacement warning now notes that you must reinstall the game yourself if the install fails.",
+      "Version 0.3.21 is a text-only change rewording donation notes in all ten supported languages. The 'Other versions' feature now retries Prospero Patches or Orbis Patches after a timeout, and the diagnostic report includes which base your game and the update build on. Send patchdl0.3.22.elf to your PS5 with your ELF loader and open the address from the notification. PatchDL downloads official, unmodified game updates for titles already installed on your console."
+    ],
+    "sources": [
+      {
+        "name": "PatchDL v0.3.22 release",
+        "url": "https://github.com/knutwurst/ps5-patchdl/releases/tag/v0.3.22"
+      }
+    ]
+  },
+  {
+    "id": "elf-bucket-v045-v047-detection-delete",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "Elf Bucket v0.4.5–v0.4.7: running detection, copy deletion and tile fixes",
+    "summary": "Elf Bucket v0.4.5–v0.4.7 by baliboyish fixes running detection for unnamed payloads like PS5Upload and the elnino autoloader, adds per-copy deletion, and fixes Media tile registration on fresh installs.",
+    "body": [
+      "Elf Bucket v0.4.7 fixes running detection for payloads whose binary carries no usable self-name — newer PS5Upload builds and the elnino autoloader previously showed as OFF / NOT DETECTED even while running, and duplicate copies split into separate cards. Elf Bucket now falls back to a filename-based guess (clearly labelled as such) so that Start works, Refresh detects the running process, and sibling copies group properly again. A new Delete button on each copy row lets you remove individual copies with a two-step confirmation; running payloads and core ELFs cannot be deleted.",
+      "Version 0.4.5 fixes Media tile registration hanging on a fresh install or update, and removes the auto-open browser behavior — the UI is now opened from the Media tab icon. Version 0.4.6 fixes the Media tile param.json to use the minimal shape expected by the system, resolving padlock icons that appeared on earlier builds. Install via Payload Manager custom source or send the ELF to your loader."
+    ],
+    "sources": [
+      {
+        "name": "Elf Bucket v0.4.7 release",
+        "url": "https://github.com/baliboyish/Elf-Bucket/releases/tag/v0.4.7"
+      }
+    ]
+  },
+  {
+    "id": "sono-v121-bluetooth-role-recovery",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "Sono v1.2.1: Bluetooth adapter recovery and device role filtering",
+    "summary": "Sono v1.2.1 by diyforfun adds device role recognition to distinguish audio devices from controllers, fixes audio dropouts on older CSR 4.0 USB Bluetooth adapters, and recovers immediately after USB endpoint failure.",
+    "body": [
+      "Sono v1.2.1 targets audio dropouts caused by older CSR 4.0 USB Bluetooth adapters losing their USB endpoint mid-playback. Paired devices now carry a role — audio or controller — confirmed by successful A2DP or HID sessions. The internal Bluetooth chip accepts only confirmed controller connections, keeping audio devices on the USB adapter. Devices that misreport their class (some speakers report as controllers) are handled by checking their actual A2DP history. Unconfirmed devices no longer attempt eight HID retries (previously wasting about 42 seconds), and the last successfully played audio device auto-corrects a wrong label at startup.",
+      "When a USB endpoint fails, the adapter now recovers without closing controller Bluetooth on a separate adapter. Reconnection to the speaker happens immediately instead of waiting 800 ms, and if the adapter needs to re-enumerate to a new /dev node, Sono waits up to 10 seconds without accidentally switching to the internal chip. The developer recommends using a newer-chipset USB Bluetooth adapter if possible. All 658 unit tests pass including the new scenarios. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Sono v1.2.1 release",
+        "url": "https://github.com/diyforfun/Sono-PS5/releases/tag/v1.2.1"
+      }
+    ]
+  },
+  {
+    "id": "mw3-recomp-v072-friend-code-fix",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "MW3 Recomp v0.7.2: standardized friend codes and menu scroll fix",
+    "summary": "MW3 Recomp v0.7.2 by bloohunnits standardizes all friend codes to 16 characters and fixes scrolling back to 'Play with a friend' in the Special Ops menu.",
+    "body": [
+      "MW3 Recomp v0.7.2 fixes friend codes so everyone has the same 16-character format. Some players still had the old 20-letter code from earlier versions; opening v0.7.2 automatically generates a new short code. If your code changed, share the new one with friends — they type it once in Special Ops > Play with a friend. Both players should update to v0.7.2 first. The code entry screen now indicates when a code is complete or when a letter is wrong.",
+      "This version also fixes the inability to scroll back up to 'Play with a friend' in the Special Ops menu. Includes the Black Ops 2 add-on improvements from v0.7.1, which searches for the Ray Gun more flexibly across disc editions. Update by copying the new folder over the old one — do not delete the old folder, as your save is in it. Keep your .iso in place. No game files are included."
+    ],
+    "sources": [
+      {
+        "name": "MW3 Recomp v0.7.2 release",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5/releases/tag/v0.7.2"
+      }
+    ]
+  },
+  {
     "id": "mass-effect-ps5-v100-native-recomp",
     "date": "2027-01-01",
     "tag": "Port",
