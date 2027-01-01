@@ -1,5 +1,162 @@
 [
   {
+    "id": "ps5-persian-v120-rest-mode-recovery",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "Ps5-Persian v1.2.0: automatic rest mode recovery and CFI-2200 support",
+    "summary": "Ps5-Persian v1.2.0 by m-behnam adds a background watcher that automatically re-applies the Persian UI after rest mode or SceShellUI restarts, plus one-click support for Japanese-region CFI-2200 consoles.",
+    "body": [
+      "Ps5-Persian v1.2.0 is a RAM-only Persian (Farsi) UI localization payload for PS5 firmware 4.xx through 14.42 and beyond. The single ELF embeds a 24,684-string hash-table dictionary that translates the PS5 system UI into Persian instantly. New in v1.2.0 is a lightweight background watcher (Ps5-Persian Watcher, near-zero CPU) that detects SceShellUI PID restarts and rest mode wake-ups and automatically reactivates the Persian UI without interrupting suspended games. The payload also now handles Japanese-locked CFI-2200 consoles automatically — it switches the system language to English first, waits for SceShellUI to settle, then activates Persian, all in one step.",
+      "On English consoles, running the payload binds the active English slot to Farsi and navigates to the home screen with Persian active immediately. The payload cleanly detaches from the ELF loader after activation so Payload Manager, autoload and port 9021 return right away. Send Ps5-Persian-v1.2.0.elf to your ELF loader on port 9021 or add it to your autoloader. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Ps5-Persian v1.2.0 release",
+        "url": "https://github.com/m-behnam/Ps5-Persian/releases/tag/v1.2.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-hub-v172-controller-battery",
+    "date": "2027-01-01",
+    "tag": "PC & Linux",
+    "title": "PS5 Hub v1.7.2: per-controller battery indicators",
+    "summary": "PS5 Hub v1.7.2 by Bueskyting adds individual battery indicators for each connected DualSense controller in the Windows companion app.",
+    "body": [
+      "PS5 Hub v1.7.2 adds a small PlayStation controller icon next to its battery level. When several controllers are connected, each one gets its own indicator so you can see the charge of every DualSense at a glance. The release includes the same controller-battery.elf and gta6-trainer.elf as v1.7.1.",
+      "Download PS5-Hub-1.7.2.zip, unpack it into its own folder and open PS5-Hub.exe. Coming from v1.7.1, close the app and replace PS5-Hub.exe — your settings carry over. Tested on firmware 14.42 with Windows 11. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Hub v1.7.2 release",
+        "url": "https://github.com/Bueskyting/PS5-Hub/releases/tag/v1.7.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v14024-v14025-portal-vibration",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.24–v14.0.25: Portal vibration and Play my year",
+    "summary": "PS5 Upload v14.0.25 by phantomptr adds fine vibration for the PlayStation Portal's own controls in Play mode. Version 14.0.24 introduced a Play my year recap with full-screen slides in Activity & Logs.",
+    "body": [
+      "PS5 Upload v14.0.25 adds fine vibration support for the PlayStation Portal's built-in controls during Play mode, available as a new switch (off by default) in Play > Settings > Controls. Version 14.0.24 introduced a Play my year feature — a new button next to your yearly stats in Activity & Logs > Stats opens full-screen recap slides showing your gaming highlights.",
+      "Available on Windows (x64 and ARM), macOS (Apple Silicon and Intel), Linux, Android, iOS, and as PS5 and PS4 packages. The PS5 package can be installed from ProsperoStore or from PS5 Upload itself."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.25 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.25"
+      },
+      {
+        "name": "PS5 Upload v14.0.24 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.24"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10359-v10362-unified-builds",
+    "date": "2027-01-01",
+    "tag": "Loader",
+    "title": "MaxHEN v1.0.359–v1.0.362: unified builds",
+    "summary": "MaxHEN v1.0.359 through v1.0.362 by EzioRamesha are unified PS5 and PS4 releases with updated binaries. SHA-256 hashes are provided for all three build targets.",
+    "body": [
+      "MaxHEN v1.0.359 through v1.0.362 continue the rapid unified release cadence, shipping updated MaxHEN.elf (PS5), MaxHEN-PS4.elf and MaxHEN-PS4.bin binaries. Each release provides SHA-256 checksums for verification and a Payload Manager JSON for automatic updates.",
+      "Send MaxHEN.elf to your PS5 via the ELF loader on port 9021 or install it from Payload Manager. For PS4, use the MaxHEN-PS4.elf or MaxHEN-PS4.bin as appropriate for your loader setup."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.362 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.362"
+      }
+    ]
+  },
+  {
+    "id": "goth-store-v200-open-source-homebrew",
+    "date": "2027-01-01",
+    "tag": "Store",
+    "title": "Goth Store v2.0.0: open-source homebrew store with 206 titles",
+    "summary": "Goth Store v2.0.0 by abdoune1165 is an open-source PS5 homebrew store featuring 206 verified open-source titles, a downloads dashboard with live sparkline graphs, a popup-blocking built-in browser and a file manager.",
+    "body": [
+      "Goth Store v2.0.0 (PPSA99602) is an open-source PS5 homebrew store built on ps5-react. It catalogues 206 verified open-source titles — homebrew games, emulators, media players, streaming clients, tools and system utilities — all sourced from open GitHub releases under recognized open-source licences. The store features favorites, instant search, category filters, sorting options, pagination and a downloads dashboard with live download and write sparkline graphs. A built-in browser blocks popups, meta-refresh hijacks, script redirects and ad iframes while browsing.",
+      "The file manager lets you browse /data, /data/homebrew, /download0 and USB mounts, install local .pkg and .fpkg files, launch .elf payloads on port 9021 and remove files. Built for homebrew-enabled PS5 consoles up to firmware 14.42. Install the package on a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Goth Store v2.0.0 release",
+        "url": "https://github.com/abdoune1165/goth-store/releases/tag/v2.0.0"
+      }
+    ]
+  },
+  {
+    "id": "rs3-native-ps5-runescape-3",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "RuneScape 3 Native: the full MMO running on PS5",
+    "summary": "RS3 Native 1.0.0 by MrGoodGuy2144 runs Jagex's own Linux client of RuneScape 3 as a native PS5 home-screen app — no Wine, no emulation, no PC needed while you play.",
+    "body": [
+      "RS3 Native 1.0.0 runs the real RuneScape 3 Linux client directly on a jailbroken PS5 as a home-screen app. The game handles sign-in, lobby and gameplay with sound and persistent graphics settings. It supports window sizes from 720p up to 4K at 60 or 120 Hz, with 1440p at 120 Hz tested most. Input works through DualSense, USB keyboard and mouse, and the on-screen keyboard. In quiet areas the frame rate sits at 110–120 fps; busier scenes with 1,200–1,550 objects drop to 70–87 fps, and very crowded views around 2,600 objects run at 45–50 fps. The app downloads the client from Jagex — no game files are included.",
+      "You need a Jagex account and a PS5 that can run homebrew. The app is unofficial and not affiliated with Jagex — use at your own risk. Tested on one console with firmware 8.40; other firmwares may work but are unconfirmed. Install the package on your PS5, start it and sign in. Made with help from AI tools (Claude)."
+    ],
+    "sources": [
+      {
+        "name": "RS3 Native 1.0.0 release",
+        "url": "https://github.com/MrGoodGuy2144/ps5-rs3-native/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "anubis-autoloader-v1-offline-elnino",
+    "date": "2027-01-01",
+    "tag": "Loader",
+    "title": "Anubis AutoLoader: one-tap offline ElNino jailbreak from the home screen",
+    "summary": "Anubis AutoLoader V1 by AnubisHRG is an offline PS5 autoloader that caches the ElNino exploit page locally for one-tap jailbreaking from the home screen on firmware 14.00–14.42.",
+    "body": [
+      "Anubis AutoLoader is an offline autoloader for the ElNino WebKit exploit on PS5 firmware 14.00–14.42. The installer caches the exploit page and bundled elfldr locally on the console, then creates a home-screen app. After installation, tapping the icon runs the full jailbreak chain without needing an internet connection or an external host. The autoloader includes Payload Manager self-update capability.",
+      "Building the installer requires Python 3, Node.js, Docker and the PS5 Payload SDK. Pre-built releases are available on GitHub. The project is licensed under GPL-3.0, with third-party notices documented separately. Send the installer ELF to your PS5 through the ELF loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "Anubis AutoLoader V1 release",
+        "url": "https://github.com/AnubisHRG/Anubis-AutoLoader14.x/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5-saveguard-v091-automatic-backups",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "PS5 SaveGuard v0.9.1: automatic save backups and native Re-Region",
+    "summary": "PS5 SaveGuard v0.9.1 by Maleficent-Fee-6131 automatically backs up changed game saves to your M.2 SSD or USB drive when you close or switch games, and can natively port saves between regional Title IDs on the console.",
+    "body": [
+      "PS5 SaveGuard v0.9.1 runs on the console and automatically copies changed saves to your M.2 expansion SSD (default) or a USB drive when you close a game or switch to another one, after a configurable minimum play time (10 minutes by default). Saves backed up to the M.2 survive a factory reset. The new Re-Region tab finds installed PS5 games with saves under a different Title ID and ports supported saves natively on the console, with progress display, safety snapshots, rollback and in-game confirmation. Also new: save deletion with safety snapshots, an offline game database with regional variants and covers, search and filters, and improved controller navigation.",
+      "Requires kstuff, ShadowMount+ and an ELF loader. Tested on firmware 14.42; compatibility with other versions is unconfirmed. If using USB as the backup destination, the USB stick must stay plugged in permanently. Install by sending the ELF to your loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "PS5 SaveGuard v0.9.1 release",
+        "url": "https://github.com/Maleficent-Fee-6131/PS5-SaveGuard/releases/tag/v0.9.1"
+      }
+    ]
+  },
+  {
+    "id": "qremotelan-v023b-detection-fix",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "qRemoteLan v0.2.3b: Remote Play detection regression fix",
+    "summary": "qRemoteLan v0.2.3b by hydraxis0 fixes a regression from v0.2.0b where the PS5 payload could fail to locate Remote Play in memory, reported on firmware 11.60 and 13.60.",
+    "body": [
+      "qRemoteLan v0.2.3b fixes a regression introduced in v0.2.0b where qremotelan.elf could fail to locate Remote Play in memory across PS5 firmwares. The issue was reported on firmware 11.60 and 13.60. The PS5 status diagnostics in qremotelan.py now report more accurate details if the payload cannot finish patching.",
+      "If updating from v0.2.0b through v0.2.2b, make sure to reload the updated ps5/dist/qremotelan.elf on your PS5. qRemoteLan lets you use a PlayStation Portal for local Remote Play over LAN without a PSN account."
+    ],
+    "sources": [
+      {
+        "name": "qRemoteLan v0.2.3b release",
+        "url": "https://github.com/hydraxis0/qRemoteLan/releases/tag/v0.2.3b"
+      }
+    ]
+  },
+  {
     "id": "music-player-ps5-v100-navidrome",
     "date": "2027-01-01",
     "tag": "Media",

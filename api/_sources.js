@@ -43,6 +43,7 @@ export const SOURCES = [
   { cat: J, repo: 'B4ckd0orl/PADRINO-FPKG', name: 'PADRINO FPKG', about: 'All-in-one HEN with fPKG installer, cheats and toolbox' },
   { cat: J, repo: 'EzioRamesha/MaxHEN', name: 'MaxHEN', about: 'Unified PS5 and PS4 HEN with WebUI Studio' },
   { cat: J, repo: 'cloudx99/ps5-1422-hvdump', name: 'ps5-1422-hvdump', about: 'PS5 14.22 hypervisor dump and A53 research' },
+  { cat: J, repo: 'AnubisHRG/Anubis-AutoLoader14.x', name: 'Anubis AutoLoader', about: 'Offline ElNino autoloader for FW 14.00–14.42' },
 
   // Managers and tools
   { cat: T, repo: 'itsPLK/ps5-payload-manager', name: 'Payload Manager', about: 'Web dashboard for payloads and autoload' },
@@ -186,6 +187,7 @@ export const SOURCES = [
   { cat: S, repo: 'JVK3R/JobeesLair', name: 'Jobee’sLair', about: 'Feed-based homebrew download manager' },
   { cat: S, repo: 'Dang3rZone/Crate', name: 'Crate', about: 'Automated trust-scored payload store for Payload Manager' },
   { cat: S, repo: 'victorgmbraga/ps5-nano-store', name: 'PS5 Nano Store', about: 'On-console homebrew shortcut store with offline payload launchers' },
+  { cat: S, repo: 'abdoune1165/goth-store', name: 'Goth Store', about: 'Open-source homebrew store with file manager and browser' },
 
   // Emulators
   { cat: E, repo: 'Swordpdf/PS5SX2', name: 'PS5SX2', about: 'PS2, based on PCSX2' },
@@ -375,6 +377,7 @@ export const SOURCES = [
   { cat: R, repo: 'gangouskhan/Massive-Effect-PS5', name: 'Mass Effect (PS5)', about: 'Mass Effect (2007) Xbox 360 recomp, 1440p FSR 3.1, bring your own disc' },
   { cat: R, repo: 'Aykoth/Exiled-Kingdoms-Recompiled', name: 'Exiled Kingdoms Recompiled', about: 'Java recomp for PS5 and Steam Deck, bring your own Steam copy' },
   { cat: R, repo: 'Aykoth/majoras-mask-3d-recompiled-ps5', name: 'Majora\'s Mask 3D Recompiled', about: '3DS recomp via TriAevum, bring your own dump' },
+  { cat: R, repo: 'MrGoodGuy2144/ps5-rs3-native', name: 'RuneScape 3 Native', about: 'RuneScape 3 Linux client as a PS5 app' },
 
   // Utilities
   { cat: T, repo: 'v0idwalker-ai855/v0idFPS', name: 'v0idFPS', about: 'Universal FPS unlocker for PS4 and PS5 games, up to 120 FPS' },
@@ -394,5 +397,7 @@ export const SOURCES = [
   { cat: T, repo: 'TheUnwelcomed/Apollo5', name: 'Apollo5', about: 'Save manager with snapshots, backups, signing and restore' },
   { cat: T, repo: 'douglasdock/CrimsonFX', name: 'CrimsonFX', about: 'Graphics enhancement for Crimson Desert: 1440p/4K, FSR 3.1 frame gen, thermal monitoring' },
   { cat: T, repo: 'nikkon404/ps5-cec2pad', name: 'ps5-cec2pad', about: 'TV remote as virtual DualSense via HDMI-CEC' },
+  { cat: T, repo: 'Maleficent-Fee-6131/PS5-SaveGuard', name: 'PS5 SaveGuard', about: 'Automatic save backups to M.2 or USB with Re-Region' },
+  { cat: T, repo: 'm-behnam/Ps5-Persian', name: 'Ps5-Persian', about: 'Persian (Farsi) UI localization' },
   { cat: J, repo: 'sg-carlyon/PS5-Kraken-Pi', name: 'PS5-Kraken-Pi', about: 'Plug-and-play Raspberry Pi jailbreak host with web dashboard' },
 ];

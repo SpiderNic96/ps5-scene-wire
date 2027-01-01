@@ -1760,6 +1760,46 @@
         "kstuff"
       ],
       "note": "Experimental. Confirmed working on 14.23 with Kstuff and Payload Manager."
+    },
+    "AnubisHRG/Anubis-AutoLoader14.x": {
+      "range": [
+        "14.00",
+        "14.42"
+      ],
+      "needs": [
+        "ElNino",
+        "elfldr"
+      ],
+      "note": "Offline autoloader for ElNino. Caches the exploit page locally on the console."
+    },
+    "MrGoodGuy2144/ps5-rs3-native": {
+      "tested": [
+        "8.40"
+      ],
+      "note": "Tested on one console. Other firmwares may work but are unconfirmed."
+    },
+    "Maleficent-Fee-6131/PS5-SaveGuard": {
+      "tested": [
+        "14.42"
+      ],
+      "needs": [
+        "kstuff",
+        "ShadowMountPlus"
+      ],
+      "note": "Compatibility with other firmware versions is unconfirmed."
+    },
+    "m-behnam/Ps5-Persian": {
+      "range": [
+        "4.00",
+        "14.42"
+      ],
+      "note": "Dynamic resolution with no hardcoded firmware offsets. Also supports Japanese CFI-2200 consoles."
+    },
+    "abdoune1165/goth-store": {
+      "tested": [
+        "14.42"
+      ],
+      "note": "Targets homebrew-enabled consoles up to firmware 14.42."
     }
   },
   "unstated": [
