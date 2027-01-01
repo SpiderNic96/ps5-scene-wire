@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1723,6 +1723,18 @@
         "ELF loader"
       ],
       "note": "Tested on 14.40. Developer states should work up to 14.42."
+    },
+    "Aykoth/Exiled-Kingdoms-Recompiled": {
+      "tested": [
+        "13.60"
+      ],
+      "note": "Beta. Tested with one PS5 on firmware 13.60."
+    },
+    "gangouskhan/qssr-sdk-converter": {
+      "tested": [
+        "14.42"
+      ],
+      "note": "Tested on firmware 14.42."
     }
   },
   "unstated": [
@@ -1732,6 +1744,7 @@
     "AldySan/SM-Toolbox",
     "Alexandre78500/xpad-ps5",
     "ArkSama/PS5-Lapy-JB-Daemon",
+    "Aykoth/majoras-mask-3d-recompiled-ps5",
     "BaZZtian/PhazonPrime-PS5",
     "BlackBearRevived/ps5-hid-service",
     "CHI-GETSU/GTA-SA-PS5-Homebrew",
@@ -1795,6 +1808,7 @@
     "ant-m13/ps5-save-backup",
     "astkxfour/magpie",
     "astkxfour/pkgSnag",
+    "baliboyish/Elf-Bucket",
     "bartektenDev/PS5Controller",
     "bemfavivaEC807E52/gtavi-ps5-qol-payloads",
     "bizkut/ps5-pokemmo",
@@ -1830,6 +1844,7 @@
     "emporeoo/arkhamorigins-ps5",
     "extoverflow/ps5-remote-monitor",
     "gabeparra/gta6-phone-menu",
+    "gangouskhan/Massive-Effect-PS5",
     "ghostyshell/godsend-ps5",
     "gmorb/nor-studio",
     "griches/PS5_Burnout3",

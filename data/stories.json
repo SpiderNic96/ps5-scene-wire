@@ -1,5 +1,128 @@
 [
   {
+    "id": "mass-effect-ps5-v100-native-recomp",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "Mass Effect for PS5: native recomp of the 2007 Xbox 360 classic",
+    "summary": "Mass Effect for PS5 by gangouskhan is an unofficial native PS5 homebrew port of the original 2007 Xbox 360 game, built with ReXGlue and a Vulkan renderer, supporting both the original and Trilogy disc backups.",
+    "body": [
+      "Mass Effect for PS5 v1.0.0 brings the original 2007 RPG to the PS5 as a native static recompilation. It renders at 1440p SDR with FSR 3.1 upscaling and a 60 fps cap by default, with 120 Hz, VRR and optional frame generation. The app supports both the original (v5) and Trilogy (v21) Xbox 360 disc backups, with integrated textures, lighting, seven visual presets, gameplay changes and separate saves for each PlayStation profile. Optional QSSR and Lossless Scaling support are available for users who supply their own compatible files.",
+      "Installation requires about 25 GiB of free internal storage. Copy the app to /data/homebrew/ or /mnt/ext1/homebrew/, place the data folder on internal storage, and provide your own .iso or .xiso backup. The developer notes that busy areas can still stutter and fast camera turns may show interpolation artefacts. No game files are included — you need your own compatible Xbox 360 disc backup. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Mass Effect for PS5 v1.0.0 release",
+        "url": "https://github.com/gangouskhan/Massive-Effect-PS5/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "mw3-recomp-v07-black-ops-2-addon",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "MW3 Recomp v0.7–v0.7.1: Black Ops 2 Ray Gun add-on and save backup",
+    "summary": "MW3 Recomp v0.7 by bloohunnits adds an optional Black Ops 2 add-on that brings the Ray Gun to Survival from your own disc, plus save backup and PS5 Settings menus. Version 0.7.1 fixes disc edition compatibility.",
+    "body": [
+      "MW3 Recomp v0.7 introduces a Black Ops 2 add-on for the Call of Duty: Modern Warfare 3 Xbox 360 recompilation on PS5. If you also own Black Ops 2 on Xbox 360, you can place your .iso in /data/mw3/ and the app will extract the Ray Gun — the real model, reload animation, sounds and green shots — for use in Survival mode. The Ray Gun is optional and off by default; enable it in PS5 Settings and purchase it in the Survival shop under Handguns. Both players need it for co-op. Version 0.7 also adds automatic save backup (a second copy kept outside the app folder) and PS5 Settings styled to match the game's own menus.",
+      "Version 0.7.1 is a quick follow-up that fixes a 'This edition of the disc is not supported yet' error with Black Ops 2. The add-on previously looked for the Ray Gun at exact locations from one disc edition; v0.7.1 searches more flexibly, so more Xbox 360 editions (including the World edition) should work. Update by copying the new folder over the old one — do not delete the old folder, as your save is in it. Keep your Modern Warfare 3 .iso in place. No game files are included."
+    ],
+    "sources": [
+      {
+        "name": "MW3 Recomp v0.7 release",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5/releases/tag/v0.7"
+      },
+      {
+        "name": "MW3 Recomp v0.7.1 release",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5/releases/tag/v0.7.1"
+      }
+    ]
+  },
+  {
+    "id": "exiled-kingdoms-recompiled-v090-beta",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "Exiled Kingdoms Recompiled: play your Steam copy on PS5 and Steam Deck",
+    "summary": "Exiled Kingdoms Recompiled v0.9.0 by Aykoth is an unofficial port that runs your own Steam copy of Exiled Kingdoms on a homebrew PS5 and Steam Deck, with full controller support, 4K on PS5 and optional enhanced artwork.",
+    "body": [
+      "Exiled Kingdoms Recompiled v0.9.0 is the first public release of an unofficial port for PS5 (homebrew) and Steam Deck. It runs the original Java game on OpenJDK 17 with native graphics and sound. New features include full controller support with on-screen button names, 1080p or 4K output on PS5, larger HUD and windows for TV play, quick save and quick load, and optional enhanced artwork at four times the original resolution. The enhanced artwork is generated from your own copy on your PC (about an hour with a good GPU, three hours on Steam Deck).",
+      "No game files are included — you need Exiled Kingdoms for PC from Steam, version 1.3.1210. A Windows setup tool finds your Steam copy, verifies it and sends it to the PS5 via FTP. A Steam Deck AppImage handles installation there. This is a beta tested with one PS5 on firmware 13.60 and one Steam Deck. Requires a jailbroken PS5 with an FTP server."
+    ],
+    "sources": [
+      {
+        "name": "Exiled Kingdoms Recompiled v0.9.0 release",
+        "url": "https://github.com/Aykoth/Exiled-Kingdoms-Recompiled/releases/tag/v0.9.0"
+      }
+    ]
+  },
+  {
+    "id": "majoras-mask-3d-recompiled-ps5-v091",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "Majora's Mask 3D Recompiled for PS5: unofficial 3DS recomp based on TriAevum",
+    "summary": "Majora's Mask 3D Recompiled for PS5 v0.9.1 by Aykoth is an unofficial native PS5 port of Majora's Mask 3D, based on the TriAevum/Moonfall Curse project, running at 1080p with DualSense controls.",
+    "body": [
+      "Majora's Mask 3D Recompiled for PS5 v0.9.1 brings the 3DS remaster to the PS5 as a native recompilation based on TriAevum (also known as Moonfall Curse on PC). The game runs at 1080p on one screen with DualSense controls and matching button pictures in menus. D-pad right handles the ocarina, and an R3 menu offers 'Return to title screen' and optional cheats. Crash fixes made for this port include the day-change crash, self-closing dialogs, and bright edges during area transitions.",
+      "Version 0.9.1 changes the title ID to PPSA83150 because the original (PPSA99471) conflicted with another app. If you had v0.9.0 installed, remove the old folder and install fresh — your saves and game files are kept. You need a Windows PC and your own decrypted European copy of Majora's Mask 3D (CTR-P-AJRP). A setup tool sends the game files to the PS5 via FTP. The game has not been played to the end yet. Requires a jailbroken PS5 with an FTP server."
+    ],
+    "sources": [
+      {
+        "name": "Majora's Mask 3D Recompiled v0.9.1 release",
+        "url": "https://github.com/Aykoth/majoras-mask-3d-recompiled-ps5/releases/tag/v0.9.1"
+      }
+    ]
+  },
+  {
+    "id": "elf-bucket-v041-unified-elf-manager",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "Elf Bucket: unified ELF manager with QR pairing and anti-double protection",
+    "summary": "Elf Bucket v0.4.1 by baliboyish collects every ELF on your PS5 into one interface, auto-detecting payloads from Payload Manager, AniketosHEN Toolbox and HDD folders with QR phone pairing and honest status reporting.",
+    "body": [
+      "Elf Bucket v0.4.1 is a new PS5 ELF management payload that unifies what is otherwise spread across Payload Manager and the HEN Toolbox. It auto-detects ELFs from /data/pldmgr/payloads, /data/AniketosHEN_2.0/payloads and HDD payload folders, grouping duplicate copies as siblings. The web UI features QR-code phone pairing (scan from your phone without typing a token), honest detection status (it says 'NOT DETECTED' instead of guessing), and anti-double-running protection that warns you if an ELF is already running from another location.",
+      "Core system ELFs (kstuff, AniketosHEN, bootstrapper, elfldr) are hidden from the interface so you cannot accidentally stop them and cause a kernel panic. Start sends a copy to elfldr port 9021 and stop sends SIGKILL to the attributed daemon PID. The UI uses a compact PS1-grey style with a rolling scroll panel. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "Elf Bucket v0.4.1 release",
+        "url": "https://github.com/baliboyish/Elf-Bucket/releases/tag/v0.4.1"
+      }
+    ]
+  },
+  {
+    "id": "qssr-sdk-converter-v110-module-matcher",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "QSSR SDK Converter: match QSSR modules to any running game",
+    "summary": "QSSR SDK Converter v1.1.0 by gangouskhan is a PS5 ELF payload that creates SDK-matched copies of your original QSSR module for any running game or homebrew application.",
+    "body": [
+      "QSSR SDK Converter v1.1.0 automates the process of matching your QSSR (Quality Super Sampling Resolution) module to different games on a jailbroken PS5. The payload detects the currently running game, creates or verifies an SDK-matched copy of your original libScePsmlMfsr2b.prx module, shows a completion notification, and exits automatically. Generated copies are stored in per-game folders under /data/qssrconversion/.",
+      "To use it, upload the ELF to /data/qssrconversion/QSSR.SDK.Matcher.elf, place your untouched QSSR module in /data/qssrconversion/original/, start the game you want to match, and launch the ELF through your payload sender or Web File Manager. The original file is never modified. Requires a jailbroken PS5 with a payload launcher."
+    ],
+    "sources": [
+      {
+        "name": "QSSR SDK Converter v1.1.0 release",
+        "url": "https://github.com/gangouskhan/qssr-sdk-converter/releases/tag/v1.1.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v14023-dump-rest-play-fixes",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.23: game dumps stay visible, rest mode fix and Play bitrate recovery",
+    "summary": "PS5 Upload v14.0.23 by phantomptr fixes game dumps that appeared interrupted when the browser was closed, quiets the helper before rest mode on firmware 14.42, and auto-recovers a high Play bitrate that fails.",
+    "body": [
+      "PS5 Upload v14.0.23 addresses three issues. Game dumps now stay visible when you close the browser — previously a running dump showed as 'Interrupted' or disappeared, but now the same entry continues when you reopen the page, and other browsers or devices see the running dump too. The result is shown when it finishes while the page is closed, and a broken connection during a long dump no longer makes it look failed.",
+      "On the PS5 side, the helper now goes quiet before the console enters rest mode. On firmware 14.42 this eliminated refused writes in 13 rests (measured by playcations); on other firmware the behavior is unchanged. For Play, a high bitrate that does not work now falls back to Auto on every PS5 instead of staying stuck. Available on Windows, Mac, Linux, Android, iPhone and as a PS5/PS4 homebrew app. Requires a jailbroken PS5 with elfldr."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.23 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.23"
+      }
+    ]
+  },
+  {
     "id": "v0idfps-100-120fps-ps5",
     "date": "2027-01-01",
     "tag": "Tool",

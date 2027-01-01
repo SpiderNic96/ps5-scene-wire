@@ -370,11 +370,16 @@ export const SOURCES = [
   { cat: R, repo: 'bloohunnits/thug-hd-recomp-ps5', name: 'THUG HD Recomp', about: 'Tony Hawk\'s Underground Xbox recomp, 4K/60, online multiplayer, bring your own disc' },
   { cat: R, repo: 'bloohunnits/mw3-recomp-ps5', name: 'MW3 Recomp', about: 'Call of Duty: Modern Warfare 3 Xbox 360 recomp, Survival co-op, bring your own disc' },
   { cat: R, repo: 'mshivam019/NSMF2012-PS5', name: 'New Super Mario Forever 2012', about: 'Fan game port via OpenGMK, widescreen, DualSense controls' },
+  { cat: R, repo: 'gangouskhan/Massive-Effect-PS5', name: 'Mass Effect (PS5)', about: 'Mass Effect (2007) Xbox 360 recomp, 1440p FSR 3.1, bring your own disc' },
+  { cat: R, repo: 'Aykoth/Exiled-Kingdoms-Recompiled', name: 'Exiled Kingdoms Recompiled', about: 'Java recomp for PS5 and Steam Deck, bring your own Steam copy' },
+  { cat: R, repo: 'Aykoth/majoras-mask-3d-recompiled-ps5', name: 'Majora\'s Mask 3D Recompiled', about: '3DS recomp via TriAevum, bring your own dump' },
 
   // Utilities
   { cat: T, repo: 'v0idwalker-ai855/v0idFPS', name: 'v0idFPS', about: 'Universal FPS unlocker for PS4 and PS5 games, up to 120 FPS' },
   { cat: T, repo: 'krulAfryki/Transmission-PS5', name: 'Transmission PS5', about: 'Transmission 4.1.4 BitTorrent client as a PS5 payload' },
   { cat: T, repo: 'MJAsadi72/ps5-wled-ambient', name: 'PS5 WLED Ambient', about: 'Console-only ambilight, streams to WLED over DDP' },
+  { cat: T, repo: 'baliboyish/Elf-Bucket', name: 'Elf Bucket', about: 'Unified ELF manager with QR pairing and anti-double protection' },
+  { cat: T, repo: 'gangouskhan/qssr-sdk-converter', name: 'QSSR SDK Converter', about: 'SDK-match QSSR modules for any running game' },
 
   // Developer tools
   { cat: T, repo: 'BlackBearRevived/ps5-native-app-boilerplate', name: 'PS5 Native App Boilerplate', about: 'C++20 template for building PS5 homebrew apps' },
