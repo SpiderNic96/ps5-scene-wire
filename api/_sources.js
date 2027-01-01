@@ -372,7 +372,7 @@ export const SOURCES = [
   { cat: R, repo: 'mshivam019/NSMF2012-PS5', name: 'New Super Mario Forever 2012', about: 'Fan game port via OpenGMK, widescreen, DualSense controls' },
 
   // Utilities
-  { cat: T, repo: 'v0idwalker-ai855/v0idFPS', name: 'v0idFPS', about: 'Universal 30-to-60 FPS unlocker for PS4 and PS5 games' },
+  { cat: T, repo: 'v0idwalker-ai855/v0idFPS', name: 'v0idFPS', about: 'Universal FPS unlocker for PS4 and PS5 games, up to 120 FPS' },
   { cat: T, repo: 'krulAfryki/Transmission-PS5', name: 'Transmission PS5', about: 'Transmission 4.1.4 BitTorrent client as a PS5 payload' },
   { cat: T, repo: 'MJAsadi72/ps5-wled-ambient', name: 'PS5 WLED Ambient', about: 'Console-only ambilight, streams to WLED over DDP' },
 

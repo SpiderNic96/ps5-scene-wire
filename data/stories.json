@@ -1,5 +1,90 @@
 [
   {
+    "id": "v0idfps-100-120fps-ps5",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "v0idFPS 1.0.0: up to 120 FPS in games locked at 30",
+    "summary": "v0idFPS 1.0.0 by v0idwalker-ai855 adds real 120 FPS support for PS4 and PS5 games locked at 30, with a Maximum FPS or Stable mode selector and a persistent on-screen counter.",
+    "body": [
+      "v0idFPS 1.0.0 is a major release that goes beyond 60 — PS4 and PS5 games locked at 30 FPS can now run at up to 120 FPS with real frames drawn by the game, not generated ones. The app adds a Maximum FPS mode that pushes as many frames as the console can draw, and a Stable mode that avoids tearing. The 60 and 120 FPS toggles are on the first page of the app. It starts automatically after jailbreak if you use Payload Manager, and the on-screen frame counter stays visible once enabled.",
+      "For 120 FPS you need a screen that supports 120 Hz and the PS5 set to Automatic under Settings > Screen and Video. This is an early feature: 120 FPS has only been confirmed on system software 14.23 on one console, and Frostbite games stay at 60 for now. Some games may run too fast, freeze or close — use the per-game toggle to disable it for those titles and send a report. Install by sending v0idFPS_v1.0.0.elf to port 9021 with kstuff loaded. Close your game before sending the file."
+    ],
+    "sources": [
+      {
+        "name": "v0idFPS 1.0.0 release",
+        "url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/tag/1.0.0"
+      }
+    ]
+  },
+  {
+    "id": "playpod-v200-dualsense-airplay",
+    "date": "2027-01-01",
+    "tag": "Media",
+    "title": "PlayPod v2.0.0: DualSense haptics, AirPlay and a redesigned Now Playing experience",
+    "summary": "PlayPod v2.0.0 by manchildtechnologies-ui adds DualSense speaker output, music-synced haptics and light bar, AirPlay with PIN pairing, five real-time visualizers and artist biographies from Wikipedia.",
+    "body": [
+      "PlayPod v2.0.0 is a major overhaul of the PS5 music player. DualSense integration lets you play music through the controller speaker or system audio, with automatic pause on disconnect, music-synced haptics at four intensity levels and a reactive light bar in Beats and Flow modes — all of which continue when the player is closed. AirPlay support arrives with a dedicated connection panel, PIN pairing, live track info and synced lyrics. The Now Playing screen features a neon music card with frosted-glass artwork, three-line lyrics and new track notifications that appear without stealing controller focus.",
+      "Four lyric modes (Glide, Fade, Pulse and Off), artist and band info from Wikipedia with photos, and five real-time visualizers (Spectrum, Mirror Wave, Fire Bars, Neon Wave and Aurora) round out the update. The interface has new neon branding, redesigned controls and a skippable animated intro. Shuffle and next-track behavior has been improved, and the prior relaunch bug is fixed. Requires a jailbroken PS5 with an ELF loader on port 9021."
+    ],
+    "sources": [
+      {
+        "name": "PlayPod v2.0.0 release",
+        "url": "https://github.com/manchildtechnologies-ui/PlayPod/releases/tag/v2.0.0"
+      }
+    ]
+  },
+  {
+    "id": "gh-infinity-v130-problem-reports",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "GH: Infinity v1.3.0: built-in crash reports via QR code",
+    "summary": "GH: Infinity v1.3.0 by natedogg118 adds built-in problem reporting — after a crash or hang, the game offers to file a GitHub issue via QR code with no personal data included.",
+    "body": [
+      "GH: Infinity v1.3.0 (build 161) adds a problem-reporting system to the Guitar Hero: Warriors of Rock PS5 port. After a crash or hang, the main menu asks whether you want to report the issue with three options: Report, Not now, or Do not ask again. You can review the full report before sending. A QR code on the TV or phone page opens GitHub with the form pre-filled, submitted through your own account. You can also file a report at any time via Settings > System > Report a problem. The game sends nothing by itself, and reports contain no PIN, network addresses, usernames or files — song names only appear if you add them.",
+      "Without internet, the report is saved as a text file in the game's reports folder. Not yet tested: the \"Do not ask again\" option, the question after a failed import, and the startup crash question. Update by closing the game and replacing the PPSA99883 folder, or update through RecompStore. Never delete the ghwor-infinity folder — it holds your saves and songs. Requires your own Xbox 360 disc image; no songs or original game files are included."
+    ],
+    "sources": [
+      {
+        "name": "GH: Infinity v1.3.0 release",
+        "url": "https://github.com/natedogg118/GH-Infinity/releases/tag/v1.3.0"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v14022-4k-upscale-100mbps",
+    "date": "2027-01-01",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.22: neural 4K upscaling and 100 Mbps bitrate for Play",
+    "summary": "PS5 Upload v14.0.22 by phantomptr adds GPU-accelerated neural upscaling up to 4K in Play mode and raises the maximum bitrate to 100 Mbps for sharper fast-paced gameplay.",
+    "body": [
+      "PS5 Upload v14.0.22 adds a Sharpest picture mode to Play that upscales the PS5 stream to your screen's native resolution using a small neural network on your GPU. The app benchmarks your graphics card, picks the best method it has time for, and drops a late frame rather than showing it late. New installs on computers with a fast enough GPU default to Sharpest. The update also raises the bitrate ceiling to 100 Mbps — 75 and 100 Mbps are new options under Play > Settings > Picture > Bitrate, improving clarity in fast-moving games especially over wired connections. If the PS5 can't sustain the selected rate, the stream falls back to Auto.",
+      "The Sharpest mode has been tested on one Linux PC with recorded footage and not yet with a real PS5, on Windows, Mac or phone. Available for Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (x64 and ARM AppImage, deb and rpm), Android, iOS and as a PS5/PS4 on-console package."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.22 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.22"
+      }
+    ]
+  },
+  {
+    "id": "mw3-recomp-v06-easy-friend-play",
+    "date": "2027-01-01",
+    "tag": "Port",
+    "title": "MW3 Recomp v0.6: one-press co-op with a friend",
+    "summary": "MW3 Recomp v0.6 by bloohunnits simplifies multiplayer to one press — pick a friend, press Cross and a Survival lobby opens with status messages and better router compatibility.",
+    "body": [
+      "MW3 Recomp v0.6 makes playing with a friend much simpler in the Call of Duty: Modern Warfare 3 Xbox 360 recompilation for PS5. \"Play with a friend\" is now the first row of the Special Ops menu. Select your friend, press Cross and a Survival lobby opens with an invite sent automatically. The game now tells you what is happening — looking for them, connecting, no answer, version mismatch or a router blocking the connection — and suggests what to do. Strict routers no longer require both players to exchange codes, and a bug where friends appeared twice has been fixed.",
+      "To find each other, the game registers your internet address in BitTorrent's public address book under a number derived from your friend code — no files are shared and \"Friend finder\" in PS5 Settings turns this off. This version was built and tested with two players on a Mac but has not yet been run on a PS5 or between two homes. If it gives you trouble, v0.5 and v0.4 are still available. To update, close the game and copy the new folder over the old one. Requires a jailbroken PS5 and your own Xbox 360 disc .iso (USA or Europe)."
+    ],
+    "sources": [
+      {
+        "name": "MW3 Recomp v0.6 release",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5/releases/tag/v0.6"
+      }
+    ]
+  },
+  {
     "id": "etahen-30b-firmware-1442-homescreen-button",
     "date": "2026-12-31",
     "tag": "Exploit",
