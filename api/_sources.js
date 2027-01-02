@@ -44,6 +44,8 @@ export const SOURCES = [
   { cat: J, repo: 'EzioRamesha/MaxHEN', name: 'MaxHEN', about: 'Unified PS5 and PS4 HEN with WebUI Studio' },
   { cat: J, repo: 'cloudx99/ps5-1422-hvdump', name: 'ps5-1422-hvdump', about: 'PS5 14.22 hypervisor dump and A53 research' },
   { cat: J, repo: 'AnubisHRG/Anubis-AutoLoader14.x', name: 'Anubis AutoLoader', about: 'Offline ElNino autoloader for FW 14.00–14.42' },
+  { cat: J, repo: 'SuspectOnTheLam/nanodns-v6', name: 'nanodns-v6', about: 'Hardened NanoDNS fork with IPv6 route blackhole' },
+  { cat: J, repo: 'SuspectOnTheLam/ipv6-blackhole', name: 'ipv6-blackhole', about: 'Removes IPv6 routes to prevent DNS bypass' },
 
   // Managers and tools
   { cat: T, repo: 'itsPLK/ps5-payload-manager', name: 'Payload Manager', about: 'Web dashboard for payloads and autoload' },
@@ -180,6 +182,8 @@ export const SOURCES = [
   { cat: T, repo: 'el3y/Lobbyjack', name: 'Lobbyjack', about: 'Online and LAN play without PSN via encrypted relay' },
   { cat: T, repo: 'Fiqiri-Arifi/ps5-usb-vol-max', name: 'ps5-usb-vol-max', about: 'Fixes quiet USB headsets by raising mixer channels to 100%' },
   { cat: T, repo: 'manchildtechnologies-ui/PS5-REBORN', name: 'PS5 Reborn', about: 'Restores Welcome Hub, adds PSN messaging and voice chat from PC companion' },
+  { cat: T, repo: 'mja00/ps5-buzzer', name: 'ps5-buzzer', about: 'Control the PS5 boot beep buzzer from a payload' },
+  { cat: T, repo: 'maeldz/velatura', name: 'Velatura', about: 'Overlay library for PS5 homebrew with UI kit and controller input' },
 
   // Homebrew stores
   { cat: S, repo: 'blackbearreloaded/ProsperoStore', name: 'ProsperoStore', about: 'Store for the homebrew.page catalog' },
@@ -269,6 +273,7 @@ export const SOURCES = [
   { cat: M, repo: 'joaomendesz/pstv', name: 'PSTV', about: 'Native IPTV player with M3U playlists, FFmpeg 7, zapping and favorites' },
 
   // Recomps and ports
+  { cat: R, repo: 'Cainareiss/megaman-dxtreme-ps5-port', name: 'Mega Man DXtreme PS5 Port', about: 'Native C++/SDL2 port of Mega Man DXtreme, alpha' },
   { cat: R, repo: 'MooBooMaboo/super-odyssey-ps5', name: 'Super Odyssey PS5', about: 'Super Mario Odyssey native recomp, 60 fps, bring your own copy' },
   { cat: R, repo: 'cicalooo/gtasa-ps5-recomp', name: 'GTA San Andreas (Xbox Recomp)', about: 'Xbox recomp, 60 fps, bring your own disc' },
   { cat: R, repo: 'Nazky/UnleashedRecomp-Prospero', name: 'Sonic Unleashed Recompiled', about: 'Xbox 360 recomp, bring your own copy' },

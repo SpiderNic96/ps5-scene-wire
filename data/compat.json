@@ -737,12 +737,12 @@
     "SpiderNic96/LegoToypad-VirtualToypadPS5-Homebrew": {
       "range": [
         "7.00",
-        "13.60"
+        "14.42"
       ],
       "needs": [
         "elfldr"
       ],
-      "note": "v2.0.4: firmware 7.00–13.60, including 9.60 without etaHEN. Requires an ELF loader and LEGO Dimensions PS4 (CUSA01176 v1.24 or CUSA00935 v1.23)."
+      "note": "v2.1.0-beta1: firmware 14.00–14.42 alongside NeoEnabler patches. v2.0.4: 7.00–13.60, including 9.60 without etaHEN. Beta on 14.xx. Requires an ELF loader and LEGO Dimensions PS4 disc."
     },
     "SpiderNic96/VirtualInfinityPortal-PS5": {
       "range": [
@@ -1826,7 +1826,41 @@
         "14.00",
         "14.42"
       ],
-      "note": "First testers release, not yet verified on real 14.4x hardware"
+      "note": "v0.4 verified on a real 14.42 console. Requires ElNino-era jailbreak chain."
+    },
+    "theghostonline1/007-First-Light-PS5": {
+      "range": [
+        "14.00",
+        "14.42"
+      ],
+      "tested": [
+        "14.23"
+      ],
+      "note": "v0.5.0: starts on firmware 14.00–14.42. Tested on 14.23. Earlier versions covered lower firmware but exact range not stated."
+    },
+    "SuspectOnTheLam/nanodns-v6": {
+      "tested": [
+        "14.42"
+      ],
+      "note": "Tested on a live 14.42 console. Fork of Drakmor NanoDNS."
+    },
+    "SuspectOnTheLam/ipv6-blackhole": {
+      "tested": [
+        "14.42"
+      ],
+      "note": "Tested on 14.42. Do not use on dual-stack networks."
+    },
+    "mja00/ps5-buzzer": {
+      "tested": [
+        "14.00"
+      ],
+      "note": "Tested on CFI-2015 on 14.00. volumetest.c reads kernel memory at 14.00 addresses."
+    },
+    "maeldz/velatura": {
+      "only": [
+        "14.00"
+      ],
+      "note": "Firmware 14.00 only for now; porting instructions included."
     }
   },
   "unstated": [
@@ -1986,7 +2020,6 @@
     "slashbot28/Kinect-driver-for-PS5",
     "slashbot28/PS5-Xbox360-Wireless-Receiver",
     "stupiditytries/StremiBrew",
-    "theghostonline1/007-First-Light-PS5",
     "theghostonline1/Ghost-Launcher",
     "theghostonline1/PS5-Game-Updater",
     "theghostonline1/PS5VR",
@@ -2005,6 +2038,7 @@
     "joaomendesz/pstv",
     "Aykoth/ocarina-of-time-3d-recompiled-ps5",
     "douglasdock/GOW-Universal-Save-Editor",
-    "joeretrogaming/mGBA-PS5"
+    "joeretrogaming/mGBA-PS5",
+    "Cainareiss/megaman-dxtreme-ps5-port"
   ]
 }

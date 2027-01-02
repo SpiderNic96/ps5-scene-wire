@@ -1,5 +1,183 @@
 [
   {
+    "id": "velatura-overlay-library-ps5",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "Velatura: overlay library for PS5 homebrew with UI kit and controller input",
+    "summary": "Velatura by maeldz is a C library that lets PS5 homebrew apps draw a resizable window over a running game, with a Tailwind-style UI engine, 20+ components and gamepad control.",
+    "body": [
+      "Velatura is an overlay library for PS5 homebrew written in C. It draws a window of up to 768×640 pixels over a running game using the system's own overlay layer — no per-frame rendering inside the game. The library captures gamepad input while the panel is open (the game receives nothing), with configurable shortcuts: hold the touchpad to open, circle to close, hold triangle to move. The chosen position is saved between sessions. It comes back automatically after visiting the PS menu or pressing Home.",
+      "The UI engine uses utility classes in the style of Tailwind CSS with flex layout, automatic focus management and lists of any length. The included UI kit has more than 20 components — switches, sliders, tabs, dialogs, keyboards, toasts and more — in dark and light themes. Apps can also read and write game memory with vela_mem_read() and vela_mem_write(). Currently supports firmware 14.00 only; porting instructions are included. A PC test harness renders every screen to image files for development without a console."
+    ],
+    "sources": [
+      {
+        "name": "Velatura GitHub repository",
+        "url": "https://github.com/maeldz/velatura"
+      }
+    ]
+  },
+  {
+    "id": "nanodns-v6-hardened-dns-proxy",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "nanodns-v6: hardened NanoDNS fork with IPv6 route blackhole for PS5",
+    "summary": "nanodns-v6 by SuspectOnTheLam fixes NanoDNS's silent empty-config bug and the missing app-launch gate exception, with an optional IPv6 route blackhole that defaults to off.",
+    "body": [
+      "nanodns-v6 is a hardened fork of Drakmor's NanoDNS, built from a week of live testing on a jailbroken PS5 on firmware 14.42. The main fix addresses a silent bug: if the config file gets wiped or truncated to zero bytes, upstream NanoDNS parses it as valid but empty — all PlayStation blocks are disabled and the console connects to PSN normally without any warning. nanodns-v6 detects this and falls back to the built-in rules. It also restores the app-launch gate exception that upstream was missing, which apps need to start.",
+      "An optional IPv6 route blackhole is included but defaults to off — the developer learned the hard way that PSN sessions use IPv6, and removing the routes breaks sign-in on dual-stack networks. A standalone version of the IPv6 blackhole is also available as a separate payload (ipv6-blackhole) for networks that must deny IPv6 absolutely. Both are GPL-3.0. Requires a jailbroken PS5 — tested on firmware 14.42."
+    ],
+    "sources": [
+      {
+        "name": "nanodns-v6 GitHub repository",
+        "url": "https://github.com/SuspectOnTheLam/nanodns-v6"
+      },
+      {
+        "name": "ipv6-blackhole GitHub repository",
+        "url": "https://github.com/SuspectOnTheLam/ipv6-blackhole"
+      }
+    ]
+  },
+  {
+    "id": "ps5-buzzer-boot-beep-control",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "ps5-buzzer: control the PS5's boot beep buzzer from a payload",
+    "summary": "ps5-buzzer by mja00 documents how the PS5's piezo buzzer works and lets payloads play patterns and songs — including We Will Rock You and the Tetris theme — through the motherboard's beeper.",
+    "body": [
+      "ps5-buzzer is a research project that figured out how the PS5's boot beep works and how to control it from a payload. The beep is not an audio file — it is a piezo buzzer on the motherboard driven by a PWM pin on the southbridge. A payload can pick the pattern and the per-beep volume, but not the pitch, so you get rhythms rather than melodies. Examples include We Will Rock You, Shave and a Haircut, and Korobeiniki (the Tetris theme, which plays through the normal audio output since the buzzer can't do pitch).",
+      "The project includes several example payloads: dynamics.c for songs with soft and loud hits, volumetest.c to test volume levels 0–3, and tonetest.c for different buzzer patterns. Build with the PS5 Payload SDK and send via the ELF loader on port 9021. Tested on a PS5 CFI-2015 on firmware 14.00."
+    ],
+    "sources": [
+      {
+        "name": "ps5-buzzer GitHub repository",
+        "url": "https://github.com/mja00/ps5-buzzer"
+      }
+    ]
+  },
+  {
+    "id": "megaman-dxtreme-ps5-port-alpha",
+    "date": "2027-01-02",
+    "tag": "Port",
+    "title": "Mega Man DXtreme: native C++/SDL2 alpha port for PS5",
+    "summary": "Mega Man DXtreme PS5 Port by Cainareiss is an alpha native port of Mega Man DXtreme based on the Xbox UWP export, with the opening stage and Chill Penguin partially playable.",
+    "body": [
+      "Mega Man DXtreme PS5 Port is a native C++/SDL2 port of Mega Man DXtreme for jailbroken PS5, based on the Xbox UWP/Dev Mode version. The alpha opens with the original title screen art, a menu with a native save slot, the prologue (as static frames), and the opening stage with original backgrounds, tiles, and enemy placements. Movement, jumping, dashing, shooting, collisions, damage and camera all work in the native engine. Reaching the stage exit opens a stage-select screen where Chill Penguin has a second playable section with imported geometry and actors.",
+      "This is an early alpha — the prologue and boss intros are still static frames, physics and combat are approximations, enemies have simple AI, and only the opening stage plus part of Chill Penguin are playable. The port uses only PNGs and layout data from a specific Xbox revision with verified Git hashes. No music is included. Requires a jailbroken PS5 with homebrew support."
+    ],
+    "sources": [
+      {
+        "name": "Mega Man DXtreme PS5 Port GitHub repository",
+        "url": "https://github.com/Cainareiss/megaman-dxtreme-ps5-port"
+      }
+    ]
+  },
+  {
+    "id": "pstv-v110-logos-subtitles-settings",
+    "date": "2027-01-02",
+    "tag": "Media",
+    "title": "PSTV v1.1.0: channel logos, embedded subtitles and full settings panel",
+    "summary": "PSTV v1.1.0 by joaomendesz adds channel logos from M3U metadata, embedded subtitle support with ASS/SRT/WebVTT, HTTP headers per channel, D-pad volume control and a 13-option settings tab.",
+    "body": [
+      "PSTV v1.1.0 is a major update to the native PS5 IPTV player. Channel logos from tvg-logo metadata now appear in the channel list, zapping overlay and OSD, cached locally with a background worker and a 2 MB size limit, falling back to initials when no logo is available. HTTP headers per channel (User-Agent, Referer, Origin, Cookie) are read from M3U tags (#EXTVLCOPT, #KODIPROP, #EXTHTTP). Embedded subtitles — SRT, ASS/SSA, WebVTT and MOV_TEXT — can be toggled with R3, with ASS/HTML markup stripped and mid-stream cue playback.",
+      "Player controls now include D-pad left/right for volume ±5%, L3 for mute, L2 for aspect ratio cycling (Auto, 16:9, 4:3, Stretch, Crop), Square for previous channel (up to 24 in history), and R3 for subtitles. A new Settings tab offers 13 options including buffer limit (1.0–2.5 s), audio delay (±50 ms), auto-open last channel, network diagnostics, automatic update checks via GitHub Releases, logo cache clearing, and full state backup and restore. Requires a jailbroken PS5 with ShadowMountPlus."
+    ],
+    "sources": [
+      {
+        "name": "PSTV v1.1.0 release",
+        "url": "https://github.com/joaomendesz/pstv/releases/tag/v1.1.0"
+      }
+    ]
+  },
+  {
+    "id": "mw3-recomp-v074-hd-textures",
+    "date": "2027-01-02",
+    "tag": "Port",
+    "title": "MW3 Recomp v0.7.4: optional HD textures made from your own disc",
+    "summary": "MW3 Recomp v0.7.4 by bloohunnits adds optional HD textures that the PS5 generates from your own Xbox 360 disc — about 55 minutes and 8 GB per Survival map, resumable after power cuts.",
+    "body": [
+      "MW3 Recomp v0.7.4 adds optional HD textures to the Call of Duty: Modern Warfare 3 Xbox 360 recompilation for PS5. Nothing is downloaded — the PS5 generates the textures from your own disc. In PS5 Settings > Graphics, set 'HD textures' to 'Make them now' and the console processes every Survival map, taking about 55 minutes and 8 GB. Hold Circle to stop and resume later from the same menu; progress survives power cuts. Textures are off until you turn them on yourself in the same menu, and you can switch back at any time. They are stored outside the app folder, so they are made only once.",
+      "The update also improves the visual quality of Survival mode additions — new perks have proper icons, and the perk and armor shops, effects and menus have been refined. The first launch after updating rebuilds the game once (a few minutes). Both players need v0.7.4 for co-op. HD textures are client-side only — your friend does not need them. Update by copying the new folder over the old one without deleting it, as your save is inside."
+    ],
+    "sources": [
+      {
+        "name": "MW3 Recomp v0.7.4 release",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5/releases/tag/v0.7.4"
+      }
+    ]
+  },
+  {
+    "id": "ps5-power-guard-v04-native-dialog",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "PS5 Power Guard v0.2–v0.4: native system dialog and verified on real hardware",
+    "summary": "PS5 Power Guard v0.4 by SuspectOnTheLam replaces the hand-drawn prompt with the PS5's native MessageDialog — real styling, focus and animations — verified on a real 14.42 console.",
+    "body": [
+      "PS5 Power Guard v0.4 replaces the hand-drawn confirmation prompt with the PS5's native MessageDialog on the SystemOverlay scene. The dialog has real PS5 styling, focus, animations and Enter/Back hints, with two buttons: Turn Off (replays the original shutdown request) and Rest Mode (rests immediately). Pressing Circle dismisses the dialog without doing anything, and 20 seconds of inactivity defaults to rest mode. The technique comes from nexHEN via etaHEN/Orbis-Toolbox. A fallback chain is built in: if a future firmware loses the class, it tries UI3 AlertDialog, then the drawn prompt.",
+      "Version 0.2 fixed the one real bug found by first-run testing: on firmware 14.42, the power menu's Turn Off calls RequestStateChange with state 2 — v0.1 only guarded state 3. State 3 turns out to be rest mode on 14.42. Both versions have been verified on a real 14.42 console. Only the Turn Off menu option is intercepted — Rest Mode, Restart and the hardware power button are untouched. The payload fails open: without it, the console behaves normally. Requires a jailbroken PS5 on firmware 14.00–14.42."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Power Guard v0.4 release",
+        "url": "https://github.com/SuspectOnTheLam/PS5PowerGuard/releases/tag/v0.4"
+      },
+      {
+        "name": "PS5 Power Guard GitHub repository",
+        "url": "https://github.com/SuspectOnTheLam/PS5PowerGuard"
+      }
+    ]
+  },
+  {
+    "id": "lego-dimensions-v210-beta1-fw14",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "LEGO Dimensions Virtual Toy Pad v2.1.0-beta1: firmware 14.00–14.42 and sound effects",
+    "summary": "Virtual Toy Pad v2.1.0-beta1 by SpiderNic96 extends support to firmware 14.00–14.42 alongside NeoEnabler patches, and brings back sound effects with a volume slider in settings.",
+    "body": [
+      "LEGO Dimensions Virtual Toy Pad v2.1.0-beta1 extends the firmware range to 14.00–14.42, up from the previous 7.00–13.60 ceiling. The payload now works alongside NeoEnabler patches on the newer firmware. Sound effects are back, contributed by Ayan4k, with a new volume slider in the settings layout so you can adjust or mute them.",
+      "This is a beta release — the full 7.00–14.42 range is expected in the stable version. Requires a jailbroken PS5 with an ELF loader and your own PS4 LEGO Dimensions disc (EU or US). The v2.0.4 safety features — 4K resolution step-down, crash-loop guard and verified import-slot hooking — carry forward."
+    ],
+    "sources": [
+      {
+        "name": "LEGO Dimensions Virtual Toy Pad v2.1.0-beta1 release",
+        "url": "https://github.com/SpiderNic96/LegoToypad-VirtualToypadPS5-Homebrew/releases/tag/v2.1.0-beta1"
+      }
+    ]
+  },
+  {
+    "id": "elf-bucket-v048-mobile-layout-dates",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "Elf Bucket v0.4.8: mobile layout, upload dates and core ELF grouping",
+    "summary": "Elf Bucket v0.4.8 by baliboyish adds a proper mobile layout for phones, upload dates with a 'Newest upload' badge, a core running group for jailbreak ELFs, and fixes self-grouping.",
+    "body": [
+      "Elf Bucket v0.4.8 fixes a bug where a copy installed from the Payload Manager source could wrongly group itself into another payload's family. Elf Bucket now recognises its own name first — including versioned names like Elf.Bucket.v0.4.8.elf — so it never lists or groups itself. Every copy now shows the date it arrived on the PS5, with a 'Newest upload' badge on the most recently uploaded sibling. The badge says 'newest upload' deliberately — uploading an old version today makes it the newest upload, but its version is still old.",
+      "A new Core Running group pins the jailbreak foundation — kstuff-ng, elfldr, the HEN core, bootstrapper and Elf Bucket itself — at the top of the list with running status only (no Start, Stop or Delete). Opening Elf Bucket on a phone now gives a proper mobile layout with large buttons instead of the TV layout shrunk down. TVs and laptops keep the side-panel layout. Requires a jailbroken PS5 with an ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "Elf Bucket v0.4.8 release",
+        "url": "https://github.com/baliboyish/Elf-Bucket/releases/tag/v0.4.8"
+      }
+    ]
+  },
+  {
+    "id": "007-first-light-v050-fw14-new-content",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "007 First Light v0.5.0: firmware 14.00–14.42 and auto-patching for new game versions",
+    "summary": "007 First Light PS5 Online v0.5.0 by theghostonline1 starts on firmware 14.00–14.42, auto-generates patches for unknown game versions, and unlocks Double or Die, You Only Live Once and more.",
+    "body": [
+      "007 First Light PS5 Online v0.5.0 brings firmware 14.00–14.42 support — the v0.4.x server file didn't start there. The server now works out patches for game versions it doesn't already know from the dump's own eboot.bin, showing 'set up by the server' next to the version when it does. Game versions up to 01.026.000 are supported. Content from game versions 1.3.2 through 1.4.1 is available: the Double or Die and You Only Live Once campaigns, G2 Glasses, Missile Pen with Radius/Burst/Electric upgrades, K&S Burst Pistol, Zukovsky-95AR, Gilded SMG, outfits (Forest Operative, Crimson Soirée, Grey Standard), and ranks up to 20. You only see what your game version has.",
+      "Rewards previously locked behind external systems are now in your inventory: Hoarfrost and The Wraith (Twitch drops), Fit for a King and Crewman's Outfit (friend invites), and Heritage Tailoring (IOI Account). From game version 1.4.0, escalations open as soon as TacSim is available. Games installed on the M.2 drive are now found, and crash reports include the last crash. Tested on a PS5 on firmware 14.23, but not yet verified in actual gameplay with this version. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "007 First Light v0.5.0 release",
+        "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/tag/v0.5.0"
+      }
+    ]
+  },
+  {
     "id": "actionstore-unified-v1066-four-libraries",
     "date": "2027-01-02",
     "tag": "Store",
