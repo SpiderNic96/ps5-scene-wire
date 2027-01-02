@@ -46,6 +46,8 @@ export const SOURCES = [
   { cat: J, repo: 'AnubisHRG/Anubis-AutoLoader14.x', name: 'Anubis AutoLoader', about: 'Offline ElNino autoloader for FW 14.00–14.42' },
   { cat: J, repo: 'SuspectOnTheLam/nanodns-v6', name: 'nanodns-v6', about: 'Hardened NanoDNS fork with IPv6 route blackhole' },
   { cat: J, repo: 'SuspectOnTheLam/ipv6-blackhole', name: 'ipv6-blackhole', about: 'Removes IPv6 routes to prevent DNS bypass' },
+  { cat: J, repo: 'Bobsilvio/chameleon', name: 'Chameleon', about: 'Firmware version spoof payload via kernel sysctl nodes' },
+  { cat: J, repo: 'maorisraelii/ps5-git-autoloader', name: 'PS5 Git Auto-Loader', about: 'Sync payloads from GitHub Releases with web UI' },
 
   // Managers and tools
   { cat: T, repo: 'itsPLK/ps5-payload-manager', name: 'Payload Manager', about: 'Web dashboard for payloads and autoload' },
@@ -411,5 +413,6 @@ export const SOURCES = [
   { cat: T, repo: 'douglasdock/GOW-Universal-Save-Editor', name: 'GOW Universal Save Editor', about: 'On-console save editor for recompiled PS3 God of War games' },
   { cat: T, repo: 'yogesh1239/ps5-offline-games', name: 'ps5-offline-games', about: 'Local DNS responder for faster game launches while keeping LAN alive' },
   { cat: T, repo: 'SuspectOnTheLam/PS5PowerGuard', name: 'PS5 Power Guard', about: 'Shutdown confirmation prompt to protect jailbreak sessions' },
+  { cat: T, repo: 'maorisraelii/Discord-ng', name: 'Discord-NG++', about: 'Unified PS5 Discord client with Control Center integration' },
   { cat: J, repo: 'sg-carlyon/PS5-Kraken-Pi', name: 'PS5-Kraken-Pi', about: 'Plug-and-play Raspberry Pi jailbreak host with web dashboard' },
 ];

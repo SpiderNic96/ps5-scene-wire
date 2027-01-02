@@ -1320,8 +1320,11 @@
     "theghostonline1/GT7-PS5": {
       "tested": [
         "12.40",
-        "13.60"
-      ]
+        "13.60",
+        "14.00",
+        "14.42"
+      ],
+      "note": "v0.2.4 adds firmware 14.00-14.42 support. Supports game versions 1.710 (EU/US), 1.690 (EU), 1.670 (EU)."
     },
     "theghostonline1/AstroBotVR2": {
       "tested": [
@@ -1861,6 +1864,19 @@
         "14.00"
       ],
       "note": "Firmware 14.00 only for now; porting instructions included."
+    },
+    "theghostonline1/PS5VR": {
+      "tested": [
+        "11.00",
+        "12.20",
+        "14.00",
+        "14.42"
+      ],
+      "note": "v1.4.0 adds 14.00-14.42. Hand tracking confirmed on 11.00-11.60 and 12.20-12.70."
+    },
+    "Bobsilvio/chameleon": {
+      "any": true,
+      "note": "Single ELF, dynamic data-segment scan, no hardcoded offsets."
     }
   },
   "unstated": [
@@ -2022,7 +2038,6 @@
     "stupiditytries/StremiBrew",
     "theghostonline1/Ghost-Launcher",
     "theghostonline1/PS5-Game-Updater",
-    "theghostonline1/PS5VR",
     "thesmokesession-bit/perfect-eye",
     "tibelchior/Commandos-BCD-PS5",
     "tibelchior/Commandos-PS5",
@@ -2039,6 +2054,8 @@
     "Aykoth/ocarina-of-time-3d-recompiled-ps5",
     "douglasdock/GOW-Universal-Save-Editor",
     "joeretrogaming/mGBA-PS5",
-    "Cainareiss/megaman-dxtreme-ps5-port"
+    "Cainareiss/megaman-dxtreme-ps5-port",
+    "maorisraelii/ps5-git-autoloader",
+    "maorisraelii/Discord-ng"
   ]
 }

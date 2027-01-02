@@ -1,5 +1,175 @@
 [
   {
+    "id": "actionstore-unified-v1070-filekeeper-xci",
+    "date": "2027-01-02",
+    "tag": "Store",
+    "title": "ActionSTORE Unified v1.0.70: FileKeeper downloads and Switch XCI installs fixed",
+    "summary": "ActionSTORE Unified v1.0.70 by DoctorXGR fixes FileKeeper downloads on the console after Cloudflare started blocking HTTP/1.1 requests, and corrects Switch XCI file detection that refused valid dumps.",
+    "body": [
+      "ActionSTORE Unified v1.0.70 fixes FileKeeper downloads on the PS5. The file gateway started blocking HTTP/1.1-style requests with a Cloudflare 403 page. The download engine now uses the connection type the gateway accepts, sends its new session token and keeps a steady 8-connection pool, restoring Switch FileKeeper downloads to around 10 MB/s. Switch XCI installs are also fixed — valid .xci dumps were refused as \"unknown file type\" because the sniffer expected the HEAD magic at byte 0 instead of offset 0x100; it now recognises XCI and XCZ properly.",
+      "Settings > Speed Test no longer freezes the store — it runs beside the service instead of on its main loop. Migration from older ActionSTORE apps retries when the console scanner is busy. Everything from v1.0.66–v1.0.68 is included: Library \"Remove game\" hold-to-confirm on all four platforms, faster cover loading, clearer update-check errors, one-catalogue view with genre pills, and opt-in anonymous log sharing. One build for jailbroken consoles 1.00–14.42."
+    ],
+    "sources": [
+      {
+        "name": "ActionSTORE Unified v1.0.70 release",
+        "url": "https://github.com/DoctorXGR/actionstore/releases/tag/v1.0.70"
+      }
+    ]
+  },
+  {
+    "id": "mw3-recomp-v075-defaults-off-bleed-out",
+    "date": "2027-01-02",
+    "tag": "Port",
+    "title": "MW3 Recomp v0.7.5: gameplay changes off by default, bleed-out survival and health bars",
+    "summary": "MW3 Recomp v0.7.5 by bloohunnits resets all gameplay modifiers to off by default, adds bleed-out recovery in Survival, teammate health bars, and stops mid-wave auto-save pauses.",
+    "body": [
+      "MW3 Recomp v0.7.5 resets every gameplay modifier to off by default — more perks, armor tiers, gun stats and Everything Unlocked are now opt-in through PS5 Settings > Survival Options. Saved choices carry over, but players who never opened a settings page will see the vanilla game. New Survival options include bleed-out recovery (one player bleeds out, the other finishes the wave alone, and the downed player returns next wave — both down ends the match), health bars for you and your teammate, and a third friendly-fire choice: explosives only. Gun stats in the shop are shown as bars for easy comparison, and the Ray Gun has its own picture.",
+      "A bug where the game froze for about a second every five minutes during a fight has been fixed — the auto-save now waits for the end of the wave. Survival options take effect from the next match using the host's choices. From v0.7.4, nothing needs to be rebuilt. Both players need v0.7.5 for co-op. Update by copying the new folder over the old one without deleting it — your save is inside."
+    ],
+    "sources": [
+      {
+        "name": "MW3 Recomp v0.7.5 release",
+        "url": "https://github.com/bloohunnits/mw3-recomp-ps5/releases/tag/v0.7.5"
+      }
+    ]
+  },
+  {
+    "id": "gt7-ps5-online-v024-fw14-crash-fix",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "GT7 PS5 Online v0.2.4: firmware 14.00–14.42 support and startup crash fix",
+    "summary": "GT7 PS5 Online v0.2.4 by theghostonline fixes a crash on game start caused by the server patching before the PS5 finished loading, and adds firmware 14.00–14.42 support.",
+    "body": [
+      "GT7 PS5 Online v0.2.4 fixes a crash that happened right after starting the game — the server was modifying game memory while the PS5 was still loading. The server now waits for the console to finish. After such a crash, restarting the game now connects online normally instead of staying offline. The server file starts on firmware 14.00 to 14.42, which the v0.2.3 server didn't support. The app now shows the actual error code when the game is patched but hasn't signed in, instead of reporting \"Online.\"",
+      "Reports are improved: they include the error code and the record of the last crash even if the game ran fine afterwards, and can optionally send the game's eboot.bin so new versions get added. The server's internal data was moved out of memory the game uses, fixing a bug on 1.710 where the game wiped the sign-in text. Some US-version (1.710) players get a crash about 20 seconds after sign-in — the cause is not yet known. Supports game versions 1.710 (EU and US), 1.690 (EU) and 1.670 (EU). Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "GT7 PS5 Online v0.2.4 release",
+        "url": "https://github.com/theghostonline1/GT7-PS5/releases/tag/v0.2.4"
+      }
+    ]
+  },
+  {
+    "id": "regaliant-v034-smoke-dust-gtx10-intel",
+    "date": "2027-01-02",
+    "tag": "PC & Linux",
+    "title": "Regaliant v0.3.4: smoke and dust fixed, GTX 10 series and Intel Arc B390 support",
+    "summary": "Regaliant v0.3.4 by SulphurS16 fixes smoke and dust showing through walls with upscalers, addresses crashes on GTX 10 series cards, and adds initial Intel Arc B390 support.",
+    "body": [
+      "Regaliant v0.3.4, the unofficial native PC port of Demon's Souls (PS5), fixes smoke and dust effects that were showing through walls when using an upscaler or low Render Scale. Thin lines in the sky on AMD cards should be gone. GTX 10 and other older NVIDIA cards should no longer stop after several minutes. RX 9070 cards may still crash but shaders are now compiled differently, which could not be tested on that hardware. Intel Arc B390 graphics should now display a picture.",
+      "The launcher can unpack .zar archives back into folders. Mono audio can be toggled without distorting the sound. Cards with 8 GB keep more memory free for oversized areas. DLSS retries at the next start when it previously failed. Frame Generation 3× and 4× are now limited to RTX 50 cards — other cards could crash. NVIDIA Reflex and AMD Anti-Lag are as fast as On again (they were as slow as Off with a frame limit). Controller remapping no longer changes menu buttons. AMD and Intel cards need one-time shader preparation after updating."
+    ],
+    "sources": [
+      {
+        "name": "Regaliant v0.3.4 release",
+        "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.3.4"
+      }
+    ]
+  },
+  {
+    "id": "v0idfps-102-frostbite-vrr-framegen",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "v0idFPS 1.0.2: new UI, Frostbite engine up to 120 FPS, experimental VRR and cleaner Frame Gen",
+    "summary": "v0idFPS 1.0.2 by v0idwalker-ai855 adds a new single-list game UI, Frostbite engine support at up to 120 FPS, much cleaner Frame Gen in PS5 games, experimental VRR, and faster 120 FPS engagement.",
+    "body": [
+      "v0idFPS 1.0.2 gets a new look — all games in one list with a thin FPS bar and a new tab to arrange the layout. 120 FPS engages within seconds instead of up to 30 seconds. \"Stable\" mode now holds close to 120 or a steady 60 instead of landing at 85–105. Frostbite engine games can now reach 120 FPS at normal speed. 60 FPS + Frame Gen on a 120 Hz screen produces 60 drawn frames and 60 in between. Frame Gen in PS5 games is much cleaner — lights and edges break far less, fewer traces around people, and it starts within seconds. The app now coexists with a HEN that has its own frame rate or 120 Hz option.",
+      "Games that run at double speed are now detected more often and get their 30 FPS limit restored. 720p output is available for Unity games, PS4 Unreal Engine games, and PS5 games that query the display's line count. VRR support is experimental and off by default — not yet tested with a real VRR display. A summary at the end of the log makes bug reports easier. Tested on one console with firmware 14.23. Works on PS5 with system software 1.00–14.42."
+    ],
+    "sources": [
+      {
+        "name": "v0idFPS 1.0.2 release",
+        "url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/tag/1.0.2"
+      }
+    ]
+  },
+  {
+    "id": "ps5vr-v140-fw14-quest-wifi-reports",
+    "date": "2027-01-02",
+    "tag": "Media",
+    "title": "PS5VR v1.4.0: firmware 14.00–14.42, Meta Quest over Wi-Fi and problem reports",
+    "summary": "PS5VR v1.4.0 by theghostonline adds firmware 14.00–14.42 support, experimental Meta Quest playback over Wi-Fi without PS VR2, and a built-in report system for troubleshooting.",
+    "body": [
+      "PS5VR v1.4.0 adds firmware 14.00 to 14.42 support — the helper in v1.3.42 quit immediately on those firmwares, leaving the TV stuck asking for the ELF loader. The helper, Bluetooth payload, hand tracking and Sense vibration now know 14.xx. If the helper doesn't start, the TV says why instead of hanging. Experimental Meta Quest support lets you play without PS VR2: hold Triangle on the TV screen or go to Settings > Display & VR > Headset. The free Ghost VR Wireless app is needed on the Quest. You get both eyes, head tracking, Touch controllers and sound. Hand tracking, passthrough and HDR stay exclusive to PS VR2.",
+      "Hand tracking works again on firmware 11.00–11.60 (put Sense controllers down first — on 11.xx the cameras only look for hands while no controller is in use) and 12.20–12.70 where it had stopped in v1.3.38. A new report system under Settings > About > Send a report lets you pick what went wrong and see which logs go along — names, links and addresses are stripped from the logs. The phone settings page works again after v1.3.42 broke all its buttons. Not yet tested on a real console or Quest. Install by unzipping PPSA97350 to /data/homebrew/."
+    ],
+    "sources": [
+      {
+        "name": "PS5VR v1.4.0 release",
+        "url": "https://github.com/theghostonline1/PS5VR/releases/tag/v1.4.0"
+      }
+    ]
+  },
+  {
+    "id": "maxhen-v10363-unified-build",
+    "date": "2027-01-02",
+    "tag": "Exploit",
+    "title": "MaxHEN v1.0.363: unified PS5 and PS4 build",
+    "summary": "MaxHEN v1.0.363 by EzioRamesha continues the unified release cadence with updated PS5 and PS4 binaries and SHA-256 checksums.",
+    "body": [
+      "MaxHEN v1.0.363 is another unified release shipping updated MaxHEN.elf (PS5), MaxHEN-PS4.elf and MaxHEN-PS4.bin binaries. SHA-256 checksums are provided for all three build targets. A Payload Manager JSON is available for automatic updates.",
+      "MaxHEN is a homebrew enabler for PS5 and PS4 that provides jailbreak functionality alongside a WebUI Studio for console management. Install the ELF through your payload loader or add the Payload Manager JSON URL for automatic updates."
+    ],
+    "sources": [
+      {
+        "name": "MaxHEN v1.0.363 release",
+        "url": "https://github.com/EzioRamesha/MaxHEN/releases/tag/v1.0.363"
+      }
+    ]
+  },
+  {
+    "id": "chameleon-fw-spoof-payload",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "Chameleon: firmware version spoof payload for PS5 with web interface",
+    "summary": "Chameleon by Bobsilvio is a PS5 payload that spoofs the firmware version via kernel sysctl nodes, with dynamic offset discovery, a web interface on port 8198 and dry-run mode.",
+    "body": [
+      "Chameleon is a firmware version spoof payload for jailbroken PS5. It patches three kernel sysctl nodes — kern.sdk_version, kern.sdk_ver_ext and kern.ps4_sdk_version — to report a different firmware version. The payload uses dynamic data-segment scanning instead of hardcoded offsets, so a single ELF runs on any supported firmware. A web interface on port 8198 lets you select the target version from a browser. Dry-run mode lets you test before applying real changes.",
+      "The payload persists your choice and can restore the original values. It provides SHA-256 checksums and a Payload Manager JSON for easy installation. Currently at v0.4.4 after rapid iteration. Chameleon is GPL-3.0 licensed. Send the ELF through your payload loader or add it to Payload Manager."
+    ],
+    "sources": [
+      {
+        "name": "Chameleon GitHub repository",
+        "url": "https://github.com/Bobsilvio/chameleon"
+      }
+    ]
+  },
+  {
+    "id": "discord-ng-pp-unified-discord-client",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "Discord-NG++: unified PS5 Discord client combining dcord and discord-ng",
+    "summary": "Discord-NG++ by maorisraelii merges the best of dcord and ps5-discord-ng into one native PS5 Discord client with Control Center integration, Hebrew RTL support and a one-file installer.",
+    "body": [
+      "Discord-NG++ (Dcord-NG) is a unified native PS5 Discord client that combines the UX and PS5 integration of abhi245y's dcord with geodox's ps5-discord-ng into a single modular codebase. Features include full server and chat UI, a native Control Center mini-UI (injected into NPXS40003), audio routing to the TV or DualSense controller, noise filtering and echo cancellation via DPDFNet, and Hebrew (RTL) and English (LTR) support.",
+      "Installation is a single-file affair: send discord-ng-pp-installer.elf to your PS5 via elfldr/etaHEN on port 9021 — no USB, no ZIP, no internet needed. The app installs as PPSA99177 and appears on the PS5 home screen via ShadowMountPlus. The v1.0.4 release moves ports to 9141 to avoid conflicts with dcord, adds direct sysmodule loading, and includes a PS5 end-to-end simulator for testing. MIT licensed."
+    ],
+    "sources": [
+      {
+        "name": "Discord-NG++ GitHub repository",
+        "url": "https://github.com/maorisraelii/Discord-ng"
+      }
+    ]
+  },
+  {
+    "id": "ps5-git-autoloader-payload-sync",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "PS5 Git Auto-Loader: sync payloads from GitHub Releases with a web UI",
+    "summary": "PS5 Git Auto-Loader by maorisraelii automatically syncs payloads from GitHub Releases, extracts ELFs from ZIP archives, falls back to cached copies offline, and has a web UI on port 8090.",
+    "body": [
+      "PS5 Git Auto-Loader is a PS5 payload that keeps your payloads up to date by syncing them directly from GitHub Releases. Add any GitHub repository URL and the loader checks for newer releases on every run, downloads the asset, and loads it via elfldr on port 9021. It supports multi-asset releases with wildcard pattern matching (e.g. etaHEN*.bin) so versioned filenames continue updating automatically. ZIP release assets are extracted and the right ELF or BIN file inside is selected.",
+      "When offline, the loader falls back gracefully to cached local payloads. A built-in web UI on port 8090 stays running in the background so you can manage your payload list from any PC or phone on the local network. Payloads are loaded in the configured order. The first release is v1.0.0. MIT licensed."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Git Auto-Loader GitHub repository",
+        "url": "https://github.com/maorisraelii/ps5-git-autoloader"
+      }
+    ]
+  },
+  {
     "id": "velatura-overlay-library-ps5",
     "date": "2027-01-02",
     "tag": "Tool",
