@@ -1,5 +1,161 @@
 [
   {
+    "id": "actionstore-unified-v1066-four-libraries",
+    "date": "2027-01-02",
+    "tag": "Store",
+    "title": "ActionSTORE Unified: one PS5 app for PS1, PS2, PS3 and Switch game libraries",
+    "summary": "ActionSTORE Unified v1.0.66 by DoctorXGR combines PS1, PS2, PS3 and Switch game catalogues into a single homebrew store with one-press downloads, genre filters, emulator detection and self-updates.",
+    "body": [
+      "ActionSTORE Unified v1.0.66 puts four game catalogues behind one tile. Each platform — PS1, PS2, PS3 and Switch — has its own tab with genres, search and sorting (A–Z, newest, oldest). Press Cross on any title to start the download into the correct emulator folder. Downloads show progress, speed and ETA, and can be paused, resumed or cancelled. The store detects which emulators you have installed (PSXS5, PS5SX2, PS5SX3, EglantinePS5/ProsperoEden) and points games to the right folder automatically. No emulators, BIOS files or ROMs are bundled.",
+      "Migrating from the older separate ActionSTORE PS2, PS3 and Switch apps is offered on first launch — old tiles are quarantined and restorable for 30 days, games untouched. The app self-updates when a new version is out. Runs on jailbroken consoles from firmware 1.00 to 14.42 (full support on 3.00–13.60 with kstuff + ShadowMountPlus, beta support on 14.00–14.42 with kstuff-ng and ElNino)."
+    ],
+    "sources": [
+      {
+        "name": "ActionSTORE Unified v1.0.66 release",
+        "url": "https://github.com/DoctorXGR/actionstore/releases/tag/v1.0.66"
+      },
+      {
+        "name": "ActionSTORE GitHub repository",
+        "url": "https://github.com/DoctorXGR/actionstore"
+      }
+    ]
+  },
+  {
+    "id": "mgba-ps5-v12-standalone-cheats",
+    "date": "2027-01-02",
+    "tag": "Emulator",
+    "title": "mGBA PS5 v1.2: standalone Game Boy and GBA emulator with 2,973 built-in cheat lists",
+    "summary": "mGBA PS5 v1.2 by joeretrogaming is a standalone PS5 homebrew emulator for Game Boy, Game Boy Color and GBA with offline cheats, RetroAchievements, box art, display filters and network share support.",
+    "body": [
+      "mGBA PS5 v1.2 brings Game Boy, Game Boy Color and Game Boy Advance emulation to the PS5 as a standalone homebrew app using the mGBA core, with a frontend based on MisterTemaki's work. It ships with 2,973 built-in offline cheat lists — press L3 + R3 during a game and open Cheat Manager to toggle codes. Games can be loaded from internal storage, USB drives, or SMB/NFS network shares. The app supports automatic box art downloads, ZIP and 7z archive loading, and external BIOS files with a skip-intro setting. RetroAchievements (Casual mode) are supported when online.",
+      "Install by extracting the ZIP to /data/homebrew/PPSA99863/ on the console. Copy .gb, .gbc or .gba files to /data/mgba/roms/ or to a USB drive. The emulator supports multiple interface languages and display filters. Requires a jailbroken PS5 with a homebrew ELF loader."
+    ],
+    "sources": [
+      {
+        "name": "mGBA PS5 v1.2 release",
+        "url": "https://github.com/joeretrogaming/mGBA-PS5/releases/tag/v1.2"
+      },
+      {
+        "name": "mGBA PS5 GitHub repository",
+        "url": "https://github.com/joeretrogaming/mGBA-PS5"
+      }
+    ]
+  },
+  {
+    "id": "ps5-powerguard-v01-shutdown-prompt",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "PS5 Power Guard v0.1: asks before turning off to protect your jailbreak session",
+    "summary": "PS5 Power Guard v0.1 by SuspectOnTheLam intercepts the Turn Off PS5 menu option with a confirmation prompt — hold Cross to shut down, press Circle or wait 20 seconds for rest mode instead.",
+    "body": [
+      "PS5 Power Guard v0.1 intercepts the power menu's Turn Off PS5 action with a confirmation dialog. Hold Cross for two seconds to actually power off, press Circle or wait 20 seconds and the console enters rest mode instead. Rest Mode, Restart and the hardware power button are untouched. The payload fails open — without it, the console behaves normally. A status page on port 8112 includes a /test endpoint that shows the prompt without triggering anything.",
+      "This is a first-testers release for firmware 14.00–14.42 (ElNino-era jailbreak chains). Upload ps5-powerguard.elf through Payload Manager and add it to Autoload after your HEN. The developer notes that rest mode on 14.xx is itself risky, and the README explains that design choice. Built from PS5 OLED Protector, OnionHEN and ZhiThemes code under GPL-3.0. Not yet verified on real 14.4x hardware — back up saves and run /test first."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Power Guard v0.1 release",
+        "url": "https://github.com/SuspectOnTheLam/PS5PowerGuard/releases/tag/v0.1"
+      },
+      {
+        "name": "PS5 Power Guard GitHub repository",
+        "url": "https://github.com/SuspectOnTheLam/PS5PowerGuard"
+      }
+    ]
+  },
+  {
+    "id": "playden-v0150-beta3-metro-doom64-sound",
+    "date": "2027-01-02",
+    "tag": "PC & Linux",
+    "title": "Playden v0.15.0-beta.3: Metro 2033 dialogue, DOOM 64 loading and sound-engine crash fixes",
+    "summary": "Playden v0.15.0-beta.3 restores Metro 2033 character dialogue, fixes DOOM 64 map-loading stalls, and resolves sound-engine crashes in Saints Row 2 and Resident Evil 4 (2005). Large libraries are no longer limited to 128 games.",
+    "body": [
+      "Playden v0.15.0-beta.3 by leolobato fixes several game-specific issues: Metro 2033 characters speak again, DOOM 64 no longer stalls when loading a map, and Saints Row 2 and Resident Evil 4 (2005) should get past a crash in their sound engine. Libraries larger than 128 games now display fully, and green video artifacts in Direct3D 11 games have a dedicated setting. The update ships with runtime kit 0.54.",
+      "To get the beta from Playden 0.7.0 or newer, enable Settings > System > Beta updates and press Check Now. The update downloads about 61 MB for the app and 500 MB for the runtime kit, so ensure at least 8 GB of free storage. A kstuff-ng build with Syscall User Dispatch for Denuvo games on firmware 13.60 or older is included in the release assets. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Playden v0.15.0-beta.3 release",
+        "url": "https://github.com/leolobato/playden-ps5/releases/tag/v0.15.0-beta.3"
+      }
+    ]
+  },
+  {
+    "id": "exiled-kingdoms-v091-v092-gog-quests",
+    "date": "2027-01-02",
+    "tag": "Port",
+    "title": "Exiled Kingdoms Recompiled v0.9.1–v0.9.2: GOG support and quest fixes",
+    "summary": "Exiled Kingdoms Recompiled v0.9.1 repairs stuck quests and adds right-stick target selection, while v0.9.2 adds GOG version support alongside Steam, with cross-compatible saves.",
+    "body": [
+      "Exiled Kingdoms Recompiled v0.9.1 by Aykoth fixes quests that could get permanently stuck — hidden doors characters with low Awareness could never find, disappearing quest givers, lost quest items and conversations that never reopened. Existing saves benefit from the fixes automatically. The right stick now selects between nearby people or objects (highlighted with a yellow frame, activated with R2), and L2 + D-pad Up opens the map for when no touchpad is available, such as during streaming.",
+      "Version 0.9.2, released the same day, adds GOG version support. The port detects whether you have the Steam (1.3.1210) or GOG (1.3.1175) copy automatically — one download works for everyone. Saves are compatible between both versions. Install over 0.9.0 or 0.9.1; saves, settings and enhanced artwork are preserved. Requires your own PC copy and a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "Exiled Kingdoms v0.9.2 release",
+        "url": "https://github.com/Aykoth/Exiled-Kingdoms-Recompiled/releases/tag/v0.9.2"
+      },
+      {
+        "name": "Exiled Kingdoms v0.9.1 release",
+        "url": "https://github.com/Aykoth/Exiled-Kingdoms-Recompiled/releases/tag/v0.9.1"
+      }
+    ]
+  },
+  {
+    "id": "ps5upload-v14026-portal-gyro-screenshots",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "PS5 Upload v14.0.26: Portal gyro aiming and screenshot tools",
+    "summary": "PS5 Upload v14.0.26 adds gyro aiming via Motion Controls on PlayStation Portal, plus picture tools and screenshots on Portal and other Android devices.",
+    "body": [
+      "PS5 Upload v14.0.26 by phantomptr adds gyro aiming support for PlayStation Portal through the experimental Motion Controls option. Previously the Portal's lack of its own motion sensors meant the app read it as perfectly still; now it uses the controller's gyro instead. The update also brings picture tools and screenshot capture to PlayStation Portal and to any Android device whose decoder can show the stream — sharpen, brightness, contrast, colour adjustment, 21:9 crop and sharp-pixel modes are now available.",
+      "Available on Windows (x64 and ARM), Mac (Apple Silicon and Intel), Linux (x64 and ARM AppImage, .deb and .rpm), Android, and iOS via sideloading. The PS5 companion app (FAKE99261) can be installed from ProsperoStore or from PS5 Upload. Requires a jailbroken PS5 for the console-side features."
+    ],
+    "sources": [
+      {
+        "name": "PS5 Upload v14.0.26 release",
+        "url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.26"
+      }
+    ]
+  },
+  {
+    "id": "saveguard-v0106-v0110-profiles-reregion",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "PS5 SaveGuard v0.10.6–v0.11.0: console profile names, Re-Region confirmed for Ghost of Tsushima",
+    "summary": "PS5 SaveGuard v0.10.6 shows real console profile names instead of hex IDs, and v0.11.0 confirms Re-Region with Ghost of Tsushima (US to Asia), tested on firmware 14.42.",
+    "body": [
+      "PS5 SaveGuard v0.10.6 by Maleficent-Fee-6131 replaces the cryptic user_1b651ec6-style IDs with the actual PS5 profile name set on the console — read from the profile cache (online.json, the name the home screen shows). Profile names appear throughout the app: game detail lists, backup cards, search, restore and delete confirmations. The update also includes a safer handoff during updates, no longer killing unidentified processes by name.",
+      "Version 0.11.0 is tested on firmware 14.42, with 13.60, 14.00, 14.10, 14.20, 14.22, 14.23 and 14.40 expected to work but untested. Re-Region (beta) now has a confirmed result: Ghost of Tsushima US (PPSA02225) transferred successfully to Asia (PPSA03210), loading into gameplay on 14.42 with all 12 primary save slots. Install by downloading saveguard_installer.elf and loading it through Payload Manager. Requires ShadowMount+ running."
+    ],
+    "sources": [
+      {
+        "name": "PS5 SaveGuard v0.11.0 release",
+        "url": "https://github.com/Maleficent-Fee-6131/PS5-SaveGuard/releases/tag/v0.11.0"
+      },
+      {
+        "name": "PS5 SaveGuard v0.10.6 release",
+        "url": "https://github.com/Maleficent-Fee-6131/PS5-SaveGuard/releases/tag/v0.10.6"
+      }
+    ]
+  },
+  {
+    "id": "v0idfps-101-app-ui-more-engines",
+    "date": "2027-01-02",
+    "tag": "Tool",
+    "title": "v0idFPS 1.0.1: new app UI with game covers, more 60/120 FPS engines and USB drive support",
+    "summary": "v0idFPS 1.0.1 adds a cover-art game browser, extends 60 and 120 FPS unlocking to more PS4 engines including Unreal Engine, broadens Frame Gen compatibility, and supports games on external USB drives.",
+    "body": [
+      "v0idFPS 1.0.1 by v0idwalker-ai855 introduces a full app UI: games are displayed as cover art tiles sorted by last played, with a search field and individual game pages. The FPS toggle (Off, 60, 120) is a single control. The update adds 60 and 120 FPS support for another PS4 engine (auto-detected regardless of game or version), extends Unreal Engine support by removing two internal limits, and widens Frame Gen compatibility — heavy games drawing 37–55 fps without a cap now maintain a steady 30 so Frame Gen can produce 60.",
+      "Safety has improved: a game that crashes twice after receiving 120 Hz is automatically excluded and runs without the unlock from then on. Games on external USB drives are now detected. The icon can sit among games or under Media. Still early stage — not all games work, and Frame Gen remains experimental and off by default. Close your game and save before sending the file. Requires a jailbroken PS5."
+    ],
+    "sources": [
+      {
+        "name": "v0idFPS 1.0.1 release",
+        "url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/tag/1.0.1"
+      }
+    ]
+  },
+  {
     "id": "oot-3d-recompiled-ps5-v090-trieavum",
     "date": "2027-01-01",
     "tag": "Port",

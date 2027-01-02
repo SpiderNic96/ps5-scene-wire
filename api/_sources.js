@@ -188,6 +188,7 @@ export const SOURCES = [
   { cat: S, repo: 'Dang3rZone/Crate', name: 'Crate', about: 'Automated trust-scored payload store for Payload Manager' },
   { cat: S, repo: 'victorgmbraga/ps5-nano-store', name: 'PS5 Nano Store', about: 'On-console homebrew shortcut store with offline payload launchers' },
   { cat: S, repo: 'abdoune1165/goth-store', name: 'Goth Store', about: 'Open-source homebrew store with file manager and browser' },
+  { cat: S, repo: 'DoctorXGR/actionstore', name: 'ActionSTORE Unified', about: 'One app for PS1, PS2, PS3 and Switch game libraries with emulator detection' },
 
   // Emulators
   { cat: E, repo: 'Swordpdf/PS5SX2', name: 'PS5SX2', about: 'PS2, based on PCSX2' },
@@ -198,6 +199,7 @@ export const SOURCES = [
   { cat: E, repo: 'blackbearreloaded/ProsperoEden', name: 'ProsperoEden', about: 'Switch, based on Eden' },
   { cat: E, repo: 'elripalda/Porpoise-Dolphin-Emulator-for-PS5', name: 'Porpoise', about: 'GameCube and Wii, based on Dolphin' },
   { cat: E, repo: 'premohq/PS5CEMU-HAR', name: 'PS5-ECAM', about: 'Switch, Wii U, 3DS and DS — Eden, Cemu and Azahar' },
+  { cat: E, repo: 'joeretrogaming/mGBA-PS5', name: 'mGBA PS5', about: 'Standalone GB, GBC and GBA emulator with offline cheats and RetroAchievements' },
   { cat: E, repo: 'mortaljinx/Seedee5', name: 'Seedee5', about: 'Philips CD-i, based on MAME SAME_CDI' },
   { cat: E, repo: 'BrinooTk/PS5X360', name: 'PS5X360', about: 'Xbox 360, based on Xenia' },
   { cat: E, repo: 'ZiZc3/XPS360', name: 'XPS360', about: 'Xbox 360, based on Xenia Edge' },
@@ -376,7 +378,7 @@ export const SOURCES = [
   { cat: R, repo: 'bloohunnits/mw3-recomp-ps5', name: 'MW3 Recomp', about: 'Call of Duty: Modern Warfare 3 Xbox 360 recomp, Survival co-op, bring your own disc' },
   { cat: R, repo: 'mshivam019/NSMF2012-PS5', name: 'New Super Mario Forever 2012', about: 'Fan game port via OpenGMK, widescreen, DualSense controls' },
   { cat: R, repo: 'gangouskhan/Massive-Effect-PS5', name: 'Mass Effect (PS5)', about: 'Mass Effect (2007) Xbox 360 recomp, 1440p FSR 3.1, bring your own disc' },
-  { cat: R, repo: 'Aykoth/Exiled-Kingdoms-Recompiled', name: 'Exiled Kingdoms Recompiled', about: 'Java recomp for PS5 and Steam Deck, bring your own Steam copy' },
+  { cat: R, repo: 'Aykoth/Exiled-Kingdoms-Recompiled', name: 'Exiled Kingdoms Recompiled', about: 'Java recomp for PS5 and Steam Deck, bring your own Steam or GOG copy' },
   { cat: R, repo: 'Aykoth/majoras-mask-3d-recompiled-ps5', name: 'Majora\'s Mask 3D Recompiled', about: '3DS recomp via TriAevum, bring your own dump' },
   { cat: R, repo: 'MrGoodGuy2144/ps5-rs3-native', name: 'RuneScape 3 Native', about: 'RuneScape 3 Linux client as a PS5 app' },
   { cat: R, repo: 'Aykoth/ocarina-of-time-3d-recompiled-ps5', name: 'Ocarina of Time 3D Recompiled', about: '3DS OoT recomp via TriAevum, 1080p DualSense, bring your own dump' },
@@ -403,5 +405,6 @@ export const SOURCES = [
   { cat: T, repo: 'm-behnam/Ps5-Persian', name: 'Ps5-Persian', about: 'Persian (Farsi) UI localization' },
   { cat: T, repo: 'douglasdock/GOW-Universal-Save-Editor', name: 'GOW Universal Save Editor', about: 'On-console save editor for recompiled PS3 God of War games' },
   { cat: T, repo: 'yogesh1239/ps5-offline-games', name: 'ps5-offline-games', about: 'Local DNS responder for faster game launches while keeping LAN alive' },
+  { cat: T, repo: 'SuspectOnTheLam/PS5PowerGuard', name: 'PS5 Power Guard', about: 'Shutdown confirmation prompt to protect jailbreak sessions' },
   { cat: J, repo: 'sg-carlyon/PS5-Kraken-Pi', name: 'PS5-Kraken-Pi', about: 'Plug-and-play Raspberry Pi jailbreak host with web dashboard' },
 ];

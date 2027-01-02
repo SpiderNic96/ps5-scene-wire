@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "about": "Firmware compatibility for the /firmware directory. Only what each project's README or release notes state. range = the developer says it supports these firmwares; tested = firmwares it has actually been run on; only = hard-locked to these firmwares; any = the developer says it isn't tied to a firmware. unstated = tracked apps whose README was checked and names no PS5 firmware (they show as not confirmed). Validate with: node scripts/compat-check.mjs",
   "firmwares": [
     "1.00",
@@ -1786,7 +1786,7 @@
         "kstuff",
         "ShadowMountPlus"
       ],
-      "note": "Compatibility with other firmware versions is unconfirmed."
+      "note": "Listed as compatible with 13.60, 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 but untested on those"
     },
     "m-behnam/Ps5-Persian": {
       "range": [
@@ -1809,6 +1809,24 @@
         "kstuff"
       ],
       "note": "Built with ps5-payload-sdk v0.50 for FW 14.00+. Verified on PS5 Pro with kstuff-ng + Kraken Mount + ElNino autoloader."
+    },
+    "DoctorXGR/actionstore": {
+      "range": [
+        "1.00",
+        "14.42"
+      ],
+      "needs": [
+        "kstuff",
+        "ShadowMountPlus"
+      ],
+      "note": "Full on 3.00–13.60 with kstuff, beta on 14.00–14.42 with kstuff-ng, experimental on 1.00–1.14"
+    },
+    "SuspectOnTheLam/PS5PowerGuard": {
+      "range": [
+        "14.00",
+        "14.42"
+      ],
+      "note": "First testers release, not yet verified on real 14.4x hardware"
     }
   },
   "unstated": [
@@ -1986,6 +2004,7 @@
     "yeistark/Longshot_ps5",
     "joaomendesz/pstv",
     "Aykoth/ocarina-of-time-3d-recompiled-ps5",
-    "douglasdock/GOW-Universal-Save-Editor"
+    "douglasdock/GOW-Universal-Save-Editor",
+    "joeretrogaming/mGBA-PS5"
   ]
 }
